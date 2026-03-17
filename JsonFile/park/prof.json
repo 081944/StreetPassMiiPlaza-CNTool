@@ -1,0 +1,541 @@
+{
+  "select_text": {
+    "source_label": "select_text",
+    "message": "nil",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "select_text_edge"
+  },
+  "prof_xx": {
+    "source_label": "nil",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "card_first_dog_cat_u": {
+    "source_label": "card_male_big",
+    "message": "你是犬派？\r\n还是猫派？",
+    "x_scale": 1,
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "card_first_hobby_u": {
+    "source_label": "nil",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "card_first_dream_u": {
+    "source_label": "nil",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "prof_dog": {
+    "source_label": "card_gray",
+    "message": "犬派",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_dog_small": {
+    "source_label": "card_gray_small",
+    "message": "犬派",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_cat": {
+    "source_label": "card_gray",
+    "message": "猫派",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_cat_small": {
+    "source_label": "card_gray_small",
+    "message": "猫派",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_neither": {
+    "source_label": "card_gray",
+    "message": "都不是",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "prof_neither_small": {
+    "source_label": "card_gray_small",
+    "message": "都不是",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "prof_etc": {
+    "source_label": "card_gray_small",
+    "message": "其他",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_secret": {
+    "source_label": "card_gray_small",
+    "message": "爱好",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_dream_long": {
+    "source_label": "card_gray_small",
+    "message": "长寿",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_dream_long_f": {
+    "source_label": "card_gray_small",
+    "message": "长寿",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_dream_rich": {
+    "source_label": "card_gray_small",
+    "message": "有钱人",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_dream_rich_f": {
+    "source_label": "card_gray_small",
+    "message": "有钱人",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_dream_space": {
+    "source_label": "card_gray_small",
+    "message": "宇宙旅行",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_dream_space_f": {
+    "source_label": "card_gray_small",
+    "message": "宇宙旅行",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_dream_marry": {
+    "source_label": "card_gray_small",
+    "message": "幸福的婚姻",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_dream_marry_f": {
+    "source_label": "card_gray_small",
+    "message": "幸福的婚姻",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_dream_hero": {
+    "source_label": "card_gray_small",
+    "message": "英雄",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_dream_hero_f": {
+    "source_label": "card_gray_small",
+    "message": "英雄",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_dream_princess": {
+    "source_label": "card_gray_small",
+    "message": "王子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_dream_princess_f": {
+    "source_label": "card_gray_small",
+    "message": "公主",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_dream_sports": {
+    "source_label": "card_gray_small",
+    "message": "运动选手",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_dream_sports_f": {
+    "source_label": "card_gray_small",
+    "message": "运动选手",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_dream_magic": {
+    "source_label": "card_gray_small",
+    "message": "魔法师",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_dream_magic_f": {
+    "source_label": "card_gray_small",
+    "message": "魔法师",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_dream_president": {
+    "source_label": "card_gray_small",
+    "message": "董事长",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_dream_president_f": {
+    "source_label": "card_gray_small",
+    "message": "董事长",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_dream_champ": {
+    "source_label": "card_gray_small",
+    "message": "称霸世界",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_dream_champ_f": {
+    "source_label": "card_gray_small",
+    "message": "称霸世界",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_dream_star": {
+    "source_label": "card_gray_small",
+    "message": "艺人",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_dream_star_f": {
+    "source_label": "card_gray_small",
+    "message": "艺人",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_dream_love": {
+    "source_label": "card_gray_small",
+    "message": "男人缘",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_dream_love_f": {
+    "source_label": "card_gray_small",
+    "message": "男人缘",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_dream_big": {
+    "source_label": "card_gray_small",
+    "message": "长大",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_dream_big_f": {
+    "source_label": "card_gray_small",
+    "message": "长大",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_dream_fly": {
+    "source_label": "card_gray_small",
+    "message": "飞上天",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_dream_fly_f": {
+    "source_label": "card_gray_small",
+    "message": "飞上天",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_dream_master": {
+    "source_label": "card_gray_small",
+    "message": "达人",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_dream_master_f": {
+    "source_label": "card_gray_small",
+    "message": "达人",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_dream_nice": {
+    "source_label": "card_gray_small",
+    "message": "好身材",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_dream_nice_f": {
+    "source_label": "card_gray_small",
+    "message": "好身材",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_dream_supernatural": {
+    "source_label": "card_gray_small",
+    "message": "超能力者",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_dream_supernatural_f": {
+    "source_label": "card_gray_small",
+    "message": "超能力者",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_hobby_drow": {
+    "source_label": "card_gray_small",
+    "message": "插图",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_hobby_sports": {
+    "source_label": "card_gray_small",
+    "message": "运动",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_hobby_book": {
+    "source_label": "card_gray_small",
+    "message": "看书",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_hobby_camera": {
+    "source_label": "card_gray_small",
+    "message": "照相机",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_hobby_pet": {
+    "source_label": "card_gray_small",
+    "message": "宠物",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_hobby_dance": {
+    "source_label": "card_gray_small",
+    "message": "跳舞",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_hobby_music": {
+    "source_label": "card_gray_small",
+    "message": "音乐",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_hobby_movie": {
+    "source_label": "card_gray_small",
+    "message": "电影",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_hobby_in": {
+    "source_label": "card_gray_small",
+    "message": "上网",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_hobby_game": {
+    "source_label": "card_gray_small",
+    "message": "游戏",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_hobby_cook": {
+    "source_label": "card_gray_small",
+    "message": "烹饪",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_hobby_travel": {
+    "source_label": "card_gray_small",
+    "message": "旅行",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_hobby_out": {
+    "source_label": "card_gray_small",
+    "message": "户外活动",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_hobby_fish": {
+    "source_label": "card_gray_small",
+    "message": "钓鱼",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_hobby_drive": {
+    "source_label": "card_gray_small",
+    "message": "驾车",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_hobby_shop": {
+    "source_label": "card_gray_small",
+    "message": "购物",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_hobby_eat": {
+    "source_label": "card_gray_small",
+    "message": "美食",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_hobby_sleep": {
+    "source_label": "card_gray_small",
+    "message": "睡觉",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_hobby_talk": {
+    "source_label": "card_gray_small",
+    "message": "聊天",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_hobby_dressup": {
+    "source_label": "card_gray_small",
+    "message": "打扮",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_hobby_study": {
+    "source_label": "card_gray_small",
+    "message": "学习",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_hobby_help": {
+    "source_label": "card_gray_small",
+    "message": "助人为乐",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_hobby_party": {
+    "source_label": "card_gray_small",
+    "message": "派对",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_hobby_money": {
+    "source_label": "card_gray_small",
+    "message": "赚钱",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_hobby_cleaning": {
+    "source_label": "card_gray_small",
+    "message": "打扫卫生",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "prof_not": {
+    "source_label": "card_gray_small",
+    "message": "-",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "card_female_big": {
+    "source_label": "card_female_big",
+    "message": "nil",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "card_male_small": {
+    "source_label": "card_male_small",
+    "message": "nil",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "card_female_small": {
+    "source_label": "card_female_small",
+    "message": "nil",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "card_spmii_small": {
+    "source_label": "card_spmii_small",
+    "message": "nil",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  }
+}

@@ -1,0 +1,1374 @@
+{
+  "now_encountT": {
+    "source_label": "gate_now_encount",
+    "message": "本次瞬缘",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "gate_now_encount_edge"
+  },
+  "now_encount_sdwT": {
+    "source_label": "gate_now_encount",
+    "message": "本次瞬缘",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "gate_now_encount_shadow_edge"
+  },
+  "now_praiseT": {
+    "source_label": "gate_now_praise",
+    "message": "[0]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "gate_now_praise_edge"
+  },
+  "now_praise_sdwT": {
+    "source_label": "gate_now_praise",
+    "message": "[0]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "gate_now_praise_shadow_edge"
+  },
+  "unitT": {
+    "source_label": "gate_unit",
+    "message": "次",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "gate_unit_edge"
+  },
+  "unit_sdwT": {
+    "source_label": "gate_unit",
+    "message": "次",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "gate_unit_shadow_edge"
+  },
+  "numberT": {
+    "source_label": "gate_number",
+    "message": "[0]",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "gate_number_edge"
+  },
+  "number_sdwT": {
+    "source_label": "gate_number_shadow",
+    "message": "[0]",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "gate_number_shadow_edge"
+  },
+  "number_lightT": {
+    "source_label": "gate_number_light",
+    "message": "[0]",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "gate_number_edge"
+  },
+  "game_titleT": {
+    "source_label": "std_black_mid",
+    "message": "[0]",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "encountT": {
+    "source_label": "gate_encount",
+    "message": "瞬缘",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "gate_now_encount_edge"
+  },
+  "encount_sdwT": {
+    "source_label": "gate_encount",
+    "message": "瞬缘",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "gate_now_encount_shadow_edge"
+  },
+  "totalT": {
+    "source_label": "gate_unit",
+    "message": "总计",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "gate_now_encount_edge"
+  },
+  "total_sdwT": {
+    "source_label": "gate_unit",
+    "message": "总计",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "gate_now_encount_shadow_edge"
+  },
+  "enc_spmiiT": {
+    "source_label": "gate_spmii_encount",
+    "message": "和特制Mii\r\n瞬缘了！！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "gate_now_praise_edge"
+  },
+  "enc_spmii_sdwT": {
+    "source_label": "gate_spmii_encount",
+    "message": "和特制Mii\r\n瞬缘了！！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "gate_now_praise_shadow_edge"
+  },
+  "newly_arrived_raise_01_u": {
+    "source_label": "nil",
+    "message": "成功了！！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_raise_02_u": {
+    "source_label": "nil",
+    "message": "好厉害！！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_raise_03_u": {
+    "source_label": "nil",
+    "message": "太棒了！！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_raise_04_u": {
+    "source_label": "nil",
+    "message": "不敢置信！！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_1st_introduce_u": {
+    "source_label": "std_black_mid",
+    "message": "我是[1]\r\n来自[0]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_free_greeting01_u": {
+    "source_label": "std_black_mid",
+    "message": "[0]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "gate_mess_interpolate"
+  },
+  "newly_arrived_sepa_greeting01_u": {
+    "source_label": "std_white_mid",
+    "message": "[0]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "newly_arrived_free_greeting02_u": {
+    "source_label": "std_white_mid",
+    "message": "[0]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "newly_arrived_how_m_u": {
+    "source_label": "std_black_mid",
+    "message": "我们遇见[0]次了！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_how_f_u": {
+    "source_label": "std_black_mid",
+    "message": "我们遇见[0]次了！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_1st_greeting02_u": {
+    "source_label": "std_black_mid",
+    "message": "初次见面！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_dog_cat_m_d_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n我是犬派的",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_dog_cat_m_c_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n我是猫派的",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_dog_cat_f_d_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n我是犬派的",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_dog_cat_f_c_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n我是猫派的",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_dream_m_long_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n长寿是我的梦想",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_dream_m_rich_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n成为有钱人是我的梦想",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_dream_m_space_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n宇宙旅行是我的梦想",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_dream_m_marry_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n幸福的婚姻是我的梦想",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_dream_m_hero_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n变成英雄是我的梦想",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_dream_m_princess_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n变成王子是我的梦想",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_dream_m_sports_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n成为运动选手是我的梦想",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_dream_m_magic_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n变成魔法师是我的梦想",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_dream_m_president_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n成为董事长是我的梦想",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_dream_m_champ_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n称霸世界是我的梦想",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_dream_m_star_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n成为艺人是我的梦想",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_dream_m_love_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n有女人缘是我的梦想",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_dream_m_big_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n长大是我的梦想",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_dream_m_fly_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n飞上天是我的梦想",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_dream_m_master_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n变成达人是我的梦想",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_dream_m_nice_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n有个好身材是我的梦想",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_dream_m_supernatural_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n变成超能力者是我的梦想",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_dream_f_long_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n长寿是我的梦想",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_dream_f_rich_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n成为有钱人是我的梦想",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_dream_f_space_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n宇宙旅行是我的梦想",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_dream_f_marry_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n幸福的婚姻是我的梦想",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_dream_f_hero_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n变成英雄是我的梦想",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_dream_f_princess_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n变成公主是我的梦想",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_dream_f_sports_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n成为运动选手是我的梦想",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_dream_f_magic_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n变成魔法师是我的梦想",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_dream_f_president_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n成为董事长是我的梦想",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_dream_f_champ_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n称霸世界是我的梦想",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_dream_f_star_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n成为艺人是我的梦想",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_dream_f_love_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n有男人缘是我的梦想",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_dream_f_big_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n长大是我的梦想",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_dream_f_fly_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n飞上天是我的梦想",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_dream_f_master_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n变成达人是我的梦想",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_dream_f_nice_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n有个好身材是我的梦想",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_dream_f_supernatural_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n变成超能力者是我的梦想",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_hobby_m_drow_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n画插图是我的爱好",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_hobby_m_sports_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n运动是我的爱好",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_hobby_m_book_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n看书是我的爱好",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_hobby_m_camera_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n用照相机拍摄是我的爱好",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_hobby_m_pet_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n养宠物是我的爱好",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_hobby_m_dance_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n跳舞是我的爱好",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_hobby_m_music_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n音乐是我的爱好",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_hobby_m_movie_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n看电影是我的爱好",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_hobby_m_in_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n上网是我的爱好",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_hobby_m_game_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n打游戏是我的爱好",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_hobby_m_cook_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n烹饪是我的爱好",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_hobby_m_travel_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n旅行是我的爱好",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_hobby_m_out_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n户外活动是我的爱好",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_hobby_m_fish_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n钓鱼是我的爱好",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_hobby_m_drive_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n驾车是我的爱好",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_hobby_m_shop_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n购物是我的爱好",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_hobby_m_eat_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n美食是我的爱好",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_hobby_m_sleep_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n睡觉是我的爱好",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_hobby_m_talk_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n聊天是我的爱好",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_hobby_m_dressup_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n打扮是我的爱好",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_hobby_m_study_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n学习是我的爱好",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_hobby_m_help_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n助人为乐是我的爱好",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_hobby_m_party_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n聚餐是我的爱好",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_hobby_m_money_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n赚钱是我的爱好",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_hobby_m_cleaning_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n打扫卫生是我的爱好",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_hobby_f_drow_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n画插图是我的爱好",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_hobby_f_sports_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n运动是我的爱好",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_hobby_f_book_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n看书是我的爱好",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_hobby_f_camera_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n用照相机拍摄是我的爱好",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_hobby_f_pet_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n养宠物是我的爱好",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_hobby_f_dance_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n跳舞是我的爱好",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_hobby_f_music_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n音乐是我的爱好",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_hobby_f_movie_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n看电影是我的爱好",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_hobby_f_in_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n上网是我的爱好",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_hobby_f_game_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n打游戏是我的爱好",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_hobby_f_cook_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n烹饪是我的爱好",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_hobby_f_travel_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n旅行是我的爱好",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_hobby_f_out_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n户外活动是我的爱好",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_hobby_f_fish_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n钓鱼是我的爱好",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_hobby_f_drive_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n驾车是我的爱好",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_hobby_f_shop_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n购物是我的爱好",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_hobby_f_eat_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n美食是我的爱好",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_hobby_f_sleep_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n睡觉是我的爱好",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_hobby_f_talk_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n聊天是我的爱好",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_hobby_f_dressup_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n打扮是我的爱好",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_hobby_f_study_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n学习是我的爱好",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_hobby_f_help_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n助人为乐是我的爱好",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_hobby_f_party_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n聚餐是我的爱好",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_hobby_f_money_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n赚钱是我的爱好",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_hobby_f_cleaning_u": {
+    "source_label": "std_black_mid",
+    "message": "还有……\r\n打扫卫生是我的爱好",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_dream_secret_m_u": {
+    "source_label": "std_black_mid",
+    "message": "我的梦想\r\n保密喔",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_dream_secret_f_u": {
+    "source_label": "std_black_mid",
+    "message": "我的梦想\r\n保密喔",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_hobby_secret_m_u": {
+    "source_label": "std_black_mid",
+    "message": "我的爱好\r\n保密喔",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_hobby_secret_f_u": {
+    "source_label": "std_black_mid",
+    "message": "我的爱好\r\n保密喔",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_recently_m_u": {
+    "source_label": "std_black_mid",
+    "message": "我最近\r\n玩过的游戏是……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_recently_f_u": {
+    "source_label": "std_black_mid",
+    "message": "我最近\r\n玩过的游戏是……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_value_m_u": {
+    "source_label": "std_black_mid",
+    "message": "你觉得\r\n我怎么样？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_value_f_u": {
+    "source_label": "std_black_mid",
+    "message": "你觉得\r\n我怎么样？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_best_m_u": {
+    "source_label": "std_black_mid",
+    "message": "真的？好开心啊！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_best_f_u": {
+    "source_label": "std_black_mid",
+    "message": "真的？好开心啊！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_normal_m_u": {
+    "source_label": "std_black_mid",
+    "message": "这样啊……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_normal_f_u": {
+    "source_label": "std_black_mid",
+    "message": "是吗……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_get_value_m_u": {
+    "source_label": "std_black_mid",
+    "message": "我觉得你非常棒喔！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_get_value_f_u": {
+    "source_label": "std_black_mid",
+    "message": "我觉得你非常棒喔！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_get_value_u": {
+    "source_label": "gate_eval_text",
+    "message": "有[0]人评价你“太棒了！”",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_unconscious_u": {
+    "source_label": "std_black_mid",
+    "message": "通过悄然连接来了！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_person_u": {
+    "source_label": "std_black_mid",
+    "message": "个别",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_skip_u": {
+    "source_label": "gate_skip",
+    "message": "/ 快进",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "choice_ques_greeting_u": {
+    "source_label": "gate_select_title",
+    "message": "要用哪种问候？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "gate_select_title_interpolate"
+  },
+  "choice_greeting_u": {
+    "source_label": "std_gray_mid",
+    "message": "全员问候",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "choice_sepa_greeting_u": {
+    "source_label": "std_gray_mid",
+    "message": "个别问候",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "choice_best_u": {
+    "source_label": "std_gray_mid",
+    "message": "非常棒",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "choice_normal_u": {
+    "source_label": "std_gray_mid",
+    "message": "一般吧……",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "choice_greeting_select": {
+    "source_label": "select_text",
+    "message": "[0]",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_ce_two_u": {
+    "source_label": "std_green_mid",
+    "message": "瞬缘次数达到2次之后\r\n就可以发送个别问候了",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_greeting_send_u": {
+    "source_label": "std_green_mid",
+    "message": "下次瞬缘到[0]的时候\r\n会发送个别问候",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_value_send_u": {
+    "source_label": "std_green_mid",
+    "message": "下次瞬缘到[0]的时候\r\n会发送评价",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_greeting_02_u": {
+    "source_label": "std_green_mid",
+    "message": "请不要写个人信息以及\r\n会让对方感到不愉快的内容",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "cmn_whipout_u": {
+    "source_label": "std_green_small",
+    "message": "从主机中取出手写笔吧！!",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_greeting_04_u": {
+    "source_label": "std_green_mid",
+    "message": "这句问候可以吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "cap_g_confirm_u": {
+    "source_label": "std_white_mid",
+    "message": "问候的确认",
+    "x_scale": 1,
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_good_msg_u": {
+    "source_label": "std_gray_mid",
+    "message": "这样可以",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_rewrite_msg_u": {
+    "source_label": "std_gray_mid",
+    "message": "重写",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_mini_info_blue": {
+    "source_label": "gate_personal_blue",
+    "message": "[0]",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_mini_info_pink": {
+    "source_label": "gate_personal_pink",
+    "message": "[0]",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_shop_txt1": {
+    "source_label": "gate_shop",
+    "message": "[TOTAL]人中有[NUM]人\r\n玩过这个游戏",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_shop_game_title": {
+    "source_label": "jump_game_title",
+    "message": "[TITLE]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_shop_game_title_3line": {
+    "source_label": "jump_game_title3",
+    "message": "[TITLE]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_shop_txt2": {
+    "source_label": "gate_shop",
+    "message": "在任天堂eShop中查看更多细节吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_shop_txt3": {
+    "source_label": "std_green_small",
+    "message": "瞬缘Mii广场将结束",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_shop_select_up": {
+    "source_label": "std_gray_mid",
+    "message": "查看",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_shop_select_down": {
+    "source_label": "std_gray_mid",
+    "message": "下次再说",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "captionT_03": {
+    "source_label": "std_white_mid",
+    "message": "问候语的表情",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "cap_ce_exp_u": {
+    "source_label": "std_white_mid",
+    "message": "瞬缘连接的说明",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_zero_mii_01_u": {
+    "source_label": "std_green_mid",
+    "message": "看起来还没有人\r\n到广场来玩……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_zero_mii_02_u": {
+    "source_label": "std_green_mid",
+    "message": "要再说明一次\r\n瞬缘连接的做法吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_listen_u": {
+    "source_label": "std_green_mid",
+    "message": "听",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_not_listen_u": {
+    "source_label": "std_green_mid",
+    "message": "不听",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_ce_exp_00_u": {
+    "source_label": "std_green_mid",
+    "message": "那么……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_ce_exp_01_u": {
+    "source_label": "std_green_mid",
+    "message": "就叫你能使\r\n[0]和\r\n其他的Mii瞬缘的方法！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_ce_exp_02_u": {
+    "source_label": "std_green_mid",
+    "message": "竟然！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_ce_exp_03_u": {
+    "source_label": "std_green_mid",
+    "message": "不用关闭电源\r\n只是合上主机而已！!",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_ce_exp_04_u": {
+    "source_label": "std_green_mid",
+    "message": "而且！\r\n在玩其他游戏的时候也OK！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_ce_exp_05_u": {
+    "source_label": "std_green_mid",
+    "message": "甚至！有时即使\r\n不合上主机也可以瞬缘！!",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_ce_exp_06_u": {
+    "source_label": "std_green_small",
+    "message": "（不过要根据游戏和情况而定）",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_ce_exp_07_u": {
+    "source_label": "std_green_mid",
+    "message": "然后，如果\r\n瞬缘连接成功后",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_ce_exp_08_u": {
+    "source_label": "std_green_mid",
+    "message": "提醒指示灯就会\r\n亮起绿色……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_ce_exp_09_u": {
+    "source_label": "std_green_mid",
+    "message": "瞬缘连接的通知\r\n会到达通知列表里",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_ce_exp_10_u": {
+    "source_label": "std_green_mid",
+    "message": "来吧！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_ce_exp_11_u": {
+    "source_label": "std_green_mid",
+    "message": "到有可能和其他人\r\n瞬缘的地方去吧！!",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "choice_ques_sepa_greeting_u": {
+    "source_label": "gate_select_title",
+    "message": "要用个别问候吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "gate_select_title_interpolate"
+  },
+  "choice_sepa_greeting_no_u": {
+    "source_label": "std_gray_mid",
+    "message": "不要",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "choice_sepa_greeting_yes_u": {
+    "source_label": "std_gray_mid",
+    "message": "要",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "caption_balloon_00": {
+    "source_label": "std_white_mid",
+    "message": "对话框",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "annouce_birthday_ticket_00": {
+    "source_label": "std_green_mid",
+    "message": "作为奖励\r\n送你一张帽子票！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "annouce_birthday_ticket_01": {
+    "source_label": "std_green_mid",
+    "message": "请在帽子交换处兑换奖品吧",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "birthday_00": {
+    "source_label": "std_black_mid",
+    "message": "我的生日是[MONTH]月[DAY]日",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "birthday_01": {
+    "source_label": "std_black_mid",
+    "message": "今天是我生日",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "birthday_02": {
+    "source_label": "std_black_mid",
+    "message": "明天是我生日",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "birthday_03": {
+    "source_label": "std_black_mid",
+    "message": "昨天是我生日",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "birthday_04": {
+    "source_label": "std_black_mid",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "birthday_cap": {
+    "source_label": "birthday_small_white",
+    "message": "生日",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_broken_premium_00": {
+    "source_label": "std_green_mid",
+    "message": "对不起！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_broken_premium_01": {
+    "source_label": "std_green_mid",
+    "message": "由于瞬缘Mii广场高级版数据损坏\r\n将跳过问候",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_broken_premium_02": {
+    "source_label": "std_green_mid",
+    "message": "请从“设置”中的“其他”选项\r\n删除瞬缘Mii广场高级版…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_broken_premium_03": {
+    "source_label": "std_green_mid",
+    "message": "然后从瞬缘生日或VIP房间重新接收数据",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "newly_arrived_quick": {
+    "source_label": "std_black_mid",
+    "message": "我是[1]\r\n来自[0]\r\n[2]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "now_encount_T_headcount": {
+    "source_label": "gate_now_encount",
+    "message": "本次入场",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "gate_now_encount_edge"
+  },
+  "now_encount_sdwT_headcount": {
+    "source_label": "gate_now_encount",
+    "message": "本次入场",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "gate_now_encount_shadow_edge"
+  },
+  "unitT_headcount": {
+    "source_label": "gate_unit",
+    "message": "人",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "gate_unit_edge"
+  },
+  "unit_sdwT_headcount": {
+    "source_label": "gate_unit",
+    "message": "人",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "gate_unit_shadow_edge"
+  }
+}

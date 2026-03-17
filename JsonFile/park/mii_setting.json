@@ -1,0 +1,863 @@
+{
+  "select_text": {
+    "source_label": "select_text",
+    "message": "nil",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "select_text_edge"
+  },
+  "invalid_text": {
+    "source_label": "std_pale_gray_mid",
+    "message": "nil",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "select_text_edge"
+  },
+  "dlg_choice_square_watch_u": {
+    "source_label": "card_gray",
+    "message": "查看Mii",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_square_mii_edit_u": {
+    "source_label": "card_gray",
+    "message": "Mii的设置",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_square_go_edit_u": {
+    "source_label": "card_gray",
+    "message": "放入Mii工作室",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_square_delete_u": {
+    "source_label": "card_gray",
+    "message": "删除",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_square_change_u": {
+    "source_label": "card_gray",
+    "message": "瞬缘Mii的更改",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_square_hat_u": {
+    "source_label": "card_gray",
+    "message": "帽子的更改",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_square_edit_greeting_u": {
+    "source_label": "card_gray",
+    "message": "问候的编辑",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_square_edit_profile_u": {
+    "source_label": "card_gray",
+    "message": "简介的编辑",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_back_u": {
+    "source_label": "card_gray",
+    "message": "返回",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_select_mii01_u": {
+    "source_label": "std_green_mid",
+    "message": "请选择能使你和其他人\r\n瞬缘的Mii！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_select_mii02_u": {
+    "source_label": "std_green_small",
+    "message": "只能选择自己制作的Mii\r\n不能选择其他的Mii",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_mii_conform_u": {
+    "source_label": "std_green_mid",
+    "message": "这个Mii可以吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "cap_my_mii_u": {
+    "source_label": "std_white_mid",
+    "message": "自己的瞬缘Mii",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_profile_mii01_u": {
+    "source_label": "nil",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_good_u": {
+    "source_label": "std_gray_mid",
+    "message": "可以",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_different_u": {
+    "source_label": "std_gray_mid",
+    "message": "不行",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_greeting_01_u": {
+    "source_label": "std_green_mid",
+    "message": "请决定对其他人的Mii\r\n要说的问候语！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_first_ed_u": {
+    "source_label": "std_green_mid",
+    "message": "辛苦了！\r\n这样就准备OK了",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_p_g_after_u": {
+    "source_label": "nil",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_greeting_02_u": {
+    "source_label": "std_green_mid",
+    "message": "请不要写个人信息以及\r\n会让对方感到不愉快的内容",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_greeting_04_u": {
+    "source_label": "std_green_mid",
+    "message": "这句问候可以吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_greeting_05_u": {
+    "source_label": "std_green_mid",
+    "message": "要更改这个问候吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_greeting_free_u": {
+    "source_label": "std_white_mid",
+    "message": "[0]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_change_u": {
+    "source_label": "std_gray_mid",
+    "message": "更改",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_keep_u": {
+    "source_label": "std_gray_mid",
+    "message": "就这样",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "cmn_whipout_u": {
+    "source_label": "std_green_small",
+    "message": "从主机中取出手写笔吧！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "cap_g_confirm_u": {
+    "source_label": "std_white_mid",
+    "message": "问候的确认",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_good_msg_u": {
+    "source_label": "std_gray_mid",
+    "message": "这样可以",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_rewrite_msg_u": {
+    "source_label": "std_gray_mid",
+    "message": "重写",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "cap_g_editing_u": {
+    "source_label": "std_white_mid",
+    "message": "问候的编辑",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_decide_g_u": {
+    "source_label": "std_green_mid",
+    "message": "已将问候语设置成\r\n[0]了!",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "cap_p_editing_u": {
+    "source_label": "std_white_mid",
+    "message": "简介的编辑",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_go_edit_03_u": {
+    "source_label": "card_male_big",
+    "message": "要添加到\r\nMii工作室里吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_register_u": {
+    "source_label": "card_gray",
+    "message": "添加",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_now_do_not_u": {
+    "source_label": "card_gray",
+    "message": "不添加",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_not_go_edit_u": {
+    "source_label": "card_male_big",
+    "message": "这个Mii不能放到\r\nMii工作室里",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_rewrite_edit_u": {
+    "source_label": "card_male_big",
+    "message": "有相同的Mii在\r\n要覆盖吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_now_do_u": {
+    "source_label": "std_gray_mid",
+    "message": "要",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_rewrited_edit_u": {
+    "source_label": "std_green_mid",
+    "message": "已在Mii工作室里覆盖",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_full_mii_u": {
+    "source_label": "card_male_big",
+    "message": "Mii工作室已满",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_same_mii_u": {
+    "source_label": "card_male_big",
+    "message": "Mii工作室里\r\n有相同的Mii在",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_transfer_mii_u": {
+    "source_label": "std_green_mid",
+    "message": "已放到\r\nMii工作室里",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_last_game_u": {
+    "source_label": "card_gray",
+    "message": "最后玩的游戏",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "cap_last_game_u": {
+    "source_label": "std_white_mid",
+    "message": "最后玩的游戏",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_e_shop_1_u": {
+    "source_label": "std_green_mid",
+    "message": "要在EShop商店里\r\n仔细看看吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_e_shop_2_u": {
+    "source_label": "std_green_small",
+    "message": "瞬缘Mii广场将结束",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_last_game_title_u": {
+    "source_label": "jump_game_title",
+    "message": "nil",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_last_game_title_3line_u": {
+    "source_label": "jump_game_title3",
+    "message": "nil",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_go_e_shop_u": {
+    "source_label": "std_gray_mid",
+    "message": "要看",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_not_go_e_shop_u": {
+    "source_label": "std_gray_mid",
+    "message": "下次再说",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_erase_u": {
+    "source_label": "card_male_big",
+    "message": "要删除这个Mii吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_real_erase_u": {
+    "source_label": "card_male_big",
+    "message": "确定要删除吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_real_erase_02_u": {
+    "source_label": "card_white_small",
+    "message": "一旦删除将无法复原\r\n请慎重操作",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_real_delete02_u": {
+    "source_label": "card_gray",
+    "message": "确定删除",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_end_u": {
+    "source_label": "card_gray",
+    "message": "退出",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_mii_delete_u": {
+    "source_label": "std_green_mid",
+    "message": "正在删除Mii……\r\n请不要关闭电源",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_deleted_mii_u": {
+    "source_label": "std_green_mid",
+    "message": "Mii删除完毕",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "cap_list_u": {
+    "source_label": "std_white_mid",
+    "message": "拒收设置",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_list_01_u": {
+    "source_label": "std_green_mid",
+    "message": "要将制作这个Mii的人\r\n添加到拒收设置里吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_list_02_u": {
+    "source_label": "std_green_small",
+    "message": "有可能在其他游戏中\r\n看不到该作者的制作内容",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_list_u": {
+    "source_label": "std_gray_mid",
+    "message": "添加",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_not_list_u": {
+    "source_label": "std_gray_mid",
+    "message": "不添加",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_list_03_u": {
+    "source_label": "std_green_mid",
+    "message": "确定要添加吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "cap_make_player_name_u": {
+    "source_label": "std_white_mid",
+    "message": "Mii制作者的显示",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_make_player_name00_u": {
+    "source_label": "std_green_mid",
+    "message": "要让其他人看到制作者吗？?",
+    "x_scale": 1,
+    "y_scale": 0,
+    "secondary_source_label": "nil"
+  },
+  "dlg_make_player_name01_u": {
+    "source_label": "std_green_small",
+    "message": "在Mii工作室里输入的制作者\r\n可以通过瞬缘连接显示给其他人",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_make_player_name02_u": {
+    "source_label": "std_white_mid",
+    "message": "[0]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_do_not_u": {
+    "source_label": "std_gray_mid",
+    "message": "不要",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_show_u": {
+    "source_label": "std_gray_mid",
+    "message": "显示",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "card_female_big": {
+    "source_label": "card_female_big",
+    "message": "nil",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "card_spmii_big": {
+    "source_label": "card_spmii_big",
+    "message": "nil",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_no_hat_01_u": {
+    "source_label": "std_green_mid",
+    "message": "手中没有帽子\r\n如果在“瞬缘传说”中\r\n打倒幽灵\r\n就可以得到帽子！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_go_edit_02_u": {
+    "source_label": "card_white_small",
+    "message": "如果放到Mii工作室里\r\n就会从广场中消失",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_go_edit_u": {
+    "source_label": "card_male_big",
+    "message": "要放到Mii工作室里吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_move_u": {
+    "source_label": "card_gray",
+    "message": "放到",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "feeling_captionT": {
+    "source_label": "std_white_mid",
+    "message": "问候语的表情",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "feeling_talkT": {
+    "source_label": "std_black_mid",
+    "message": "[0]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "gate_mess_interpolate"
+  },
+  "dlg_p_editing_u": {
+    "source_label": "std_green_mid",
+    "message": "要进行简介的编辑吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_g_editing_u": {
+    "source_label": "std_green_mid",
+    "message": "要进行问候的编辑吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_do_u": {
+    "source_label": "card_gray",
+    "message": "要！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_do_not_u_00": {
+    "source_label": "card_gray",
+    "message": "不要",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "employ_": {
+    "source_label": "std_black",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "employ_caption00_free": {
+    "source_label": "std_white_mid",
+    "message": "[0]",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "employ_value00_free": {
+    "source_label": "card_male_small",
+    "message": "[0]",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "employ_caption01_coin": {
+    "source_label": "std_white_mid",
+    "message": "需要",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "employ_value01_coin": {
+    "source_label": "card_male_small",
+    "message": "[0]枚",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "employ_coinT": {
+    "source_label": "std_white",
+    "message": "[0]枚",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "employ_choice_agree": {
+    "source_label": "card_gray",
+    "message": "雇佣",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "employ_choice_disagree": {
+    "source_label": "card_gray",
+    "message": "不了",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "employ_not_enough_coin": {
+    "source_label": "card_male_big",
+    "message": "看来游戏币不够啊",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "employ_filter_subhead": {
+    "source_label": "card_choice_now",
+    "message": " 筛选",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "employ_filter_empty": {
+    "source_label": "std_green_mid",
+    "message": "没人",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "employ_filter_caption_00": {
+    "source_label": "std_white_mid",
+    "message": "等级是？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "employ_filter_caption_01": {
+    "source_label": "std_white_mid",
+    "message": "颜色是？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "employ_filter_all": {
+    "source_label": "std_gray_mid",
+    "message": "全部",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "employ_filter_level": {
+    "source_label": "std_gray_mid",
+    "message": "等级[0]",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "employ_filter_red": {
+    "source_label": "std_gray_mid",
+    "message": "红色",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "employ_filter_orange": {
+    "source_label": "std_gray_mid",
+    "message": "橙色",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "employ_filter_yellow": {
+    "source_label": "std_gray_mid",
+    "message": "黄色",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "employ_filter_yellowgreen": {
+    "source_label": "std_gray_mid",
+    "message": "黄绿色",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "employ_filter_green": {
+    "source_label": "std_gray_mid",
+    "message": "绿色",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "employ_filter_blue": {
+    "source_label": "std_gray_mid",
+    "message": "蓝色",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "employ_filter_skyblue": {
+    "source_label": "std_gray_mid",
+    "message": "淡蓝色",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "employ_filter_pink": {
+    "source_label": "std_gray_mid",
+    "message": "粉色",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "employ_filter_purple": {
+    "source_label": "std_gray_mid",
+    "message": "紫色",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "employ_filter_brown": {
+    "source_label": "std_gray_mid",
+    "message": "棕色",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "employ_filter_white": {
+    "source_label": "std_gray_mid",
+    "message": "白色",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "employ_filter_black": {
+    "source_label": "std_gray_mid",
+    "message": "黑色",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "vip_room_": {
+    "source_label": "nil",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "vip_room_menu_item_00": {
+    "source_label": "card_gray",
+    "message": "设为VIP",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "vip_room_menu_item_01": {
+    "source_label": "card_gray",
+    "message": "要",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "vip_room_menu_item_02": {
+    "source_label": "card_gray",
+    "message": "不了",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "vip_room_menu_item_03": {
+    "source_label": "card_gray",
+    "message": "移除",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "vip_room_menu_item_04": {
+    "source_label": "card_gray",
+    "message": "不了",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "vip_room_menu_item_05": {
+    "source_label": "card_gray",
+    "message": "移除",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "vip_room_notice_00": {
+    "source_label": "card_male_big",
+    "message": "要设为VIP吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "vip_room_notice_01": {
+    "source_label": "card_male_big",
+    "message": "VIP房间已满",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "vip_room_notice_03": {
+    "source_label": "card_male_big",
+    "message": "要从VIP房间中移除吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "vip_room_annotation_00": {
+    "source_label": "card_white_small",
+    "message": "请将Mii从VIP房间中移除",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "vip_room_dlg_entry_00": {
+    "source_label": "std_green_mid",
+    "message": "已将[MII_NAME]设为VIP！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "vip_room_dlg_entry_01": {
+    "source_label": "std_green_mid",
+    "message": "VIP可以在VIP房间中集中查看。",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  }
+}

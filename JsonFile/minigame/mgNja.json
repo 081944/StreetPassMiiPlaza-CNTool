@@ -1,0 +1,4447 @@
+{
+    "nja_000": {
+        "source_label": "mgNja_title",
+        "message": "轻松游玩！大炮忍者",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_000_sdw": {
+        "source_label": "mgNja_title_sdw",
+        "message": "轻松游玩！大炮忍者",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_001": {
+        "source_label": "mgNja_white",
+        "message": "©2016 Nintendo  Developed by PROPE",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_New_Catch_Nice_000": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "卷轴捕捉！",
+        "x_scale": 2,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_New_Catch_Nice_000_sdw": {
+        "source_label": "mgNja_dark_brown_edge_sdw",
+        "message": "卷轴捕捉！",
+        "x_scale": 2,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_New_Catch_Perfect_000": {
+        "source_label": "mgNja_pink_edge",
+        "message": "　太棒了！卷轴捕捉！！",
+        "x_scale": 2,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_New_Catch_Perfect_000_sdw": {
+        "source_label": "mgNja_wine_red_edge_sdw",
+        "message": "　太棒了！卷轴捕捉！！",
+        "x_scale": 2,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_New_Stage_Start_000": {
+        "source_label": "mgNja_white_edge",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_New_Stage_Start_000_sdw": {
+        "source_label": "mgNja_dark_bule_edge_sdw",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_New_Stage_Start_001": {
+        "source_label": "mgNja_white_edge",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_New_Stage_Start_001_sdw": {
+        "source_label": "mgNja_dark_bule_edge_sdw",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_new_item_rank_00": {
+        "source_label": "mgNja_white",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_new_item_rank_01": {
+        "source_label": "mgNja_white_edge",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_new_level_00": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "攻击力",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_new_level_01": {
+        "source_label": "mgNja_white_edge",
+        "message": "[0]",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_new_countdown_00": {
+        "source_label": "mgNja_white_edge",
+        "message": "发射前",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_new_countdown_00_sdw": {
+        "source_label": "mgNja_wine_red_edge_sdw",
+        "message": "发射前",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_new_countdown_01": {
+        "source_label": "mgNja_white_edge",
+        "message": "[0]",
+        "x_scale": 2,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_new_countdown_01_sdw": {
+        "source_label": "mgNja_wine_red_edge_sdw",
+        "message": "[0]",
+        "x_scale": 2,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_new_countdown_02": {
+        "source_label": "mgNja_white_edge",
+        "message": ". [0] 秒",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_new_countdown_02_sdw": {
+        "source_label": "mgNja_wine_red_edge_sdw",
+        "message": ". [0] 秒",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_new_item_it21": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "木棒",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_it21_sdw": {
+        "source_label": "mgNja_dark_brown_edge_sdw",
+        "message": "木棒",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_it22": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "苦无",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_it22_sdw": {
+        "source_label": "mgNja_dark_brown_edge_sdw",
+        "message": "苦无",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_it23": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "足轻之矛",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_it23_sdw": {
+        "source_label": "mgNja_dark_brown_edge_sdw",
+        "message": "足轻之矛",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_it24": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "武士刀",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_it24_sdw": {
+        "source_label": "mgNja_dark_brown_edge_sdw",
+        "message": "武士刀",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_it25": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "武将之军配",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_it25_sdw": {
+        "source_label": "mgNja_dark_brown_edge_sdw",
+        "message": "武将之军配",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_it26": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "长枪",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_it26_sdw": {
+        "source_label": "mgNja_dark_brown_edge_sdw",
+        "message": "长枪",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_it27": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "银剑",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_it27_sdw": {
+        "source_label": "mgNja_dark_brown_edge_sdw",
+        "message": "银剑",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_it28": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "金剑",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_it28_sdw": {
+        "source_label": "mgNja_dark_brown_edge_sdw",
+        "message": "金剑",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_it29": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "暗黑之剑",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_it29_sdw": {
+        "source_label": "mgNja_dark_brown_edge_sdw",
+        "message": "暗黑之剑",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_it30": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "传说之剑",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_it30_sdw": {
+        "source_label": "mgNja_dark_brown_edge_sdw",
+        "message": "传说之剑",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_it31": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "忍者刀",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_it31_sdw": {
+        "source_label": "mgNja_dark_brown_edge_sdw",
+        "message": "忍者刀",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_it32": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "古代之斧",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_it32_sdw": {
+        "source_label": "mgNja_dark_brown_edge_sdw",
+        "message": "古代之斧",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_it33": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "海盗弯刀",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_it33_sdw": {
+        "source_label": "mgNja_dark_brown_edge_sdw",
+        "message": "海盗弯刀",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_it34": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "SF剑",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_it34_sdw": {
+        "source_label": "mgNja_dark_brown_edge_sdw",
+        "message": "SF剑",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_np21": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "破烂的衣服",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_np21_sdw": {
+        "source_label": "mgNja_dark_brown_edge_sdw",
+        "message": "破烂的衣服",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_np22": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "忍者服",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_np22_sdw": {
+        "source_label": "mgNja_dark_brown_edge_sdw",
+        "message": "忍者服",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_np23": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "足轻之铠",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_np23_sdw": {
+        "source_label": "mgNja_dark_brown_edge_sdw",
+        "message": "足轻之铠",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_np24": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "武士之铠",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_np24_sdw": {
+        "source_label": "mgNja_dark_brown_edge_sdw",
+        "message": "武士之铠",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_np25": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "武将之铠",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_np25_sdw": {
+        "source_label": "mgNja_dark_brown_edge_sdw",
+        "message": "武将之铠",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_np26": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "西洋之铠",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_np26_sdw": {
+        "source_label": "mgNja_dark_brown_edge_sdw",
+        "message": "西洋之铠",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_np27": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "银之铠",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_np27_sdw": {
+        "source_label": "mgNja_dark_brown_edge_sdw",
+        "message": "银之铠",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_np28": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "金之铠",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_np28_sdw": {
+        "source_label": "mgNja_dark_brown_edge_sdw",
+        "message": "金之铠",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_np29": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "暗黑之铠",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_np29_sdw": {
+        "source_label": "mgNja_dark_brown_edge_sdw",
+        "message": "暗黑之铠",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_np30": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "传说之铠",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_np30_sdw": {
+        "source_label": "mgNja_dark_brown_edge_sdw",
+        "message": "传说之铠",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_np31": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "锁子甲",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_np31_sdw": {
+        "source_label": "mgNja_dark_brown_edge_sdw",
+        "message": "锁子甲",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_np32": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "古代毛皮",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_np32_sdw": {
+        "source_label": "mgNja_dark_brown_edge_sdw",
+        "message": "古代毛皮",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_np33": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "海盗服",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_np33_sdw": {
+        "source_label": "mgNja_dark_brown_edge_sdw",
+        "message": "海盗服",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_np34": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "SF装甲",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_np34_sdw": {
+        "source_label": "mgNja_dark_brown_edge_sdw",
+        "message": "SF装甲",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_ht21": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "头带",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_ht21_sdw": {
+        "source_label": "mgNja_dark_brown_edge_sdw",
+        "message": "头带",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_ht22": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "忍者头巾",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_ht22_sdw": {
+        "source_label": "mgNja_dark_brown_edge_sdw",
+        "message": "忍者头巾",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_ht23": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "足轻之伞",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_ht23_sdw": {
+        "source_label": "mgNja_dark_brown_edge_sdw",
+        "message": "足轻之伞",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_ht24": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "武士头盔",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_ht24_sdw": {
+        "source_label": "mgNja_dark_brown_edge_sdw",
+        "message": "武士头盔",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_ht25": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "武将头盔",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_ht25_sdw": {
+        "source_label": "mgNja_dark_brown_edge_sdw",
+        "message": "武将头盔",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_ht26": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "西洋头盔",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_ht26_sdw": {
+        "source_label": "mgNja_dark_brown_edge_sdw",
+        "message": "西洋头盔",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_ht27": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "银头盔",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_ht27_sdw": {
+        "source_label": "mgNja_dark_brown_edge_sdw",
+        "message": "银头盔",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_ht28": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "金头盔",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_ht28_sdw": {
+        "source_label": "mgNja_dark_brown_edge_sdw",
+        "message": "金头盔",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_ht29": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "暗黑头盔",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_ht29_sdw": {
+        "source_label": "mgNja_dark_brown_edge_sdw",
+        "message": "暗黑头盔",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_ht30": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "传说头盔",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_ht30_sdw": {
+        "source_label": "mgNja_dark_brown_edge_sdw",
+        "message": "传说头盔",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_ht31": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "忍者头环",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_ht31_sdw": {
+        "source_label": "mgNja_dark_brown_edge_sdw",
+        "message": "忍者头环",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_ht32": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "骨头头饰",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_ht32_sdw": {
+        "source_label": "mgNja_dark_brown_edge_sdw",
+        "message": "骨头头饰",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_ht33": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "海盗帽",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_ht33_sdw": {
+        "source_label": "mgNja_dark_brown_edge_sdw",
+        "message": "海盗帽",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_ht34": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "SF头盔",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_ht34_sdw": {
+        "source_label": "mgNja_dark_brown_edge_sdw",
+        "message": "SF头盔",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_SP00": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_item_SP00_sdw": {
+        "source_label": "mgNja_dark_brown_edge_sdw",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_AllCatch_Bonus_00": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "完美！全力一击！！",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_AllCatch_Bonus_00_sdw": {
+        "source_label": "mgNja_dark_brown_edge_sdw",
+        "message": "完美！全力一击！！",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_AllCatch_Bonus_01": {
+        "source_label": "mgNja_white_edge",
+        "message": "攻击力 [0]%！！",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_new_AllCatch_Bonus_01_sdw": {
+        "source_label": "mgNja_dark_brown_edge_sdw",
+        "message": "攻击力 [0]%！！",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_New_Set_Guide_000": {
+        "source_label": "mgNja_white",
+        "message": " /  移动",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_New_Set_Guide_001": {
+        "source_label": "mgNja_white",
+        "message": " 切换",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_New_Set_Guide_002": {
+        "source_label": "mgNja_white",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_Title_Main_b_000": {
+        "source_label": "mgNja_white_edge",
+        "message": "任务开始！！",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_Title_Main_b_000_sdw": {
+        "source_label": "mgNja_wine_red_edge_sdw",
+        "message": "任务开始！！",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_Title_Main_b_001": {
+        "source_label": "mgNja_lighterblue_edge",
+        "message": "[0]",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_Title_Main_b_002": {
+        "source_label": "mgNja_white_edge",
+        "message": "召集同伴",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_green_edge_sdw"
+    },
+    "nja_Title_Main_b_002_sdw": {
+        "source_label": "mgNja_green_edge_sdw",
+        "message": "召集同伴",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_green_edge_sdw"
+    },
+    "nja_Title_Main_b_003": {
+        "source_label": "mgNja_light_green_edge",
+        "message": "",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_green_edge_sdw"
+    },
+    "nja_Title_Main_b_004": {
+        "source_label": "mgNja_white_edge",
+        "message": "查看记录",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_Title_Main_b_004_sdw": {
+        "source_label": "mgNja_dark_bule_edge_sdw",
+        "message": "查看记录",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_Title_Main_b_005": {
+        "source_label": "mgNja_white_edge",
+        "message": "返回",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_Title_Main_b_005_sdw": {
+        "source_label": "mgNja_dark_bule_edge_sdw",
+        "message": "返回",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_Title_Main_b_006": {
+        "source_label": "mgNja_light_green_edge",
+        "message": "[0]",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_green_edge_sdw"
+    },
+    "nja_Title_Main_b_007": {
+        "source_label": "mgNja_brown",
+        "message": "游戏币召唤的同伴将会消失\r\n确定吗？",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_Title_Main_u_000": {
+        "source_label": "mgNja_white",
+        "message": "从同伴忍者那里接收卷轴\r\n开始退治妖怪！！",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_Title_Main_u_001": {
+        "source_label": "mgNja_white",
+        "message": "使用游戏币召唤同伴忍者",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_Title_Main_u_002": {
+        "source_label": "mgNja_white",
+        "message": "可以查看至今的记录",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_Title_Main_u_003": {
+        "source_label": "mgNja_white",
+        "message": "结束游戏并返回广场",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_Title_Main_u_004": {
+        "source_label": "mgNja_brown",
+        "message": "师傅…\r\n请通过瞬缘召集同伴",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_Title_Main_u_005": {
+        "source_label": "mgNja_brown",
+        "message": "师傅…\r\n同伴已经足够多了，开始任务吧",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_Title_Main_u_006": {
+        "source_label": "mgNja_brown",
+        "message": "师傅…\r\n游戏币不足",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_Title_Recruit_b_000": {
+        "source_label": "mgNja_white_edge",
+        "message": "尽可能召集",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_green_edge_sdw"
+    },
+    "nja_Title_Recruit_b_000_sdw": {
+        "source_label": "mgNja_green_edge_sdw",
+        "message": "尽可能召集",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_green_edge_sdw"
+    },
+    "nja_Title_Recruit_b_001": {
+        "source_label": "mgNja_white_edge",
+        "message": "只召集一人",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_green_edge_sdw"
+    },
+    "nja_Title_Recruit_b_001_sdw": {
+        "source_label": "mgNja_green_edge_sdw",
+        "message": "只召集一人",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_green_edge_sdw"
+    },
+    "nja_Title_Recruit_b_002": {
+        "source_label": "mgNja_white",
+        "message": "使用2枚游戏币可以召集同伴",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_Title_Recruit_u_000": {
+        "source_label": "mgNja_brown",
+        "message": "召集的同伴",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_Title_Recruit_u_001": {
+        "source_label": "mgNja_lighterblue_edge",
+        "message": "[0] / 10",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_Title_Recruit_u_002": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "+ [0]秒",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_Title_Recruit_u_003": {
+        "source_label": "mgNja_gray",
+        "message": "那么请选择“任务开始”",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_Title_First_u_000": {
+        "source_label": "mgNja_white",
+        "message": "与同伴忍者合力退治妖怪军团！！",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_Title_First_b_000": {
+        "source_label": "mgNja_white_edge",
+        "message": "按下 ",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_Title_First_b_001": {
+        "source_label": "mgNja_gray",
+        "message": "     “轻松游玩！大炮忍者”是…",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_Title_First_b_002": {
+        "source_label": "mgNja_gray",
+        "message": "一边用大炮飞行\r\n一边变身成各种形态与妖怪战斗的游戏",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_Title_First_b_003": {
+        "source_label": "mgNja_gray",
+        "message": "准备好了吗？",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_Title_First_b_004": {
+        "source_label": "mgNja_gray",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_Title_First_b_005": {
+        "source_label": "mgNja_gray",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_Title_First_b_006": {
+        "source_label": "mgNja_gray",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_Tutorial_u_00_000": {
+        "source_label": "mgNja_gray",
+        "message": "这次请流浪忍者帮忙吧",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tutorial_u_01_000": {
+        "source_label": "mgNja_gray",
+        "message": "我来瞄准大炮…",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tutorial_u_01_001": {
+        "source_label": "mgNja_gray",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tutorial_u_01_002": {
+        "source_label": "mgNja_gray",
+        "message": "师傅，请在发射后\r\n调整同伴忍者的位置以便获取卷轴",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tutorial_u_01_003": {
+        "source_label": "mgNja_gray",
+        "message": "可以用切换要移动的忍者",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tutorial_u_01_004": {
+        "source_label": "mgNja_gray",
+        "message": "但即使是师傅，直接上阵也是不行的\r\n别忘了[System:Color name=\"mgNja_red_orange\" ]试射[/System:Color]",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tutorial_u_01_005": {
+        "source_label": "mgNja_gray",
+        "message": "按下发射[System:Color name=\"mgNja_red_orange\" ]稻草人[/System:Color]\r\n用于调整位置",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tutorial_u_02_000": {
+        "source_label": "mgNja_gray",
+        "message": "师傅…\r\n请调整位置以便获取所有卷轴",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tutorial_u_02_001": {
+        "source_label": "mgNja_gray",
+        "message": "用切换忍者\r\n用或移动，别忘了",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tutorial_u_03_000": {
+        "source_label": "mgNja_gray",
+        "message": "所有卷轴都拿到了\r\n你做得很好",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tutorial_u_03_001": {
+        "source_label": "mgNja_gray",
+        "message": "那么正式开始吧，师傅！\r\n请按下",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tutorial_u_04_000": {
+        "source_label": "mgNja_gray",
+        "message": "精彩的[System:Color name=\"mgNja_red_orange\" ]变身术[/System:Color]\r\n不愧是师傅",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tutorial_u_04_001": {
+        "source_label": "mgNja_gray",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tutorial_u_04_002": {
+        "source_label": "mgNja_gray",
+        "message": "那么通过[System:Color name=\"mgNja_red_orange\" ]瞬缘[/System:Color]召集同伴\r\n向妖怪的巢穴进发吧！",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_ModeSelect_b_000": {
+        "source_label": "mgNja_white_edge",
+        "message": "忍者之路模式",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_ModeSelect_b_000_sdw": {
+        "source_label": "mgNja_dark_bule_edge_sdw",
+        "message": "忍者之路模式",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_ModeSelect_b_001": {
+        "source_label": "mgNja_white_edge",
+        "message": "分数挑战模式",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_ModeSelect_b_001_sdw": {
+        "source_label": "mgNja_dark_bule_edge_sdw",
+        "message": "分数挑战模式",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_ModeSelect_b_002": {
+        "source_label": "mgNja_white_edge",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_ModeSelect_b_002_sdw": {
+        "source_label": "mgNja_dark_bule_edge_sdw",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_ModeSelect_b_003": {
+        "source_label": "mgNja_white_edge",
+        "message": "玩法",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_ModeSelect_b_003_sdw": {
+        "source_label": "mgNja_dark_brown_edge_sdw",
+        "message": "玩法",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_ModeSelect_b_004": {
+        "source_label": "mgNja_white_edge",
+        "message": "???",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_ModeSelect_b_004_sdw": {
+        "source_label": "mgNja_dark_bule_edge_sdw",
+        "message": "???",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_ModeSelect_b_005": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "任务开始！！",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_ModeSelect_b_005_sdw": {
+        "source_label": "mgNja_dark_brown_edge_sdw",
+        "message": "任务开始！！",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_ModeSelect_b_006": {
+        "source_label": "mgNja_white_edge",
+        "message": "重试",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_ModeSelect_b_006_sdw": {
+        "source_label": "mgNja_dark_brown_edge_sdw",
+        "message": "重试",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_ModeSelect_b_007": {
+        "source_label": "mgNja_white_edge",
+        "message": "听取心得",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_ModeSelect_b_007_sdw": {
+        "source_label": "mgNja_dark_bule_edge_sdw",
+        "message": "听取心得",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_ModeSelect_b_008": {
+        "source_label": "mgNja_white_edge",
+        "message": "模式说明",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_ModeSelect_b_008_sdw": {
+        "source_label": "mgNja_wine_red_edge_sdw",
+        "message": "模式说明",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_ModeSelect_b_009": {
+        "source_label": "mgNja_white_edge",
+        "message": "普通",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_ModeSelect_b_009_sdw": {
+        "source_label": "mgNja_dark_bule_edge_sdw",
+        "message": "普通",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_ModeSelect_b_010": {
+        "source_label": "mgNja_white_edge",
+        "message": "困难",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_ModeSelect_b_010_sdw": {
+        "source_label": "mgNja_dark_bule_edge_sdw",
+        "message": "困难",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_ModeSelect_b_011": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "第1幕",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_ModeSelect_b_012": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "第2幕",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_ModeSelect_b_013": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "第3幕",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_ModeSelect_b_014": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "第4幕",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_ModeSelect_b_015": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "第5幕",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_ModeSelect_b_016": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "第6幕",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_ModeSelect_b_017": {
+        "source_label": "mgNja_gray",
+        "message": "从该模式的开始重新进行\r\n确定吗？",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_ModeSelect_b_018": {
+        "source_label": "mgNja_gray",
+        "message": "再看一次开场吗？",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_ModeSelect_b_019": {
+        "source_label": "mgNja_white",
+        "message": "请选择难度",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_ModeSelect_b_020": {
+        "source_label": "mgNja_white",
+        "message": "请选择地点",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_ModeSelect_b_021": {
+        "source_label": "mgNja_white",
+        "message": "如果准备好了,请选择任务开始",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_ModeSelect_u_000": {
+        "source_label": "mgNja_white",
+        "message": "请选择游玩模式",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_ModeSelect_u_001": {
+        "source_label": "mgNja_white",
+        "message": "此模式还不能游玩",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_ModeSelect_u_002": {
+        "source_label": "mgNja_white",
+        "message": "从头开始",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_ModeSelect_u_003": {
+        "source_label": "mgNja_white",
+        "message": "[0] - [1]",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_ModeSelect_u_004": {
+        "source_label": "mgNja_white_edge",
+        "message": "忍者之路模式",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_ModeSelect_u_005": {
+        "source_label": "mgNja_white_edge",
+        "message": "分数挑战模式",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_ModeSelect_u_006": {
+        "source_label": "mgNja_white_edge",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_ModeSelect_u_007": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "[0]秒",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_ModeSelect_u_008": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "连续变身次数",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_ModeSelect_u_009": {
+        "source_label": "mgNja_lgedge_yellow",
+        "message": "[0]次",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "0"
+    },
+    "nja_ModeSelect_u_009_sdw": {
+        "source_label": "mgNja_lgedge_yellow_sdw",
+        "message": "[0]次",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_lgedge_yellow_sdw"
+    },
+    "nja_ModeSelect_u_010": {
+        "source_label": "mgNja_bule",
+        "message": "进行中！",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_ModeSelect_u_011": {
+        "source_label": "mgNja_white_edge",
+        "message": "[0]",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_ModeSelect_u_012": {
+        "source_label": "mgNja_light_green_edge",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_green_edge_sdw"
+    },
+    "nja_ModeSelect_u_013": {
+        "source_label": "mgNja_light_green_edge",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_green_edge_sdw"
+    },
+    "nja_ModeSelect_u_014": {
+        "source_label": "mgNja_yellow-orange_edge",
+        "message": "分数",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_ModeSelect_u_015": {
+        "source_label": "mgNja_white_edge",
+        "message": "[0]",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_ModeSelect_u_016": {
+        "source_label": "mgNja_yellow-orange_edge",
+        "message": "最佳分数",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_ModeSelect_u_017": {
+        "source_label": "mgNja_white_edge",
+        "message": "[0]",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_ModeSelect_u_018": {
+        "source_label": "mgNja_yellow-orange_edge",
+        "message": "正式发射次数",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_ModeSelect_u_019": {
+        "source_label": "mgNja_white_edge",
+        "message": "[0]次",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_ModeSelect_u_020": {
+        "source_label": "mgNja_yellow-orange_edge",
+        "message": "最少记录",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_ModeSelect_u_021": {
+        "source_label": "mgNja_white_edge",
+        "message": "[0]次",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_ModeSelect_u_022": {
+        "source_label": "mgNja_yellow-orange_edge",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_ModeSelect_u_023": {
+        "source_label": "mgNja_white_edge",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_ModeSelect_u_024": {
+        "source_label": "mgNja_yellow-orange_edge",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_ModeSelect_u_025": {
+        "source_label": "mgNja_white_edge",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_ModeSelect_u_026": {
+        "source_label": "mgNja_white_edge",
+        "message": "无记录",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_ModeSelect_u_027": {
+        "source_label": "mgNja_white",
+        "message": "困难 [0] - [1]",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_ModeSelect_u_028": {
+        "source_label": "mgNja_white_edge",
+        "message": "困难忍者之路",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_BattleStart_u_000": {
+        "source_label": "mgNja_white_edge",
+        "message": "[0] - [1]",
+        "x_scale": 0,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_BattleStart_u_001": {
+        "source_label": "mgNja_white_edge",
+        "message": "下级骷髅",
+        "x_scale": 0,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_BattleStart_u_002": {
+        "source_label": "mgNja_white_edge",
+        "message": "狂暴骷髅",
+        "x_scale": 0,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_BattleStart_u_003": {
+        "source_label": "mgNja_white_edge",
+        "message": "勇者骷髅",
+        "x_scale": 0,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_BattleStart_u_004": {
+        "source_label": "mgNja_white_edge",
+        "message": "强敌骷髅",
+        "x_scale": 0,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_BattleStart_u_005": {
+        "source_label": "mgNja_white_edge",
+        "message": "下级天狗",
+        "x_scale": 0,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_BattleStart_u_006": {
+        "source_label": "mgNja_white_edge",
+        "message": "狂暴天狗",
+        "x_scale": 0,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_BattleStart_u_007": {
+        "source_label": "mgNja_white_edge",
+        "message": "勇者天狗",
+        "x_scale": 0,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_BattleStart_u_008": {
+        "source_label": "mgNja_white_edge",
+        "message": "强敌天狗",
+        "x_scale": 0,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_BattleStart_u_009": {
+        "source_label": "mgNja_white_edge",
+        "message": "下级鬼",
+        "x_scale": 0,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_BattleStart_u_010": {
+        "source_label": "mgNja_white_edge",
+        "message": "狂暴鬼",
+        "x_scale": 0,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_BattleStart_u_011": {
+        "source_label": "mgNja_white_edge",
+        "message": "勇者鬼",
+        "x_scale": 0,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_BattleStart_u_012": {
+        "source_label": "mgNja_white_edge",
+        "message": "强敌鬼",
+        "x_scale": 0,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_BattleStart_u_013": {
+        "source_label": "mgNja_white_edge",
+        "message": "下级盔甲武士",
+        "x_scale": 0,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_BattleStart_u_014": {
+        "source_label": "mgNja_white_edge",
+        "message": "狂暴盔甲武士",
+        "x_scale": 0,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_BattleStart_u_015": {
+        "source_label": "mgNja_white_edge",
+        "message": "勇者盔甲武士",
+        "x_scale": 0,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_BattleStart_u_016": {
+        "source_label": "mgNja_white_edge",
+        "message": "强敌盔甲武士",
+        "x_scale": 0,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_BattleStart_u_017": {
+        "source_label": "mgNja_white_edge",
+        "message": "骷髅头目",
+        "x_scale": 0,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_BattleStart_u_018": {
+        "source_label": "mgNja_white_edge",
+        "message": "骷髅大将",
+        "x_scale": 0,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_BattleStart_u_019": {
+        "source_label": "mgNja_white_edge",
+        "message": "骷髅大将·真打",
+        "x_scale": 0,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_BattleStart_u_020": {
+        "source_label": "mgNja_white_edge",
+        "message": "天狗大将",
+        "x_scale": 0,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_BattleStart_u_021": {
+        "source_label": "mgNja_white_edge",
+        "message": "天狗大将·真打",
+        "x_scale": 0,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_BattleStart_u_022": {
+        "source_label": "mgNja_white_edge",
+        "message": "鬼大将",
+        "x_scale": 0,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_BattleStart_u_023": {
+        "source_label": "mgNja_white_edge",
+        "message": "鬼大将·真打",
+        "x_scale": 0,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_BattleStart_u_024": {
+        "source_label": "mgNja_white_edge",
+        "message": "盔甲武士大将",
+        "x_scale": 0,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_BattleStart_u_025": {
+        "source_label": "mgNja_white_edge",
+        "message": "盔甲武士大将·真打",
+        "x_scale": 0,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_BattleStart_u_026": {
+        "source_label": "mgNja_white_edge",
+        "message": "机关将军",
+        "x_scale": 0,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_BattleSet_b_000": {
+        "source_label": "mgNja_white_edge",
+        "message": "试射",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_BattleSet_b_000_sdw": {
+        "source_label": "mgNja_dark_bule_edge_sdw",
+        "message": "试射",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_BattleSet_b_001": {
+        "source_label": "mgNja_white_edge",
+        "message": "正式上阵",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_BattleSet_b_001_sdw": {
+        "source_label": "mgNja_dark_bule_edge_sdw",
+        "message": "正式上阵",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_BattleSet_b_002": {
+        "source_label": "mgNja_white_edge",
+        "message": "相机",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_BattleSet_b_002_sdw": {
+        "source_label": "mgNja_dark_bule_edge_sdw",
+        "message": "相机",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_BattleSet_u_000": {
+        "source_label": "mgNja_white_edge",
+        "message": "[0]",
+        "x_scale": 2,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_BattleSet_u_000_sdw": {
+        "source_label": "mgNja_wine_red_edge_sdw",
+        "message": "[0]",
+        "x_scale": 2,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_BattleSet_u_001": {
+        "source_label": "mgNja_pink_edge",
+        "message": "[0]",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_gray_edge"
+    },
+    "nja_BattleSet_u_001_sdw": {
+        "source_label": "mgNja_gray_edge",
+        "message": "[0]",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_gray_edge"
+    },
+    "nja_BattleSet_u_002": {
+        "source_label": "mgNja_light_yellow_edge",
+        "message": "连击！！",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_gray_edge"
+    },
+    "nja_BattleSet_u_002_sdw": {
+        "source_label": "mgNja_gray_edge",
+        "message": "连击！！",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_gray_edge"
+    },
+    "nja_BattleSet_u_003": {
+        "source_label": "mgNja_white_edge",
+        "message": "[0]/[1]",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_BattleSet_u_004": {
+        "source_label": "mgNja_white_edge",
+        "message": "???",
+        "x_scale": 2,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_BattleSet_u_004_sdw": {
+        "source_label": "mgNja_wine_red_edge_sdw",
+        "message": "???",
+        "x_scale": 2,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_BattleSet_u_005": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "[0]/[1]",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_BattleRT_u_000": {
+        "source_label": "mgNja_white_edge",
+        "message": "[0]",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_BattleRT_u_001": {
+        "source_label": "mgNja_white_edge",
+        "message": "敌人先制攻击！！",
+        "x_scale": 2,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_BattleRT_u_002": {
+        "source_label": "mgNja_white_edge",
+        "message": "用头盔挡住了！",
+        "x_scale": 2,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_BattleRT_u_003": {
+        "source_label": "mgNja_white_edge",
+        "message": "头盔坏了！",
+        "x_scale": 2,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_BattleRT_u_004": {
+        "source_label": "mgNja_white_edge",
+        "message": "没有头盔！",
+        "x_scale": 2,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_BattleRT_u_005": {
+        "source_label": "mgNja_white_edge",
+        "message": "用盔甲挡住了！",
+        "x_scale": 2,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_BattleRT_u_006": {
+        "source_label": "mgNja_white_edge",
+        "message": "盔甲坏了！",
+        "x_scale": 2,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_BattleRT_u_007": {
+        "source_label": "mgNja_white_edge",
+        "message": "没有盔甲！",
+        "x_scale": 2,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_BattleRT_u_008": {
+        "source_label": "mgNja_white_edge",
+        "message": "用头盔和盔甲挡住了！",
+        "x_scale": 2,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_BattleRT_u_009": {
+        "source_label": "mgNja_white_edge",
+        "message": "头盔和盔甲都坏了！",
+        "x_scale": 2,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_BattleRT_u_010": {
+        "source_label": "mgNja_white_edge",
+        "message": "没有头盔和盔甲！",
+        "x_scale": 2,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_BattleRT_u_011": {
+        "source_label": "mgNja_white_edge",
+        "message": "用这个武器太弱了！！",
+        "x_scale": 2,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_BattleRT_u_012": {
+        "source_label": "mgNja_white_edge",
+        "message": "用身体撞击太弱了！！",
+        "x_scale": 2,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_BattleRT_u_013": {
+        "source_label": "mgNja_white_edge",
+        "message": "直接攻击无效！！",
+        "x_scale": 2,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_BattleRT_u_014": {
+        "source_label": "mgNja_white_edge",
+        "message": "只有头盔坏了！",
+        "x_scale": 2,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_BattleRT_u_015": {
+        "source_label": "mgNja_white_edge",
+        "message": "只有盔甲坏了！",
+        "x_scale": 2,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_BattleRT_u_016": {
+        "source_label": "mgNja_white_edge",
+        "message": "[0]",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_red_orange_edge_sdw"
+    },
+    "nja_InGameResult_b_000": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "致命伤害",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_InGameResult_b_001": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "最大连击数",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_InGameResult_b_002": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "连续变身次数",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_InGameResult_b_003": {
+        "source_label": "mgNja_white_edge",
+        "message": "[0]",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_InGameResult_b_004": {
+        "source_label": "mgNja_brown",
+        "message": "[0]",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_InGameResult_b_005": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "[0]",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_InGameResult_b_006": {
+        "source_label": "mgNja_gray",
+        "message": "再看一次结局吗？",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_InGameResult_u_000": {
+        "source_label": "mgNja_white_edge",
+        "message": "[0] - [1]",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_InGameResult_u_000_sdw": {
+        "source_label": "mgNja_dark_brown_edge_sdw",
+        "message": "[0] - [1]",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_InGameResult_u_001": {
+        "source_label": "mgNja_lgedge_yellow",
+        "message": "通关！！",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_InGameResult_u_001_sdw": {
+        "source_label": "mgNja_lgedge_yellow_sdw",
+        "message": "通关！！",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_InGameResult_u_002": {
+        "source_label": "mgNja_lgedge_blue",
+        "message": "暂时撤退！",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_InGameResult_u_002_sdw": {
+        "source_label": "mgNja_lgedge_blue_sdw",
+        "message": "暂时撤退！",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_InGameResult_u_003": {
+        "source_label": "mgNja_light_green_edge",
+        "message": "获得分数",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_green_edge_sdw"
+    },
+    "nja_InGameResult_u_004": {
+        "source_label": "mgNja_light_green_edge",
+        "message": "[0]",
+        "x_scale": 2,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_green_edge_sdw"
+    },
+    "nja_InGameResult_u_005": {
+        "source_label": "mgNja_bule",
+        "message": "但造成了[System:Color name=\"mgNja_red_orange\" ][0][/System:Color]的伤害！！",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_InGameResult_u_006": {
+        "source_label": "mgNja_bule",
+        "message": "如果有[System:Color name=\"mgNja_red_orange\" ]头盔[/System:Color]就能挡住了…！",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_InGameResult_u_007": {
+        "source_label": "mgNja_bule",
+        "message": "如果有[System:Color name=\"mgNja_red_orange\" ]盔甲[/System:Color]就能挡住了…！",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_InGameResult_u_008": {
+        "source_label": "mgNja_bule",
+        "message": "如果有[System:Color name=\"mgNja_red_orange\" ]头盔[/System:Color]和[System:Color name=\"mgNja_red_orange\" ]盔甲[/System:Color]就能挡住了…！",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_InGameResult_u_009": {
+        "source_label": "mgNja_bule",
+        "message": "如果[System:Color name=\"mgNja_red_orange\" ]头盔[/System:Color]更强就好了…！",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_InGameResult_u_010": {
+        "source_label": "mgNja_bule",
+        "message": "如果[System:Color name=\"mgNja_red_orange\" ]盔甲[/System:Color]更强就好了…！",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_InGameResult_u_011": {
+        "source_label": "mgNja_bule",
+        "message": "如果[System:Color name=\"mgNja_red_orange\" ]头盔[/System:Color]和[System:Color name=\"mgNja_red_orange\" ]盔甲[/System:Color]都更强就好了…！",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_InGameResult_u_012": {
+        "source_label": "mgNja_bule",
+        "message": "如果[System:Color name=\"mgNja_red_orange\" ]随便装备一件[/System:Color]就好了…！",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_Result_b_000": {
+        "source_label": "mgNja_white_edge",
+        "message": "返回标题",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_Result_b_000_sdw": {
+        "source_label": "mgNja_dark_bule_edge_sdw",
+        "message": "返回标题",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_Result_b_001": {
+        "source_label": "mgNja_white_edge",
+        "message": "返回标题",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_Result_b_001_sdw": {
+        "source_label": "mgNja_dark_bule_edge_sdw",
+        "message": "返回标题",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_Result_b_002": {
+        "source_label": "mgNja_white_edge",
+        "message": "前往综合评价",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_Result_b_002_sdw": {
+        "source_label": "mgNja_dark_bule_edge_sdw",
+        "message": "前往综合评价",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_Result_u_000": {
+        "source_label": "mgNja_white_edge",
+        "message": "本次成果",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_Result_u_001": {
+        "source_label": "mgNja_white",
+        "message": "忍者之路模式",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_Result_u_002": {
+        "source_label": "mgNja_white",
+        "message": "分数挑战模式",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_Result_u_003": {
+        "source_label": "mgNja_white",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_Result_u_004": {
+        "source_label": "mgNja_white",
+        "message": "[0] - [1]",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_Result_u_005": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "分数",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_Result_u_006": {
+        "source_label": "mgNja_white_edge",
+        "message": "[0]",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_Result_u_007": {
+        "source_label": "mgNja_white_edge",
+        "message": "＋ [0]",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_Result_u_008": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "正式发射次数",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_Result_u_009": {
+        "source_label": "mgNja_white_edge",
+        "message": "[0]次",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_Result_u_010": {
+        "source_label": "mgNja_white_edge",
+        "message": "综合评价",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_Result_u_011": {
+        "source_label": "mgNja_white",
+        "message": "普通",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_Result_u_012": {
+        "source_label": "mgNja_white",
+        "message": "困难",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_Result_u_013": {
+        "source_label": "mgNja_white",
+        "message": "第1幕",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_Result_u_014": {
+        "source_label": "mgNja_white",
+        "message": "第2幕",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_Result_u_015": {
+        "source_label": "mgNja_white",
+        "message": "第3幕",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_Result_u_016": {
+        "source_label": "mgNja_white",
+        "message": "第4幕",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_Result_u_017": {
+        "source_label": "mgNja_white",
+        "message": "第5幕",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_Result_u_018": {
+        "source_label": "mgNja_white",
+        "message": "第6幕",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_Result_u_019": {
+        "source_label": "mgNja_white",
+        "message": "分数",
+        "x_scale": 0,
+        "y_scale": 1,
+        "secondary_source_label": "0"
+    },
+    "nja_Result_u_020": {
+        "source_label": "mgNja_white",
+        "message": "至今的最佳分数",
+        "x_scale": 0,
+        "y_scale": 1,
+        "secondary_source_label": "0"
+    },
+    "nja_Result_u_021": {
+        "source_label": "mgNja_white",
+        "message": "正式发射次数",
+        "x_scale": 0,
+        "y_scale": 1,
+        "secondary_source_label": "0"
+    },
+    "nja_Result_u_022": {
+        "source_label": "mgNja_white",
+        "message": "至今的最少发射次数",
+        "x_scale": 0,
+        "y_scale": 1,
+        "secondary_source_label": "0"
+    },
+    "nja_Result_u_023": {
+        "source_label": "mgNja_white",
+        "message": "##",
+        "x_scale": 0,
+        "y_scale": 1,
+        "secondary_source_label": "0"
+    },
+    "nja_Result_u_024": {
+        "source_label": "mgNja_white",
+        "message": "##",
+        "x_scale": 0,
+        "y_scale": 1,
+        "secondary_source_label": "0"
+    },
+    "nja_Result_u_025": {
+        "source_label": "mgNja_white_edge",
+        "message": "新",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_Result_u_025_sdw": {
+        "source_label": "mgNja_wine_red_edge_sdw",
+        "message": "新",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_Result_u_026": {
+        "source_label": "mgNja_white_edge",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_Result_u_027": {
+        "source_label": "mgNja_white_edge",
+        "message": "＋ 1次",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_Result_u_028": {
+        "source_label": "mgNja_white_edge",
+        "message": "＋ [0]次",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_Result_u_029": {
+        "source_label": "mgNja_lgedge_yellow",
+        "message": "最佳分数更新！！",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_Result_u_030": {
+        "source_label": "mgNja_lgedge_yellow",
+        "message": "发射次数记录更新！！",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_UpGrade_b_000": {
+        "source_label": "mgNja_white_edge",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_UpGrade_b_000_sdw": {
+        "source_label": "mgNja_dark_bule_edge_sdw",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_UpGrade_b_001": {
+        "source_label": "mgNja_white_edge",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_UpGrade_b_001_sdw": {
+        "source_label": "mgNja_dark_bule_edge_sdw",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_UpGrade_b_002": {
+        "source_label": "mgNja_white_edge",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_UpGrade_b_002_sdw": {
+        "source_label": "mgNja_dark_bule_edge_sdw",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_UpGrade_b_003": {
+        "source_label": "mgNja_white_edge",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_UpGrade_b_003_sdw": {
+        "source_label": "mgNja_dark_bule_edge_sdw",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_UpGrade_b_004": {
+        "source_label": "mgNja_gray",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_UpGrade_b_005": {
+        "source_label": "mgNja_gray",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_UpGrade_b_006": {
+        "source_label": "mgNja_gray",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_UpGrade_b_007": {
+        "source_label": "mgNja_gray",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_UpGrade_u_000": {
+        "source_label": "mgNja_gray",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_UpGrade_u_001": {
+        "source_label": "mgNja_white",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_UpGrade_u_002": {
+        "source_label": "mgNja_white",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_UpGrade_u_003": {
+        "source_label": "mgNja_white",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_UpGrade_u_004": {
+        "source_label": "mgNja_white",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_UpGrade_u_005": {
+        "source_label": "mgNja_white_edge",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_UpGrade_u_006": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_UpGrade_u_007": {
+        "source_label": "mgNja_white_edge",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_UpGrade_u_008": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_UpGrade_u_009": {
+        "source_label": "mgNja_light_green_edge",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_UpGrade_u_010": {
+        "source_label": "mgNja_light_green_edge",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_UpGrade_u_011": {
+        "source_label": "mgNja_yellow-orange_edge",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_UpGrade_u_012": {
+        "source_label": "mgNja_yellow-orange_edge",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_UpGrade_u_013": {
+        "source_label": "mgNja_yellow-orange_edge",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_UpGrade_u_014": {
+        "source_label": "mgNja_yellow-orange_edge",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_Recode_b_000": {
+        "source_label": "mgNja_white_edge",
+        "message": "详细奖牌",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_Recode_b_000_sdw": {
+        "source_label": "mgNja_wine_red_edge_sdw",
+        "message": "详细奖牌",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_Recode_b_001": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "收集的奖牌",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_Recode_b_002": {
+        "source_label": "mgNja_white",
+        "message": "忍者之路模式",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_Recode_b_003": {
+        "source_label": "mgNja_white",
+        "message": "分数挑战模式",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_Recode_b_004": {
+        "source_label": "mgNja_white",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_Recode_b_005": {
+        "source_label": "mgNja_white",
+        "message": "",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_Recode_b_006": {
+        "source_label": "mgNja_white",
+        "message": "",
+        "x_scale": 0,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_Recode_b_007": {
+        "source_label": "mgNja_white_edge",
+        "message": "× [0]",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_Recode_u_000": {
+        "source_label": "mgNja_white_edge",
+        "message": "至今的记录",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_Recode_u_001": {
+        "source_label": "mgNja_white",
+        "message": "忍者之路模式",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_Recode_u_002": {
+        "source_label": "mgNja_white",
+        "message": "分数挑战模式",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_Recode_u_003": {
+        "source_label": "mgNja_white",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_Recode_u_004": {
+        "source_label": "mgNja_white_edge",
+        "message": "普通",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_Recode_u_005": {
+        "source_label": "mgNja_gray",
+        "message": "至今的最佳分数",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_Recode_u_006": {
+        "source_label": "mgNja_white_edge",
+        "message": "[0]",
+        "x_scale": 2,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_Recode_u_007": {
+        "source_label": "mgNja_gray",
+        "message": "至今的最少发射次数",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_Recode_u_008": {
+        "source_label": "mgNja_white_edge",
+        "message": "[0]次",
+        "x_scale": 2,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_Recode_u_009": {
+        "source_label": "mgNja_light_yellow_edge",
+        "message": "困难",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_Recode_u_010": {
+        "source_label": "mgNja_gray",
+        "message": "至今的最佳分数",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_Recode_u_011": {
+        "source_label": "mgNja_white_edge",
+        "message": "[0]",
+        "x_scale": 2,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_Recode_u_012": {
+        "source_label": "mgNja_gray",
+        "message": "至今的最少发射次数",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_Recode_u_013": {
+        "source_label": "mgNja_white_edge",
+        "message": "[0]次",
+        "x_scale": 2,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_Recode_u_014": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "第1幕",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_Recode_u_015": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "第2幕",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_Recode_u_016": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "第3幕",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_Recode_u_017": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "第4幕",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_Recode_u_018": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "第5幕",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_Recode_u_019": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "第6幕",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_Recode_u_020": {
+        "source_label": "mgNja_white_edge",
+        "message": "[0]",
+        "x_scale": 2,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_Recode_u_021": {
+        "source_label": "mgNja_brown",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Recode_u_022": {
+        "source_label": "mgNja_brown",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Recode_u_023": {
+        "source_label": "mgNja_brown",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Recode_u_024": {
+        "source_label": "mgNja_brown",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Recode_u_025": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_Recode_u_026": {
+        "source_label": "mgNja_white_edge",
+        "message": "至今的总和",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_Recode_u_027": {
+        "source_label": "mgNja_white_edge",
+        "message": "[0]",
+        "x_scale": 2,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_wine_red_edge_sdw"
+    },
+    "nja_Recode_u_028": {
+        "source_label": "mgNja_white_edge",
+        "message": "奖牌获得条件",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_Recode_u_029": {
+        "source_label": "mgNja_white",
+        "message": "[0]",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_Notification_u_000": {
+        "source_label": "mgNja_gray",
+        "message": "师傅，您成功通关了困难的忍者之路模式\r\n新的[System:Color name=\"mgNja_red_orange\" ]分数挑战模式[/System:Color]已解锁",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_Notification_u_001": {
+        "source_label": "mgNja_gray",
+        "message": "恭喜首次通关\r\n新的[System:Color name=\"mgNja_red_orange\" ]困难[/System:Color]忍者之路模式已解锁",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_Notification_u_002": {
+        "source_label": "mgNja_gray",
+        "message": "另外，我会送您一顶和我一样的\r\n[System:Color name=\"mgNja_red_orange\" ]狐狸面具帽子[/System:Color]\r\n不戴也没关系…",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_Notification_u_003": {
+        "source_label": "mgNja_gray",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_Notification_u_004": {
+        "source_label": "mgNja_gray",
+        "message": "[System:Color name=\"mgNja_red_orange\" ][0][/System:Color]达成了[System:Color name=\"mgNja_red_orange\" ][1][/System:Color]\r\n作为纪念，送给您一枚[System:Color name=\"mgNja_red_orange\" ]铜牌[/System:Color]",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_Notification_u_005": {
+        "source_label": "mgNja_gray",
+        "message": "[System:Color name=\"mgNja_red_orange\" ][0][/System:Color]达成了[System:Color name=\"mgNja_red_orange\" ][1][/System:Color]\r\n师傅，您还挺厉害的…\r\n作为纪念，送给您一枚[System:Color name=\"mgNja_red_orange\" ]银牌[/System:Color]",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_Notification_u_006": {
+        "source_label": "mgNja_gray",
+        "message": "[System:Color name=\"mgNja_red_orange\" ][0][/System:Color]达成了[System:Color name=\"mgNja_red_orange\" ][1][/System:Color]…\r\n不愧是师傅\r\n请收下我亲手制作的[System:Color name=\"mgNja_red_orange\" ]金牌[/System:Color]",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_Notification_u_007": {
+        "source_label": "mgNja_gray",
+        "message": "[System:Color name=\"mgNja_red_orange\" ]所有铜牌[/System:Color]都集齐了\r\n师傅，您真厉害，我对您刮目相看了",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_Notification_u_008": {
+        "source_label": "mgNja_gray",
+        "message": "[System:Color name=\"mgNja_red_orange\" ]所有银牌[/System:Color]都集齐了\r\n师傅，您真是太棒了…！",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_Notification_u_009": {
+        "source_label": "mgNja_gray",
+        "message": "[System:Color name=\"mgNja_red_orange\" ]所有金牌[/System:Color]终于集齐了！\r\n不愧是我的师傅…已经没有奖牌了！",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_Achievment_name_000": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "遇到的同伴人数",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_Achievment_name_001": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "发射次数",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_Achievment_name_002": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "造成的伤害",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_Achievment_name_003": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "击败的妖怪数量",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_Achievment_name_004": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "获得的分数",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_Achievment_name_005": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "获得武器卷轴的次数",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_Achievment_name_006": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "获得盔甲卷轴的次数",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_Achievment_name_007": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "获得头盔卷轴的次数",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_Achievment_name_008": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "用“太棒了！”捕捉的次数",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_Achievment_name_009": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "用全力一击击败的妖怪数量",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_Achievment_name_010": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "普通忍者之路模式的通关次数",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_Achievment_name_011": {
+        "source_label": "mgNja_yellow_edge",
+        "message": "困难忍者之路模式的通关次数",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_brown_edge_sdw"
+    },
+    "nja_Tips_Stage_00_000": {
+        "source_label": "mgNja_gray",
+        "message": "师傅，实战中有[System:Color name=\"mgNja_red_orange\" ]时间限制[/System:Color]\r\n请不要忘记",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Stage_00_001": {
+        "source_label": "mgNja_gray",
+        "message": "时间耗尽时\r\n大炮会自动发射，请注意",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Stage_01_000": {
+        "source_label": "mgNja_gray",
+        "message": "师傅，您知道按下\r\n可以放大风筝的视野吗？",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Stage_01_001": {
+        "source_label": "mgNja_gray",
+        "message": "当您需要更精确地调整位置时\r\n可以尝试使用这个功能",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Stage_02_000": {
+        "source_label": "mgNja_gray",
+        "message": "师傅，由于妖怪的结界\r\n从这里开始将不再有位置调整的引导",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Stage_02_001": {
+        "source_label": "mgNja_gray",
+        "message": "请通过反复试射来调整位置",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Stage_03_000": {
+        "source_label": "mgNja_gray",
+        "message": "师傅，这个妖怪似乎可以自己治愈伤口",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Stage_03_001": {
+        "source_label": "mgNja_gray",
+        "message": "如果不能一击击败\r\n它会变得非常棘手，请注意",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Stage_04_000": {
+        "source_label": "mgNja_gray",
+        "message": "师傅…这个妖怪的气息与之前的不同",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Stage_04_001": {
+        "source_label": "mgNja_gray",
+        "message": "它可能会察觉到飞来的师傅\r\n并发动[System:Color name=\"mgNja_red_orange\" ]先制攻击[/System:Color]",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Stage_04_002": {
+        "source_label": "mgNja_gray",
+        "message": "垂直方向的攻击可以用[System:Color name=\"mgNja_red_orange\" ]头盔[/System:Color]防御\r\n水平方向的攻击可以用[System:Color name=\"mgNja_red_orange\" ]盔甲[/System:Color]防御",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Stage_04_003": {
+        "source_label": "mgNja_gray",
+        "message": "但如果是较弱的头盔或盔甲\r\n可能会被破坏，请务必小心",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Stage_05_000": {
+        "source_label": "mgNja_gray",
+        "message": "师傅，请注意干扰位置调整的[System:Color name=\"mgNja_red_orange\" ]突风[/System:Color]",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Stage_05_001": {
+        "source_label": "mgNja_gray",
+        "message": "不要慌张，等待风平息可能是明智的选择",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Stage_06_000": {
+        "source_label": "mgNja_gray",
+        "message": "师傅，看来那只[System:Color name=\"mgNja_red_orange\" ]乌鸦[/System:Color]是妖怪的手下",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Stage_06_001": {
+        "source_label": "mgNja_gray",
+        "message": "它会试图撞击师傅，破坏头盔…",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Stage_06_002": {
+        "source_label": "mgNja_gray",
+        "message": "如果您持有武器，可以将其赶走",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Stage_07_000": {
+        "source_label": "mgNja_gray",
+        "message": "师傅，这个妖怪与之前的那些不同\r\n非常[System:Color name=\"mgNja_red_orange\" ]坚固[/System:Color]",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Stage_07_001": {
+        "source_label": "mgNja_gray",
+        "message": "如果武器不够强大\r\n效果可能会减半，请注意",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Stage_08_000": {
+        "source_label": "mgNja_gray",
+        "message": "师傅，这个妖怪似乎会像往常一样发动先制攻击",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Stage_08_001": {
+        "source_label": "mgNja_gray",
+        "message": "而且它会根据心情切换垂直和水平攻击\r\n是个棘手的妖怪",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Stage_08_002": {
+        "source_label": "mgNja_gray",
+        "message": "如果有头盔和盔甲，就能安心了…",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Stage_09_000": {
+        "source_label": "mgNja_gray",
+        "message": "师傅，请看，地面喷出了[System:Color name=\"mgNja_red_orange\" ]蒸汽[/System:Color]",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Stage_09_001": {
+        "source_label": "mgNja_gray",
+        "message": "虽然飞行方式会中途改变\r\n但大炮的角度已经调整好了，请放心",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Stage_10_000": {
+        "source_label": "mgNja_gray",
+        "message": "师傅，这个妖怪似乎会像往常一样发动先制攻击，而且…",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Stage_10_001": {
+        "source_label": "mgNja_gray",
+        "message": "它似乎非常坚固，请务必小心",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Stage_11_000": {
+        "source_label": "mgNja_gray",
+        "message": "[System:Color name=\"mgNja_red_orange\" ]云[/System:Color]出现了…\r\n请注意，风筝可能会被遮住",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Stage_12_000": {
+        "source_label": "mgNja_gray",
+        "message": "师傅，这个妖怪不仅坚固\r\n似乎还能自我恢复",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Stage_12_001": {
+        "source_label": "mgNja_gray",
+        "message": "不要给它恢复的机会\r\n一口气击败它可能是最好的策略",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Stage_13_000": {
+        "source_label": "mgNja_gray",
+        "message": "虽然云会遮住风筝\r\n但按下可以透过云层看到风筝",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Stage_13_001": {
+        "source_label": "mgNja_gray",
+        "message": "这就是千里眼之术\r\n师傅您当然知道吧",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Stage_14_000": {
+        "source_label": "mgNja_gray",
+        "message": "师傅，请看，美丽的满月",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Stage_14_001": {
+        "source_label": "mgNja_gray",
+        "message": "月光下可以看到风筝\r\n但一旦月亮被云遮住，天空将被黑暗笼罩",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Stage_15_000": {
+        "source_label": "mgNja_gray",
+        "message": "师傅，看来这家伙是妖怪军团的首领",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Stage_15_001": {
+        "source_label": "mgNja_gray",
+        "message": "它似乎是[System:Color name=\"mgNja_red_orange\" ]二刀流[/System:Color]的高手，这意味着…？",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Stage_15_002": {
+        "source_label": "mgNja_gray",
+        "message": "师傅，祝您武运昌隆…！",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Common_00_000": {
+        "source_label": "mgNja_gray",
+        "message": "召集的同伴越多\r\n发射前的时间就越长",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Common_01_000": {
+        "source_label": "mgNja_gray",
+        "message": "如果风筝在飞行的师傅的正前方\r\n就会触发[System:Color name=\"mgNja_red_orange\" ]太棒了!![/System:Color]…",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Common_01_001": {
+        "source_label": "mgNja_gray",
+        "message": "连续[System:Color name=\"mgNja_red_orange\" ]2次[/System:Color]变身\r\n可以变成更强的形态",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Common_02_000": {
+        "source_label": "mgNja_gray",
+        "message": "变身卷轴有[System:Color name=\"mgNja_red_orange\" ]3种[/System:Color]：武器、盔甲和头盔",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Common_02_001": {
+        "source_label": "mgNja_gray",
+        "message": "收集同类型的卷轴越多\r\n变身后的攻击力提升幅度越大",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Common_03_000": {
+        "source_label": "mgNja_gray",
+        "message": "连续获取卷轴会形成[System:Color name=\"mgNja_red_orange\" ]连击[/System:Color]…",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Common_03_001": {
+        "source_label": "mgNja_gray",
+        "message": "变身后的攻击力会逐渐增加",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Common_04_000": {
+        "source_label": "mgNja_gray",
+        "message": "如果收集到所有同伴的卷轴\r\n会触发[System:Color name=\"mgNja_red_orange\" ]全力一击[/System:Color]…",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Common_04_001": {
+        "source_label": "mgNja_gray",
+        "message": "攻击力会进一步提升\r\n师傅，千万不要错过这个机会",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Common_05_000": {
+        "source_label": "mgNja_gray",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Common_05_001": {
+        "source_label": "mgNja_gray",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Common_05_002": {
+        "source_label": "mgNja_gray",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Common_06_000": {
+        "source_label": "mgNja_gray",
+        "message": "如果不能一击击败妖怪\r\n它们会进行[System:Color name=\"mgNja_red_orange\" ]反击[/System:Color]",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Common_06_001": {
+        "source_label": "mgNja_gray",
+        "message": "坚持到最后一刻\r\n尽可能变成更强的形态",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Common_07_000": {
+        "source_label": "mgNja_gray",
+        "message": "即使没有击败妖怪\r\n造成的伤害也会保留",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Common_07_001": {
+        "source_label": "mgNja_gray",
+        "message": "师傅的牺牲不会白费\r\n请放心战斗",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Common_08_000": {
+        "source_label": "mgNja_gray",
+        "message": "不用说，同伴越多越有利",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Common_08_001": {
+        "source_label": "mgNja_gray",
+        "message": "有时使用游戏币召集同伴也是个不错的选择",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Common_09_000": {
+        "source_label": "mgNja_gray",
+        "message": "同伴的位置调整也可以通过触摸屏进行",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Common_09_001": {
+        "source_label": "mgNja_gray",
+        "message": "在需要快速调整时非常方便\r\n请务必使用",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Common_10_000": {
+        "source_label": "mgNja_gray",
+        "message": "击败妖怪时造成的伤害越多\r\n获得的分数越高",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Common_10_001": {
+        "source_label": "mgNja_gray",
+        "message": "即使看似轻松取胜，也不要松懈，全力以赴…\r\n这才是忍者的心得",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Common_11_000": {
+        "source_label": "mgNja_gray",
+        "message": "击败妖怪时的最大连击数越多\r\n获得的分数越高",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Common_11_001": {
+        "source_label": "mgNja_gray",
+        "message": "要想获得最佳分数\r\n基本策略是与众多同伴一起挑战任务",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Common_12_000": {
+        "source_label": "mgNja_gray",
+        "message": "连续获取卷轴会增加[System:Color name=\"mgNja_red_orange\" ]连续变身次数[/System:Color]",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Common_12_001": {
+        "source_label": "mgNja_gray",
+        "message": "这个次数越多\r\n击败妖怪时获得的分数越高",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Common_13_000": {
+        "source_label": "mgNja_gray",
+        "message": "[System:Color name=\"mgNja_red_orange\" ]连续变身次数[/System:Color]在通关后仍然会继续…",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Common_13_001": {
+        "source_label": "mgNja_gray",
+        "message": "如果错过卷轴，次数会重置为0\r\n请务必小心",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Common_14_000": {
+        "source_label": "mgNja_gray",
+        "message": "即使是相同的妖怪\r\n颜色变化后也会变强",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Common_14_001": {
+        "source_label": "mgNja_gray",
+        "message": "即使曾经击败过的妖怪\r\n也不能掉以轻心，师傅",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Common_15_000": {
+        "source_label": "mgNja_gray",
+        "message": "在“查看记录”中可以看到最佳分数和获得的奖牌",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Common_16_000": {
+        "source_label": "mgNja_gray",
+        "message": "奖牌是忍者成就的象征…\r\n师傅，请努力争取金牌",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Common_17_000": {
+        "source_label": "mgNja_gray",
+        "message": "获得哪种卷轴（武器、盔甲、头盔）…",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Common_17_001": {
+        "source_label": "mgNja_gray",
+        "message": "似乎取决于该忍者[System:Color name=\"mgNja_red_orange\" ]喜欢的颜色[/System:Color]",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Common_18_000": {
+        "source_label": "mgNja_gray",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Common_18_001": {
+        "source_label": "mgNja_gray",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Common_18_002": {
+        "source_label": "mgNja_gray",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Rule_00_000": {
+        "source_label": "mgNja_gray",
+        "message": "[System:Color name=\"mgNja_red_orange\" ]忍者之路模式[/System:Color]是一个旨在\r\n通关30个关卡的模式",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Rule_00_001": {
+        "source_label": "mgNja_gray",
+        "message": "[System:Color name=\"mgNja_red_orange\" ]困难[/System:Color]的忍者之路模式中\r\n发射前的时间更短，妖怪们也更强",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Rule_00_002": {
+        "source_label": "mgNja_gray",
+        "message": "只有通关这个模式，才能称得上是一名合格的忍者\r\n师傅，我期待您的表现",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Rule_01_000": {
+        "source_label": "mgNja_gray",
+        "message": "[System:Color name=\"mgNja_red_orange\" ]分数挑战模式[/System:Color]是从第1幕到第6幕中\r\n选择您喜欢的场景…",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Rule_01_001": {
+        "source_label": "mgNja_gray",
+        "message": "这是一个比拼通关5个关卡后分数的模式",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Rule_01_002": {
+        "source_label": "mgNja_gray",
+        "message": "请运用所有技巧\r\n努力争取最佳分数",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Rule_02_000": {
+        "source_label": "mgNja_gray",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Rule_02_001": {
+        "source_label": "mgNja_gray",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Rule_02_002": {
+        "source_label": "mgNja_gray",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Tips_Rule_02_003": {
+        "source_label": "mgNja_gray",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_System_b_000": {
+        "source_label": "mgNja_white",
+        "message": "正在准备中。请不要关闭电源",
+        "x_scale": 0,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_System_b_001": {
+        "source_label": "mgNja_white",
+        "message": "正在保存中。请不要关闭电源",
+        "x_scale": 0,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_Dialog_answer_000": {
+        "source_label": "mgNja_white_edge",
+        "message": "等一下",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_Dialog_answer_000_sdw": {
+        "source_label": "mgNja_dark_bule_edge_sdw",
+        "message": "等一下",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_Dialog_answer_001": {
+        "source_label": "mgNja_white_edge",
+        "message": "好的",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_Dialog_answer_001_sdw": {
+        "source_label": "mgNja_dark_bule_edge_sdw",
+        "message": "好的",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_Dialog_answer_002": {
+        "source_label": "mgNja_white_edge",
+        "message": "查看",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_Dialog_answer_002_sdw": {
+        "source_label": "mgNja_dark_bule_edge_sdw",
+        "message": "查看",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_Dialog_answer_003": {
+        "source_label": "mgNja_white_edge",
+        "message": "不看",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_Dialog_answer_003_sdw": {
+        "source_label": "mgNja_dark_bule_edge_sdw",
+        "message": "不看",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_Dialog_answer_004": {
+        "source_label": "mgNja_white_edge",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_Dialog_answer_004_sdw": {
+        "source_label": "mgNja_dark_bule_edge_sdw",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_Dialog_answer_005": {
+        "source_label": "mgNja_white_edge",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_Dialog_answer_005_sdw": {
+        "source_label": "mgNja_dark_bule_edge_sdw",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "mgNja_dark_bule_edge_sdw"
+    },
+    "nja_MessageStyle_000": {
+        "source_label": "mgNja_gray",
+        "message": "※对话风格标签",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_MessageStyle_001": {
+        "source_label": "mgNja_gray",
+        "message": "[0]",
+        "x_scale": 1,
+        "y_scale": 0,
+        "secondary_source_label": "nil"
+    },
+    "nja_MessageStyle_002": {
+        "source_label": "mgNja_white",
+        "message": "[0]",
+        "x_scale": 1,
+        "y_scale": 0,
+        "secondary_source_label": "nil"
+    },
+    "nja_MessageStyle_003": {
+        "source_label": "mgNja_brown",
+        "message": "[0]",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_MessageStyle_004": {
+        "source_label": "mgNja_gray",
+        "message": "※提示窗口标签",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_name_PR_000": {
+        "source_label": "mgNja_brown",
+        "message": "Yuji Naka",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_name_PR_001": {
+        "source_label": "mgNja_brown",
+        "message": "Yusaku Yamanaka",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_name_PR_002": {
+        "source_label": "mgNja_brown",
+        "message": "Tomonori Sakamoto",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_name_PR_003": {
+        "source_label": "mgNja_brown",
+        "message": "Hidenori Oda",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_name_PR_004": {
+        "source_label": "mgNja_brown",
+        "message": "Mizuho Umezu",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_name_PR_005": {
+        "source_label": "mgNja_brown",
+        "message": "Chika Kawaguchi",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_name_PR_006": {
+        "source_label": "mgNja_brown",
+        "message": "Keita Sugahara",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_name_PR_007": {
+        "source_label": "mgNja_brown",
+        "message": "Masataka Miura",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_name_PR_008": {
+        "source_label": "mgNja_brown",
+        "message": "Minori Hisamatsu",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_name_PR_009": {
+        "source_label": "mgNja_brown",
+        "message": "Ayako Inoue",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_name_PR_010": {
+        "source_label": "mgNja_brown",
+        "message": "Nozomi Tsuruoka",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_name_PR_011": {
+        "source_label": "mgNja_brown",
+        "message": "Ken Miyajima",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_name_PR_012": {
+        "source_label": "mgNja_brown",
+        "message": "Takeshi Ichimura",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_name_PR_013": {
+        "source_label": "mgNja_brown",
+        "message": "Risako Watanabe",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_name_PR_014": {
+        "source_label": "mgNja_brown",
+        "message": "Megumi Shoji",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_name_PR_015": {
+        "source_label": "mgNja_brown",
+        "message": "Atsushi Saito",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_name_PR_016": {
+        "source_label": "mgNja_brown",
+        "message": "Mari Hamada",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_name_PR_017": {
+        "source_label": "mgNja_brown",
+        "message": "Tatsuya Suto",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_name_PS_000": {
+        "source_label": "mgNja_brown",
+        "message": "Nobuo Kiyota",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_name_PS_001": {
+        "source_label": "mgNja_brown",
+        "message": "Kiyoto Ohtani",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_name_PS_002": {
+        "source_label": "mgNja_brown",
+        "message": "Kyoko Nakamura",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_name_Nin_000": {
+        "source_label": "mgNja_brown",
+        "message": "Kouichi Kawamoto",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_name_Nin_001": {
+        "source_label": "mgNja_brown",
+        "message": "Toyokazu Nonaka",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_name_Nin_002": {
+        "source_label": "mgNja_brown",
+        "message": "Ryusuke Niitani",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_name_Nin_003": {
+        "source_label": "mgNja_brown",
+        "message": "Yoshiaki Onishi",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_name_Nin_004": {
+        "source_label": "mgNja_brown",
+        "message": "Masahiro Shiotani",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_name_Nin_005": {
+        "source_label": "mgNja_brown",
+        "message": "Kazuyuki Gofuku",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_name_Nin_006": {
+        "source_label": "mgNja_brown",
+        "message": "Kenji Yamamoto",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_name_Nin_007": {
+        "source_label": "mgNja_brown",
+        "message": "Minako Hamano",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_name_Nin_008": {
+        "source_label": "mgNja_brown",
+        "message": "Yuto Sasaki",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_name_Nin_009": {
+        "source_label": "mgNja_brown",
+        "message": "Shingo Okamoto",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_name_Nin_010": {
+        "source_label": "mgNja_brown",
+        "message": "Tomohiro Umeda",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_name_Nin_011": {
+        "source_label": "mgNja_brown",
+        "message": "Takehiro Oyama",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_name_Nin_012": {
+        "source_label": "mgNja_brown",
+        "message": "Manabu Matumoto",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_name_Nin_013": {
+        "source_label": "mgNja_brown",
+        "message": "Kanta Yokota",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_name_Nin_014": {
+        "source_label": "mgNja_brown",
+        "message": "Masaki Mori",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_name_Nin_015": {
+        "source_label": "mgNja_brown",
+        "message": "Mario Club",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_name_Nin_016": {
+        "source_label": "mgNja_brown",
+        "message": "NOA Product Testing",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_name_Nin_017": {
+        "source_label": "mgNja_brown",
+        "message": "NOE Quality Assurance",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_name_Nin_018": {
+        "source_label": "mgNja_brown",
+        "message": "NOE Localisation",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_name_Nin_019": {
+        "source_label": "mgNja_brown",
+        "message": "NOA Localization",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_name_Nin_020": {
+        "source_label": "mgNja_brown",
+        "message": "Shinya Takahashi",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_name_Nin_021": {
+        "source_label": "mgNja_brown",
+        "message": "Tatsumi Kimishima",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_name_Nin_022": {
+        "source_label": "mgNja_brown",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_name_Nin_023": {
+        "source_label": "mgNja_brown",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_name_Nin_024": {
+        "source_label": "mgNja_brown",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_name_Nin_025": {
+        "source_label": "mgNja_brown",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_name_Nin_026": {
+        "source_label": "mgNja_brown",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_name_Nin_027": {
+        "source_label": "mgNja_brown",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_name_Nin_028": {
+        "source_label": "mgNja_brown",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_title_000": {
+        "source_label": "mgNja_brown",
+        "message": "STAFF CREDITS",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_title_001": {
+        "source_label": "mgNja_brown",
+        "message": "Producer",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_title_002": {
+        "source_label": "mgNja_brown",
+        "message": "Director & Game Design",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_title_003": {
+        "source_label": "mgNja_brown",
+        "message": "Program Director & Programming",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_title_004": {
+        "source_label": "mgNja_brown",
+        "message": "Art Director",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_title_005": {
+        "source_label": "mgNja_brown",
+        "message": "Graphic Design",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_title_006": {
+        "source_label": "mgNja_brown",
+        "message": "Music",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_title_007": {
+        "source_label": "mgNja_brown",
+        "message": "Sound Effects ",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_title_008": {
+        "source_label": "mgNja_brown",
+        "message": "Producers",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_title_009": {
+        "source_label": "mgNja_brown",
+        "message": "Associate Producers",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_title_010": {
+        "source_label": "mgNja_brown",
+        "message": "Project Management",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_title_011": {
+        "source_label": "mgNja_brown",
+        "message": "Sound Director",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_title_012": {
+        "source_label": "mgNja_brown",
+        "message": "Sound Coordination",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_title_013": {
+        "source_label": "mgNja_brown",
+        "message": "Technical Supports",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_title_014": {
+        "source_label": "mgNja_brown",
+        "message": "Testing",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_title_015": {
+        "source_label": "mgNja_brown",
+        "message": "European Localisation",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_title_016": {
+        "source_label": "mgNja_brown",
+        "message": "North American Localization",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_title_017": {
+        "source_label": "mgNja_brown",
+        "message": "General Producer",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_title_018": {
+        "source_label": "mgNja_brown",
+        "message": "Executive Producer",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_title_019": {
+        "source_label": "mgNja_brown",
+        "message": "##",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_corp_000": {
+        "source_label": "mgNja_brown",
+        "message": "Developer PROPE Co.,Ltd.",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_corp_001": {
+        "source_label": "mgNja_brown",
+        "message": "Puresound Inc.",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_corp_002": {
+        "source_label": "mgNja_brown",
+        "message": "Nintendo",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_staff_copyright_000": {
+        "source_label": "mgNja_brown",
+        "message": "Nintendo and PROPE are the authors \r\nof this software for the purpose of copyright. \r\nAll rights reserved.\r\n© 2016 Nintendo.",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Demo_OP_00_000": {
+        "source_label": "mgNja_gray",
+        "message": "[System:Color name=\"mgNja_red_orange\" ][NAME]流忍者[/System:Color]―― \r\n那是多年来守护这个国家的影子存在…",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Demo_OP_01_000": {
+        "source_label": "mgNja_gray",
+        "message": "但现在，威胁和平的[System:Color name=\"mgNja_red_orange\" ]妖怪军团[/System:Color]复活了！！",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Demo_OP_01_001": {
+        "source_label": "mgNja_gray",
+        "message": "妖怪们肆意袭击村庄\r\n人们无助地四处逃窜…",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Demo_OP_02_000": {
+        "source_label": "mgNja_gray",
+        "message": "师傅，暗中守护世人正是\r\n[System:Color name=\"mgNja_red_orange\" ][NAME]流忍者[/System:Color]的使命…",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Demo_OP_02_001": {
+        "source_label": "mgNja_gray",
+        "message": "现在开始妖怪退治的任务\r\n我已经准备好了[System:Color name=\"mgNja_red_orange\" ]那个东西[/System:Color]",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Demo_OP_03_000": {
+        "source_label": "mgNja_gray",
+        "message": "这就是[NAME]流传下来的[System:Color name=\"mgNja_red_orange\" ]秘传大炮[/System:Color]！！",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Demo_OP_03_001": {
+        "source_label": "mgNja_gray",
+        "message": "瞄准和发射的任务就交给我[System:Color name=\"mgNja_red_orange\" ]“忍”[/System:Color]了…",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Demo_OP_03_002": {
+        "source_label": "mgNja_gray",
+        "message": "师傅，请您担任[System:Color name=\"mgNja_red_orange\" ]炮弹的角色[/System:Color]\r\n来吧，请！",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Demo_OP_04_000": {
+        "source_label": "mgNja_gray",
+        "message": "让您脱掉衣服和头巾是因为火可能会烧到您\r\n绝不是为了捉弄您",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Demo_OP_04_001": {
+        "source_label": "mgNja_gray",
+        "message": "据说前辈们也都是赤身裸体地\r\n[System:Color name=\"mgNja_red_orange\" ]直接[/System:Color]冲向妖怪",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Demo_OP_05_000": {
+        "source_label": "mgNja_gray",
+        "message": "师傅，您也没问题吧…\r\n诶？最近偷懒没修行，所以不行？",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Demo_OP_05_001": {
+        "source_label": "mgNja_gray",
+        "message": "没办法了，那么为了帮助\r\n几乎赤身裸体飞出去的师傅…",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Demo_OP_06_000": {
+        "source_label": "mgNja_gray",
+        "message": "这个[System:Color name=\"mgNja_red_orange\" ]变身术的卷轴[/System:Color]…",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Demo_OP_07_000": {
+        "source_label": "mgNja_gray",
+        "message": "贴在这个[System:Color name=\"mgNja_red_orange\" ]风筝[/System:Color]上…",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Demo_OP_08_000": {
+        "source_label": "mgNja_gray",
+        "message": "来吧师傅\r\n请朝着这个风筝飞吧！",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Demo_ED_00_000": {
+        "source_label": "mgNja_gray",
+        "message": "终于击败了妖怪的首领\r\n任务完成了，师傅",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Demo_ED_01_000": {
+        "source_label": "mgNja_gray",
+        "message": "每天不修行\r\n懒散的师傅居然能做到这一步…",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Demo_ED_01_001": {
+        "source_label": "mgNja_gray",
+        "message": "老实说，一开始我都没想过会这样",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Demo_ED_02_000": {
+        "source_label": "mgNja_gray",
+        "message": "诶？是我的功劳？",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Demo_ED_03_000": {
+        "source_label": "mgNja_gray",
+        "message": "别、别这么说\r\n我只是作为弟子发射了大炮而已",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Demo_ED_03_001": {
+        "source_label": "mgNja_gray",
+        "message": "虽然发射了[System:Color name=\"mgNja_red_orange\" ][LAUNCH]次[/System:Color]\r\n确实有点辛苦…",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Demo_ED_03_002": {
+        "source_label": "mgNja_gray",
+        "message": "这都是多亏了所有[NAME]流忍者的同伴们的帮助",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "nja_Demo_ED_04_000": {
+        "source_label": "mgNja_gray",
+        "message": "来吧，师傅\r\n我们回村子吧！",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    }
+}

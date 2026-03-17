@@ -1,0 +1,1472 @@
+{
+  "dlg_congratulation_park_common_01_u": {
+    "source_label": "celebrate_highlight",
+    "message": "祝！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "celebrate_highlight_edge"
+  },
+  "dlg_congratulation_park_common_01_sdw": {
+    "source_label": "celebrate_highlight_shadow",
+    "message": "祝！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "celebrate_highlight_shadow"
+  },
+  "dlg_congratulation_park_common_02_u": {
+    "source_label": "celebrate_caption",
+    "message": "[0]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "celebrate_caption_edge"
+  },
+  "dlg_congratulation_park_common_02_u_sdw": {
+    "source_label": "celebrate_caption_shadow",
+    "message": "[0]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "celebrate_caption_shadow"
+  },
+  "dig_congratulation_list_01_u": {
+    "source_label": "celebrate_list",
+    "message": "第一次瞬缘了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_01_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "第一次瞬缘了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_02_u": {
+    "source_label": "celebrate_list",
+    "message": "瞬缘10次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_02_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "瞬缘10次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_03_u": {
+    "source_label": "celebrate_list",
+    "message": "瞬缘50次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_03_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "瞬缘50次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_04_u": {
+    "source_label": "celebrate_list",
+    "message": "瞬缘100次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_04_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "瞬缘100次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_05_u": {
+    "source_label": "celebrate_list",
+    "message": "瞬缘500次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_05_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "瞬缘500次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_06_u": {
+    "source_label": "celebrate_list",
+    "message": "瞬缘777次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_06_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "瞬缘777次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_07_u": {
+    "source_label": "celebrate_list",
+    "message": "瞬缘1000次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_07_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "瞬缘1000次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_08_u": {
+    "source_label": "celebrate_list",
+    "message": "瞬缘2000次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_08_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "瞬缘2000次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_09_u": {
+    "source_label": "celebrate_list",
+    "message": "瞬缘3000次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_09_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "瞬缘3000次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_10_u": {
+    "source_label": "celebrate_list",
+    "message": "瞬缘4000次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_10_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "瞬缘4000次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_11_u": {
+    "source_label": "celebrate_list",
+    "message": "瞬缘5000次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_11_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "瞬缘5000次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_12_u": {
+    "source_label": "celebrate_list",
+    "message": "瞬缘6000次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_12_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "瞬缘6000次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_13_u": {
+    "source_label": "celebrate_list",
+    "message": "瞬缘7000次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_13_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "瞬缘7000次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_14_u": {
+    "source_label": "celebrate_list",
+    "message": "瞬缘8000次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_14_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "瞬缘8000次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_15_u": {
+    "source_label": "celebrate_list",
+    "message": "瞬缘9000次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_15_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "瞬缘9000次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_16_u": {
+    "source_label": "celebrate_list",
+    "message": "瞬缘9999次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_16_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "瞬缘9999次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_17_u": {
+    "source_label": "celebrate_list",
+    "message": "广场里有10人了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_17_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "广场里有10人了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_18_u": {
+    "source_label": "celebrate_list",
+    "message": "广场里有50人了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_18_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "广场里有50人了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_19_u": {
+    "source_label": "celebrate_list",
+    "message": "广场里有100人了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_19_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "广场里有100人了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_20_u": {
+    "source_label": "celebrate_list",
+    "message": "广场里有500人了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_20_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "广场里有500人了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_21_u": {
+    "source_label": "celebrate_list",
+    "message": "广场里有1000人了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_21_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "广场里有1000人了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_22_u": {
+    "source_label": "celebrate_list",
+    "message": "广场里有2000人了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_22_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "广场里有2000人了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_23_u": {
+    "source_label": "celebrate_list",
+    "message": "广场里有3000人了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_23_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "广场里有3000人了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_24_u": {
+    "source_label": "celebrate_list",
+    "message": "和特制Mii瞬缘了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_24_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "和特制Mii瞬缘了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_25_u": {
+    "source_label": "celebrate_list",
+    "message": "和特制Mii瞬缘10次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_25_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "和特制Mii瞬缘10次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_26_u": {
+    "source_label": "celebrate_list",
+    "message": "1次连续有5个男性Mii过来了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_26_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "1次连续有5个男性Mii过来了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_27_u": {
+    "source_label": "celebrate_list",
+    "message": "1次连续有5个女性Mii过来了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_27_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "1次连续有5个女性Mii过来了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_28_u": {
+    "source_label": "celebrate_list",
+    "message": "一天里瞬缘100次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_28_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "一天里瞬缘100次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_29_u": {
+    "source_label": "celebrate_list",
+    "message": "连续瞬缘5天了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_29_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "连续瞬缘5天了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_30_u": {
+    "source_label": "celebrate_list",
+    "message": "连续瞬缘10天了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_30_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "连续瞬缘10天了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_31_u": {
+    "source_label": "celebrate_list",
+    "message": "久违的瞬缘！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_31_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "久违的瞬缘！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_32_u": {
+    "source_label": "celebrate_list",
+    "message": "非常久违的瞬缘！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_32_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "非常久违的瞬缘！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_33_u": {
+    "source_label": "celebrate_list",
+    "message": "和今天是生日的Mii瞬缘了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_33_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "和今天是生日的Mii瞬缘了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_34_u": {
+    "source_label": "celebrate_list",
+    "message": "总计遇到了2个地方的Mii！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_34_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "总计遇到了2个地方的Mii！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_35_u": {
+    "source_label": "celebrate_list",
+    "message": "总计遇到了3个地方的Mii！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_35_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "总计遇到了3个地方的Mii！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_36_u": {
+    "source_label": "celebrate_list",
+    "message": "总计遇到了5个地方的Mii！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_36_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "总计遇到了5个地方的Mii！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_37_u": {
+    "source_label": "celebrate_list",
+    "message": "总计遇到了10个地方的Mii！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_37_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "总计遇到了10个地方的Mii！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_38_u": {
+    "source_label": "celebrate_list",
+    "message": "总计遇到了20个地方的Mii！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_38_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "总计遇到了20个地方的Mii！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_39_u": {
+    "source_label": "celebrate_list",
+    "message": "总计遇到了30个地方的Mii！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_39_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "总计遇到了30个地方的Mii！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_40_u": {
+    "source_label": "celebrate_list",
+    "message": "总计遇到了50个地方的Mii！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_40_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "总计遇到了50个地方的Mii！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_41_u": {
+    "source_label": "celebrate_list",
+    "message": "称霸自己国家的所有对应地方！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_41_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "称霸自己国家的所有对应地方！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_42_u": {
+    "source_label": "celebrate_list",
+    "message": "总计和2个国家／地区的Mii瞬缘了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_42_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "总计和2个国家／地区的Mii瞬缘了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_43_u": {
+    "source_label": "celebrate_list",
+    "message": "总计遇到了3个国家／地区的Mii！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_43_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "总计遇到了3个国家／地区的Mii！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_44_u": {
+    "source_label": "celebrate_list",
+    "message": "总计和5个国家／地区的Mii瞬缘了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_44_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "总计和5个国家／地区的Mii瞬缘了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_45_u": {
+    "source_label": "celebrate_list",
+    "message": "总计和10个国家／地区的Mii瞬缘了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_45_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "总计和10个国家／地区的Mii瞬缘了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_46_u": {
+    "source_label": "celebrate_list",
+    "message": "一下子来过的Mii连续有3人最后玩的游戏是相同的！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_46_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "一下子来过的Mii连续有3人最后玩的游戏是相同的！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_47_u": {
+    "source_label": "celebrate_list",
+    "message": "第一次来了个别问候！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_47_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "第一次来了个别问候！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_49_u": {
+    "source_label": "celebrate_list",
+    "message": "在瞬缘拼图里连续有3次出现了相同的拼图！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_49_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "在瞬缘拼图里连续有3次出现了相同的拼图！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_50_u": {
+    "source_label": "celebrate_list",
+    "message": "在瞬缘传说里突破了1个房间！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_50_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "在瞬缘传说里突破了1个房间！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_51_u": {
+    "source_label": "celebrate_list",
+    "message": "在瞬缘传说里连续有3次挥剑失误了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_51_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "在瞬缘传说里连续有3次挥剑失误了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_52_u": {
+    "source_label": "celebrate_list",
+    "message": "在瞬缘传说里1回合超过了50伤害！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_52_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "在瞬缘传说里1回合超过了50伤害！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_53_u": {
+    "source_label": "celebrate_list",
+    "message": "在瞬缘传说里破坏了黄色的盾！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_53_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "在瞬缘传说里破坏了黄色的盾！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_54_u": {
+    "source_label": "celebrate_list",
+    "message": "在瞬缘传说里破坏了淡蓝色的盾！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_54_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "在瞬缘传说里破坏了淡蓝色的盾！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_55_u": {
+    "source_label": "celebrate_list",
+    "message": "在瞬缘传说里突破了黑暗的房间！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_55_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "在瞬缘传说里突破了黑暗的房间！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_56_u": {
+    "source_label": "celebrate_list",
+    "message": "成功通关瞬缘传说了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_56_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "成功通关瞬缘传说了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_57_u": {
+    "source_label": "celebrate_list",
+    "message": "成功通关2次瞬缘传说了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_57_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "成功通关2次瞬缘传说了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_58_u": {
+    "source_label": "celebrate_list",
+    "message": "成功通关5次瞬缘传说了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_58_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "成功通关5次瞬缘传说了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_59_u": {
+    "source_label": "celebrate_list",
+    "message": "成功通关10次瞬缘传说了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_59_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "成功通关10次瞬缘传说了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_60_u": {
+    "source_label": "celebrate_list",
+    "message": "在瞬缘传说Ⅱ里突破了刺眼的房间！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_60_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "在瞬缘传说Ⅱ里突破了刺眼的房间！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_61_u": {
+    "source_label": "celebrate_list",
+    "message": "在瞬缘传说Ⅱ里解除了火焰的房间！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_61_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "在瞬缘传说Ⅱ里解除了火焰的房间！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_62_u": {
+    "source_label": "celebrate_list",
+    "message": "在瞬缘传说Ⅱ里解除了冰冷的房间！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_62_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "在瞬缘传说Ⅱ里解除了冰冷的房间！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_63_u": {
+    "source_label": "celebrate_list",
+    "message": "在瞬缘传说Ⅱ里解除了有毒的房间！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_63_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "在瞬缘传说Ⅱ里解除了有毒的房间！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_64_u": {
+    "source_label": "celebrate_list",
+    "message": "在瞬缘传说Ⅱ里破坏了白与黑的盾！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_64_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "在瞬缘传说Ⅱ里破坏了白与黑的盾！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_66_u": {
+    "source_label": "celebrate_list",
+    "message": "成功通关瞬缘传说Ⅱ了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_66_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "成功通关瞬缘传说Ⅱ了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_67_u": {
+    "source_label": "celebrate_list",
+    "message": "成功通关瞬缘传说Ⅱ里传说了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_67_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "成功通关瞬缘传说Ⅱ里传说了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_68_u": {
+    "source_label": "celebrate_list",
+    "message": "成功通关2次瞬缘传说Ⅱ里传说了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_68_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "成功通关2次瞬缘传说Ⅱ里传说了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_69_u": {
+    "source_label": "celebrate_list",
+    "message": "成功通关5次瞬缘传说Ⅱ里传说了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_69_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "成功通关5次瞬缘传说Ⅱ里传说了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_70_u": {
+    "source_label": "celebrate_list",
+    "message": "成功通关10次瞬缘传说Ⅱ里传说了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_70_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "成功通关10次瞬缘传说Ⅱ里传说了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_71_u": {
+    "source_label": "celebrate_list",
+    "message": "和相同的Mii瞬缘10次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_71_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "和相同的Mii瞬缘10次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_72_u": {
+    "source_label": "celebrate_list",
+    "message": "第一次得到“非常棒”的称赞！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_72_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "第一次得到“非常棒”的称赞！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_73_u": {
+    "source_label": "celebrate_list",
+    "message": "得到了10次“非常棒”的称赞！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_73_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "得到了10次“非常棒”的称赞！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_74_u": {
+    "source_label": "celebrate_list",
+    "message": "得到了50次“非常棒”的称赞！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_74_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "得到了50次“非常棒”的称赞！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_75_u": {
+    "source_label": "celebrate_list",
+    "message": "得到了100次“非常棒”的称赞！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_75_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "得到了100次“非常棒”的称赞！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_77_u": {
+    "source_label": "celebrate_list",
+    "message": "在瞬缘拼图里第一次集齐了面板！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_77_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "在瞬缘拼图里第一次集齐了面板！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_78_u": {
+    "source_label": "celebrate_list",
+    "message": "在瞬缘拼图里集齐了5块面板！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_78_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "在瞬缘拼图里集齐了5块面板！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_79_u": {
+    "source_label": "celebrate_list",
+    "message": "在瞬缘拼图里集齐了7块面板！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_79_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "在瞬缘拼图里集齐了7块面板！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_80_u": {
+    "source_label": "celebrate_list",
+    "message": "在瞬缘拼图里集齐了10块面板！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_80_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "在瞬缘拼图里集齐了10块面板！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_81_u": {
+    "source_label": "celebrate_list",
+    "message": "用了30人以下的Mii成功通关瞬缘传说了！!",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_81_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "用了30人以下的Mii成功通关瞬缘传说了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "congratulation_list_achievement": {
+    "source_label": "celebrate_count_subject",
+    "message": "达成数",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "congratulation_list_achievement_now": {
+    "source_label": "celebrate_count",
+    "message": "[0]",
+    "x_scale": 1,
+    "y_scale": 2,
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_00_u": {
+    "source_label": "celebrate_list",
+    "message": "???",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_number": {
+    "source_label": "celebrate_number",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "celebrate_number_edge"
+  },
+  "dig_congratulation_list_number_sdw": {
+    "source_label": "celebrate_number_sdw",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "celebrate_number_sdw_edge"
+  },
+  "dlg_congratulation_op_00_u": {
+    "source_label": "std_green_mid",
+    "message": "在祝贺列表里……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_congratulation_op_01_u": {
+    "source_label": "std_green_mid",
+    "message": "祝!",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_congratulation_op_02_u": {
+    "source_label": "std_green_mid",
+    "message": "可以一下子查看出现了这个词的祝贺",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_congratulation_op_03_u": {
+    "source_label": "std_green_mid",
+    "message": "也能悄悄地知道如何出现祝贺的方法",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_congratulation_op_04_u": {
+    "source_label": "std_green_mid",
+    "message": "出现所有的祝贺可是相当地难喔！！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_3rd_01_u": {
+    "source_label": "celebrate_list",
+    "message": "瞬缘10000次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_3rd_01_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "瞬缘10000次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_3rd_02_u": {
+    "source_label": "celebrate_list",
+    "message": "瞬缘20000次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_3rd_02_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "瞬缘20000次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_3rd_03_u": {
+    "source_label": "celebrate_list",
+    "message": "瞬缘30000次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_3rd_03_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "瞬缘30000次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_3rd_04_u": {
+    "source_label": "celebrate_list",
+    "message": "瞬缘40000次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_3rd_04_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "瞬缘40000次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_3rd_05_u": {
+    "source_label": "celebrate_list",
+    "message": "瞬缘50000次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_3rd_05_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "瞬缘50000次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_3rd_06_u": {
+    "source_label": "celebrate_list",
+    "message": "瞬缘60000次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_3rd_06_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "瞬缘60000次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_3rd_07_u": {
+    "source_label": "celebrate_list",
+    "message": "瞬缘70000次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_3rd_07_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "瞬缘70000次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_3rd_08_u": {
+    "source_label": "celebrate_list",
+    "message": "瞬缘80000次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_3rd_08_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "瞬缘80000次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_3rd_09_u": {
+    "source_label": "celebrate_list",
+    "message": "瞬缘90000次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_3rd_09_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "瞬缘90000次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_3rd_10_u": {
+    "source_label": "celebrate_list",
+    "message": "瞬缘100000次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_3rd_10_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "瞬缘100000次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_3rd_11_u": {
+    "source_label": "celebrate_list",
+    "message": "瞬缘200000次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_3rd_11_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "瞬缘200000次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_3rd_12_u": {
+    "source_label": "celebrate_list",
+    "message": "瞬缘300000次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_3rd_12_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "瞬缘300000次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_3rd_13_u": {
+    "source_label": "celebrate_list",
+    "message": "瞬缘400000次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_3rd_13_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "瞬缘400000次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_3rd_14_u": {
+    "source_label": "celebrate_list",
+    "message": "瞬缘500000次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_3rd_14_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "瞬缘500000次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_3rd_15_u": {
+    "source_label": "celebrate_list",
+    "message": "瞬缘600000次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_3rd_15_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "瞬缘600000次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_3rd_16_u": {
+    "source_label": "celebrate_list",
+    "message": "瞬缘700000次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_3rd_16_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "瞬缘700000次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_3rd_17_u": {
+    "source_label": "celebrate_list",
+    "message": "瞬缘800000次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_3rd_17_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "瞬缘800000次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_3rd_18_u": {
+    "source_label": "celebrate_list",
+    "message": "瞬缘900000次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_3rd_18_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "瞬缘900000次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_3rd_19_u": {
+    "source_label": "celebrate_list",
+    "message": "瞬缘999999次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_3rd_19_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "瞬缘999999次了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_3rd_20_u": {
+    "source_label": "celebrate_list",
+    "message": "得到了1000次“非常棒”的称赞！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_congratulation_list_3rd_20_u_p": {
+    "source_label": "celebrate_caption",
+    "message": "得到了1000次“非常棒”的称赞！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  }
+}

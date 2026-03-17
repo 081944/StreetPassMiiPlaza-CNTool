@@ -1,0 +1,955 @@
+skip_a,送る,发送
+skip_a_01,スキップ,跳过
+save,セーブ中です。電源を切らないでください,正在保存。请不要关闭电源
+load,準備しています。電源を切らないでください,正在准备。请不要关闭电源
+new_discovery,新発見!,新发现！
+stage_001,ジャングル,丛林
+stage_002,古代遺跡,古代遗迹
+stage_003,雪山,雪山
+stage_004,ジャングル島,丛林岛
+stage_005,遺跡島,遗迹岛
+stage_006,雪の島,雪之岛
+stage_title,エリア[COUNT] [STAGE],区域[COUNT] [STAGE]
+stage_world_map,ワールドマップ,世界地图
+stage_secret_map,のこされた島,被遗弃的岛
+stage_open,[System:Color name="mgExp_white" ]新しいエリアが解放されました![/System:Color ],[System:Color name="mgExp_white" ]新区域已解锁![/System:Color ]
+stage_000_t_info,ジャングルの入口にある 練習用のエリアを探検します,探索位于丛林入口的\r\n练习区域
+stage_001_t_info,手に入れた地図の謎を追い ジャングルを調査します,为了解开获得地图的谜题\r\n调查丛林
+stage_002_t_info,水晶ドクロが映し出した 謎を解き明かすべく 古代遺跡を調査します,为了解开水晶骷髅映出的谜题\r\n调查古代遗迹
+stage_003_t_info,古文書に描かれていた 謎を解き明かすべく 雪山を調査します,为了解开古籍中描绘的谜题\r\n调查雪山
+stage_001_m_info,UFOの目撃情報を追い 新たな手がかりを求めて 再びジャングルを調査します,追寻UFO的目击信息\r\n寻找新的线索\r\n再次调查丛林
+stage_002_m_info,謎の石版を求めて 再び古代遺跡を調査します,为了寻找神秘的石板\r\n再次调查古代遗迹
+stage_003_m_info,石版の謎を解くため 再び雪山を調査します,为了解开石板的谜题\r\n再次调查雪山
+stage_004_t_info,残された秘宝を追い ジャングル島を探検します,追寻遗留的宝藏\r\n探索丛林岛
+stage_005_t_info,残された秘宝を追い 遺跡島を探索します,追寻遗留的宝藏\r\n探索遗迹岛
+stage_006_t_info,残された秘宝を追い 雪の島を探索します,追寻遗留的宝藏\r\n探索雪之岛
+stage_001_f_info,ジャングルをすみずみまで 探検してみよう,探索丛林的每个角落
+stage_002_f_info,古代遺跡をすみずみまで 探検してみよう,探索古代遗迹的每个角落
+stage_003_f_info,雪山をすみずみまで 探検してみよう,探索雪山的每个角落
+stage_004_f_info,ジャングル島をすみずみまで 探検してみよう,探索丛林岛的每个角落
+stage_005_f_info,遺跡島をすみずみまで 探検してみよう,探索遗迹岛的每个角落
+stage_006_f_info,雪の島をすみずみまで 探検してみよう,探索雪之岛的每个角落
+first_explain_000,「サクッと! 探検隊」とは…,“轻松游玩！探险队”是…
+first_explain_001,すれちがった人の歩数を使って 探検するゲームです!,使用瞬缘到人的步数进行探险的游戏！
+first_explain_002,準備はいいですか？,准备好了吗？
+first_explain_yes,はい!,是的！
+first_explain_no,今はちょっと...,现在有点…
+first_explain_start,それでは、始めましょう!,那么，开始吧！
+first_explain_fiction,このゲームはフィクションです 実在する遺跡等とは関係ありません,本游戏纯属虚构\r\n与现实存在的遗迹等无关
+first_explain_cansel,そうですか… 気が向いたら、また来てくださいね,是吗…\r\n有兴趣的话\r\n请再来哦
+title_logo,サクッと! 探検隊,轻松游玩！探险队
+title_logo_sdw,サクッと! 探検隊,轻松游玩！探险队
+title_press_start,PRESS ,按下
+title_press_start_sdw,PRESS ,按下
+title_comment_000,すれちがったMiiといっしょに いろんな秘境を探検しよう!,与瞬缘到的Mii一起探索各种秘境吧！
+title_status_000,ゲームコイン,游戏币
+title_status_000_num,[COUNT]枚,[COUNT]枚
+title_status_001,あつめた歩数,收集的步数
+title_status_001_num,[COUNT]歩,[COUNT]步
+title_status_002,あつめた隊員,召唤来的队员
+title_status_002_num,[COUNT]人,[COUNT]人
+title_explain_home,を押すとHOMEメニューにもどります,按下返回HOME菜单
+title_walk_info,今回探検できる歩数,本次可探索的步数
+title_walk_000,[WALK]歩,[WALK]步
+title_walk_001,[System:Color name="mgExp_red" ]今回[/System:Color ][System:Color name="mgExp_red" ]の一番 [WALK]歩[/System:Color ],[System:Color name="mgExp_red" ]本次[/System:Color ][System:Color name="mgExp_red" ]最多 [WALK]步[/System:Color ]
+title_walk_002,あつまった隊員,召唤来的队员
+title_walk_003,[COUNT]歩,[COUNT]步
+title_walk_004,[System:Color name="mgExp_red" ][COUNT]歩[/System:Color ],[System:Color name="mgExp_red" ][COUNT]步[/System:Color ]
+button_000,探検をはじめる,开始探险
+button_001,探検を続ける,继续探险
+button_002,もどる,返回
+button_003,隊員をやとう,雇佣队员
+button_004,探検の記録を見る,查看探险记录
+button_007,タイトルへ,返回标题
+button_009,やとう,雇佣
+button_010,たくさんやとう,大量雇佣
+button_011,やめておく,放弃
+button_012,それでも、広場にもどる!,就这样吧、返回广场！
+button_013,それはちょっと...,那个有点…
+button_015, もどる, 返回
+button_016, けってい, 决定
+button_017, スタート, 开始
+button_018, 次へ, 下一步
+button_019,秘宝,秘宝
+button_020,写真,照片
+button_021,いいえ,不
+button_022,はい,是
+button_023,飲む,喝
+button_024,飲まない,不喝
+button_025,中断する,中断
+button_026,中断しない,不中断
+button_027,？,？
+button_028,開ける,打开
+button_029,開けない,不打开
+button_031,近づいてみる,靠近看看
+button_030,やめておく,放弃
+button_032,登る,攀登
+button_033,登らない,不攀登
+button_000_info,すれちがったMiiといっしょに いろんな秘境を探検しよう!,与瞬缘到的Mii一起\r\n探索各种秘境吧！
+button_001_info,すれちがったMiiといっしょに 探検を続けよう!,与瞬缘到的Mii一起\r\n继续探险吧！
+button_002_info,ゲームを終了して 広場にもどります,结束游戏\r\n并返回广场
+button_003_info,ゲームコインを使って 隊員をやとうことができます,可以使用游戏币雇佣队员
+button_004_info,これまでの探検の記録を 見ることができます,可以查看至今为止的探险记录
+title_mes_000,タンケン隊 アツマレ!,探险队 集合！
+title_mes_001,タンケン隊 シュッパーツ!,探险队 出发！
+title_mes_010,探検隊 集まれ!,探险队 集合！
+title_mes_011,探検隊 出発!,探险队 出发！
+goal_s2_m1_0_00_k,ヤッパリ アッタ!,果然有！
+goal_s2_m1_0_02_k,コレモ ウラニ ナニカ 描イテアル,这背面也画着什么
+goal_s2_m1_1_00_k,コレハ… [System:Color name="mgExp_red" ]水没シタ ジャングル？[/System:Color],这是…\r\n[System:Color name="mgExp_red" ]被水淹没的丛林？[/System:Color]
+goal_s2_m1_1_01_m,ジャングルにあったピラミッドが [System:Color name="mgExp_aqua" ]大洪水[/System:Color]で水没しているようにみえた,丛林中的金字塔似乎\r\n被[System:Color name="mgExp_aqua" ]大洪水[/System:Color]淹没了
+goal_s2_m1_1_02_m,そして[System:Color name="mgExp_aqua" ]上部にある図形[/System:Color]は なにを意味しているのだろうか…,而[System:Color name="mgExp_aqua" ]上方的图形[/System:Color]\r\n又意味着什么呢…
+goal_s2_m1_1_03_k,コノ絵 ドコカデ ミタ キガスル…,这幅画总觉得在哪里见过…
+goal_s2_m2_0_00_k,コレ… イッタイ イクツ アルノカナ,这…\r\n到底有几个呢
+goal_s2_m2_1_00_k,ア! マタ ウラニ 絵ガ…,啊！背面又有画…
+goal_s2_m2_2_00_k,今度ハ [System:Color name="mgExp_red" ]水没シタ 古代イセキ？[/System:Color],这次是\r\n[System:Color name="mgExp_red" ]被水淹没的古代遗迹？[/System:Color]
+goal_s2_m2_2_01_m,古代遺跡が[System:Color name="mgExp_aqua" ]大洪水[/System:Color]に のみこまれている様子だろうか…,古代遗迹似乎\r\n被[System:Color name="mgExp_aqua" ]大洪水[/System:Color]吞没了…
+goal_s2_m2_2_02_k,コレ キューチャンノ ナカマジャナイ,这不是Q酱的同伴
+goal_s2_m2_3_00_k,（モシカシテ… コレヲ ヤッタノ キューチャン…？）,（或许…这是Q酱做的…？）
+goal_s2_m2_3_01_k,（ワカラナイ…）,（不知道…）
+goal_s2_m3_0_00_k,センセー 石版ノ ウラヲ 早クミテ!,主人\r\n快看石板的背面！
+goal_s2_m3_0_01_k,ホラ ヤッパリ ナニカ 描イテアル!,看，果然画着什么！
+goal_s2_m3_1_00_k,アア…,啊…
+goal_s2_m3_1_01_m,雪山にうかぶ巨大ななにかと ここにも[System:Color name="mgExp_aqua" ]トリのような図形[/System:Color]が書かれていた,雪山上漂浮着巨大的东西\r\n这里也画着[System:Color name="mgExp_aqua" ]鸟一样的图形[/System:Color]
+goal_s2_m3_2_01_k,（オモイ… ダシタ…）,（想起来了…）
+goal_s2_m3_2_02_k,（キューチャンハ…）,（Q酱…）
+goal_s2_m3_3_00_m,謎の石版には雪山の絵が描かれていた 雪山に行けばなにか解るのだろうか…,神秘的石板上画着雪山的图案\r\n去雪山的话或许能解开什么…
+goal_s3_m1_0_00_k,コレデ 7ツ 見ツケタ,这样已经找到7个了
+goal_s3_m1_0_01_k,アト 少シ… [System:Color name="mgExp_red" ]マダ 少シ 足リナイ…[/System:Color],还差一点…\r\n[System:Color name="mgExp_red" ]还差一点…[/System:Color]
+goal_s3_m1_1_00_k,センセー ツギノ 石版ヲ 見ツケテ,主人\r\n找到下一个石板吧
+goal_s3_m1_1_01_m,相棒の様子がすこしおかしいようだ…,搭档的样子似乎有点奇怪…
+goal_s3_m2_0_00_k,コレデ 8コ,这样就有8个了
+goal_s3_m2_1_00_k,マタ 思イダシタ…,又想起来了…
+goal_s3_m2_1_01_k,洪水 キューチャンノ セイジャ ナイ,洪水不是Q酱的错
+goal_s3_m2_1_02_k,カミサマモ 洪水 オサエヨウト シテタ,神明也试图阻止洪水
+goal_s3_m2_1_03_k,デモ ダメダッタ… ゴメンネ ミンナ…,但还是失败了…\r\n对不起大家…
+goal_s3_m3_0_00_k,[System:Color name="mgExp_red" ]最後ノ石版[/System:Color] ミツケタ…,找到了[System:Color name="mgExp_red" ]最后的石板[/System:Color]…
+goal_s3_m3_1_00_k,アア… 先生…,啊…主人…
+goal_s3_m3_1_01_k,コレデ… ヤット…,这样…\r\n终于…
+goal_c2_pre_0_00_k,サア 外ニ 出マショウ!,那么\r\n出去吧！
+goal_c2_demo_0_00_k,アア! 来テクレタノネ ミンナ!,啊！大家都来了！
+goal_c2_demo_1_00_k,ヤット 救イノ船ガ ヨミガエル!,终于\r\n救生船恢复了！
+goal_c2_demo_2_00_k,ココマデ 連レテ来テクレテ アリガトウ 先生,主人，谢谢你带我们来到这里
+goal_c2_demo_2_01_k,私タチハ コノ星ノ人ビトニ 文明ヲ 与エルタメ,我们为了给这个星球的人们带来文明
+goal_c2_demo_2_02_k,数万ネン前 アノ船ニノッテ ヤッテ来マシタ,数万年前乘坐那艘船来到这里
+goal_c2_demo_2_03_k,トコロガ 船ノ故障ニヨリ アノ山ニ ナンパシテ シマイ…,但由于飞船故障\r\n最终坠毁在那座山上…
+goal_c2_demo_2_04_k,ソノ エイキョウデ 各チニ 災ガイヲ ヒキ起コシテ シマイマシタ…,因此\r\n各地都引发了灾难…
+goal_c2_demo_3_00_k,私タチハ コノ星ノ エネルギーヲ 利ヨウシテ,我们利用这个星球的能量
+goal_c2_demo_3_01_k,フタタビ 飛ビタトウト シマシタ,试图再次起飞
+goal_c2_demo_3_02_k,私ハ ソノ装置デアル [System:Color name="mgExp_red" ]石版ノモノリス[/System:Color]ヲ 起動スルタメ,我为了启动那个装置——\r\n[System:Color name="mgExp_red" ]石板的巨石[/System:Color]
+goal_c2_demo_3_03_k,船カラ ハケン サレマシタ,被派出了飞船
+goal_c2_demo_3_04_k,シカシ モノリスハ  ナカナカ 見ツカラズ…,但是巨石一直找不到…
+goal_c2_demo_3_05_k,ワタシノ 記オクモ  スッカリ ウスレテ シマイ…,我的记忆也完全消失了…
+goal_c2_demo_3_06_k,ダケド 先生ノオカゲデ…,但多亏了主人…
+goal_c2_demo_3_07_k,…ナガイ 年月ヲ コエ 使命ヲ ハタスコトガ デキマシタ!,…跨越了漫长的岁月\r\n终于完成了使命！
+goal_c2_demo_4_00_k,[NAME]先生…,[NAME]主人…
+goal_c2_demo_4_01_k,ホントウニ アリガトウ!,真的非常感谢！
+goal_c2_demo_4_02_k,イヨイヨ ココデ オ別レデス…,终于要在这里分别了…
+goal_c2_demo_5_00_k,デモ…,但是…
+goal_c2_demo_5_01_k,先生トハ マタドコカデ 会エルヨウナ 気ガシマス…,我觉得我们还会在某个地方再见…
+goal_c2_demo_6_00_k,センセー 明日モ  タンケン ガンバッテ!,主人，明天也要继续努力探险！
+intro_s01_t_0_00_k,コノ ジャングルハ トテモ 危険,这片丛林非常危险
+intro_s01_t_0_01_k,ツギ 来ルコロ ニハ 道ガ カワッテル,接下来要去的地方\r\n路已经变了
+intro_s01_t_0_02_k,ソレダケ 植物 生エカワルノ 早イ,那里的植物生长得很快
+intro_s01_t_0_03_k,デモ 先生ナラ ダイジョウブ!,但如果是主人的话\r\n一定没问题！
+intro_s02_t_0_00_k,ココハ 古代イセキ,这里是古代遗迹
+intro_s02_t_0_01_k,空カラ 見ルト 迷路ミタイ,从空中看像迷宫一样
+intro_s02_t_0_02_k,迷子ニ ナルカモ シレナイ…,可能会迷路…
+intro_s02_t_0_03_k,デモ 先生 キット 謎ニ タドリツク,但主人一定能解开谜题
+intro_s03_t_0_00_k,ココハ 雪山,这里是雪山
+intro_s03_t_0_01_k,寒イ…,好冷…
+intro_s03_t_0_02_k,体力ノ ショウヒ ハゲシイ トテモ カコク,体力消耗得很快\r\n非常苛刻
+intro_s03_t_0_03_k,デモ 洪水ノ謎 キット ココ,但洪水的谜题一定在这里
+intro_s01_m_0_00_k,ジャングルデ [System:Color name="mgExp_red" ]謎の石版[/System:Color]ミタヒト イル,有人在丛林中看到了\r\n[System:Color name="mgExp_red" ]神秘的石板[/System:Color]
+intro_s01_m_0_01_k,雪山デ 光ノタマ 見タノト 同ジ タイミング,和看到雪山上的光球是同一时间
+intro_s01_m_0_02_k,謎の石版 見ツケタラ ナニカ ワカルカモ？,如果找到神秘的石板\r\n或许能明白什么？
+intro_s01_m_0_03_k,サイ調査 ダネ!,再调查一次吧！
+intro_s02_m_0_00_k,古代イセキ デモ 光ノタマ 目ゲキサレタ,在古代遗迹中也看到了光球
+intro_s02_m_0_01_k,[System:Color name="mgExp_red" ]謎の石版 [/System:Color]関係シテル カモ,或许与[System:Color name="mgExp_red" ]神秘的石板[/System:Color]有关
+intro_s02_m_0_02_k,古代イセキヲ モウ一度 タンケンネ!,再去古代遗迹探险一次吧！
+intro_s03_m_0_00_k,雪山ニモ [System:Color name="mgExp_red" ]謎の石版[/System:Color] キット アルハズ!,雪山中也一定有\r\n[System:Color name="mgExp_red" ]神秘的石板[/System:Color]！
+intro_s03_m_0_01_k,センセー ガンバッテ,主人，加油
+intro_s03_m_0_02_k,ココマデ 来レバ アト 少シ,来到这里\r\n就只差一点了
+mission_head_s00,ミッション,任务
+mission_head_s01,ミッション,任务
+mission_head_s02,ミッション,任务
+mission_head_s03,ミッション,任务
+mission_head_s04,ミッション,任务
+mission_head_s05,ミッション,任务
+mission_head_s06,ミッション,任务
+mission_quest_s00_t_01,キューチャンの秘宝を探せ!!,寻找Q酱的秘宝!!
+mission_quest_s01_t_01,謎の地図の導き ジャングルの秘宝を探せ!,在神秘地图的指引下\r\n寻找丛林的秘宝!
+mission_quest_s01_t_02,謎の水晶はまだある!? ジャングルの秘宝を探せ!,还有神秘的水晶!? \r\n寻找丛林的秘宝!
+mission_quest_s01_t_03,合体する水晶のオブジェ! 残りのパーツを探せ!,寻找组合水晶的剩余部分!
+mission_quest_s01_t_04,ジャングルの秘宝は 人間のドクロ!? 残りのパーツを探せ!,丛林的秘宝是人类头骨!?\r\n寻找剩余的部分!
+mission_quest_s01_t_05,世紀の発見!? 残りのパーツを探せ!,世纪大发现!?\r\n寻找剩余的部分!
+mission_quest_s01_t_06,完成するドクロ!? 最後のパーツを探せ!,完成头骨!?\r\n寻找最后的部分!
+mission_quest_s02_t_01,水晶ドクロの導き 古代遺跡の秘宝を探せ!,在水晶头骨的指引下\r\n寻找古代遗迹的秘宝!
+mission_quest_s02_t_02,古文書の神像？ 古代遺跡の秘宝を探せ!,古籍中的神像？\r\n寻找古代遗迹的秘宝!
+mission_quest_s02_t_03,様々な古代遺跡の神々 残りの神像を探せ!,寻找古代遗迹中\r\n残存的神像!
+mission_quest_s02_t_04,神像が見せた大洪水のきおく？ 残りの神像を探せ!,神像展示的大洪水记忆？\r\n寻找剩余的神像!
+mission_quest_s02_t_05,大洪水伝説は本当だった! 残りの神像を探せ!,大洪水传说是真的!\r\n寻找剩余的神像!
+mission_quest_s02_t_06,神像に秘められた力とは？ 最後の神像を探せ!,神像中隐藏的力量是什么？\r\n寻找最后的神像!
+mission_quest_s03_t_01,神像の導き 雪山の秘宝を探せ!,在神像的指引下\r\n寻找雪山的秘宝!
+mission_quest_s03_t_02,神の仮面？ 雪山の秘宝を探せ!,神的面具？\r\n寻找雪山的秘宝!
+mission_quest_s03_t_03,仮面の刻印の謎 残りの仮面を探せ!,面具刻印的谜题\r\n寻找剩余的面具!
+mission_quest_s03_t_04,積み上がった3つの仮面! 残りの仮面を探せ!,堆叠的三个面具!\r\n寻找剩余的面具!
+mission_quest_s03_t_05,完成まであと2つ! 残りの仮面を探せ!,还差两个完成!\r\n寻找剩余的面具!
+mission_quest_s03_t_06,ついに完成するトーテムポール! 最後の仮面を探せ!,终于完成图腾柱!\r\n寻找最后的面具!
+mission_quest_s01_m_01,雪山のUFOがジャングルに!? ジャングルの変化を探し出せ!,雪山的UFO出现在丛林!?\r\n找出丛林的变化!
+mission_quest_s01_m_02,謎の石版は UFOのしわざか!? ジャングルの変化を探し出せ!,神秘石板是UFO的杰作!?\r\n找出丛林的变化!
+mission_quest_s01_m_03,ジャングルの再調査 三つ目の謎の石版を探せ!,重新调查丛林\r\n寻找第三块神秘石板!
+mission_quest_s02_m_01,UFOが古代遺跡にも飛来!? 古代遺跡の謎の石版を探せ!,UFO也飞到了古代遗迹!?\r\n寻找古代遗迹的神秘石板!
+mission_quest_s02_m_02,謎の石版は 洪水伝説に関係していた! 古代遺跡の謎の石版を探せ!,神秘石板与大洪水传说有关!\r\n寻找古代遗迹的神秘石板!
+mission_quest_s02_m_03,洪水を起こしたのは キューチャン!? 古代遺跡の謎の石版を探せ!,引发洪水的是Q酱!? 寻找古代遗迹的神秘石板!
+mission_quest_s03_m_01,石版の導きか!? 雪山の謎の石版を探せ!,石板的指引!?\r\n寻找雪山的神秘石板!
+mission_quest_s03_m_02,大洪水の伝説は本当だった! 雪山の謎の石版を探せ!,大洪水传说是真的!\r\n寻找雪山的神秘石板!
+mission_quest_s03_m_03,覚醒するキューチャン？ 最後の謎の石版を探せ!,觉醒的Q酱？\r\n寻找最后的神秘石板!
+mission_quest_s01_f,ジャングルをすみずみまで 探検してみよう,探索丛林的每个角落
+mission_quest_s02_f,古代遺跡をすみずみまで 探検してみよう,探索古代遗迹的每个角落
+mission_quest_s03_f,雪山をすみずみまで 探検してみよう,探索雪山的每个角落
+mission_quest_s04_t_01,ジャングル島にのこされた 秘宝を探せ!,寻找遗留在丛林岛的秘宝!
+mission_quest_s04_t_02,ジャングル島にのこされた 秘宝を探せ!,寻找遗留在丛林岛的秘宝!
+mission_quest_s04_t_03,ジャングル島にのこされた 秘宝を探せ!,寻找遗留在丛林岛的秘宝!
+mission_quest_s05_t_01,遺跡島にのこされた 秘宝を探せ!,寻找遗留在遗迹岛的秘宝!
+mission_quest_s05_t_02,遺跡島にのこされた 秘宝を探せ!,寻找遗留在遗迹岛的秘宝!
+mission_quest_s05_t_03,遺跡島にのこされた 秘宝を探せ!,寻找遗留在遗迹岛的秘宝!
+mission_quest_s06_t_01,雪の島にのこされた 秘宝を探せ!,寻找遗留在雪之岛的秘宝!
+mission_quest_s06_t_02,雪の島にのこされた 秘宝を探せ!,寻找遗留在雪之岛的秘宝!
+mission_quest_s06_t_03,雪の島にのこされた 秘宝を探せ!,寻找遗留在雪之岛的秘宝!
+mission_quest_s04_f,ジャングル島をすみずみまで 探検してみよう,探索丛林岛的每个角落
+mission_quest_s05_f,遺跡島をすみずみまで 探検してみよう,探索遗迹岛的每个角落
+mission_quest_s06_f,雪の島をすみずみまで 探検してみよう,探索雪之岛的每个角落
+mission_result_s00_t_01,キューチャンの秘宝を探せ!!,寻找Q酱的秘宝!!
+mission_result_s01_t_01,ジャングルの秘宝を探せ!,寻找丛林的秘宝!
+mission_result_s01_t_02,ジャングルの秘宝を探せ!,寻找丛林的秘宝!
+mission_result_s01_t_03,残りのパーツを探せ!,寻找剩余的部分!
+mission_result_s01_t_04,残りのパーツを探せ!,寻找剩余的部分!
+mission_result_s01_t_05,残りのパーツを探せ!,寻找剩余的部分!
+mission_result_s01_t_06,最後のパーツを探せ!,寻找最后的部分!
+mission_result_s02_t_01,古代遺跡の秘宝を探せ!,寻找古代遗迹的秘宝!
+mission_result_s02_t_02,古代遺跡の秘宝を探せ!,寻找古代遗迹的秘宝!
+mission_result_s02_t_03,残りの神像を探せ!,寻找剩余的神像!
+mission_result_s02_t_04,残りの神像を探せ!,寻找剩余的神像!
+mission_result_s02_t_05,残りの神像を探せ!,寻找剩余的神像!
+mission_result_s02_t_06,最後の神像を探せ!,寻找最后的神像!
+mission_result_s03_t_01,雪山の秘宝を探せ!,寻找雪山的秘宝!
+mission_result_s03_t_02,雪山の秘宝を探せ!,寻找雪山的秘宝!
+mission_result_s03_t_03,残りの仮面を探せ!,寻找剩余的面具!
+mission_result_s03_t_04,残りの仮面を探せ!,寻找剩余的面具!
+mission_result_s03_t_05,残りの仮面を探せ!,寻找剩余的面具!
+mission_result_s03_t_06,最後の仮面を探せ!,寻找最后的面具!
+mission_result_s01_m_01,ジャングルの変化を探し出せ!,找出丛林的变化!
+mission_result_s01_m_02,ジャングルの変化を探し出せ!,找出丛林的变化!
+mission_result_s01_m_03,三つ目の謎の石版を探せ!,寻找第三块神秘石板!
+mission_result_s02_m_01,古代遺跡の謎の石版を探せ!,寻找古代遗迹的神秘石板!
+mission_result_s02_m_02,古代遺跡の謎の石版を探せ!,寻找古代遗迹的神秘石板!
+mission_result_s02_m_03,古代遺跡の謎の石版を探せ!,寻找古代遗迹的神秘石板!
+mission_result_s03_m_01,雪山の謎の石版を探せ!,寻找雪山的神秘石板!
+mission_result_s03_m_02,雪山の謎の石版を探せ!,寻找雪山的神秘石板!
+mission_result_s03_m_03,最後の謎の石版を探せ!,寻找最后的神秘石板!
+mission_result_s01_f,ジャングルをすみずみまで探検してみよう,探索丛林的每个角落
+mission_result_s02_f,古代遺跡をすみずみまで探検してみよう,探索古代遗迹的每个角落
+mission_result_s03_f,雪山をすみずみまで探検してみよう,探索雪山的每个角落
+mission_result_s04_t_01,ジャングル島にのこされた秘宝を探せ!,寻找遗留在丛林岛的秘宝!
+mission_result_s04_t_02,ジャングル島にのこされた秘宝を探せ!,寻找遗留在丛林岛的秘宝!
+mission_result_s04_t_03,ジャングル島にのこされた秘宝を探せ!,寻找遗留在丛林岛的秘宝!
+mission_result_s05_t_01,遺跡島にのこされた秘宝を探せ!,寻找遗留在遗迹岛的秘宝!
+mission_result_s05_t_02,遺跡島にのこされた秘宝を探せ!,寻找遗留在遗迹岛的秘宝!
+mission_result_s05_t_03,遺跡島にのこされた秘宝を探せ!,寻找遗留在遗迹岛的秘宝!
+mission_result_s06_t_01,雪の島にのこされた秘宝を探せ!,寻找遗留在雪之岛的秘宝!
+mission_result_s06_t_02,雪の島にのこされた秘宝を探せ!,寻找遗留在雪之岛的秘宝!
+mission_result_s06_t_03,雪の島にのこされた秘宝を探せ!,寻找遗留在雪之岛的秘宝!
+mission_result_s04_f,ジャングル島をすみずみまで探検してみよう,探索丛林岛的每个角落
+mission_result_s05_f,遺跡島をすみずみまで探検してみよう,探索遗迹岛的每个角落
+mission_result_s06_f,雪の島をすみずみまで探検してみよう,探索雪之岛的每个角落
+game_walk_01,歩,步
+game_walk_02,[WALK]歩,[WALK]步
+game_walk_03,[WALK]歩,[WALK]步
+game_walk_04,[WALK]歩,[WALK]步
+game_walk_scale,[WALK]歩,[WALK]步
+nothing_mes_000,気のせいだった・・・,只是错觉・・・
+nothing_mes_001,何も起こらなかった・・・,什么都没发生・・・
+dropout_mes_000,後はたのみます!,剩下的就拜托了!
+dropout_mes_001,後はまかせます!,剩下的就交给你了!
+dropout_mes_002,後はお願いします!,剩下的就拜托了!
+dropout_mes_003,成功をいのります!,祝你成功!
+escape_mes_000,ひいい,咿咿
+escape_mes_001,きゃああ,啊啊
+escape_mes_002,ぎゃああ,嘎啊
+escape_mes_003,うわああ,哇啊
+escape_mes_004,いやああ,不要啊
+escape_mes_005,ひええ,咿呀
+beast_01_001,アナコンダ,森蚺
+beast_01_002,ジャガー,美洲豹
+beast_01_003,ゴリラ,大猩猩
+beast_01_004,ワニ,鳄鱼
+beast_01_005,ピューマ,美洲狮
+beast_01_006,コモドドラゴン,科莫多龙
+beast_01_007,クロサイ,黑犀牛
+beast_01_008,カバ,河马
+beast_02_001,アカカワイノシシ,红河猪
+beast_02_002,トラ,老虎
+beast_02_003,アジアゾウ,亚洲象
+beast_02_004,ライオン,狮子
+beast_02_005,タカ,鹰
+beast_02_006,ハイエナ,鬣狗
+beast_02_007,ブラックバック,黑羚羊
+beast_02_008,バッファロー,水牛
+beast_03_001,オジロワシ,白头鹰
+beast_03_002,ユキヒョウ,雪豹
+beast_03_003,クマ,熊
+beast_03_004,グリズリー,灰熊
+beast_03_005,ワシミミズク,雕鸮
+beast_03_006,ヘラジカ,驼鹿
+beast_03_007,オオカミ,狼
+beast_03_008,アムールトラ,东北虎
+treasure_001,水晶のオブジェ,水晶雕塑
+treasure_001_info,切断された[System:Color name="mgExp_red" ]何かの一部のように見える[/System:Color] 切り口は古代のものと思えないほど精密,看起来像是被切断的\r\n[System:Color name="mgExp_red" ]某物的一部分[/System:Color]\r\n切口精密得不像古代的东西
+treasure_002,対のオブジェ,成对的雕塑
+treasure_002_info,[System:Color name="mgExp_red" ]水晶のオブジェ[/System:Color]と左右対称の水晶 このくぼみは、まさか…,与[System:Color name="mgExp_red" ]水晶雕塑[/System:Color]\r\n左右对称的水晶\r\n这个凹槽难道是…
+treasure_003,水晶の右ほお,水晶右脸颊
+treasure_003_info,歯の一本一本まで正確に作られた造形は これが[System:Color name="mgExp_red" ]人のものであること[/System:Color]を物語っている,每一颗牙齿都精确制作的造型\r\n表明这是[System:Color name="mgExp_red" ]人类的[/System:Color]
+treasure_004,水晶の左ほお,水晶左脸颊
+treasure_004_info,歯並びは完全な左右対しょうではなかった [System:Color name="mgExp_red" ]モデルとなった頭がい骨[/System:Color]があったのだろう,牙齿排列并非完全对称\r\n可能是[System:Color name="mgExp_red" ]基于某个头骨模型[/System:Color]制作的
+treasure_005,水晶のあご,水晶下巴
+treasure_005_info,キズも欠けも一切ないドクロの一部 [System:Color name="mgExp_red" ]本当に水晶でできているのだろうか[/System:Color],头骨的一部分\r\n没有任何伤痕或缺口\r\n[System:Color name="mgExp_red" ]真的是用水晶做的吗[/System:Color]
+treasure_006,水晶の後頭部,水晶后脑勺
+treasure_006_info,水晶ドクロ最後のパーツ [System:Color name="mgExp_red" ]そろうことで何が起こるのだろうか…[/System:Color],水晶头骨的最后一部分\r\n[System:Color name="mgExp_red" ]集齐后会发生什么呢…[/System:Color]
+treasure_007,眼の神像,眼睛神像
+treasure_007_info,目が大きな石の像 [System:Color name="mgExp_red" ]この地にまつられる神[/System:Color]のようだ,眼睛很大的石像\r\n像是[System:Color name="mgExp_red" ]这片土地供奉的神[/System:Color]
+treasure_008,二体の神像,两尊神像
+treasure_008_info,大小の二体が重なった像 親子のようにも見える,一大一小两尊重叠的雕像\r\n看起来像父子
+treasure_009,四つ眼の神像,四眼神像
+treasure_009_info,体にも目があるように見える神像 すべてを見通しているような何かを感じる,身体上也有眼睛的神像\r\n给人一种能看透一切的感觉
+treasure_010,帽子の神像,戴帽神像
+treasure_010_info,帽子をかぶった二体の像 他の神像より高い身分なのだろうか,戴着帽子的两尊雕像\r\n地位比其他神像更高吗
+treasure_011,神々の像,众神像
+treasure_011_info,神々がよりあつまった神像 より[System:Color name="mgExp_red" ]大きな力を持っていそうだ[/System:Color],众神聚集的雕像\r\n似乎拥有[System:Color name="mgExp_red" ]更强大的力量[/System:Color]
+treasure_012,太古の神像,太古神像
+treasure_012_info,他より原始的な形の神像 さらに[System:Color name="mgExp_red" ]昔の神なのだろうか[/System:Color],比其他神像更原始的形态\r\n可能是[System:Color name="mgExp_red" ]更古老的神[/System:Color]
+treasure_013,石の仮面,石面具
+treasure_013_info,精密に作られた石の面 [System:Color name="mgExp_red" ]人の顔としてはアンバランス[/System:Color]のようだが…,精密制作的石面具\r\n虽然作为[System:Color name="mgExp_red" ]人脸有些不平衡[/System:Color]…
+treasure_014,青銅の仮面,青铜面具
+treasure_014_info,古代にはないはずの青銅で作られた仮面 これも[System:Color name="mgExp_red" ]大きくするどい目[/System:Color]が特ちょう的,古代不应存在的青铜制作的面具\r\n同样有着[System:Color name="mgExp_red" ]大而锐利的眼睛[/System:Color]
+treasure_015,黄金の仮面,黄金面具
+treasure_015_info,金ぱくが、はがれてしまっている仮面 神も金で装しょくしていたのだろうか,金箔已经剥落的面具\r\n神也用黄金装饰吗
+treasure_016,戦士の仮面,战士面具
+treasure_016_info,古代の戦士を思わせる青銅の仮面,让人联想到古代战士的青铜面具
+treasure_017,完全な黄金仮面,完整的黄金面具
+treasure_017_info,金が完全に残っており 保存状態が極めて良い完全な仮面,黄金完全保留\r\n保存状态极佳的完整面具
+treasure_018,異様な青銅仮面,怪异的青铜面具
+treasure_018_info,目がとび出したような異様な姿の仮面 [System:Color name="mgExp_red" ]何をかたどったのであろうか…[/System:Color],眼睛突出的怪异面具\r\n[System:Color name="mgExp_red" ]究竟模仿了什么…[/System:Color]
+treasure_019,古代のロケット,古代火箭
+treasure_019_info,[System:Color name="mgExp_red" ]まるでロケットのような[/System:Color]古代の模型 オークションで高値が付いたことも!,像是[System:Color name="mgExp_red" ]火箭一样的[/System:Color]古代模型\r\n曾在拍卖会上拍出高价！
+treasure_020,黄金ジェット,黄金喷气机
+treasure_020_info,古代にも[System:Color name="mgExp_red" ]航空技術が存在[/System:Color]していたのか!? 純金製なので超高価!,古代也有[System:Color name="mgExp_red" ]航空技术[/System:Color]吗！？\r\n纯金制作，非常昂贵！
+treasure_021,石でできた宇宙船,石头宇宙飞船
+treasure_021_info,[System:Color name="mgExp_red" ]宇宙船[/System:Color]のような謎のオブジェクト ただし金銭的価値はゼロである,像是[System:Color name="mgExp_red" ]宇宙飞船[/System:Color]的神秘物体\r\n但没有任何金钱价值
+treasure_022,古代の宇宙飛行士,古代宇航员
+treasure_022_info,[System:Color name="mgExp_red" ]宇宙飛行士を思わせる[/System:Color]謎の土偶 資料的価値のみで値段はつけられない,让人联想到[System:Color name="mgExp_red" ]宇航员[/System:Color]的神秘土偶\r\n只有资料价值，无法定价
+treasure_023,古代の飛行船,古代飞艇
+treasure_023_info,[System:Color name="mgExp_red" ]UFOのような乗り物[/System:Color]に乗った土偶 マニアの間では高額で取引される,乘坐着[System:Color name="mgExp_red" ]UFO般飞行器[/System:Color]的土偶\r\n在爱好者中可以卖出高价
+treasure_024,神のタブレット,神之石板
+treasure_024_info,[System:Color name="mgExp_red" ]神は[/System:Color][System:Color name="mgExp_red" ]UFOで飛来した[/System:Color]のであろうか… 材質は隕石で、島1つ買えるほど高価,[System:Color name="mgExp_red" ]神是乘坐UFO降临[/System:Color]的吗…\r\n材质是陨石\r\n价值足以买下一座岛
+treasure_025,真実の石像,真相石像
+treasure_025_info,宝石があしらわれており、その価値は [System:Color name="mgExp_red" ]小国の国家予算[/System:Color]に相当する,镶嵌着宝石\r\n价值相当于[System:Color name="mgExp_red" ]小国的国家预算[/System:Color]
+treasure_026,真実のタブレット,真相石板
+treasure_026_info,[System:Color name="mgExp_red" ]地球に飛来するすい星[/System:Color]とそれを 追いかける[System:Color name="mgExp_red" ]宇宙船[/System:Color]が描かれた石版,描绘了[System:Color name="mgExp_red" ]飞向地球的彗星[/System:Color]\r\n和追逐它的[System:Color name="mgExp_red" ]宇宙飞船[/System:Color]的石板
+treasure_027,神の頭がい骨,神之头骨
+treasure_027_info,古代人があがめていたという異様な頭骨 [System:Color name="mgExp_red" ]太古に訪れた異星人[/System:Color]なのかもしれない…,古代人崇拜的怪异头骨\r\n可能是[System:Color name="mgExp_red" ]远古时期来访的外星人[/System:Color]…
+treasure_028,キューチャンの土偶,Q酱土偶
+treasure_028_info,超イカしている 鳥の形をした土偶,非常酷的鸟形土偶
+treasure_029,水晶ドクロ,水晶头骨
+treasure_029_info,6つの水晶が合体した、ジャングルの秘宝 その異様な形は、[System:Color name="mgExp_red" ]人間のものとは思えない…[/System:Color],由6块水晶组合而成的丛林秘宝\r\n其怪异形状让人\r\n[System:Color name="mgExp_red" ]难以相信是人类的东西…[/System:Color]
+photo_00,---,---
+photo_00_info,---,---
+photo_01_01,アナコンダ,森蚺
+photo_01_01_info,全長が5ｍほどもある巨大なヘビ 最大50ｍをこえる報告もあるらしい…,全长约5米的巨大蛇类\r\n据说有超过50米的记录…
+photo_01_02,ジャガー,美洲豹
+photo_01_02_info,木登りを得意とする、大型のネコ科の動物 体格に比べ頭骨が大きく、かむ力が強い,擅长爬树的大型猫科动物\r\n头骨比体格大，咬合力强
+photo_01_03,ゴリラ,大猩猩
+photo_01_03_info,ジャングルに生息する大型のサル 非常にパワフルで、あく力は推定500kg,生活在丛林中的大型猿类\r\n力量非常强大\r\n咬合力估计为500公斤
+photo_01_04,ボリビアリスザル,玻利维亚松鼠猴
+photo_01_04_info,熱帯雨林に生息する小型のサル 群れで生活しジャンプが非常に得意,生活在热带雨林中的小型猴类\r\n群居生活\r\n非常擅长跳跃
+photo_01_05,オオハシ,巨嘴鸟
+photo_01_05_info,熱帯雨林にすむ、クチバシが巨大な鳥 クチバシは見た目ほど重くはない,生活在热带雨林中\r\n喙巨大的鸟类\r\n喙并不像看起来那么重
+photo_01_06,クロコダイル,鳄鱼
+photo_01_06_info,河川や湖などに生息するワニ 大型種は6ｍ以上にもなる,生活在河流和湖泊中的鳄鱼\r\n大型种类可以长到6米以上
+photo_01_07,バイパーボア,蟒蛇
+photo_01_07_info,熱帯雨林などにはば広く生息するヘビ 動きはおそく、地面の穴でじっとしている,广泛分布在热带雨林等地的蛇类\r\n动作缓慢\r\n常在地面的洞穴中静止不动
+photo_01_08,オランウータン,猩猩
+photo_01_08_info,非常に知能の高い大型のサル 名前は現地語で「森の人」という意味,智商非常高的大型猿类\r\n名字在当地语言中意为“森林中的人”
+photo_01_09,コンゴウインコ,金刚鹦鹉
+photo_01_09_info,インコ科では最大の色あざやかな鳥 非常に知能が高いと言われている,鹦鹉科中最大且色彩鲜艳的鸟类\r\n据说智商非常高
+photo_01_10,アカハナグマ,红熊猫
+photo_01_10_info,しっぽがかなり長い、アライグマ科の小動物 木登りがうまく、木の上でねむることが多い,尾巴相当长的浣熊科小动物\r\n擅长爬树，常在树上睡觉
+photo_01_11,カピバラ,水豚
+photo_01_11_info,名前の由来は草原の支配者 泳ぎが得意で、意外に陸上でも素早い!,名字的由来是“草原的统治者”\r\n擅长游泳，意外地在陆地上也很敏捷！
+photo_01_12,ヌートリア,河狸鼠
+photo_01_12_info,カピバラの仲間だが大きさは半分程度 前歯はオレンジ色である,水豚的近亲\r\n但体型约为其一半\r\n前牙呈橙色
+photo_01_13,イグアナ,鬣蜥
+photo_01_13_info,水辺や、木の上などに生息するトカゲ 最大全長180cmにもなり、泳ぎがうまい,生活在水边或树上的蜥蜴\r\n最大全长可达180厘米，擅长游泳
+photo_01_14,アカメアマガエル,红眼树蛙
+photo_01_14_info,全体的に緑色で目が赤い、美しいカエル 夜行性で、樹上で生活する,整体呈绿色，眼睛红色的美丽青蛙\r\n夜行性，生活在树上
+photo_01_15,バシリスク,蛇怪蜥蜴
+photo_01_15_info,空想の怪物バジリスクが名前の由来 少しだけ水面を走ることができる,名字来源于传说中的怪物蛇怪\r\n能够在水面上短暂奔跑
+photo_01_16,ナマケモノ,树懒
+photo_01_16_info,非常に動きがゆっくりで速度は時速120ｍ! 一日20時間もねむる,动作非常缓慢\r\n速度约为每小时120米！\r\n一天睡20小时
+photo_01_17,ハチドリ,蜂鸟
+photo_01_17_info,鳥類では最も体が小さい、花のみつを吸う鳥 高速ではばたき、空中で静止飛行する,鸟类中体型最小\r\n吸食花蜜的鸟类\r\n高速振翅，能够在空中悬停
+photo_01_18,トリバネアゲハ,鸟翼蝶
+photo_01_18_info,大型の熱帯性アゲハチョウ その大きさと美しさから人気が高い,大型热带蝴蝶\r\n因其体型和美丽而广受欢迎
+photo_01_19,ハリモグラ,针鼹
+photo_01_19_info,モグラの仲間ではなく、カモノハシの仲間 タマゴを産むがほ乳類である,不是鼹鼠的近亲\r\n而是鸭嘴兽的近亲\r\n虽然产卵但属于哺乳类
+photo_01_20,コアリクイ,食蚁兽
+photo_01_20_info,細長い舌でからめるように、アリを食べる その量は一日になんと9000匹!,用细长的舌头卷食蚂蚁\r\n每天能吃掉多达9000只！
+photo_01_21,コンガマトー,康加马托
+photo_01_21_info,コウモリのような羽を持つ未確認生物 人間をおそうこともあるという,拥有蝙蝠般翅膀的未确认生物\r\n据说有时会袭击人类
+photo_01_22,チュパカブラ,卓柏卡布拉
+photo_01_22_info,赤い大きな目にするどいキバ、背中には トゲ状のものがある吸血生物,有着红色大眼睛和锋利牙齿\r\n背上有刺状物的吸血生物
+photo_01_23,フライングヒューマノイド,飞行人形生物
+photo_01_23_info,大きさは3ｍ程の、人型をした飛行生物 体の色は黒またはこげ茶,体型约3米，人形的飞行生物\r\n身体颜色为黑色或深棕色
+photo_01_24,密林を飛ぶUFO,飞越丛林的UFO
+photo_01_24_info,密林を通り過ぎる未確認飛行物体 アダムスキー型UFOと類似点が多い,飞越丛林的未确认飞行物\r\n与亚当斯基型UFO有许多相似之处
+photo_01_25,密林を飛ぶ複数のUFO,飞越丛林的多个UFO
+photo_01_25_info,編隊を組んで飛行しているUFOの写真 明らかに何かを探しているようだ,编队飞行的UFO照片\r\n显然在寻找什么
+photo_01_26,着陸するUFO,着陆的UFO
+photo_01_26_info,地面に着陸するUFOの写真 辺りに人かげはみられない…,着陆在地面的UFO照片\r\n周围看不到人影…
+photo_01_27,エイリアン,外星人
+photo_01_27_info,異星人と思われる生物の写真 我々に気が付くと、急に姿を消した,被认为是外星生物的照片\r\n发现我们后突然消失了
+photo_02_01,アカカワイノシシ,红河猪
+photo_02_01_info,シカやカモシカなどの仲間 雑食性で、短いがするどいキバを持つ,鹿和羚羊的近亲，杂食性\r\n拥有短而锋利的牙齿
+photo_02_02,トラ,老虎
+photo_02_02_info,主に森林地帯に生息する、大型のトラ 大きなウシを引きずるほど力が強い,主要生活在森林地带的大型老虎\r\n力量强大到可以拖动大型牛
+photo_02_03,アジアゾウ,亚洲象
+photo_02_03_info,森林地帯にすむ、大型で草食性の動物 大きな体を保つため、たいへんな大食漢,生活在森林地带的大型草食性动物\r\n为了维持庞大的身体，食量非常大
+photo_02_04,ハゲワシ,秃鹫
+photo_02_04_info,主に動物の死がいを食べる、タカ科の鳥 石でダチョウの卵を割る等、道具を使う,主要以动物尸体为食的鹰科鸟类\r\n会用石头砸开鸵鸟蛋等，使用工具
+photo_02_05,野生馬,野马
+photo_02_05_info,品種改良がされていない、野生の馬 現在ではほぼ絶めつしたと言われている,未经品种改良的野生马\r\n据说现在已经几乎灭绝
+photo_02_06,クジャク,孔雀
+photo_02_06_info,頭部にかんむり状の羽毛をもつ美しい鳥 神聖な生き物とされ神格化された,头部有冠状羽毛的美丽鸟类\r\n被视为神圣生物并被神化
+photo_02_07,オオカミ,狼
+photo_02_07_info,イヌの起源といわれている肉食の動物 5～11頭ほどの群れで行動する,被认为是狗的起源的肉食性动物\r\n通常以5到11头的群体行动
+photo_02_08,ワカケホンセイインコ,环颈鹦鹉
+photo_02_08_info,全長約40cmほどの緑色の鳥 多数の言葉を覚えることで知られている,全长约40厘米的绿色鸟类\r\n以能记住大量词汇而闻名
+photo_02_09,アルガリ,盘羊
+photo_02_09_info,高山の岩場や、砂ばくに生息する動物 草食性で、群れを形成して生活する,生活在高山岩地和沙漠中的动物\r\n草食性，群居生活
+photo_02_10,ラクダ,骆驼
+photo_02_10_info,乾燥や暑さに強く「砂漠の船」と呼ばれる コブにはしぼうがたくわえられている,耐干旱和高温\r\n被称为“沙漠之舟”\r\n驼峰中储存有脂肪
+photo_02_11,ハイラックス,蹄兔
+photo_02_11_info,タヌキのような見た目だが、 実はゾウ、馬、サイ、カバと似た動物,外观像狸\r\n但实际上与大象、马、犀牛和河马相似
+photo_02_12,オリックス,羚羊
+photo_02_12_info,砂ばく等に生息するウシ科の動物 オスメス共に二本の細長い角をもつ,生活在沙漠等地的牛科动物\r\n雌雄都有两根细长的角
+photo_02_13,カラカル,狞猫
+photo_02_13_info,耳が大きいネコ科の動物 警かい心が強く、動きがとてもすばやい,耳朵较大的猫科动物\r\n警惕性强，动作非常敏捷
+photo_02_14,フェネック,耳廓狐
+photo_02_14_info,イヌ科最小の動物でキツネの一種 大きな耳は放熱に役立つと考えられている,犬科中最小的动物\r\n狐狸的一种\r\n大耳朵被认为有助于散热
+photo_02_15,シロオリックス,白羚羊
+photo_02_15_info,砂ばくに生息するウシ科の動物 野生の個体は、絶めつしたらしい,生活在沙漠中的牛科动物\r\n野生物种似乎已经灭绝
+photo_02_16,ガーゴイル,石像鬼
+photo_02_16_info,屋根のかざりなどに変身する石の生物 何かの見張りをしているのだろうか…,变成屋顶装饰等的石制生物\r\n可能在看守什么…
+photo_02_17,モンゴリアンデスワーム,蒙古死亡蠕虫
+photo_02_17_info,ミミズやイモムシのような巨大生物 口から蒸気のような毒をはき出す,像蚯蚓或毛毛虫的巨大生物\r\n从口中喷出蒸汽般的毒液
+photo_02_18,スカイフィッシュ,天空鱼
+photo_02_18_info,棒状の体に帯状の羽をもつ謎の生物 高速で飛行し、肉眼ではとらえられない,拥有棒状身体和带状翅膀的神秘生物\r\n高速飞行，肉眼难以捕捉
+photo_02_19,遺跡上空を飛ぶUFO,飞越遗迹上空的UFO
+photo_02_19_info,古代遺跡の上空を浮遊するUFO 人類に発見されてしまったのだろうか!?,漂浮在古代遗迹上空的UFO\r\n难道被人类发现了！？
+photo_02_20,ラクダを吸い上げるUFO,吸起骆驼的UFO
+photo_02_20_info,ラクダを吸い上げるUFOの写真 地球の生物を調査しているらしい,吸起骆驼的UFO照片\r\n似乎在调查地球生物
+photo_02_21,低空飛行のUFO,低空飞行的UFO
+photo_02_21_info,低空を飛行しているUFOの写真 我々を追いかけて来たのだろうか,低空飞行的UFO照片\r\n难道是在追我们
+photo_02_22,遺跡にたたずむ異星人,伫立在遗迹中的外星人
+photo_02_22_info,遺跡にたたずんでいる異星人の写真 何を告げる訳でもなくこつ然と姿を消した,伫立在遗迹中的外星人照片\r\n没有传达任何信息就突然消失了
+photo_03_01,オオワシ,白头鹰
+photo_03_01_info,巣をつくる森やエサの魚の減少により 今では5000羽ほどに減少してしまった,由于筑巢的森林和食物鱼类的减少\r\n现在数量已减少到约5000只
+photo_03_02,ユキヒョウ,雪豹
+photo_03_02_info,高山地帯に生息しているネコ科の生物 大型のネコ科のようにほえることはない,生活在高山地带的猫科生物\r\n不会像大型猫科动物那样吼叫
+photo_03_03,ヒグマ,棕熊
+photo_03_03_info,北半球に生息する、雑食性の大型のクマ 一度肉の味を覚えたヒグマは大変危険,生活在北半球的杂食性大型熊类\r\n一旦尝过肉味的棕熊非常危险
+photo_03_04,ヤク,牦牛
+photo_03_04_info,草原や岩場に生息する、ウシの仲間 荷を運んだり、乗用などに使われる,生活在草原和岩石地带的牛科动物\r\n用于运输货物或骑乘
+photo_03_05,ムフロン,摩弗伦羊
+photo_03_05_info,ヒツジの祖先といわれている野生のヒツジ オスには大きく立派な角が生えている,被认为是绵羊祖先的野生绵羊\r\n雄性有巨大而壮观的角
+photo_03_06,オオツノヒツジ,大角羊
+photo_03_06_info,オスメスともに角をもつ、野生ヒツジの仲間 オスの角は長さが1mをこえ、とても見事,雌雄都有角的野生绵羊\r\n雄性的角长度超过1米\r\n非常壮观
+photo_03_07,エルク,麋鹿
+photo_03_07_info,オスは毎年生え変わる角を持つ、大型のシカ 角は一日あたり2.5cm程度のびる,雄性每年都会换角的大型鹿类\r\n角每天增长约2.5厘米
+photo_03_08,レッサーパンダ,小熊猫
+photo_03_08_info,しま模様のしっぽをもつ、小型のほ乳動物 周囲のようすをうかがう時、二本足で直立する,拥有条纹尾巴的小型哺乳动物\r\n观察周围情况时会用后腿直立
+photo_03_09,オジロワシ,白头鹰
+photo_03_09_info,つばさを広げると220cm程の、尾が白いワシ 海岸、河川、湖などに生息する,翅膀展开约220厘米\r\n尾巴白色的鹰类\r\n生活在海岸、河流和湖泊等地
+photo_03_10,シカ,鹿
+photo_03_10_info,森林に生息する、草食性の動物 ウシのように4つに分かれた胃を持つ,生活在森林中的草食性动物\r\n像牛一样有四个胃
+photo_03_11,キツネ,狐狸
+photo_03_11_info,ふさふさしたしっぽをもつ、イヌ科の動物 群れを形成せず、小さな家族単位で生活する,拥有蓬松尾巴的犬科动物\r\n不形成群体\r\n以小家庭为单位生活
+photo_03_12,キタリス,北松鼠
+photo_03_12_info,樹上で生活する、小型のほ乳動物 昼行性で、冬眠はせず真冬でも活動する,生活在树上的小型哺乳动物\r\n昼行性，不冬眠\r\n即使在严冬也活动
+photo_03_13,カモシカ,羚羊
+photo_03_13_info,山がく地帯に生息する、ウシ科の動物 角は枝分かれせず、生えかわりもない,生活在山岳地带的牛科动物\r\n角不分叉，也不会更换
+photo_03_14,ヒゲワシ,胡兀鹫
+photo_03_14_info,ひげ状の羽毛が生えている大型の鳥 ロック鳥は、この鳥がモデルという説も,拥有胡须状羽毛的大型鸟类\r\n据说摇滚鸟的灵感来源于此
+photo_03_15,キンシコウ,金丝猴
+photo_03_15_info,ゴールデンモンキーとも呼ばれるサル 「孫悟空」のモデルになったという説がある,也被称为金猴的猴子\r\n据说“孙悟空”的灵感来源于此
+photo_03_16,ヒマラヤタール,喜马拉雅塔尔羊
+photo_03_16_info,山の斜面にある森林に生息する動物 カモフラージュが非常に得意である,生活在山坡森林中的动物\r\n非常擅长伪装
+photo_03_17,ターキン,羚牛
+photo_03_17_info,けわしい山がく地帯にすむ、ウシ科の動物 まがった太い角を持つ,生活在险峻山岳地带的牛科动物\r\n拥有弯曲的粗角
+photo_03_18,コヨーテ,郊狼
+photo_03_18_info,オオカミよりやや小型の、イヌ科の動物 イヌやオオカミと交配することができる,比狼稍小的犬科动物\r\n能够与狗或狼交配
+photo_03_19,タイリクオオカミ,灰狼
+photo_03_19_info,なわばりをもつ群れを形成するイヌ科の動物 遠ぼえなどで群れの内外と連らくをとる,形成有领地的群体的犬科动物\r\n通过远吠等方式与群体内外联系
+photo_03_20,オオツノシカ,大角鹿
+photo_03_20_info,氷河期末期に絶めつしたと言われるシカ 旧石器時代のへき画にその姿が見られる,据说在冰河时代末期灭绝的鹿类\r\n旧石器时代的壁画中有其身影
+photo_03_21,マンモスの群れ,猛犸象群
+photo_03_21_info,氷河期末期に絶めつしたと言われるゾウ 一体何からのがれようとしているのか…,据说在冰河时代末期灭绝的大象\r\n究竟在逃避什么…
+photo_03_22,イエティ,雪人
+photo_03_22_info,ヒマラヤ山脈に生息する未確認生物 直立歩行し、全身が毛におおわれている,生活在喜马拉雅山脉的未确认生物\r\n直立行走，全身覆盖毛发
+photo_03_23,山頂を飛ぶデルタ型UFO,飞越山顶的三角型UFO
+photo_03_23_info,山頂付近にたたずむUFOの写真 我々を待っていたようにも見えるが…,伫立在山顶附近的UFO照片\r\n看起来像是在等我们…
+photo_03_24,モスマン,飞蛾人
+photo_03_24_info,うでは無く大きなつばさで高速飛行する 目がギラギラと赤くかがやいている,没有手臂\r\n而是用巨大的翅膀高速飞行\r\n眼睛闪闪发红
+photo_03_25,クレバスのUFO,裂隙中的UFO
+photo_03_25_info,クレバスのおく底に見えるUFOの写真 はるか昔につい落したUFOだろうか…,在裂隙深处看到的UFO照片\r\n难道是远古时期坠落的UFO…
+photo_03_26,山頂付近の巨大UFO,山顶附近的巨大UFO
+photo_03_26_info,山頂付近を飛行している巨大なUFO 写真から推測するに、全長は600ｍ程,在山顶附近飞行的巨大UFO\r\n从照片推测，全长约600米
+item_001,ますいじゅうのたま,麻醉兽球
+item_001_info,どんな[System:Color name="mgExp_red" ]もうじゅう[/System:Color][System:Color name="mgExp_red" ]もねむらせる[/System:Color]たま 探検には必須のアイテム,能让任何[System:Color name="mgExp_red" ]野兽[/System:Color][System:Color name="mgExp_red" ]入睡[/System:Color]的球\r\n探险必备道具
+item_002,連写カメラ,连拍相机
+item_002_info,シャッターチャンスを逃しにくい 高性能なカメラ,不容易错过拍摄时机的\r\n高性能相机
+item_003,ピッケル,冰镐
+item_003_info,[System:Color name="mgExp_red" ]氷のカベでも登ることができる[/System:Color] 探検には欠かせない道具,能够攀登[System:Color name="mgExp_red" ]冰墙[/System:Color]\r\n探险不可或缺的工具
+item_004,古代のコンパス,古代指南针
+item_004_info,秘宝の方向を[System:Color name="mgExp_red" ]▲[/System:Color]で指し示す 不思議なコンパス,用[System:Color name="mgExp_red" ]▲[/System:Color]指示秘宝方向的\r\n奇妙指南针
+item_005,[System:Color name="mgExp_red" ]謎のドリンク[/System:Color],神秘饮料
+item_005_info,飲むと探検の間[System:Color name="mgExp_red" ]つかれにくくなる[/System:Color] オドロキのスーパードリンク,饮用后在探险期间\r\n[System:Color name="mgExp_red" ]不易疲劳[/System:Color]的\r\n惊人超级饮料
+guide_000,せんたく,选择
+guide_001,けってい,决定
+guide_002,全体マップ,整体地图
+guide_003,通常マップ,普通地图
+game_start_00,今日モ タンケン ガンバッテ!,今天也要努力探险！
+game_mission_start_00,探検開始,探险开始
+game_mission_end_00,練習クリア!!,练习完成！！
+game_mission_end_01,探検クリア!!,探险完成！！
+game_branch_00,進む道をで選ぼう！,用选择前进的道路！
+game_deadend_00,行き止まりだ,这是死路
+game_deadend_01,行き止まりだ,这是死路
+treasureget_00,[STAGE]の秘宝[COUNT]つ目 [System:Color name="mgExp_red" ][TREASURE][/System:Color]を手に入れた,获得了[STAGE]的第[COUNT]个秘宝[System:Color name="mgExp_red" ][TREASURE][/System:Color]
+treasureget_01,[System:Color name="mgExp_red" ][TREASURE][/System:Color]を手に入れた,获得了[System:Color name="mgExp_red" ][TREASURE][/System:Color]
+treasureget_02,なにも入っていなかった…,什么都没有…
+treasureget_03,石箱を発見した,发现了石箱
+monolith_00,[STAGE]の[COUNT]つ目の モノリスを見つけた,找到了[STAGE]的第[COUNT]个巨石
+monolith_01,謎の石版を見つけた,找到了神秘石板
+monolith_02,何も起こらなかった,什么都没发生
+takephoto_00,[ITEM]を取り出した,取出了[ITEM]
+takephoto_01,さつえい!,拍摄！
+takephoto_02_000,何かが横切ったようだ・・・,似乎有什么东西穿过了・・・
+takephoto_02_001,うまくとれなかった・・・,没能拍好・・・
+takephoto_02_002,[UMA]を見つけた!,发现了[UMA]！
+takephoto_02_003,[UMA]発見!,发现了[UMA]！
+takephoto_02_004,NEW,新发现
+drink_00_00,[System:Color name="mgExp_red" ]謎のドリンク[/System:Color]を手に入れた,获得了[System:Color name="mgExp_red" ]神秘饮料[/System:Color]
+drink_01_00,[System:Color name="mgExp_red" ]謎のドリンク[/System:Color]をすてた,丢弃了[System:Color name="mgExp_red" ]神秘饮料[/System:Color]
+drink_01_01_00,[System:Color name="mgExp_red" ]太古の聖水[/System:Color]だった,原来是[System:Color name="mgExp_red" ]太古圣水[/System:Color]
+drink_01_01_01,元気が体中にみなぎってきた!,全身充满了活力！
+drink_01_01_02,歩数が減りにくくなった,步数减少得慢了
+drink_01_02_00,[System:Color name="mgExp_red" ]古い水[/System:Color]だった,原来是[System:Color name="mgExp_red" ]陈水[/System:Color]
+drink_01_02_01,おなかをこわしてしまった…,肚子不舒服了…
+drink_01_02_02,歩数が減りやすくなった,步数减少得快了
+itemget_01_000,[System:Color name="mgExp_red" ][ITEM][/System:Color]を 手に入れた,获得了[System:Color name="mgExp_red" ][ITEM][/System:Color]
+itemget_01_001,[System:Color name="mgExp_red" ][ITEM][/System:Color]を[System:Color name="mgExp_red" ][0][/System:Color]こ 手に入れた,获得了[System:Color name="mgExp_red" ][0][/System:Color]个[System:Color name="mgExp_red" ][ITEM][/System:Color]
+itemget_01_002,[System:Color name="mgExp_red" ][ITEM][/System:Color]を手に入れた おいしそうなのですぐ飲んだ,获得了[System:Color name="mgExp_red" ][ITEM][/System:Color]\r\n看起来很好喝就立刻喝了
+itemget_01_003,役に立つものは何もなかった・・・,没有任何有用的东西・・・
+itemget_01_004_00,[ITEM]を発見!,发现了[ITEM]！
+itemget_01_004_01,道具がいっぱいでこれ以上持てない,道具已满\r\n无法再携带更多
+gimmick_rock_l_000,道がふさがれている,道路被堵住了
+gimmick_rock_l_001,すばやく岩をどかせた,迅速移开了岩石
+gimmick_rock_l_002,どかすのにてこずってしまった,移开岩石时遇到了麻烦
+gimmick_rock_l_003,どかせ!,移开！
+gimmick_rock_s_000,道がふさがれている,道路被堵住了
+gimmick_rock_s_001,すばやく岩をどかせた,迅速移开了岩石
+gimmick_rock_s_002,どかすのにてこずってしまった,移开岩石时遇到了麻烦
+gimmick_rock_s_003,どかせ!,移开！
+gimmick_bush_000,道がふさがれている,道路被堵住了
+gimmick_bush_001,すばやくしげみをかり取った,迅速砍掉了灌木
+gimmick_bush_002,かり取りにてこずってしまった,砍伐时遇到了麻烦
+gimmick_bush_003,かり取れ!,砍掉！
+gimmick_rubble_000,柱が今にもたおれそうだ,柱子快要倒塌了
+gimmick_rubble_003,かわせ!,躲开！
+gimmick_trap_000,急に強い風がふいてきた,突然刮起了强风
+gimmick_trap_001,どこかに飛ばされてしまった…,被吹到了某个地方…
+gimmick_trap_003,ふせろ!,趴下！
+gimmick_avalanche_000,雪玉が落ちてきた,雪球掉下来了
+gimmick_avalanche_001,もどされてしまった…,被推了回去…
+gimmick_avalanche_003,ジャンプ!,跳！
+gimmick_cliff_000,これ以上進めないな・・・ ピッケルさえあれば・・・,无法继续前进了・・・\r\n如果有冰镐的话・・・
+gimmick_cliff_001,ピッケルを使った,使用了冰镐
+gimmick_cliff_002,ピッケルを使ってがけを登りますか？,要用冰镐攀登悬崖吗？
+gimmick_beast_000,[BEAST]が現れた!,[BEAST]出现了！
+gimmick_beast_001,[BEAST]は怒っている!,[BEAST]发怒了！
+gimmick_beast_002,発射,发射
+gimmick_beast_006_00,はずしてしまった！,射偏了！
+gimmick_beast_006_01,[DROP]人の隊員がにげだした!,[DROP]名队员逃跑了！
+gimmick_beast_007_00,もうじゅうにおそわれた!,被野兽袭击了！
+gimmick_beast_007_01,[DROP]人の隊員がにげだした!,[DROP]名队员逃跑了！
+gimmick_beast_008_00,ますいじゅうのたまがない!,没有麻醉兽球！
+gimmick_beast_008_01,[DROP]人の隊員がにげだした!,[DROP]名队员逃跑了！
+gimmick_beast_009,[BEAST]をねむらせた!,让[BEAST]睡着了！
+result_01_000,スタートからの総歩数,从开始的总步数
+result_01_001,[WALK]歩,[WALK]步
+result_01_002,今回の歩数,本次的步数
+result_01_003,[WALK]歩,[WALK]步
+result_02,秘宝,秘宝
+result_03,今回の探検ルート,本次的探险路线
+result_04,今日ハ ココマデネ オツカレサマ,今天就到这里\r\n辛苦了
+result_05,秘密の石板,秘密石板
+result_06,今回の写真,本次的照片
+hint_00_000,来た道をもどる,返回来的路
+hint_01_001,かなり進む,前进很多
+hint_01_002,そこそこ進む,前进一些
+hint_01_003,少し進む,前进一点
+hint_01_004,…,…
+hint_01_005,光が差しこんでいるな,有光照进来
+hint_02_001,东,东
+hint_02_002,西,西
+hint_02_003,…,…
+hint_02_004,…,…
+hint_02_005,光が差しこんでいるな,有光照进来
+hint_03_001,难所,险地
+hint_03_002,山道,山路
+hint_03_003,岩壁,岩壁
+hint_03_004,洞窟,洞穴
+hint_03_005,悬崖边,悬崖边
+pause_00,探検をあきらめる,放弃探险
+pause_01,今回の探検をあきらめて 中断しますか？,要放弃本次探险并中断吗？
+pause_02,今回すれちがった人とは、 遊びおわったことになりますがよろしいですか？ [System:Color name="mgExp_red" ]次回は新しいマップで スタート地点から探検がはじまります。[/System:Color],与瞬缘到的人的游戏将结束，可以吗？\r\n[System:Color name="mgExp_red" ]下次将从新的地图起点开始探险。[/System:Color]
+guest_00,[bcg],[背景]
+guest_01,隊員をやとう,雇佣队员
+guest_02,ゲームコイン2枚でとくべつに 隊員をやとうことができます!,可以用2枚游戏币\r\n特别雇佣队员！
+guest_03,ゲームコイン2枚を使って 隊員をやといますか？,要用2枚游戏币\r\n雇佣队员吗？
+guest_13,ゲームコイン[COUNT]枚を使って [VALUE]人の隊員をやといますか？,要用[COUNT]枚游戏币\r\n雇佣[VALUE]名队员吗？
+guest_13_1,ゲームコイン[COUNT]枚を使って [VALUE]人の隊員をやといますか？,要用[COUNT]枚游戏币\r\n雇佣[VALUE]名队员吗？
+guest_04,[COUNT]枚,[COUNT]枚
+guest_06,隊員がやってきた,队员来了
+guest_06_lucky,[System:Color name="mgExp_red" ]ラッキー! [/System:Color]歩数の多い隊員がやってきた!,[System:Color name="mgExp_red" ]幸运！[/System:Color]\r\n步数多的队员来了！
+guest_07,もっと隊員をやといますか？,要雇佣更多队员吗？
+guest_08,[COUNT]人の隊員がやってきた,[COUNT]名队员来了
+guest_08_lucky,[System:Color name="mgExp_red" ]ラッキー! [/System:Color]歩数の多い隊員がやってきた!,[System:Color name="mgExp_red" ]幸运！[/System:Color]\r\n步数多的队员来了！
+guest_09,それではみんなで探検に でかけましょう,那么大家一起出发去探险吧
+guest_10,これ以上隊員はよべません 探検を進めてください,无法再召唤更多队员\r\n请继续探险
+guest_11,広場にもどる,返回广场
+guest_12,広場にもどるとゲームコインでやとった 隊員はいなくなりますがよいですか？,返回广场后\r\n用游戏币雇佣的队员会消失\r\n可以吗？
+diary_00,探検の記録,探险记录
+diary_01,これまでの実績,至今的成就
+diary_02,[STAGE],[STAGE]
+diary_03,探検の達成度,探险完成度
+diary_06,秘宝,秘宝
+diary_07,写真,照片
+bottom_page_title_00,エリアの選択,区域选择
+bottom_page_title_01,隊員をやとう,雇佣队员
+bottom_page_title_02,記録エリアの選択,记录区域选择
+bottom_page_title_03,記録した項目の選択,记录项目选择
+op_000,この世界には…,在这个世界上…
+op_001,いまだに解明されていない 数多くの謎が残されている…,仍然有许多未解之谜…
+op_002,秘宝の地図を手に入れた ある考古学者は,一位考古学家获得了秘宝地图
+op_003,謎を求め,追寻谜题
+op_004,ジャングルへと向かうのであった,前往了丛林
+ed_000,その夜…,那天晚上…
+ed_001,キューチャンのぼうしを 手に入れた,获得了Q酱的帽子
+ed_002,数日後、世界各地に現れたUFOの謎を追い [NAME]は再びジャングルの地へ旅立った…,几天后\r\n为了追寻世界各地出现的UFO之谜\r\n[NAME]再次踏上了前往丛林的旅程…
+ed_003,新しいエリア「[System:Color name="mgExp_red" ]のこされた島[/System:Color]」が 解放されました,新区域\r\n“[System:Color name="mgExp_red" ]被遗弃的岛[/System:Color]”已解锁
+Exp_credits_title_001,Game Design,
+Exp_credits_title_002,Lead Programming,
+Exp_credits_title_003,Programming,
+Exp_credits_title_004,Art Director,
+Exp_credits_title_005,Field Design,
+Exp_credits_title_006,Graphic Design,
+Exp_credits_title_007,Development Producer,
+Exp_credits_title_008,Supervisor,
+Exp_credits_title_009,Executive Producer,
+Exp_credits_title_010,Director,
+Exp_credits_title_011,Coordination,
+Exp_credits_title_012,Graphic Supervisors,
+Exp_credits_title_013,Sound Director,
+Exp_credits_title_014,Sound Program Support,
+Exp_credits_title_015,Sound Coordination,
+Exp_credits_title_016,Debug,
+Exp_credits_title_017,European Localisation,
+Exp_credits_title_018,North American Localization,
+Exp_credits_title_019,Special Thanks,
+Exp_credits_title_020,General Producer,
+Exp_credits_title_021,Executive Producer,
+Exp_credits_title_022,Technical Support,
+Exp_credits_title_023,DUMMY TITLE,
+Exp_credits_title_024,DUMMY TITLE,
+Exp_credits_title_100,Producers,
+Exp_credits_title_101,Associate Producers,
+Exp_credits_title_102,Project Management,
+Exp_credits_title_103,Sound Director,
+Exp_credits_title_104,Sound Coordination,
+Exp_credits_title_105,Technical Supports,
+Exp_credits_title_106,Testing,
+Exp_credits_title_107,European Localisation,
+Exp_credits_title_108,North American Localization,
+Exp_credits_title_109,General Producer,
+Exp_credits_title_110,Executive Producer,
+Exp_credits_title_200,Music,
+Exp_credits_title_201,Sound Effects,
+Exp_credits_name_000,Satoshi Imaeda,
+Exp_credits_name_001,Daisuke Hagiya,
+Exp_credits_name_002,Gen Shiomi,
+Exp_credits_name_003,Makoto Hara,
+Exp_credits_name_004,Shinji Iseki,
+Exp_credits_name_005,Koichi Watanabe,
+Exp_credits_name_006,Tomoh Kondoh,
+Exp_credits_name_007,Masahiro Chikaishi,
+Exp_credits_name_008,Daisuke Kojima,
+Exp_credits_name_009,Yoshihide Sasagawa,
+Exp_credits_name_010,Yuko Oizumi,
+Exp_credits_name_011,Naoki Ito,
+Exp_credits_name_012,Yuno Endoh,
+Exp_credits_name_013,Manabu Kusunoki,
+Exp_credits_name_014,Noboru Shirasu,
+Exp_credits_name_015,Naoto Ohshima,
+Exp_credits_name_016,Yoji Ishii,
+Exp_credits_name_017,Akihito Kato,
+Exp_credits_name_100,Kouichi Kawamoto,
+Exp_credits_name_101,Toyokazu Nonaka,
+Exp_credits_name_102,Ryusuke Niitani,
+Exp_credits_name_103,Yoshiaki Onishi,
+Exp_credits_name_104,Masahiro Shiotani,
+Exp_credits_name_105,Kazuyuki Gofuku,
+Exp_credits_name_106,Kenji Yamamoto,
+Exp_credits_name_107,Minako Hamano,
+Exp_credits_name_108,Yuto Sasaki,
+Exp_credits_name_109,Shingo Okamoto,
+Exp_credits_name_110,Tomohiro Umeda,
+Exp_credits_name_111,Takehiro Oyama,
+Exp_credits_name_112,Manabu Matumoto,
+Exp_credits_name_113,Kanta Yokota,
+Exp_credits_name_114,Masaki Mori,
+Exp_credits_name_115,Mario Club,
+Exp_credits_name_116,NOA Product Testing,
+Exp_credits_name_117,NOE Quality Assurance,
+Exp_credits_name_118,NOE Localisation,
+Exp_credits_name_119,NOA Localization,
+Exp_credits_name_120,Shinya Takahashi,
+Exp_credits_name_121,Tatsumi Kimishima,
+Exp_credits_name_200,Kento Hasegawa,
+Exp_credits_name_201,Yuuki Toujinbara,
+Exp_credits_developer,Developer ARZEST Co., Ltd.,
+Exp_credits_corporate,Nintendo,
+Exp_credits_sound,Designwave Co., Ltd.,
+Exp_credits_copyright,Nintendo and ARZEST are the authors of this software for the purpose of copyright.  All rights reserved.  © 2016 Nintendo.,
+Exp_credits_press_a,PRESS ,
+Exp_place_sign,,,
+Exp_place_sign_under,,,
+number_1,1,
+number_2,2,
+number_3,3,
+number_4,4,
+number_5,5,
+number_6,6,
+takephoto_02_002_new,[UMA]を見つけた! [System:Color name="mgExp_red" ]探検の記録[/System:Color]に追加された!,
+takephoto_02_003_new,[UMA]発見! [System:Color name="mgExp_red" ]探検の記録[/System:Color]に追加された!,
+tutorial_area_0_00,[System:Color name="mgExp_red" ]世界の謎[/System:Color]と[System:Color name="mgExp_red" ]秘宝[/System:Color]を求め [NAME]はジャングルへとやってきた…,
+tutorial_area_1_00,[NAME]先生 サッソク タンケン シヨウ!,
+tutorial_area_1_01,私 [System:Color name="mgExp_red" ]キューチャン[/System:Color] 先生ノ パートナー,
+tutorial_area_2_00,ヒトリ 危険! ナカマ ヒツヨウ!,
+tutorial_area_3_00,タンケン隊 アツマレ!,
+tutorial_area_4_00,今回ハ キューチャンガ 連レテキタ!,
+takephoto_02_002_new,[UMA]を見つけた! [System:Color name="mgExp_red" ]探検の記録[/System:Color]に追加された!,发现了[UMA]！已添加到\r\n[System:Color name="mgExp_red" ]探险记录[/System:Color]中！
+takephoto_02_003_new,[UMA]発見! [System:Color name="mgExp_red" ]探検の記録[/System:Color]に追加された!,发现了[UMA]！已添加到\r\n[System:Color name="mgExp_red" ]探险记录[/System:Color]中！
+tutorial_area_0_00,[System:Color name="mgExp_red" ]世界の謎[/System:Color]と[System:Color name="mgExp_red" ]秘宝[/System:Color]を求め [NAME]はジャングルへとやってきた…,为了追寻[System:Color name="mgExp_red" ]世界的谜题[/System:Color]和[System:Color name="mgExp_red" ]秘宝[/System:Color]\r\n[NAME]来到了丛林…
+tutorial_area_1_00,[NAME]主人 サッソク タンケン シヨウ!,[NAME]主人\r\n我们马上开始探险吧！
+tutorial_area_1_01,私 [System:Color name="mgExp_red" ]キューチャン[/System:Color] 主人ノ パートナー,我是[System:Color name="mgExp_red" ]Q酱[/System:Color]\r\n主人的搭档
+tutorial_area_2_00,ヒトリ 危険! ナカマ ヒツヨウ!,一个人很危险\r\n需要伙伴！
+tutorial_area_3_00,タンケン隊 アツマレ!,探险队集合！
+tutorial_area_4_00,今回ハ キューチャンガ 連レテキタ!,这次Q酱带来了伙伴！
+tutorial_area_4_01,次ハ 主人ガ スレチガッテ 集メテ!,下次主人要通过瞬缘来召唤伙伴！
+tutorial_area_5_00,ミンナノ 歩数デ タンケン,用大家的步数探险
+tutorial_area_5_01,歩数 ナクナルト ナカマ バイバイ,步数用完\r\n伙伴就会离开
+tutorial_area_6_00,秘宝 サガス!,寻找秘宝！
+tutorial_area_6_01,タンケン隊 シュッパーツ!,探险队出发！
+tutorial_game_start_0_00,マズ [System:Color name="mgExp_red" ]ジャングルマップ[/System:Color] ミテミテ!,先看看[System:Color name="mgExp_red" ]丛林地图[/System:Color]！
+tutorial_game_start_1_00,コノ場所ノ ドコカニ 秘宝ガ [System:Color name="mgExp_red" ]1ツダケ[/System:Color]アル!,这个地方的某处\r\n有[System:Color name="mgExp_red" ]一个秘宝[/System:Color]！
+tutorial_game_start_1_01,[System:Color name="mgExp_red" ]点メツ シテル マーク[/System:Color]ガ アヤシイ場所,[System:Color name="mgExp_red" ]闪烁的标记[/System:Color]\r\n是可疑的地方
+tutorial_game_start_2_00,道ニ マヨッタラ [System:Color name="mgExp_red" ]マップデ 確認![/System:Color],如果迷路了\r\n用[System:Color name="mgExp_red" ]地图确认[/System:Color]！
+tutorial_game_start_3_00,でマップを切りかえることができます,可以用切换地图
+tutorial_game_start_4_00,画面外にマークがある時は表示が変わります,当标记在画面外时\r\n显示会变化
+tutorial_game_branch_0_00,ココハ ワカレ道,这里是岔路
+tutorial_game_branch_0_01,ドチラニ 進ムモ 主人 シダイ,无论走哪条路\r\n都由主人决定
+tutorial_game_branch_0_02,道ヲ ヨクミテ 選ンデネ,仔细看路再选择哦
+tutorial_game_branch_1_00,アト [System:Color name="mgExp_red" ]水タマリ[/System:Color] 注意! 歩数 オオク使ウ,注意前面有[System:Color name="mgExp_red" ]水坑[/System:Color]！\r\n会消耗很多步数
+tutorial_game_photo_0_00,ナニカ キタ! [System:Color name="mgExp_red" ]シャッターチャンス[/System:Color]!,有什么来了！\r\n[System:Color name="mgExp_red" ]拍摄机会[/System:Color]！
+tutorial_game_photo_1_00,ヤッタネ! ソノチョーシ,太好了！\r\n继续保持
+tutorial_game_photo_2_00,タイミング 悪カッタ…,时机不好…
+tutorial_game_photo_3_00,タイミング ノガシタ 残念…,错过了时机\r\n真遗憾…
+tutorial_game_beast_0_00,ケモノノ ケハイ 感ジル…,感觉到野兽的气息…
+tutorial_game_beast_0_01,[System:Color name="mgExp_red" ]もうじゅう [/System:Color]出タラ [System:Color name="mgExp_red" ]ますい[/System:Color]デ ネカス,如果[System:Color name="mgExp_red" ]野兽[/System:Color]出现\r\n就用[System:Color name="mgExp_red" ]麻醉兽球[/System:Color]让它睡觉
+tutorial_game_stom_0_00,[System:Color name="mgExp_red" ]のろいの砂あらし[/System:Color]ダヨ! ドコカ 飛バサレルヨ!,是[System:Color name="mgExp_red" ]诅咒的沙尘暴[/System:Color]！\r\n会被吹到某个地方！
+tutorial_game_cliff_1_00,[System:Color name="mgExp_red" ]ピッケル [/System:Color]アルト 近ミチ デキルカモ!,如果有[System:Color name="mgExp_red" ]冰镐[/System:Color]\r\n也许可以走捷径！
+tutorial_game_cliff_2_00,[System:Color name="mgExp_red" ]ピッケル [/System:Color]使ウ サッソク 使ウ,使用[System:Color name="mgExp_red" ]冰镐[/System:Color]\r\n马上使用
+tutorial_game_rock_0_00,ミンナデ [System:Color name="mgExp_red" ]岩 [/System:Color]ドカス ガンバッテネ!,大家一起移开[System:Color name="mgExp_red" ]岩石[/System:Color]\r\n加油！
+tutorial_bush_0_00,ミンナデ [System:Color name="mgExp_red" ]しげみ [/System:Color]キル ガンバッテネ!,大家一起砍掉[System:Color name="mgExp_red" ]灌木[/System:Color]\r\n加油！
+goal_free_0_00_k,ナニカ 発見 デキタ？,发现了什么吗？
+goal_free_0_01_k,オツカレサマ,辛苦了
+goal_s1_t0_0_00_k,主人スゴイ! ヤッタ!,主人真厉害！\r\n做到了！
+goal_s1_t0_0_01_k,今回ノ 秘宝ハ キューチャンの土偶 デシタ,这次的秘宝是Q酱的土偶
+goal_s1_t0_1_00_k,次カラ 探検 ホンバン,下次开始正式探险
+goal_s1_t0_1_01_k,地図ノ 謎 探シニ イク,去寻找地图的谜题
+goal_s1_t0_1_02_k,ガンバッテネ!,加油！
+goal_s1_t1_0_00_k,センセー!,主人！
+goal_s1_t1_0_01_k,スゴイモノ! 見ツケタネ!,发现了了不起的东西！
+goal_s1_t1_1_00_k,トッテモ ツルツル キューチャン 映ッテルヨ!,非常光滑\r\nQ酱也映在上面！
+goal_s1_t1_1_01_m,[System:Color name="mgExp_aqua" ]何かをかたどった[/System:Color]水晶の一部,[System:Color name="mgExp_aqua" ]模仿了某物[/System:Color]的水晶部分
+goal_s1_t1_1_02_m,古代ではとうてい不可能な [System:Color name="mgExp_aqua" ]精密な機械[/System:Color]で切ったような平面,像是用[System:Color name="mgExp_aqua" ]精密机械[/System:Color]切割的平面\r\n古代不可能做到
+goal_s1_t1_1_03_m,地図の謎から 新たな謎が生まれたのだった,地图的谜题引出了新的谜题
+goal_s1_t1_1_05_k,キューチャンノ 予感デハ [System:Color name="mgExp_red" ]他ニモ アルワネ[/System:Color],Q酱的预感是\r\n[System:Color name="mgExp_red" ]还有其他东西[/System:Color]
+goal_s1_t1_1_06_k,ガンバッテ 探シニ イコウ!,加油去寻找吧！
+goal_s1_t2_0_00_k,マエニ ミツケタ 水晶ト ソックリ!,和之前发现的水晶很像！
+goal_s1_t2_0_01_k,クッツイタリ スルンジャナイ？,会不会吸在一起？
+goal_s1_t2_1_00_m,精密な平面は 吸いつくように貼りついた,精密的平面像吸住一样贴在一起
+goal_s1_t2_1_01_m,[System:Color name="mgExp_aqua" ]対になったくぼみ[/System:Color]は うつろにこちらを見ている,[System:Color name="mgExp_aqua" ]成对的凹槽[/System:Color]\r\n空洞地看着这边
+goal_s1_t2_2_00_k,コレッテ モシカシテ,这难道是…
+goal_s1_t2_2_01_k,[System:Color name="mgExp_red" ]ガイコツ[/System:Color]!?,[System:Color name="mgExp_red" ]骷髅[/System:Color]！？
+goal_s1_t2_2_03_k,キューチャン ナンダカ ドキドキ!,Q酱有点心跳加速！
+goal_s1_t2_3_00_k,次モ ガンバッテ 探シニ イコウ!,下次也要加油去寻找！
+goal_s1_t3_0_00_k,スゴイ!,真厉害！
+goal_s1_t3_0_01_k,水晶ノ 入レ歯ダヨ!,是水晶的假牙！
+goal_s1_t3_0_02_k,主人モ 年ヲトッタラ 使エルカナ？,主人老了以后也能用吗？
+goal_s1_t3_1_00_m,水晶のドクロは [System:Color name="mgExp_aqua" ]人間の頭がい骨[/System:Color]だった,水晶头骨是\r\n[System:Color name="mgExp_aqua" ]人类的头骨[/System:Color]
+goal_s1_t3_1_01_m,一体誰が？ 何のために？,到底是谁？\r\n为了什么？
+goal_s1_t3_2_01_k,全部 アツメルト イイコト アルノカシラ？,全部集齐会不会有好事？
+goal_s1_t4_0_00_k,順調ニ 集マッテキタネ センセー!,主人，顺利收集到了！
+goal_s1_t4_0_01_k,全部 ソロッタラ キット世紀ノ 発見ダヨ!,全部集齐的话\r\n一定是世纪大发现！
+goal_s1_t4_1_00_m,ばらばらに見つかった 4つの水晶のオブジェ,分散找到的4个水晶雕塑
+goal_s1_t4_1_01_m,それぞれが1つの頭がい骨の 一部だった,每个都是一个头骨的一部分
+goal_s1_t4_1_02_m,そのことは 一体何を表しているのだろうか,这到底意味着什么
+goal_s1_t5_0_00_k,センセー! 早ク クッツケヨーヨ,主人！快点拼起来吧！
+goal_s1_t5_1_00_m,全体像の見えてきたドクロは うっすら光を放っているようだった,逐渐显现全貌的头骨\r\n似乎在微微发光
+goal_s1_t5_1_01_m,水晶でできていると思われたドクロは 人知のおよばぬものなのだろうか,被认为是水晶制成的头骨\r\n或许是超越人类认知的东西
+goal_s1_t5_2_00_k,ヤッタネ! 主人,太好了！主人
+goal_s1_t5_2_01_k,キット アト1ツダヨ!,一定还差一个！
+goal_s1_t6_0_00_k,イヨイヨダネ 主人,终于到了\r\n主人
+goal_s1_t6_1_00_s,ジャングルの秘宝 [System:Color name="mgExp_red" ]水晶ドクロ[/System:Color]を手に入れた,获得了丛林的秘宝\r\n[System:Color name="mgExp_red" ]水晶头骨[/System:Color]
+goal_s1_t6_2_00_k,タイヘン アタマ 変ダヨ,头骨非常奇怪
+goal_s1_t6_3_00_m,水晶ドクロが放った光は [System:Color name="mgExp_aqua" ]古文書[/System:Color]のようなものを映し出している,水晶头骨发出的光\r\n映出了像[System:Color name="mgExp_aqua" ]古籍[/System:Color]一样的东西
+goal_s1_t6_3_01_k,遺跡？,遗迹？
+goal_s1_t6_3_02_k,ソコニ 行ケッテ コト ナノカナ？,去那里会怎样？
+goal_s1_t6_3_03_m,後頭部の長い水晶ドクロ,后脑勺长长的水晶头骨
+goal_s1_t6_3_04_m,映し出される[System:Color name="mgExp_aqua" ]古代遺跡[/System:Color],映出的[System:Color name="mgExp_aqua" ]古代遗迹[/System:Color]
+goal_s1_t6_3_05_m,古代遺跡とともに描かれた [System:Color name="mgExp_aqua" ]奇妙な姿[/System:Color],与古代遗迹一起描绘的\r\n[System:Color name="mgExp_aqua" ]奇妙身影[/System:Color]
+goal_s1_t6_3_06_m,深まった謎は 古代遺跡に行けば解けるのであろうか,更加深奥的谜题\r\n是否能在古代遗迹中解开
+goal_s1_t6_3_07_k,主人 コレ 写真ヲ トッテオコウ,主人\r\n我们拍张照片吧
+goal_s1_t6_4_00_k,アトデ 見ラレル タンケンノ ヤクニ立ツ,对以后的探险有用
+goal_s1_t6_5_00_k,サッソク 遺跡ヘ シュッパーツ!,马上出发去遗迹！
+goal_s2_t1_0_00_k,フシギナ像 見ツケタ! スゴイ!,发现了神奇的雕像！\r\n真厉害！
+goal_s2_t1_0_01_k,デモ 見タコト アルヨウナ…,但好像见过…
+goal_s2_t1_1_00_m,遺跡で見つけた石の像は [System:Color name="mgExp_aqua" ]水晶ドクロが見せた絵と似ていた[/System:Color],在遗迹中发现的石像\r\n与[System:Color name="mgExp_aqua" ]水晶头骨展示的图画相似[/System:Color]
+goal_s2_t1_1_01_m,しかし、精密な水晶ドクロと違い 古代の人間が手で作ったように見える,但与精密的水晶头骨不同\r\n看起来像是古代人类手工制作的
+goal_s2_t1_2_00_k,キューチャンノ 予感デハ コレモ [System:Color name="mgExp_red" ]他ニモ アルワネ[/System:Color],Q酱的预感是\r\n[System:Color name="mgExp_red" ]还有其他东西[/System:Color]
+goal_s2_t2_0_00_k,ホラ ヤッパリ 他ノ アッタ,看\r\n果然还有其他
+goal_s2_t2_1_00_m,彼らはこの絵にあるような 上下関係なのだろうか,他们是否像这幅画中\r\n一样有上下关系
+goal_s2_t2_1_01_m,それとも二体で一体のような 存在なのだろうか,还是说两尊像是一体的存在
+goal_s2_t2_1_02_k,アノ絵 神サマ イッパイ イタ,那幅画中有很多神
+goal_s2_t2_1_03_k,石像モ イッパイ？,石像也有很多吗？
+goal_s2_t3_0_00_k,カミサマ ミンナ [System:Color name="mgExp_red" ]眼ヂカラ[/System:Color] スゴイ!,神们的[System:Color name="mgExp_red" ]眼神[/System:Color]都很厉害！
+goal_s2_t3_0_01_k,キューチャンモ 眼ヂカラ ガンバル,Q酱也要努力用眼神！
+goal_s2_t3_0_03_k,クワッ,哇
+goal_s2_t3_1_00_k,キャー 洪水ヨー!,啊！洪水来了！
+goal_s2_t3_1_01_k,オボレルー!,要被冲走了！
+goal_s2_t3_2_00_k,…アレ？,…咦？
+goal_s2_t3_2_01_k,今ノ ナニ!?,刚才是什么！？
+goal_s2_t3_2_02_k,主人モ 見タ？,主人也看到了吗？
+goal_s2_t3_2_03_m,今の[System:Color name="mgExp_aqua" ]洪水[/System:Color]は 神像が見せたものなのだろうか,刚才的[System:Color name="mgExp_aqua" ]洪水[/System:Color]\r\n是神像展示的吗？
+goal_s2_t3_2_04_m,水晶ドクロと違い 直接目で見たように感じられた,与水晶头骨不同\r\n感觉像是亲眼所见
+goal_s2_t3_2_05_m,この神像もただの 石の像ではないらしい,这尊神像似乎也不仅仅是石像
+goal_s2_t4_0_00_k,帽子カブッテ ナンカ エラソウ,戴着帽子\r\n看起来很了不起
+goal_s2_t4_1_00_k,エイッ,嘿
+goal_s2_t4_2_00_m,洪水は一つの都市を飲みこんでいた,洪水吞噬了一座城市
+goal_s2_t4_2_01_m,どうやらここは 洪水でほろんだ都市だったようだ,看来这里是被洪水毁灭的城市
+goal_s2_t4_3_01_k,コノ像 タタイタラ 洪水 オキタ,如果触摸这尊像\r\n洪水就会发生
+goal_s2_t4_3_02_k,バチ アタッタ コワイ…,遭到报应\r\n真可怕…
+goal_s2_t5_0_00_k,カミサマ イッパイ ナンダカ コワイ,神们很多\r\n有点可怕
+goal_s2_t5_0_02_k,洪水 キット コイツラ 起コシタ,洪水一定是他们引发的
+goal_s2_t5_0_03_k,キューチャン ミタイニ 誰カ タタイタ,好像有人像Q酱一样摸了
+goal_s2_t5_0_04_k,マチガイ ナイ,没错
+goal_s2_t5_0_05_m,たたいたかはともかく この大洪水は神々によるもののようだ,不管是否摸过\r\n这场大洪水似乎是神引发的
+goal_s2_t5_0_06_m,神がこの都市を ほろぼした理由は一体…,神毁灭这座城市的理由\r\n到底是什么…
+goal_s2_t5_0_07_k,タタイチャ イケナイヨ!,不能摸！
+goal_s2_t6_0_00_k,他ト フンイキ チガウ,和其他地方氛围不同
+goal_s2_t6_0_02_k,オヤブン？,是老大吗？
+goal_s2_t6_1_00_k,アレ？,咦？
+goal_s2_t6_1_01_k,[System:Color name="mgExp_red" ]紙ミタイナノ[/System:Color] アルヨ,有像[System:Color name="mgExp_red" ]纸一样的东西[/System:Color]
+goal_s2_t6_2_00_m,[System:Color name="mgExp_aqua" ]洪水と雪山[/System:Color] 宙に浮く[System:Color name="mgExp_aqua" ]謎の姿[/System:Color]がえがかれている,描绘了[System:Color name="mgExp_aqua" ]洪水和雪山[/System:Color]\r\n以及漂浮在空中的[System:Color name="mgExp_aqua" ]神秘身影[/System:Color]
+goal_s2_t6_2_01_m,古代文字も書かれているようだ,似乎还写有古代文字
+goal_s2_t6_2_02_m,神は…救い… 船に…,神…救赎…船…
+goal_s2_t6_2_03_m,かすれて あまり読めなかった,字迹模糊\r\n读不太清楚
+goal_s2_t6_2_04_m,洪水を起こした神は [System:Color name="mgExp_aqua" ]救いの船[/System:Color]も出したのだろうか？,引发洪水的神\r\n是否也派出了[System:Color name="mgExp_aqua" ]救赎之船[/System:Color]？
+goal_s2_t6_2_05_m,この宙に浮いているものが 船なのだろうか？,漂浮在空中的东西是船吗？
+goal_s2_t6_3_00_k,主人 スゴイ!,主人真厉害！
+goal_s2_t6_3_01_k,コンナノ 読メルナンテ コーコ学者 ミタイ,能读懂这些\r\n真像考古学家
+goal_s3_t1_0_00_k,今度ノ オ面モ [System:Color name="mgExp_red" ]眼ヂカラ[/System:Color] スゴイ,这次的面具\r\n[System:Color name="mgExp_red" ]眼神[/System:Color]也很厉害
+goal_s3_t1_0_02_k,コレモ カミサマ？,这也是神吗？
+goal_s3_t1_1_00_k,コノ顔ニ チョット 似テルネ,和这张脸有点像
+goal_s3_t1_2_00_m,水晶のオブジェを思わせる 精巧な作り,让人联想到\r\n水晶雕塑的精巧制作
+goal_s3_t1_2_01_m,この像が洪水の謎を解き明かす カギになりそうだ,这尊雕像似乎是\r\n解开洪水之谜的关键
+goal_s3_t1_2_02_m,この山には、大洪水の難を逃れた [System:Color name="mgExp_aqua" ]何かが眠っている[/System:Color],这座山中沉睡着\r\n[System:Color name="mgExp_aqua" ]逃过大洪水的某物[/System:Color]
+goal_s3_t1_3_00_k,カミサマ コンナ 寒イトコロ 何シニ 来タノカナ,神们为什么来到这么冷的地方
+goal_s3_t1_4_00_k,ヘクシッ,嘿
+goal_s3_t2_0_00_k,アタマ ヘンナ カタチ スゴイ!,头部的形状很奇怪\r\n真厉害！
+goal_s3_t2_0_01_k,アタマニ 物 乗セラレソウ,头上好像可以放东西
+goal_s3_t2_0_02_k,アレ？,咦？
+goal_s3_t2_0_03_k,ヘンナ クボミ 見ツケタヨ,发现了奇怪的凹槽
+goal_s3_t2_0_04_m,調べてみると上下に [System:Color name="mgExp_aqua" ]奇妙な凹凸[/System:Color]があった,调查后发现上下有\r\n[System:Color name="mgExp_aqua" ]奇妙的凹凸[/System:Color]
+goal_s3_t2_0_05_m,何かの[System:Color name="mgExp_aqua" ]刻印[/System:Color]だろうか,可能是某种[System:Color name="mgExp_aqua" ]刻印[/System:Color]
+goal_s3_t3_0_00_k,センセー タイヘン! 奥ニ 何カアルヨ!!,主人，不得了！\r\n里面有什么东西！！
+goal_s3_t3_1_00_m,仮面が積まれた [System:Color name="mgExp_aqua" ]トーテムポールのようなもの[/System:Color]がある,有堆满面具的\r\n[System:Color name="mgExp_aqua" ]图腾柱一样的东西[/System:Color]
+goal_s3_t3_1_01_m,となりにはトーテムポールの [System:Color name="mgExp_aqua" ]台座だけのようなもの[/System:Color]が置かれている,旁边放着像是图腾柱\r\n[System:Color name="mgExp_aqua" ]底座的东西[/System:Color]
+goal_s3_t3_1_02_k,センセー 仮面 ツンデミヨーヨ,主人，试着堆叠面具吧
+goal_s3_t3_2_00_k,仮面 タリナイ タカサ ハンブン,面具不够\r\n高度只有一半
+goal_s3_t3_2_01_k,アト3ツ 探シテ ミヨウ,再找三个试试
+goal_s3_t4_0_00_k,ドウシヨウ 主人…,怎么办，主人…
+goal_s3_t4_0_01_k,チョット カッコイイ…,有点帅…
+goal_s3_t4_1_00_k,アト 2ツダヨ!,还差两个！
+goal_s3_t5_0_00_k,金ピカ キレイ…,金光闪闪\r\n真漂亮…
+goal_s3_t5_1_00_k,アト 1ツ!,还差一个！
+goal_s3_t6_0_00_k,スゴイ顔 コワイ…,可怕的脸…
+goal_s3_t6_0_01_k,デモ [System:Color name="mgExp_red" ]ヒミツ[/System:Color] ツマッテソウ,但似乎藏着[System:Color name="mgExp_red" ]秘密[/System:Color]
+goal_s3_t6_1_00_k,トーテムポールノ山 急ゴウ,图腾柱的山\r\n快走
+goal_c1_pre_0_00_k,センセー ツンデ ツンデ,主人，堆叠，堆叠
+goal_c1_pre_1_00_k,!!,！！
+goal_c1_pre_2_00_k,タイヘン! 外ニ 出テ!,不得了！快出去！
+goal_c1_demo_0_00_k,アッ! センセー アレハ!?,啊！主人，那是！？
+goal_c1_demo_1_00_k,ナニカ 飛ビダシタ!,有什么东西飞出来了！
+goal_c1_demo_2_00_k,モシカシテ アレガ [System:Color name="mgExp_red" ]救イノ船？[/System:Color],难道那是[System:Color name="mgExp_red" ]救赎之船[/System:Color]？
+goal_c1_demo_2_02_k,仮面タチガ 救イノ船 フタタビ 呼ビ起コシタ,面具们第二次唤醒了救赎之船
+goal_c1_demo_2_03_k,センセー 発見! スゴイ! スゴイ!!,主人，发现了！\r\n真厉害！真厉害！！
+goal_c1_demo_2_04_k,水晶ノ カケラカラ ココマデ タドリツイタ,从水晶碎片一路走到了这里
+goal_c1_demo_2_05_k,[NAME]主人 スゴイ コーコ学者!,[NAME]主人真厉害\r\n真是考古学家！
+goal_c1_demo_3_00_k,ヘクシッ,嘿
+goal_c1_demo_4_00_k,主人 帰ロウ,主人，我们回去吧
+goal_s1_m1_0_00_k,光ッテルヨ! ナニコレ…？,在发光！\r\n这是什么…？
+goal_s1_m1_0_01_m,その黒い[System:Color name="mgExp_aqua" ]謎の石版[/System:Color]は、人工的で、しかし 太古の昔から、そこにあったかのようだった…,那块黑色的[System:Color name="mgExp_aqua" ]神秘石板[/System:Color]\r\n虽然是人工的\r\n但似乎从远古时代就存在…
+goal_s1_m1_0_02_k,マダ 光ッテル…,还在发光…
+goal_s1_m1_1_00_k,何ドモ 探検シタノニ ハジメテ ミタ,探险了这么多地方\r\n还是第一次见到
+goal_s1_m1_1_01_m,謎の石版は、いったい誰が作り 何のためにここにあるのだろうか…,神秘石板到底是谁制作的\r\n为什么在这里…
+goal_s1_m1_1_02_m,謎は深まるばかりであった…,谜题越来越深…
+goal_s1_m1_1_03_k,キューチャンノ 予感デハ コレハ 他ニモ アルワネ,Q酱的预感是[System:Color name="mgExp_red" ]还有其他东西[/System:Color]
+goal_s1_m1_2_00_k,ガンバッテ 光ルヤツ 見ツケニ イコウ!,加油去寻找发光的东西吧！
+goal_s1_m2_0_00_k,マタ アッタ!,又找到了！
+goal_s1_m2_0_01_m,以前発見したものと [System:Color name="mgExp_aqua" ]全く同じ石版[/System:Color]だろうか…,和之前发现的\r\n[System:Color name="mgExp_aqua" ]完全相同的石板[/System:Color]…
+goal_s1_m2_0_02_m,傷一つないなめらかで真っ黒な表面は いまにも吸いこまれそうだ,毫无伤痕、光滑漆黑的表面\r\n仿佛要被吸进去
+goal_s1_m2_0_03_k,キューチャン 近ヅイタラ 光ッタ ヨウナ…,Q酱靠近时好像发光了…
+goal_s1_m2_1_00_k,キューチャンガ スイッチ？ ソンナハズ ナイヨネ,Q酱是开关？不可能吧
+goal_s1_m2_1_01_k,デモ ドコニモ  スイッチ 見当タラナイ…,但到处都找不到开关…
+goal_s1_m2_1_02_m,二つの[System:Color name="mgExp_aqua" ]謎の石版[/System:Color]を発見した我々は 三つ目を探すことにした,发现了两块[System:Color name="mgExp_aqua" ]神秘石板[/System:Color]的我们\r\n决定寻找第三块
+goal_s1_m3_0_00_k,ココニモ アッタ!,这里也有！
+goal_s1_m3_0_01_k,アレ？ 今度ハ ウラニ [System:Color name="mgExp_red" ]絵ガ 描イテアル![/System:Color],咦？这次背面\r\n[System:Color name="mgExp_red" ]画有图案[/System:Color]！
+goal_s1_m3_1_00_k,マンナカノ トリ キット キューチャンノ ナカマ,中间的鸟一定是Q酱的伙伴
+goal_s1_m3_1_01_k,キューチャン ハナ タカイ エッヘン!,Q酱鼻子翘得高高的，哼！
+goal_s1_m3_1_02_m,[System:Color name="mgExp_aqua" ]謎の石版にとまったトリ[/System:Color]だろうか,可能是停在\r\n[System:Color name="mgExp_aqua" ]神秘石板上的鸟[/System:Color]
+goal_s1_m3_1_03_m,このトリが石版を 操作しているようにも見える,这只鸟似乎也在操作石板
+goal_s1_m3_1_04_m,謎を解くには、さらなる調査が必要だ,要解开谜题\r\n还需要进一步调查

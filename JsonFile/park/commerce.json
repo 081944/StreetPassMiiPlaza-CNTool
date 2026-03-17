@@ -1,0 +1,1654 @@
+{
+  "select_text": {
+    "source_label": "select_text",
+    "message": "nil",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "select_text_edge"
+  },
+  "reget_guide_ask": {
+    "source_label": "std_black_mid",
+    "message": "你想要重新下载吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "reget_menu_ok": {
+    "source_label": "commerce_black_075",
+    "message": "要",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "reget_menu_ng": {
+    "source_label": "commerce_black_075",
+    "message": "不要",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "shop_eu_caption": {
+    "source_label": "std_white_mid",
+    "message": "商店",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "shop_eu_notice": {
+    "source_label": "std_green_mid",
+    "message": "你想要买哪个游戏？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "shop_eu_notice_free": {
+    "source_label": "std_green_mid",
+    "message": "你想要哪个免费游戏？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "shop_eu_menu_game": {
+    "source_label": "std_gray_mid",
+    "message": "[GAME_TITLE]",
+    "x_scale": 0,
+    "y_scale": 0,
+    "secondary_source_label": "nil"
+  },
+  "shop_eu_menu_game_pale": {
+    "source_label": "std_pale_gray_mid",
+    "message": "[GAME_TITLE]",
+    "x_scale": 0,
+    "y_scale": 0,
+    "secondary_source_label": "nil"
+  },
+  "shop_eu_menu_to_buy": {
+    "source_label": "std_gray_mid",
+    "message": "想购买游戏",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "shop_eu_menu_return": {
+    "source_label": "std_gray_mid",
+    "message": "退出",
+    "x_scale": 0,
+    "y_scale": 0,
+    "secondary_source_label": "nil"
+  },
+  "shop_eu_already_buy": {
+    "source_label": "std_green_mid",
+    "message": "[GAME_TITLE]已购买\r\n\r\n请在前往广场“玩游戏”并选择\r\n[System:Color name=\"red\" ][GAME_TITLE][/System:Color]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "shop_eu_already_buy_premium": {
+    "source_label": "std_green_mid",
+    "message": "[GAME_TITLE]已购买\r\n\r\n可以尽情享受[System:Color name=\"red\" ]所有功能[/System:Color]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "rating_caption": {
+    "source_label": "commerce_white_07",
+    "message": "评级信息",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "rating_notice": {
+    "source_label": "commerce_green_07",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "rating_gametitle": {
+    "source_label": "std_green_mid",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "open_caption": {
+    "source_label": "std_white_mid",
+    "message": "接收完成",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "open_notice_01": {
+    "source_label": "std_green_mid",
+    "message": "[System:Color name=\"red\" ][GAME_TITLE][/System:Color]\r\n现在可以游玩啦[System:Size percent=\"30\" ]\r\n[/System:Size]\r\n[System:Size percent=\"60\" ]保存数据将存储在\r\nSD卡的附加数据中[/System:Size]",
+    "x_scale": 1,
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "open_notice_02": {
+    "source_label": "std_green_mid",
+    "message": "此外有礼物\r\n[System:Color name=\"red\" ][CAP_NAME][/System:Color]送给你",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "open_notice_03": {
+    "source_label": "std_green_mid",
+    "message": "还有额外的礼物\r\n\r\n[System:Color name=\"red\" ][BALLOON_NAME][/System:Color]送给你",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "game_title_mgBtl": {
+    "source_label": "std_black_mid",
+    "message": "瞬缘合战",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "game_title_mgFlo": {
+    "source_label": "std_black_mid",
+    "message": "瞬缘花园",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "game_title_mgPzd": {
+    "source_label": "std_black_mid",
+    "message": "瞬缘迷宫",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "game_title_mgSht": {
+    "source_label": "std_black_mid",
+    "message": "瞬缘射击",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "game_title_mgFsh": {
+    "source_label": "std_black_mid",
+    "message": "瞬缘钓鱼",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "game_title_mgZmb": {
+    "source_label": "std_black_mid",
+    "message": "瞬缘僵尸",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "game_title_premium": {
+    "source_label": "std_black_mid",
+    "message": "瞬缘Mii广场高级版",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "game_title_mgCar": {
+    "source_label": "std_black_mid",
+    "message": "轻松游玩！轨道车",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "game_title_mgTrd": {
+    "source_label": "std_black_mid",
+    "message": "轻松游玩！股票交易员",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "game_title_mgChf": {
+    "source_label": "std_black_mid",
+    "message": "轻松游玩！勇者食堂",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "game_title_mgNja": {
+    "source_label": "std_black_mid",
+    "message": "轻松游玩！大炮忍者",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "game_title_mgExp": {
+    "source_label": "std_black_mid",
+    "message": "轻松游玩！探险队",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "game_title_group": {
+    "source_label": "std_black_mid",
+    "message": "第[0]弾",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "price_start_pre": {
+    "source_label": "std_black_mid",
+    "message": "请连接互联网…",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "price_start": {
+    "source_label": "std_black_mid",
+    "message": "正在估算费用\r\n请稍等片刻",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "price": {
+    "source_label": "std_black_mid",
+    "message": "[GAME_TITLE]\r\n[PRICE]元！\r\n要买吗？",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "buy": {
+    "source_label": "std_black_mid",
+    "message": "买",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "cancel": {
+    "source_label": "std_black_mid",
+    "message": "不买",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "not_enough": {
+    "source_label": "std_black_mid",
+    "message": "余额不足",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "not_enough_00": {
+    "source_label": "std_black_mid",
+    "message": "当余额不足时…",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "not_enough_01": {
+    "source_label": "std_black_mid",
+    "message": "如果余额不足\r\n仍选择“购买”…",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "not_enough_02": {
+    "source_label": "std_black_mid",
+    "message": "之后可以追加余额",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "not_enough_03": {
+    "source_label": "std_black_mid",
+    "message": "即使余额不足\r\n选择“购买”也没问题哦",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "not_enough_set_00": {
+    "source_label": "std_black_mid",
+    "message": "余额不足",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "not_enough_set_01": {
+    "source_label": "std_black_mid",
+    "message": "若余额不足仍选择\r\n“批量购买”的话…",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "not_enough_set_02": {
+    "source_label": "std_black_mid",
+    "message": "之后可以\r\n在此补充余额",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "not_enough_set_03": {
+    "source_label": "std_black_mid",
+    "message": "即使不足\r\n直接选“批量购买”也是可以的",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "disconnect": {
+    "source_label": "std_black_mid",
+    "message": "目前似乎无法进行\r\n[GAME_TITLE]的手续",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "do_retry": {
+    "source_label": "std_black_mid",
+    "message": "待恢复后\r\n会再通知您",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "disconnect_free": {
+    "source_label": "std_black_mid",
+    "message": "手续办理\r\n未能完成",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "disconnect_free2": {
+    "source_label": "std_black_mid",
+    "message": "非常抱歉\r\n请下次再来",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "cannot_download": {
+    "source_label": "std_black_mid",
+    "message": "未能接收到\r\n[GAME_TITLE]…",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "cannot_download2": {
+    "source_label": "std_black_mid",
+    "message": "抱歉\r\n请下次再来",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "leave_dont_remind": {
+    "source_label": "std_black_mid",
+    "message": "没问题\r\n期待不久后在见到您！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "leave_buy": {
+    "source_label": "std_black_mid",
+    "message": "感谢\r\n您的购买！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "already_buy": {
+    "source_label": "std_black_mid",
+    "message": "非常抱歉\r\n您似乎已经购买过了",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_buy01": {
+    "source_label": "std_black_mid",
+    "message": "还需要…",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_buy2": {
+    "source_label": "std_black_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_buy2b": {
+    "source_label": "std_black_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set3_buy1": {
+    "source_label": "std_black_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set3_buy2": {
+    "source_label": "std_black_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set3_buy3": {
+    "source_label": "std_black_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set1st_buy02": {
+    "source_label": "std_black_mid",
+    "message": "第一弹游戏内容\r\n可打包购买…",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set2nd_buy02": {
+    "source_label": "std_black_mid",
+    "message": "第二弹游戏内容\r\n可打包购买…",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set3rd_buy02": {
+    "source_label": "std_black_mid",
+    "message": "第三弹游戏内容\r\n可打包购买…",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_buy03": {
+    "source_label": "std_black_mid",
+    "message": "正在举行优惠活动！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "setThx_buy02": {
+    "source_label": "std_black_mid",
+    "message": "由于您已拥有第一弹的\r\n[MII_NAME]",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "setThx_buy03": {
+    "source_label": "std_black_mid",
+    "message": "您有资格获得我们的\r\n特别感恩礼包！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "setThx_buy03a": {
+    "source_label": "std_black_mid",
+    "message": "第二弹中的游戏打包购买\r\n更划算！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "setThx_buy03b": {
+    "source_label": "std_black_mid",
+    "message": "第二弹游戏内容\r\n可整套购买！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_buy04": {
+    "source_label": "std_black_mid",
+    "message": "有兴趣吗？",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_interest_yes": {
+    "source_label": "std_black_mid",
+    "message": "有",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_interest_no": {
+    "source_label": "std_black_mid",
+    "message": "没有",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_message00": {
+    "source_label": "std_black_mid",
+    "message": "打包优惠活动是…",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "setThx_message00": {
+    "source_label": "std_black_mid",
+    "message": "感恩礼包活动是…",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set1st_message01": {
+    "source_label": "std_black_mid",
+    "message": "您看到的4款游戏\r\n可整套购买",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set2nd_message01": {
+    "source_label": "std_black_mid",
+    "message": "您看到的2款游戏\r\n可整套购买",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set3rd_message01": {
+    "source_label": "std_black_mid",
+    "message": "您看到的4款游戏\r\n可整套购买",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set3_message01": {
+    "source_label": "std_black_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set1st_message02": {
+    "source_label": "std_black_mid",
+    "message": "全都是与瞬缘Mii互动\r\n的游戏内容…",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set1st_Q_explain": {
+    "source_label": "std_black_mid",
+    "message": "需要简单介绍\r\n这些游戏吗？",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set2nd_message02": {
+    "source_label": "std_black_mid",
+    "message": "两者都是与瞬缘Mii互动\r\n的游戏内容…",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set2nd_Q_explain": {
+    "source_label": "std_black_mid",
+    "message": "需要说明另一个\r\n游戏的玩法吗？",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set3rd_message02": {
+    "source_label": "std_black_mid",
+    "message": "全都是与瞬缘Mii互动\r\n的游戏内容…",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set3rd_Q_explain": {
+    "source_label": "std_black_mid",
+    "message": "需要简单介绍一下游戏内容吗？",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_Q_explain_yes": {
+    "source_label": "std_black_mid",
+    "message": "说明下",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_Q_explain_no": {
+    "source_label": "std_black_mid",
+    "message": "不需要说明",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_exp_sht01": {
+    "source_label": "std_black_mid",
+    "message": "瞬缘射击游戏是…",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_exp_sht02": {
+    "source_label": "std_black_mid",
+    "message": "成为宇宙警备队Mii Force的队长",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_exp_sht03": {
+    "source_label": "std_black_mid",
+    "message": "为了阻止宇宙海盗黄金·骨头的野心",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_exp_sht04": {
+    "source_label": "std_black_mid",
+    "message": "通过多次瞬缘来变强\r\n不断射击消灭敌人",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_exp_sht05": {
+    "source_label": "std_black_mid",
+    "message": "守护瞬缘银河和平的游戏",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_exp_flo01": {
+    "source_label": "std_black_mid",
+    "message": "瞬缘花园是…",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_exp_flo02": {
+    "source_label": "std_black_mid",
+    "message": "在花之小镇的漂亮房子里",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_exp_flo03": {
+    "source_label": "std_black_mid",
+    "message": "与花之中心的孟德尔先生一起",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_exp_flo04": {
+    "source_label": "std_black_mid",
+    "message": "通过瞬缘培育花朵并进行杂交",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_exp_flo05": {
+    "source_label": "std_black_mid",
+    "message": "以成为花卉大师\r\n或装饰庭院为目标的游戏",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_exp_btl01": {
+    "source_label": "std_black_mid",
+    "message": "瞬缘合战是…",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_exp_btl02": {
+    "source_label": "std_black_mid",
+    "message": "成为边境之国的国王",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_exp_btl03": {
+    "source_label": "std_black_mid",
+    "message": "与老管家一起",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_exp_btl04": {
+    "source_label": "std_black_mid",
+    "message": "通过瞬缘收集士兵并进行对战",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_exp_btl05": {
+    "source_label": "std_black_mid",
+    "message": "以天下统一为目标的游戏",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_exp_pzd01": {
+    "source_label": "std_black_mid",
+    "message": "瞬缘迷宫是…",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_exp_pzd02": {
+    "source_label": "std_black_mid",
+    "message": "成为探索鬼屋的侦探",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_exp_pzd03": {
+    "source_label": "std_black_mid",
+    "message": "追寻助手希拉·贝尔",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_exp_pzd04": {
+    "source_label": "std_black_mid",
+    "message": "通过组合拼图\r\n或强化武器",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_exp_pzd05": {
+    "source_label": "std_black_mid",
+    "message": "打倒幽灵并登上馆顶的游戏",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_exp_fsh01": {
+    "source_label": "std_black_mid",
+    "message": "瞬缘钓鱼是…",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_exp_fsh02": {
+    "source_label": "std_black_mid",
+    "message": "成为造访瞬缘群岛的钓鱼人",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_exp_fsh03": {
+    "source_label": "std_black_mid",
+    "message": "在大自然中悠闲垂钓",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_exp_fsh04": {
+    "source_label": "std_black_mid",
+    "message": "与瞬缘Mii一起钓各种鱼类",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_exp_fsh05": {
+    "source_label": "std_black_mid",
+    "message": "挑战无人钓过的\r\n梦幻之鱼的游戏",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_exp_zmb01": {
+    "source_label": "std_black_mid",
+    "message": "瞬缘僵尸是…",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_exp_zmb02": {
+    "source_label": "std_black_mid",
+    "message": "为了拯救世界\r\n免遭突然出现的僵尸威胁",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_exp_zmb03": {
+    "source_label": "std_black_mid",
+    "message": "与斯卡拉博士合作",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_exp_zmb04": {
+    "source_label": "std_black_mid",
+    "message": "使用瞬缘Mii的有趣道具",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_exp_zmb05": {
+    "source_label": "std_black_mid",
+    "message": "砍击暴打消灭僵尸的游戏",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_exp_trd01": {
+    "source_label": "std_black_mid",
+    "message": "轻松游玩！股票交易员是…",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_exp_trd02": {
+    "source_label": "std_black_mid",
+    "message": " 成为买卖股票的操盘手",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_exp_trd03": {
+    "source_label": "std_black_mid",
+    "message": "为了超越百亿操盘手卡布赛卜",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_exp_trd04": {
+    "source_label": "std_black_mid",
+    "message": " 参考瞬缘Mii的预测",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_exp_trd05": {
+    "source_label": "std_black_mid",
+    "message": "轻松赚钱\r\n成为亿万富翁的游戏",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_exp_car01": {
+    "source_label": "std_black_mid",
+    "message": "轻松游玩！轨道车是…",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_exp_car02": {
+    "source_label": "std_black_mid",
+    "message": "操控名为Slot Car的玩具车",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_exp_car03": {
+    "source_label": "std_black_mid",
+    "message": "创造自己喜欢的车型",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_exp_car04": {
+    "source_label": "std_black_mid",
+    "message": "在比赛中战胜瞬缘而来的Mii",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_exp_car05": {
+    "source_label": "std_black_mid",
+    "message": " 成为世界最快车手的游戏",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_exp_chf01": {
+    "source_label": "std_black_mid",
+    "message": "轻松游玩！勇者食堂是…",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_exp_chf02": {
+    "source_label": "std_black_mid",
+    "message": "成为传说世界某食堂的主厨",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_exp_chf03": {
+    "source_label": "std_black_mid",
+    "message": "用瞬缘勇者提供的食材",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_exp_chf04": {
+    "source_label": "std_black_mid",
+    "message": "制作勇者们想吃的各种料理",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_exp_chf05": {
+    "source_label": "std_black_mid",
+    "message": "精心烹调让勇者享用美食的游戏",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_exp_nja01": {
+    "source_label": "std_black_mid",
+    "message": "轻松游玩！大炮忍者是…",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_exp_nja02": {
+    "source_label": "std_black_mid",
+    "message": "成为使用人间大炮秘术的忍者",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_exp_nja03": {
+    "source_label": "std_black_mid",
+    "message": "为退治妖怪军团只身潜入大炮",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_exp_nja04": {
+    "source_label": "std_black_mid",
+    "message": "从瞬缘而来的忍者同伴处接取空中的装备",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_exp_nja05": {
+    "source_label": "std_black_mid",
+    "message": "轻松强化实力并击溃敌人的游戏",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_exp_exp01": {
+    "source_label": "std_black_mid",
+    "message": "轻松游玩！探险队是…",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_exp_exp02": {
+    "source_label": "std_black_mid",
+    "message": "成为追寻世界谜团的考古学家",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_exp_exp03": {
+    "source_label": "std_black_mid",
+    "message": "利用瞬缘者真实行走的步数",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_exp_exp04": {
+    "source_label": "std_black_mid",
+    "message": "深入丛林与遗迹腹地探险",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_exp_exp05": {
+    "source_label": "std_black_mid",
+    "message": "追寻未知真相的游戏",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_message06": {
+    "source_label": "std_black_mid",
+    "message": "各项商品价格参考如下…",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_message08": {
+    "source_label": "std_black_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set3_message08": {
+    "source_label": "std_black_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_message09": {
+    "source_label": "std_black_mid",
+    "message": " 合计金额为\r\n[PRICE_TOTAL]",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_message10": {
+    "source_label": "std_black_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set1st_message10": {
+    "source_label": "std_black_mid",
+    "message": "第一弹套装价格\r\n[PRICE_DISCOUNT]!",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set2nd_message10": {
+    "source_label": "std_black_mid",
+    "message": "第二弹套装价格\r\n[PRICE_DISCOUNT]!",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "setThx_message10": {
+    "source_label": "std_black_mid",
+    "message": "感恩礼包价格\r\n[PRICE_DISCOUNT]!",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set3rd_message10": {
+    "source_label": "std_black_mid",
+    "message": "第三弹套装价格\r\n[PRICE_DISCOUNT]!",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_message11": {
+    "source_label": "std_black_mid",
+    "message": "相当于立减\r\n[PRICE_OFF_RATE]%!",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "do_set_buy": {
+    "source_label": "std_black_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "do_set1st_buy": {
+    "source_label": "std_black_mid",
+    "message": "第一弹套装 [PRICE_DISCOUNT]\r\n考虑购买吗？",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "do_set2nd_buy": {
+    "source_label": "std_black_mid",
+    "message": "第二弹套装 [PRICE_DISCOUNT]\r\n考虑购买吗？",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "do_setThx_buy": {
+    "source_label": "std_black_mid",
+    "message": "感恩礼包 [PRICE_DISCOUNT]\r\n考虑购买吗？",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "do_set3rd_buy": {
+    "source_label": "std_black_mid",
+    "message": "第三弹套装 [PRICE_DISCOUNT]\r\n考虑购买吗？",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_buy_yes": {
+    "source_label": "std_black_mid",
+    "message": "批量购买",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "set_buy_no": {
+    "source_label": "std_black_mid",
+    "message": "不买",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "not_buy_set1": {
+    "source_label": "std_black_mid",
+    "message": "那么…",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "not_buy_set2": {
+    "source_label": "std_black_mid",
+    "message": "[GAME_TITLE]单品现在为您办理",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "prepared_free_010": {
+    "source_label": "std_black_mid",
+    "message": "轻松游玩！轨道车\r\n或轻松游玩！股票交易员…",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "prepared_free_020": {
+    "source_label": "std_black_mid",
+    "message": "可任选一款免费获取",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "prepared": {
+    "source_label": "std_black_mid",
+    "message": "准备中",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "price_each": {
+    "source_label": "presen_price",
+    "message": "[PRICE]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "price_set_text": {
+    "source_label": "presen_set_text",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "price_set1st_text": {
+    "source_label": "presen_set_text",
+    "message": "第一弹套装",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "price_set2nd_text": {
+    "source_label": "presen_set_text",
+    "message": "第二弹套装",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "price_set3rd_text": {
+    "source_label": "presen_set_text",
+    "message": "第三弹套装",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "price_setThx_text": {
+    "source_label": "presen_set_text",
+    "message": "感恩礼包",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "price_set_total": {
+    "source_label": "std_white",
+    "message": "[PRICE_TOTAL]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "price_set_off_rate": {
+    "source_label": "presen_off",
+    "message": "优惠\r\n[PRICE_OFF_RATE]%!",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balance": {
+    "source_label": "std_black_small",
+    "message": "余额:[BALANCE]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "book_connectable_caption": {
+    "source_label": "std_white_mid",
+    "message": "兔子向导服务",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "book_connectable_notice": {
+    "source_label": "std_green_mid",
+    "message": "您上次未完成购买的游戏\r\n现在可以继续办理啦！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "book_connectable_menu_ok": {
+    "source_label": "std_gray_mid",
+    "message": "前往办理",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "book_connectable_menu_ng": {
+    "source_label": "std_gray_mid",
+    "message": "不办理",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "redownload_00": {
+    "source_label": "std_black_mid",
+    "message": "[MII_NAME]\r\n恭候多时啦！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "redownload_01": {
+    "source_label": "std_black_mid",
+    "message": "您购买的\r\n[GAME_TITLE]…",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "redownload_02": {
+    "source_label": "std_black_mid",
+    "message": "无法在SD卡上找到该内容",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "redownload_03": {
+    "source_label": "std_black_mid",
+    "message": "暂时无法游玩",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "redownload_04": {
+    "source_label": "std_black_mid",
+    "message": "需要重新下载吗？\r\n完全免费！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "reminder_welcom_01": {
+    "source_label": "std_black_mid",
+    "message": "[MII_NAME]\r\n恭候多时啦！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "reminder_welcom_02": {
+    "source_label": "std_black_mid",
+    "message": "[GAME_TITLE]的\r\n程序正在进行中",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "buy_glad_01": {
+    "source_label": "std_black_mid",
+    "message": "非常感谢！！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "buy_glad_02": {
+    "source_label": "std_black_mid",
+    "message": "下载可能需要一定时间",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "buy_glad_03": {
+    "source_label": "std_black_mid",
+    "message": "啊…",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "buy_glad_04": {
+    "source_label": "std_black_mid",
+    "message": "真的非常感谢！！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "buy_glad_05": {
+    "source_label": "std_black_mid",
+    "message": " 您选择套装购买\r\n真的非常高兴！！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "buy_glad_06": {
+    "source_label": "std_black_mid",
+    "message": "立即为您办理！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "downloaded_01": {
+    "source_label": "std_black_mid",
+    "message": "下载已完成！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "downloaded_02": {
+    "source_label": "std_black_mid",
+    "message": "让您久等了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "downloaded_end": {
+    "source_label": "std_black_mid",
+    "message": "请尽情享受游戏吧！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "price_owned": {
+    "source_label": "presen_price",
+    "message": "已购买",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "not_own": {
+    "source_label": "std_black_mid",
+    "message": "未找到购买记录…",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "about_set3_01": {
+    "source_label": "std_black_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "about_set3_02": {
+    "source_label": "std_black_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "about_set3_03": {
+    "source_label": "std_black_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "about_set3_04": {
+    "source_label": "std_black_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "no_streetpass_01": {
+    "source_label": "std_black_mid",
+    "message": " 欢迎光临～\r\n[MII_NAME]!",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "no_streetpass_02": {
+    "source_label": "std_black_mid",
+    "message": "…抱歉目前仍在准备阶段",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "no_streetpass_03": {
+    "source_label": "std_black_mid",
+    "message": "请先通过瞬缘认识一些人后再来哦！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "buynow_set_02": {
+    "source_label": "std_black_mid",
+    "message": "现在正在进行套装优惠活动",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "buynow_set_03": {
+    "source_label": "std_black_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "buynow_set1st_03": {
+    "source_label": "std_black_mid",
+    "message": "可打包购买第一弹的4款游戏…",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "buynow_set2nd_03": {
+    "source_label": "std_black_mid",
+    "message": "可打包购买第二弹的4款游戏…",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "buynow_setThx_02": {
+    "source_label": "std_black_mid",
+    "message": "面向已购买第一弹的\r\n[MII_NAME]…",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "buynow_setThx_03": {
+    "source_label": "std_black_mid",
+    "message": "正在开展感恩礼包活动！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "buynow_setThx_04a": {
+    "source_label": "std_black_mid",
+    "message": "第二弹打包购买更划算哦…",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "buynow_setThx_04b": {
+    "source_label": "std_black_mid",
+    "message": "可整套购买第二弹的2款游戏…",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "buynow_set3rd_03": {
+    "source_label": "std_black_mid",
+    "message": "可打包购买第三弹的4款游戏…",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "buynow_set_04": {
+    "source_label": "std_black_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "buynow_set_Q": {
+    "source_label": "std_black_mid",
+    "message": "考虑选择套装购买吗？",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "buynow_set_Q_yes": {
+    "source_label": "std_black_mid",
+    "message": "套装购买",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "buynow_set_Q_yes_00": {
+    "source_label": "std_black_mid",
+    "message": "已选择套装购买！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "buynow_set_Q_no": {
+    "source_label": "std_black_mid",
+    "message": "仅购买单品",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "buynow_set_Q_no_00": {
+    "source_label": "std_black_mid",
+    "message": "仅购买单品的话 现在为您…",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "buynow_set_error_00": {
+    "source_label": "std_black_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "buynow_set1st_error_00": {
+    "source_label": "std_black_mid",
+    "message": "目前无法办理第一弹套装手续",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "buynow_set2nd_error_00": {
+    "source_label": "std_black_mid",
+    "message": "目前无法办理第二弹套装手续",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "buynow_setThx_error_00": {
+    "source_label": "std_black_mid",
+    "message": "目前无法办理感恩礼包手续",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "buynow_set3rd_error_00": {
+    "source_label": "std_black_mid",
+    "message": "目前无法办理第三弹套装手续",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "buynow_set_error_01": {
+    "source_label": "std_black_mid",
+    "message": "抱歉请下次再来",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "update_game_00": {
+    "source_label": "std_black_mid",
+    "message": "[MII_NAME]\r\n恭候多时！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "update_game_01": {
+    "source_label": "std_black_mid",
+    "message": "您购买的游戏有更新内容",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "update_game_02": {
+    "source_label": "std_black_mid",
+    "message": "要批量接收更新数据吗？",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "cannot_update_game_00": {
+    "source_label": "std_black_mid",
+    "message": " 接收失败…",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "not_update_game_00": {
+    "source_label": "std_black_mid",
+    "message": "在更新完成之前…",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "not_update_game_01": {
+    "source_label": "std_black_mid",
+    "message": "已购游戏将无法游玩",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "not_update_game_02": {
+    "source_label": "std_black_mid",
+    "message": "抱歉\r\n请下次再来哦！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "notice_update_game_00": {
+    "source_label": "std_black_mid",
+    "message": "啊…",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "notice_update_game_01": {
+    "source_label": "std_black_mid",
+    "message": "由于需要更新其他游戏…",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "notice_update_game_02": {
+    "source_label": "std_black_mid",
+    "message": "可能需要较长时间等待…",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "wait": {
+    "source_label": "std_black_mid",
+    "message": "请稍候片刻",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "error_exit_00": {
+    "source_label": "std_black_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "error_exit_01": {
+    "source_label": "std_black_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  }
+}

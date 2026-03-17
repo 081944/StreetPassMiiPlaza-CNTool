@@ -1,0 +1,1451 @@
+{
+  "select_text": {
+    "source_label": "select_text",
+    "message": "nil",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "select_text_edge"
+  },
+  "hat_xx": {
+    "source_label": "nil",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_mario": {
+    "source_label": "card_gray_small",
+    "message": "马里奥帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_kino": {
+    "source_label": "card_gray_small",
+    "message": "奇诺比奥帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_luigi": {
+    "source_label": "card_gray_small",
+    "message": "路易吉帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_kuppa": {
+    "source_label": "card_gray_small",
+    "message": "库巴帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_r_piku": {
+    "source_label": "card_gray_small",
+    "message": "红皮克敏帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_y_piku": {
+    "source_label": "card_gray_small",
+    "message": "黄皮克敏帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_b_piku": {
+    "source_label": "card_gray_small",
+    "message": "蓝皮克敏帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_link": {
+    "source_label": "card_gray_small",
+    "message": "林克帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_samus": {
+    "source_label": "card_gray_small",
+    "message": "萨姆斯帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_metroid": {
+    "source_label": "card_gray_small",
+    "message": "密特罗德帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_cat": {
+    "source_label": "card_gray_small",
+    "message": "猫帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_rabbit": {
+    "source_label": "card_gray_small",
+    "message": "兔子帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_king": {
+    "source_label": "card_gray_small",
+    "message": "国王帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_dog": {
+    "source_label": "card_gray_small",
+    "message": "狗帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_kirby": {
+    "source_label": "card_gray_small",
+    "message": "卡比帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_last_ghost": {
+    "source_label": "card_gray_small",
+    "message": "最后帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_not": {
+    "source_label": "card_gray_small",
+    "message": "不戴",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_ques": {
+    "source_label": "card_gray_small_pale",
+    "message": "？？？",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_arwing": {
+    "source_label": "card_gray_small",
+    "message": "奥英帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_dokan": {
+    "source_label": "card_gray_small",
+    "message": "巨型蘑菇帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_ribbon": {
+    "source_label": "card_gray_small",
+    "message": "丝带帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_silkhat": {
+    "source_label": "card_gray_small",
+    "message": "绅士帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_pirate": {
+    "source_label": "card_gray_small",
+    "message": "海盗帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_chief": {
+    "source_label": "card_gray_small",
+    "message": "厨师帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_demon": {
+    "source_label": "card_gray_small",
+    "message": "恶魔帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_flower": {
+    "source_label": "card_gray_small",
+    "message": "花帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_penguin": {
+    "source_label": "card_gray_small",
+    "message": "企鹅帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_burger": {
+    "source_label": "card_gray_small",
+    "message": "汉堡帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_donkey": {
+    "source_label": "card_gray_small",
+    "message": "森喜刚帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_peach": {
+    "source_label": "card_gray_small",
+    "message": "碧姬公主帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_packun": {
+    "source_label": "card_gray_small",
+    "message": "食人花帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_fox": {
+    "source_label": "card_gray_small",
+    "message": "狐狸帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_soccer": {
+    "source_label": "card_gray_small",
+    "message": "足球帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_straw": {
+    "source_label": "card_gray_small",
+    "message": "麦秸帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_kifujin": {
+    "source_label": "card_gray_small",
+    "message": "贵妇人帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_bear": {
+    "source_label": "card_gray_small",
+    "message": "熊帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_3ds": {
+    "source_label": "card_gray_small",
+    "message": "任天堂3DS帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_hatenablock": {
+    "source_label": "card_gray_small",
+    "message": "问号方块帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_heyho": {
+    "source_label": "card_gray_small",
+    "message": "海贼帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_hibiscus": {
+    "source_label": "card_gray_small",
+    "message": "芙蓉花帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_mini": {
+    "source_label": "card_gray_small",
+    "message": "迷你帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_ninja": {
+    "source_label": "card_gray_small",
+    "message": "忍者帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_panda": {
+    "source_label": "card_gray_small",
+    "message": "熊猫帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_ramen": {
+    "source_label": "card_gray_small",
+    "message": "拉面帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_softcream": {
+    "source_label": "card_gray_small",
+    "message": "冰淇淋帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_teresa": {
+    "source_label": "card_gray_small",
+    "message": "特雷莎帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_triforce": {
+    "source_label": "card_gray_small",
+    "message": "三角力量帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_wizard": {
+    "source_label": "card_gray_small",
+    "message": "魔法帽",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_yoshi": {
+    "source_label": "card_gray_small",
+    "message": "耀西帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_wario": {
+    "source_label": "card_gray_small",
+    "message": "瓦里奥帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_cake": {
+    "source_label": "card_gray_small",
+    "message": "蛋糕帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_made": {
+    "source_label": "card_gray_small",
+    "message": "头饰帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_morigami": {
+    "source_label": "card_gray_small",
+    "message": "森林帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_wanwan": {
+    "source_label": "card_gray_small",
+    "message": "小狗帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_horror": {
+    "source_label": "card_gray_small",
+    "message": "恐怖帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_epona": {
+    "source_label": "card_gray_small",
+    "message": "艾波娜帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_daisy": {
+    "source_label": "card_gray_small",
+    "message": "黛西帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_yoshiyellow": {
+    "source_label": "card_gray_small",
+    "message": "黄色耀西帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_yoshiblue": {
+    "source_label": "card_gray_small",
+    "message": "蓝色耀西帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_yoshipink": {
+    "source_label": "card_gray_small",
+    "message": "粉色耀西帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_waluigi": {
+    "source_label": "card_gray_small",
+    "message": "瓦鲁易吉帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_pizza": {
+    "source_label": "card_gray_small",
+    "message": "披萨帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_hotdog": {
+    "source_label": "card_gray_small",
+    "message": "热狗帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_gesso": {
+    "source_label": "card_gray_small",
+    "message": "吸盘章鱼帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_famicom": {
+    "source_label": "card_gray_small",
+    "message": "红白机帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_nes": {
+    "source_label": "card_gray_small",
+    "message": "NES帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_barbara": {
+    "source_label": "card_gray_small",
+    "message": "芭芭拉帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_updata": {
+    "source_label": "nil",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_samurai": {
+    "source_label": "card_gray_small",
+    "message": "武士发型帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_foot": {
+    "source_label": "card_gray_small",
+    "message": "足球帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_swimming": {
+    "source_label": "card_gray_small",
+    "message": "游泳帽",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_tomato": {
+    "source_label": "card_gray_small",
+    "message": "西红柿帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_darkking": {
+    "source_label": "card_gray_small",
+    "message": "黑暗王帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_darkking2": {
+    "source_label": "card_gray_small",
+    "message": "黑暗王完全体帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_prince": {
+    "source_label": "card_gray_small",
+    "message": "王子帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_princess": {
+    "source_label": "card_gray_small",
+    "message": "公主帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "cap_hat_u": {
+    "source_label": "std_white_mid",
+    "message": "更换帽子",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_xxx": {
+    "source_label": "nil",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_steak": {
+    "source_label": "card_gray_small",
+    "message": "牛排帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_pyramid": {
+    "source_label": "card_gray_small",
+    "message": "金字塔帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_frog": {
+    "source_label": "card_gray_small",
+    "message": "青蛙帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_sushi": {
+    "source_label": "card_gray_small",
+    "message": "寿司帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_moai": {
+    "source_label": "card_gray_small",
+    "message": "摩艾石像帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_tomatopasta": {
+    "source_label": "card_gray_small",
+    "message": "番茄意大利面帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_caffelatte": {
+    "source_label": "card_gray_small",
+    "message": "咖啡拿铁帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_hockey": {
+    "source_label": "card_gray_small",
+    "message": "冰球帽",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_ufo": {
+    "source_label": "card_gray_small",
+    "message": "ＵＦＯ帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_apple": {
+    "source_label": "card_gray_small",
+    "message": "苹果帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_strawberry": {
+    "source_label": "card_gray_small",
+    "message": "草莓帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_kuribo": {
+    "source_label": "card_gray_small",
+    "message": "库里波帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_kinokosp": {
+    "source_label": "card_gray_small",
+    "message": "超级蘑菇帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_fireflower": {
+    "source_label": "card_gray_small",
+    "message": "火焰花帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_star": {
+    "source_label": "card_gray_small",
+    "message": "无敌星帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_kinoko1up": {
+    "source_label": "card_gray_small",
+    "message": "1UP蘑菇帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "body_mario": {
+    "source_label": "card_gray_small",
+    "message": "马里奥套装",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "body_luigi": {
+    "source_label": "card_gray_small",
+    "message": "路易吉套装",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "body_foxluigi": {
+    "source_label": "card_gray_small",
+    "message": "狐狸路易吉套装",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "body_yoshi": {
+    "source_label": "card_gray_small",
+    "message": "耀西套装",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "body_donkey": {
+    "source_label": "card_gray_small",
+    "message": "森喜刚套装",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "body_link": {
+    "source_label": "card_gray_small",
+    "message": "林克套装",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_curry": {
+    "source_label": "card_gray_small",
+    "message": "咖喱帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_windmill": {
+    "source_label": "card_gray_small",
+    "message": "风车帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_japanesecastle": {
+    "source_label": "card_gray_small",
+    "message": "日本城堡帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_francepan": {
+    "source_label": "card_gray_small",
+    "message": "法式长棍面包帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_cock": {
+    "source_label": "card_gray_small",
+    "message": "鸡帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_whale": {
+    "source_label": "card_gray_small",
+    "message": "鲸鱼帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_tyrannosaurus": {
+    "source_label": "card_gray_small",
+    "message": "暴龙帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_elephant": {
+    "source_label": "card_gray_small",
+    "message": "大象帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_lion": {
+    "source_label": "card_gray_small",
+    "message": "狮子帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_pine": {
+    "source_label": "card_gray_small",
+    "message": "菠萝帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "body_tanuki_mario": {
+    "source_label": "card_gray_small",
+    "message": "狸猫马里奥套装",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_metaknight": {
+    "source_label": "card_gray_small",
+    "message": "魅塔骑士帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_tanukichi": {
+    "source_label": "card_gray_small",
+    "message": "狸吉帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_captainfalcon": {
+    "source_label": "card_gray_small",
+    "message": "飞隼队长帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_peach_castle": {
+    "source_label": "card_gray_small",
+    "message": "碧姬城堡帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_togezo": {
+    "source_label": "card_gray_small",
+    "message": "棘头怪帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_midorikoura": {
+    "source_label": "card_gray_small",
+    "message": "绿色龟壳帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_rupee": {
+    "source_label": "card_gray_small",
+    "message": "卢比帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_chikin": {
+    "source_label": "card_gray_small",
+    "message": "炸鸡帽",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_potato": {
+    "source_label": "card_gray_small",
+    "message": "炸薯条帽",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_nest": {
+    "source_label": "card_gray_small",
+    "message": "鸟巢帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_yashi": {
+    "source_label": "card_gray_small",
+    "message": "棕榈树帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_tengallon": {
+    "source_label": "card_gray_small",
+    "message": "牛仔帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_powblock": {
+    "source_label": "card_gray_small",
+    "message": "POW块帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_pukupuku": {
+    "source_label": "card_gray_small",
+    "message": "泡泡鱼帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_hanatyan": {
+    "source_label": "card_gray_small",
+    "message": "花毛毛帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_toride": {
+    "source_label": "card_gray_small",
+    "message": "终点堡垒帽",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_airship": {
+    "source_label": "card_gray_small",
+    "message": "库巴飞船帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_gameboy": {
+    "source_label": "card_gray_small",
+    "message": "GameBoy帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_gameboyadv": {
+    "source_label": "card_gray_small",
+    "message": "GBA帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_spfamicon": {
+    "source_label": "card_gray_small",
+    "message": "SFC帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_snes": {
+    "source_label": "card_gray_small",
+    "message": "SNES帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_nintendo64": {
+    "source_label": "card_gray_small",
+    "message": "N64帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_gamecube": {
+    "source_label": "card_gray_small",
+    "message": "NGC帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_nintendods": {
+    "source_label": "card_gray_small",
+    "message": "NDS帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_takarabako": {
+    "source_label": "card_gray_small",
+    "message": "宝箱帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_sheik": {
+    "source_label": "card_gray_small",
+    "message": "希卡帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_princesszelda": {
+    "source_label": "card_gray_small",
+    "message": "塞尔达公主帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_falco": {
+    "source_label": "card_gray_small",
+    "message": "法尔科帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_yarnkirby": {
+    "source_label": "card_gray_small",
+    "message": "毛线卡比帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_fluff": {
+    "source_label": "card_gray_small",
+    "message": "蓬松帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_pumpukin": {
+    "source_label": "card_gray_small",
+    "message": "南瓜帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_xmas": {
+    "source_label": "card_gray_small",
+    "message": "圣诞帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_kabuto": {
+    "source_label": "card_gray_small",
+    "message": "甲壳帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_bone": {
+    "source_label": "card_gray_small",
+    "message": "骨头帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_wedding": {
+    "source_label": "card_gray_small",
+    "message": "婚礼帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_geisha": {
+    "source_label": "card_gray_small",
+    "message": "艺伎帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_osaru": {
+    "source_label": "card_gray_small",
+    "message": "猴子帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_kawashima": {
+    "source_label": "card_gray_small",
+    "message": "教授帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_onikawashima": {
+    "source_label": "card_gray_small",
+    "message": "魔鬼教授帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_dotmario": {
+    "source_label": "card_gray_small",
+    "message": "像素马里奥帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_taru": {
+    "source_label": "card_gray_small",
+    "message": "桶帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_tingle": {
+    "source_label": "card_gray_small",
+    "message": "汀格尔帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_akakoura": {
+    "source_label": "card_gray_small",
+    "message": "红龟壳帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_robot": {
+    "source_label": "card_gray_small",
+    "message": "小机器人帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_virtualboy": {
+    "source_label": "card_gray_small",
+    "message": "VB帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_jugemu": {
+    "source_label": "card_gray_small",
+    "message": "球盖姆帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_orimacap": {
+    "source_label": "card_gray_small",
+    "message": "欧力马帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_dedede": {
+    "source_label": "card_gray_small",
+    "message": "帝帝帝大王帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_hisho": {
+    "source_label": "card_gray_small",
+    "message": "西施惠帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_tea": {
+    "source_label": "card_gray_small",
+    "message": "红茶帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_eggplant": {
+    "source_label": "card_gray_small",
+    "message": "茄子帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_glove": {
+    "source_label": "card_gray_small",
+    "message": "手套帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_diskun": {
+    "source_label": "card_gray_small",
+    "message": "磁碟君帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_wolf": {
+    "source_label": "card_gray_small",
+    "message": "沃尔夫帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_diddykong": {
+    "source_label": "card_gray_small",
+    "message": "迪迪刚帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_yosshitamago": {
+    "source_label": "card_gray_small",
+    "message": "耀西蛋帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_iceclimber": {
+    "source_label": "card_gray_small",
+    "message": "敲冰块帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_wad": {
+    "source_label": "card_gray_small",
+    "message": "瓦豆鲁迪帽子",
+    "x_scale": 0,
+    "y_scale": 0,
+    "secondary_source_label": "0"
+  },
+  "hat_mgBtl_00": {
+    "source_label": "card_gray_small",
+    "message": "合战帽子",
+    "x_scale": 0,
+    "y_scale": 0,
+    "secondary_source_label": "0"
+  },
+  "hat_mgBtl_01": {
+    "source_label": "card_gray_small",
+    "message": "最后的王帽子",
+    "x_scale": 0,
+    "y_scale": 0,
+    "secondary_source_label": "0"
+  },
+  "hat_mgFlo_00": {
+    "source_label": "card_gray_small",
+    "message": "花园帽子",
+    "x_scale": 0,
+    "y_scale": 0,
+    "secondary_source_label": "0"
+  },
+  "hat_mgFlo_01": {
+    "source_label": "card_gray_small",
+    "message": "花匠帽子",
+    "x_scale": 0,
+    "y_scale": 0,
+    "secondary_source_label": "0"
+  },
+  "hat_mgPzd_00": {
+    "source_label": "card_gray_small",
+    "message": "鬼怪帽子",
+    "x_scale": 0,
+    "y_scale": 0,
+    "secondary_source_label": "0"
+  },
+  "hat_mgPzd_01": {
+    "source_label": "card_gray_small",
+    "message": "魔王帽子",
+    "x_scale": 0,
+    "y_scale": 0,
+    "secondary_source_label": "0"
+  },
+  "hat_mgSht_00": {
+    "source_label": "card_gray_small",
+    "message": "Mii部队帽子",
+    "x_scale": 0,
+    "y_scale": 0,
+    "secondary_source_label": "0"
+  },
+  "hat_mgSht_01": {
+    "source_label": "card_gray_small",
+    "message": "侦察机帽子",
+    "x_scale": 0,
+    "y_scale": 0,
+    "secondary_source_label": "0"
+  },
+  "hat_xxxx": {
+    "source_label": "nil",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_totakeke": {
+    "source_label": "card_gray_small",
+    "message": "K.K.帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_reset": {
+    "source_label": "card_gray_small",
+    "message": "电源叔叔帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_cbrb": {
+    "source_label": "card_gray_small",
+    "message": "小机器人帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_wiiu": {
+    "source_label": "card_gray_small",
+    "message": "Wii U帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_yarnyoshi": {
+    "source_label": "card_gray_small",
+    "message": "毛线耀西帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_splatoon": {
+    "source_label": "card_gray_small",
+    "message": "斯普拉遁帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_mgFsh_00": {
+    "source_label": "card_gray_small",
+    "message": "巡洋舰帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_mgFsh_01": {
+    "source_label": "card_gray_small",
+    "message": "科佩拉帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_mgZmb_00": {
+    "source_label": "card_gray_small",
+    "message": "僵尸帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_mgZmb_01": {
+    "source_label": "card_gray_small",
+    "message": "超级赛马德帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "body_pirate": {
+    "source_label": "card_gray_small",
+    "message": "海盗套装",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "body_chief": {
+    "source_label": "card_gray_small",
+    "message": "厨师套装",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "body_ninja": {
+    "source_label": "card_gray_small",
+    "message": "忍者套装",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "body_soccer": {
+    "source_label": "card_gray_small",
+    "message": "足球套装",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "body_horror": {
+    "source_label": "card_gray_small",
+    "message": "恐怖套装",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "body_kabuto": {
+    "source_label": "card_gray_small",
+    "message": "盔甲套装",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "body_tengallon": {
+    "source_label": "card_gray_small",
+    "message": "牛仔套装",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_mgCar_00": {
+    "source_label": "card_gray_small",
+    "message": "轨道车帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_mgCar_01": {
+    "source_label": "card_gray_small",
+    "message": "尼科·法伊尔帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_mgTrd_00": {
+    "source_label": "card_gray_small",
+    "message": "交换处帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_mgTrd_01": {
+    "source_label": "card_gray_small",
+    "message": "有钱人帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_mgChf_00": {
+    "source_label": "card_gray_small",
+    "message": "大份汉堡帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_mgChf_01": {
+    "source_label": "card_gray_small",
+    "message": "传说勇者午餐帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_mgNja_00": {
+    "source_label": "card_gray_small",
+    "message": "大炮帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_mgNja_01": {
+    "source_label": "card_gray_small",
+    "message": "狐狸面具帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_mgExp_00": {
+    "source_label": "card_gray_small",
+    "message": "丛林帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "hat_mgExp_01": {
+    "source_label": "card_gray_small",
+    "message": "库伊帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  }
+}

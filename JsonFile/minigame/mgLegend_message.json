@@ -1,0 +1,3208 @@
+{
+  "msg_legend2_op01_u": {
+    "source_label": "meesage_black_075",
+    "message": "欢迎来到瞬缘传说的世界",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_op02_u": {
+    "source_label": "meesage_black_075",
+    "message": "我的名字叫\r\n[0]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_op03_u": {
+    "source_label": "meesage_black_075",
+    "message": "是某国的国王",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_op04_u": {
+    "source_label": "meesage_black_075",
+    "message": "哈～欠\r\n今天也努力了一天啊",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_op05_u": {
+    "source_label": "meesage_black_075",
+    "message": "差不多该休息一下了吧……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_op06_u": {
+    "source_label": "meesage_black_075",
+    "message": "………",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_op07_u": {
+    "source_label": "meesage_black_075",
+    "message": "喀嚓！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_op08_u": {
+    "source_label": "meesage_black_075",
+    "message": "！！！\r\n……哪个家伙！？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_op09_u": {
+    "source_label": "meesage_black_075",
+    "message": "哇！\r\n你要做什么！！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_op16_u": {
+    "source_label": "meesage_black_075",
+    "message": "！！！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_op17_u": {
+    "source_label": "meesage_black_075",
+    "message": "………",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_op10_u": {
+    "source_label": "meesage_black_075",
+    "message": "这里是……哪儿呢……？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_op11_u": {
+    "source_label": "meesage_black_075",
+    "message": "……看起来\r\n我好像被抓住了",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_op12_u": {
+    "source_label": "meesage_black_075",
+    "message": "那就等勇士们来救我吧",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_op13_u": {
+    "source_label": "meesage_black_075",
+    "message": "通过瞬缘连接召集勇士……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_op14_u": {
+    "source_label": "meesage_black_075",
+    "message": "选择“去救国王”\r\n应该能来救我",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_op15_u": {
+    "source_label": "meesage_black_075",
+    "message": "请一定不要忘了\r\n拜托了",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "RANGE_00": {
+    "source_label": "std_black_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_op21_u": {
+    "source_label": "meesage_black_075",
+    "message": "（国王）\r\n哈～欠，今天又是一个心情不错的早晨",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_op22_u": {
+    "source_label": "meesage_black_075",
+    "message": "今天也要全力工作啊",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_op24_u": {
+    "source_label": "meesage_black_075",
+    "message": "（王子）\r\n早～！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_op25_u": {
+    "source_label": "meesage_black_075",
+    "message": "今天去镇上帮忙\r\n田间劳作吧",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_op30_u": {
+    "source_label": "meesage_black_075",
+    "message": "（公主）\r\n早上好",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_op31_u": {
+    "source_label": "meesage_black_075",
+    "message": "今天也去镇上\r\n教孩子们学习吧",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_op32_u": {
+    "source_label": "meesage_black_075",
+    "message": "（国王）\r\n王子和公主，你们受累了",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_op33_u": {
+    "source_label": "meesage_black_075",
+    "message": "话说，我们王室的人……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_op34_u": {
+    "source_label": "meesage_black_075",
+    "message": "还是没变\r\n大家的脸都很相似啊",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_op38_u": {
+    "source_label": "meesage_black_075",
+    "message": "（王子）\r\n啊！什么！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_op39_u": {
+    "source_label": "meesage_black_075",
+    "message": "（公主）\r\n呀——！什么东西掉下来了！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_op43_u": {
+    "source_label": "meesage_black_075",
+    "message": "（国王）\r\n大家……没事吧？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_op44_u": {
+    "source_label": "meesage_black_075",
+    "message": "好像接下来\r\n要被带到哪里去……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_op45_u": {
+    "source_label": "meesage_black_075",
+    "message": "一家人\r\n要被拆散了……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_op46_u": {
+    "source_label": "meesage_black_075",
+    "message": "通过瞬缘连接\r\n召集勇士",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_op47_u": {
+    "source_label": "meesage_black_075",
+    "message": "希望能先来救王子",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_op50_u": {
+    "source_label": "meesage_black_075",
+    "message": "请一定不要忘了\r\n拜托了",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_xx_u": {
+    "source_label": "meesage_black_075",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_cmn_0_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "唔——\r\n好像还没有勇士在啊……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_cmn_0_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "能不能通过瞬缘连接\r\n帮我召集勇士？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_cmn_0_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "用游戏币\r\n雇佣勇士也行喔",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_cmn_0_04_u": {
+    "source_label": "meesage_black_075",
+    "message": "拜托了……快来救我！！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_cmn_1_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "哈～欠\r\n好无聊……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_cmn_1_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "在别人来救我之前\r\n再睡一觉吧",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_cmn_2_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "唔……\r\n加油啊，勇士们",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_cmn_2_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "正是时候！\r\n使用魔法！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_cmn_2_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "叽里咕噜……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_cmn_12_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "咦，这种地方居然有涂鸦",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_cmn_12_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "“按住  可以\r\n使时间快进……”",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_cmn_12_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "……是什么意思啊？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_cmn_3_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "肚子饿了哎……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_cmn_3_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "呜呜……\r\n快来救我……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_cmn_4_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "12种颜色与12种魔法",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_cmn_4_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "据说可使用的魔法是\r\n根据勇士的颜色而定……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_cmn_4_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "要是我也\r\n能使用魔法就好了",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_cmn_5_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "我的王国\r\n是否平安无事啊……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_cmn_13_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "哇！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_cmn_13_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "披着铠甲的幽灵\r\n在看着这边……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_cmn_13_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "………\r\n扑嗵扑嗵",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_cmn_14_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "是铠甲幽灵啊……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_cmn_14_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "1级勇士之剑\r\n好像对其无能为力……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_cmn_15_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "无论是多么\r\n坚硬的铠甲……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_cmn_15_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "都无法抵御\r\n魔法的力量",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_cmn_15_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "灵活运用魔法\r\n是胜利的关键啊，勇士们！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_cmn_6_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "喂——\r\n有没有人在！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_cmn_6_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "………",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_cmn_6_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "………\r\n真寂寞啊……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_cmn_7_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "说起来，我听说了一件事",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_cmn_7_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "即使是效果持续时间长的魔法……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_cmn_7_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "出了房间也会消失",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_cmn_11_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "要是召集到的勇士\r\n一个都不在的话……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_cmn_11_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "无论是什么魔法\r\n好像都会消失的",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_cmn_11_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "真可惜啊",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_cmn_8_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "风好冷……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_cmn_8_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "啊啊，勇士们啊",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_cmn_8_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "拜托了……\r\n能不能快点来救我啊",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_cmn_9_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "呜呜呜\r\n好冷啊……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_cmn_9_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "能不能用\r\n红色魔法来取暖啊",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_cmn_10_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "把我\r\n劫来的那群家伙……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_cmn_10_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "究竟有何目的？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_xx_u_00": {
+    "source_label": "meesage_black_075",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_first_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "这里\r\n到底是什么地方",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_first_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "勇士\r\n快救救我——",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_shield_1_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "拿着巨大盾牌的幽灵啊……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_shield_1_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "不重吗……？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_shield_2_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "黄色的盾牌吗……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_shield_2_01_b_u": {
+    "source_label": "meesage_black_075",
+    "message": "淡蓝色的盾牌吗……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_shield_2_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "盾牌的颜色和勇士的颜色……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_shield_2_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "如果是黄色勇士的剑",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_shield_2_03_b_u": {
+    "source_label": "meesage_black_075",
+    "message": "如果是淡蓝色勇士的剑",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_shield_2_04_u": {
+    "source_label": "meesage_black_075",
+    "message": "或许可以\r\n击破无敌之盾",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_dark_1_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "黑暗的房间……\r\n因为太黑而无法前进吗",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_dark_1_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "驱散黑暗的方法……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_dark_1_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "呃……\r\n要怎么做呢？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_dark_2_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "对了\r\n用魔法！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_dark_2_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "应该有驱散黑暗的\r\n魔法才对！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_dark_2_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "唔……\r\n是什么颜色来着？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_dark_3_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "想起来了！\r\n是白色！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_dark_3_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "能驱散黑暗的\r\n是白色魔法！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_dark_3_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "出来吧！\r\n白色的勇士啊！！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_boss_0_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "呜呜……勇士啊……\r\n有勇士在吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_boss_0_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "通过瞬缘连接\r\n聚集吧，勇士们啊！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_boss_0_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "也可以用游戏币\r\n雇佣喔！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_boss_0_04_u": {
+    "source_label": "meesage_black_075",
+    "message": "求……求你了\r\n快点救我——！！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_boss_1_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "呜哇哇哇！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_boss_1_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "这巨大的幽灵是怎么回事！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_boss_2_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "呜咕咕……\r\n好……好痛苦……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_boss_2_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "能不能握得\r\n温柔点啊",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_boss_3_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "呜哇\r\n这只手……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_boss_3_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "有点滑溜溜的……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_boss_4_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "虽说是强大的敌人……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_boss_4_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "但一定\r\n能打倒它",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_boss_4_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "勇士们\r\n别放弃！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_boss_5_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "拜托了，勇士们啊！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_boss_5_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "快点\r\n帮我打倒这家伙……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_xx_u_01": {
+    "source_label": "meesage_black_075",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_shield_2_02_prin_u": {
+    "source_label": "meesage_black_075",
+    "message": "盾牌的颜色和勇士的颜色……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_shield_2_03_prin_u": {
+    "source_label": "meesage_black_075",
+    "message": "如果是黄色勇士的剑",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_shield_2_04_prin_u": {
+    "source_label": "meesage_black_075",
+    "message": "或许可以\r\n击破无敌之盾！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_shield_2_02_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "盾牌的颜色和勇士大人的颜色……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_shield_2_03_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_shield_2_04_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "或许可以\r\n击破无敌之盾",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_shield_2_03_b_prin_u": {
+    "source_label": "meesage_black_075",
+    "message": "如果是淡蓝色勇士的剑",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_shield_2_03_b_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "如果是淡蓝色勇士大人的剑",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_initial_1_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "（国王）\r\n出大事了……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_initial_1_01_prin_u": {
+    "source_label": "meesage_black_075",
+    "message": "（王子）\r\n出大事了……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_initial_1_01_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "（公主）\r\n出大事了……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_initial_2_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "（国王）\r\n唔！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_initial_2_01_prin_u": {
+    "source_label": "meesage_black_075",
+    "message": "（王子）\r\n啊！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_initial_2_01_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "（公主）\r\n嗯？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_initial_3_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "（国王）\r\n说起来……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_initial_3_01_prin_u": {
+    "source_label": "meesage_black_075",
+    "message": "（王子）\r\n说起来……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_initial_3_01_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "（公主）\r\n说起来……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_initial_4_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "（国王）\r\n告诉你一个诀窍！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_initial_4_01_prin_u": {
+    "source_label": "meesage_black_075",
+    "message": "（王子）\r\n告诉你一个诀窍！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_initial_4_01_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "（公主）\r\n告诉你一个诀窍！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_initial_5_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "（国王）\r\n唔唔唔……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_initial_5_01_prin_u": {
+    "source_label": "meesage_black_075",
+    "message": "（王子）\r\n唔唔唔……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_initial_5_01_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "（公主）\r\n唔唔唔……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_initial_6_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "（王子）\r\n拿着巨大盾牌的幽灵啊……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_initial_6_01_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "（公主）\r\n拿着巨大盾牌的幽灵啊……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_initial_7_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "（王子）\r\n黄色的盾牌吗……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_initial_7_01_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_initial_8_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "（王子）\r\n淡蓝色的盾牌吗……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_initial_8_01_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "（公主）\r\n淡蓝色的盾牌吗……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_initial_9_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "（国王）\r\n想起来了",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_initial_9_01_prin_u": {
+    "source_label": "meesage_black_075",
+    "message": "（王子）\r\n想起来了",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_initial_9_01_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "（公主）\r\n想起来了",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_combi_1_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "如果2位勇士\r\n同心协力……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_combi_1_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "似乎就能使用合体技",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_combi_1_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "希望你能去寻找合适的搭档",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_combi_1_01_prin_u": {
+    "source_label": "meesage_black_075",
+    "message": "如果2位勇士\r\n同心协力……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_combi_1_01_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "如果2位勇士大人\r\n同心协力……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_combi_1_03_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "请试着去寻找合适的搭档",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_combi_2_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "为了使出合体技……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_combi_2_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "如果勇士的颜色不相近\r\n貌似不行",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_combi_2_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "试着寻找\r\n颜色相似的勇士怎么样",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_combi_2_02_prin_u": {
+    "source_label": "meesage_black_075",
+    "message": "如果勇士的颜色不相近\r\n貌似不行",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_combi_2_03_prin_u": {
+    "source_label": "meesage_black_075",
+    "message": "试着寻找\r\n颜色相似的勇士如何",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_combi_2_02_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "如果勇士大人的颜色不相近\r\n好像不行",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_combi_2_03_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "请试着寻找\r\n颜色相似的勇士大人",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_combi_4_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "根据搭档的不同\r\n合体技的秘诀……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_combi_4_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "好像\r\n颜色相同的勇士会很强",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_combi_4_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "其他似乎还有\r\n白与黑的特别组合",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_combi_4_04_u": {
+    "source_label": "meesage_black_075",
+    "message": "希望你务必\r\n亲眼确认一下！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_combi_4_02_prin_u": {
+    "source_label": "meesage_black_075",
+    "message": "似乎\r\n颜色相同的勇士会很强",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_combi_4_04_prin_u": {
+    "source_label": "meesage_black_075",
+    "message": "务必\r\n亲眼确认一下喔！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_combi_4_02_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "似乎\r\n颜色相同的勇士大人会很强",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_combi_4_03_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "其他似乎还有\r\n白与黑的特别组合",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_combi_4_04_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "请务必\r\n亲眼确认一下！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_item_1_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "如果使用\r\n配送购买来的药……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_item_1_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "听说可以抑制\r\n幽灵们令人讨厌的能力",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_item_1_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "不过购买需要\r\nn游戏币……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_item_1_03_prin_u": {
+    "source_label": "meesage_black_075",
+    "message": "购买需要\r\nn戏币喔！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_item_1_02_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "听说可以抑制\r\n幽灵们令人讨厌的能力",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_item_1_03_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "购买需要\r\nn游戏币喔！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_fireroom_1_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "火焰的房间……\r\n无法前进吗",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_fireroom_1_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "驱散火焰的方法……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_fireroom_1_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "呃……\r\n要怎么做呢……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_fireroom_1_01_prin_u": {
+    "source_label": "meesage_black_075",
+    "message": "火焰的房间！\r\n无法前进！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_fireroom_1_03_prin_u": {
+    "source_label": "meesage_black_075",
+    "message": "呃……\r\n要怎么做来着……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_fireroom_1_01_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "火焰的房间……\r\n无法前进吗",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_fireroom_1_03_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "呃……\r\n要怎么做来着……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_iceroom_1_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "冰冷的房间……\r\n无法前进吗",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_iceroom_1_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "驱散冰冷的方法……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_iceroom_1_01_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "冰冷的房间……\r\n无法前进吗",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_poisonroom_1_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "有毒的房间！\r\n无法前进！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_poisonroom_1_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "驱散毒气的方法……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_poisonroom_1_01_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "有毒的房间……\r\n无法前进吗",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_room_common_1_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "说不定\r\n魔法会有效啊",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_room_common_1_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "但是那个房间的机关\r\n好像很强啊",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_room_common_1_02_prin_u": {
+    "source_label": "meesage_black_075",
+    "message": "但是那个房间的机关\r\n好像很强啊",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_room_common_1_01_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "说不定\r\n魔法会有效啊",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_room_common_1_02_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "但是那个房间的机关\r\n好像很强呢",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_room_common_2_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "用魔法也不能\r\n击破吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_room_common_2_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "可恶的幽灵们\r\n做的机关真棘手啊",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_room_common_2_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "我们也试试使用\r\n强力的魔法怎么样",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_room_common_2_01_prin_u": {
+    "source_label": "meesage_black_075",
+    "message": "用魔法也不能\r\n击破吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_room_common_2_02_prin_u": {
+    "source_label": "meesage_black_075",
+    "message": "可恶的幽灵们\r\n是不是做的机关很棘手呀",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_room_common_2_01_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "用魔法也不能\r\n击破吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_room_common_2_02_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "幽灵们\r\n做的机关是不是很棘手呀",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_room_common_2_03_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "我们也试试使用\r\n强力的魔法怎么样",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_fireroom_2_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "对了！\r\n用搭档的合体魔法！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_fireroom_2_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "对付火焰的房间要用\r\n蓝色合体魔法！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_fireroom_2_01_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "对了！\r\n用搭档的合体魔法！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_fireroom_2_02_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "对付火焰的房间要用\r\n蓝色合体魔法！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_iceroom_2_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "对付冰冷的房间要用\r\n红色合体魔法！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_iceroom_2_02_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "对付冰冷的房间要用\r\n红色合体魔法！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_poisonroom_2_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "对付有毒的房间要用\r\n什么呢？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_poisonroom_2_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "用黄色合体魔法\r\n把它们吹走怎么样",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_poisonroom_2_02_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "对付有毒的房间要用\r\n什么呢？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_poisonroom_2_03_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "用黄色合体魔法\r\n把它们吹走怎么样",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_lock_1_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "（国王）\r\n被上了锁的门钥匙……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_lock_1_01_prin_u": {
+    "source_label": "meesage_black_075",
+    "message": "（王子）\r\n被上了锁的门钥匙……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_lock_1_01_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "（公主）\r\n被上了锁的门钥匙……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_lock_1_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "有时会放在宝箱中",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_lock_2_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "（国王）\r\n开门的钥匙在……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_lock_2_01_prin_u": {
+    "source_label": "meesage_black_075",
+    "message": "（王子）\r\n开门的钥匙在……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_lock_2_01_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "（公主）\r\n开门的钥匙在……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_lock_2_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "据说在最后等在那里的\r\n幽灵手上……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_lock_2_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "如果没有得到\r\n就再挑战一次怎么样",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_lock_2_03_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "如果没有得到\r\n就再挑战一次怎么样",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_lock_3_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "要得到藏在\r\n宝箱里的钥匙……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_lock_3_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "和最后等在那里的幽灵的\r\n战斗方法貌似是关键",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_lock_3_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "据说回去的勇士\r\n少一点比较好……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_lock_3_03_prin_u": {
+    "source_label": "meesage_black_075",
+    "message": "据说回去的勇士\r\n少一点比较好喔",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_lock_3_02_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "和最后等在那里的幽灵的\r\n战斗方法貌似是关键",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_lock_3_03_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "据说回去的勇士大人\r\n少一点比较好……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_lock_4_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "似乎怎么都\r\n找不到钥匙啊……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_lock_4_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "废墟、邪神的祭坛\r\n黑暗的遗迹……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_lock_4_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "绕遗迹转一圈怎么样",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_lock_4_01_prin_u": {
+    "source_label": "meesage_black_075",
+    "message": "似乎怎么都\r\n找不到钥匙呢",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_lock_4_01_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "好像怎么都\r\n找不到钥匙呢",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_lock_4_03_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "绕遗迹转一圈怎么样",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_weak_1_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "新出现的\r\n幽灵们……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_weak_1_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "比以前更强\r\n很难对付……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_weak_1_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "但是，或许会有\r\n它们最怕的魔法",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_weak_2_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "幽灵们\r\n最怕的魔法……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_weak_2_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "有些什么呢……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_weak_2_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "火焰、沙尘、光、黑暗……\r\n这些似乎会有效……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_weak_3_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "说到木乃伊\r\n干巴巴的",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_weak_3_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "那个用火焰似乎\r\n很容易点燃……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_weak_4_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "卷起沙尘的\r\n黄色魔法……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_weak_4_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "好像也有\r\n变干枯的效果……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_weak_4_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "水分很多的史莱姆们\r\n一定最怕了！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_weak_5_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "（国王）\r\n白光是神圣的魔法……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_weak_5_01_prin_u": {
+    "source_label": "meesage_black_075",
+    "message": "（王子）\r\n白光是神圣的魔法……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_weak_5_01_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "（公主）\r\n白光是神圣的魔法……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_weak_5_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "最讨厌这个的\r\n不是死神们吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_weak_5_02_prin_u": {
+    "source_label": "meesage_black_075",
+    "message": "最讨厌这个的\r\n是死神们吧？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_weak_5_02_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "最讨厌这个的\r\n不是死神们吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_weak_6_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "（国王）\r\n闪闪发光的假人……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_weak_6_01_prin_u": {
+    "source_label": "meesage_black_075",
+    "message": "（王子）\r\n闪闪发光的假人……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_weak_6_01_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "（公主）\r\n闪闪发光的假人……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_weak_6_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "貌似没有光\r\n就会变弱",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_weak_6_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "用黑暗遮住它！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_weak_6_03_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "用黑暗遮住它吧！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_wb_1_01_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "（公主）\r\n黄色盾牌要用黄色勇士大人的剑……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_wb_1_02_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "淡蓝色盾牌要用淡蓝色勇士大人的剑……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_wb_1_03_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "那么\r\n白与黑的盾牌呢……？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_wb_2_01_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "白与黑的盾牌\r\n要用白与黑勇士大人的剑！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_wb_2_02_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "……我虽然\r\n想这么说……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_wb_2_03_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "但是，没有那种\r\n像斑马的勇士大人！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_wb_2_04_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "啊，或许把白色勇士大人和黑色勇士大人\r\n组成搭档就可以了！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_root_1_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "这个世界\r\n越往南走……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_root_1_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "貌似就会有强大的幽灵和机关\r\n所以要小心喔",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_root_1_02_prin_u": {
+    "source_label": "meesage_black_075",
+    "message": "貌似就会有强大的幽灵和机关\r\n所以要小心啊",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_root_1_02_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "貌似就会有强大的幽灵和机关\r\n所以请小心",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_past_1_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "（国王）\r\n“历代勇士”是指……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_past_1_01_prin_u": {
+    "source_label": "meesage_black_075",
+    "message": "（王子）\r\n“历代勇士”是指……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_past_1_01_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "（公主）\r\n“历代勇士”是指……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_past_1_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "过去曾一起\r\n帮我们战斗过的勇士们……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_past_1_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "虽然呼唤的费用会有点贵\r\n但一定很可靠！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_past_1_02_prin_u": {
+    "source_label": "meesage_black_075",
+    "message": "过去曾一起\r\n帮我们战斗过的勇士们……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_past_1_02_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "过去曾一起\r\n帮我们战斗过的勇士大人们……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_past_1_03_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "虽然呼唤的费用会有点贵\r\n但一定很可靠！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_1_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "木乃伊们\r\n不可貌相，速度很快",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_1_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "如果被偷袭，\r\n最前面的勇士就会逃走！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_1_02_prin_u": {
+    "source_label": "meesage_black_075",
+    "message": "如果被偷袭\r\n最前面的勇士就会逃走！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_1_02_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "如果被偷袭\r\n最前面的勇士大人就会逃走！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_2_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "死神们使用的\r\n诅咒之云……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_2_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "是让勇士无法动弹的\r\n一种令人头疼的攻击",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_2_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "在能够动弹的时候\r\n使用晴空之药吧",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_2_02_prin_u": {
+    "source_label": "meesage_black_075",
+    "message": "是让勇士无法动弹的\r\n一种讨厌的攻击",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_2_02_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "是让勇士大人无法动弹的\r\n一种令人头疼的攻击",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_2_03_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "在能够动弹的时候\r\n使用晴空之药吧",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_3_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "（国王）\r\n调查幽灵们了",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_3_01_prin_u": {
+    "source_label": "meesage_black_075",
+    "message": "（王子）\r\n调查幽灵们了",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_3_01_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "（公主）\r\n我试着调查幽灵们了",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_3_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "有的幽灵\r\n可以使伙伴恢复",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_4_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "有的家伙\r\n可以让好不容易打倒的幽灵复活……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_4_02_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "好像有的\r\n可以让好不容易打倒的幽灵复活……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_5_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "好像有些家伙\r\n擅长防御……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_5_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "变得越来越硬了\r\n要小心！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_5_02_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "好像有些\r\n擅长防御",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_6_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "如果进入的房间里\r\n有2个相同的幽灵……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_6_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "说不定有一个\r\n是分身",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_6_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "因为对分身的攻击是无效的，\r\n要小心！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_7_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "因为史莱姆很弱\r\n就小瞧它是很危险的！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_7_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "其中貌似有每打一次\r\n就会变大的……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_7_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "如果变大到填满房间，\r\n就会无法打倒它！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_7_03_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "如果变大到填满房间，\r\n就会无法打倒它！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_8_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "在死神中，有的\r\n会使用封魔之云",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_8_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "正如字面的意思，\r\n会让勇士无法使用魔法！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_8_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "这样一来，只能用剑战斗\r\n或使用药了……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_8_02_prin_u": {
+    "source_label": "meesage_black_075",
+    "message": "正如字面的意思，\r\n会让勇士无法使用魔法！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_8_03_prin_u": {
+    "source_label": "meesage_black_075",
+    "message": "这样一来，只能用剑战斗\r\n或使用药了",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_8_02_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "正如字面的意思，\r\n会让勇士大人无法使用魔法！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_8_03_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "这样一来，只能用剑战斗\r\n或使用药了",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_9_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "（国王）\r\n真麻烦",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_9_01_prin_u": {
+    "source_label": "meesage_black_075",
+    "message": "（王子）\r\n真麻烦啊",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_9_01_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "（公主）\r\n真麻烦啊",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_9_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "有些家伙会让勇士的\r\n等级下降！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_9_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "就算好不容易带了强大的勇士来\r\n也会被它变弱……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_9_04_u": {
+    "source_label": "meesage_black_075",
+    "message": "要是有能让那力量\r\n无法使用的药……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_9_02_prin_u": {
+    "source_label": "meesage_black_075",
+    "message": "有些家伙会让勇士的\r\n等级下降！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_9_03_prin_u": {
+    "source_label": "meesage_black_075",
+    "message": "就算好不容易带了强大的勇士来\r\n也会被它变弱",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_9_04_prin_u": {
+    "source_label": "meesage_black_075",
+    "message": "要是有能让那力量\r\n无法使用的药……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_9_02_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "有的会让勇士大人的\r\n等级下降！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_9_03_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "就算好不容易带了强大的勇士大人来\r\n也会被它变弱",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_9_04_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "要是有能让那力量\r\n无法使用的药就好了……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_10_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "会抵消勇士好不容易\r\n使出来的魔法…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_10_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "听说有个很讨厌的家伙……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_10_02_prin_u": {
+    "source_label": "meesage_black_075",
+    "message": "会抵消勇士好不容易\r\n使出来的魔法",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_10_02_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "会抵消勇士大人好不容易\r\n使出来的魔法",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_10_03_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "听说有个很讨厌的家伙",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_11_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "幽灵中貌似有\r\n精神很强的家伙",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_11_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "据说毒气、冰、睡眠\r\n对这家伙都无效……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_11_01_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "幽灵中貌似有\r\n精神很强的在啊",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_11_02_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "据说毒气、冰、睡眠\r\n都无效",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_12_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "（国王）\r\n铠甲幽灵……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_12_01_prin_u": {
+    "source_label": "meesage_black_075",
+    "message": "（王子）\r\n铠甲幽灵……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_12_01_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "（公主）\r\n铠甲幽灵……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_12_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "用自傲的铠甲\r\n庇护同伴",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_12_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "这家伙在的时候\r\n即使有弱小的幽灵也不要大意！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_12_03_prin_u": {
+    "source_label": "meesage_black_075",
+    "message": "这家伙在的时候\r\n即使有弱小的幽灵也不要大意！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_12_03_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "这个幽灵在的时候\r\n即使有弱小的幽灵也不要大意！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_13_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "貌似有的\r\n用剑怎么也命中不了",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_13_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "据说魔法\r\n对那家伙也无效……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_13_04_u": {
+    "source_label": "meesage_black_075",
+    "message": "要是剑能命中就好了……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_13_02_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "貌似有的\r\n用剑怎么也命中不了",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_13_03_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "据说魔法也无效……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_ability_13_04_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "要是剑能命中就好了……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_merchant_1_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "和幽灵们战斗时\r\n就能使用药了",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_merchant_1_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "首先从配送那里\r\n用游戏币订购想使用的药！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_merchant_1_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "订购的药\r\n会被立即发送",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_merchant_1_04_u": {
+    "source_label": "meesage_black_075",
+    "message": "因为当场就能使用\r\n所以要注意订购的时机！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_merchant_1_01_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "和幽灵们战斗时\r\n就能使用药了",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_merchant_1_02_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "首先从配送那里\r\n用游戏币订购想使用的药！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_merchant_1_03_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "订购的药\r\n会被立即发送",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_merchant_2_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "通过配送购买并使用的\r\n方便的药",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_merchant_2_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "但是购买\r\n除“伙伴之药”以外的药时……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_merchant_2_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "希望你能好好确保\r\n后面有勇士在",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_merchant_2_04_u": {
+    "source_label": "meesage_black_075",
+    "message": "不注意的话\r\n游戏币就白白浪费掉了啊",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_merchant_2_03_prin_u": {
+    "source_label": "meesage_black_075",
+    "message": "确保\r\n后面有勇士在！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_merchant_2_04_prin_u": {
+    "source_label": "meesage_black_075",
+    "message": "确保\r\n后面有勇士在！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_merchant_2_03_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "请确保\r\n后面有勇士大人在！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_merchant_2_04_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "不注意的话\r\n游戏币就白白浪费掉了",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_hard_1_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_hard_1_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_hard_1_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_hard_1_04_u": {
+    "source_label": "meesage_black_075",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_hard_2_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_hard_2_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_hard_2_04_u": {
+    "source_label": "meesage_black_075",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_bright_1_01_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "刺眼的房间……\r\n什么都看不见吗",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_bright_1_02_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "缓和刺眼程度的方法……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_bright_1_03_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "呃……\r\n要怎么做来着……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_bright_2_01_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "对了\r\n用魔法！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_bright_2_02_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "应该有可以缓和\r\n刺眼程度的魔法",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_bright_2_03_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "唔……\r\n是什么颜色来着……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_bright_3_01_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "想起来了！\r\n是黑色！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_bright_3_02_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "能缓和刺眼程度的是\r\n黑色魔法！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_bright_3_03_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "救命！\r\n黑色勇士大人！！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_first_01_prin_u": {
+    "source_label": "meesage_black_075",
+    "message": "这里\r\n到底是什么地方",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_first_02_prin_u": {
+    "source_label": "meesage_black_075",
+    "message": "勇士\r\n快救救我——",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_first_01_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "这里\r\n到底是什么地方呢",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_first_02_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "勇士大人\r\n请快点救我……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_common_1_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "王子和公主\r\n你们还好吗",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_common_1_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "要是平安无事就好了……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_common_1_01_prin_u": {
+    "source_label": "meesage_black_075",
+    "message": "国王和公主\r\n在哪里呢",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_common_1_02_prin_u": {
+    "source_label": "meesage_black_075",
+    "message": "应该没事吧",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_common_1_01_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "国王和王子\r\n在哪里呢",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_common_1_02_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "要是平安无事就好了……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_common_1_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "王国\r\n应该没事吧",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_common_2_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "唔……\r\n加油啊勇士们",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_common_2_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "正是时候！\r\n使用魔法！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_common_2_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "叽里咕噜……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_common_3_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_common_3_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_common_4_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "把我们劫走的\r\n家伙们……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_common_4_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "到底\r\n想做什么啊",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_common_4_01_prin_u": {
+    "source_label": "meesage_black_075",
+    "message": "把我们劫走的\r\n家伙们……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_common_4_02_prin_u": {
+    "source_label": "meesage_black_075",
+    "message": "到底\r\n想做什么啊",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_common_4_01_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "把我们劫走的\r\n它们……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_common_4_02_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "到底\r\n想做什么呢",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_common_5_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "可恶的幽灵们\r\n还真棘手啊……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_common_5_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "希望你别放弃\r\n继续战斗来救我",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_common_6_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "（国王）\r\n唔唔，好冷……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_common_6_01_prin_u": {
+    "source_label": "meesage_black_075",
+    "message": "（王子）\r\n唔唔，好冷……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_common_6_01_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "（公主）\r\n唔唔，好冷……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_common_6_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "希望能用红色魔法\r\n来取暖……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_common_2_01_prin_u": {
+    "source_label": "meesage_black_075",
+    "message": "唔……\r\n加油勇士！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_common_2_02_prin_u": {
+    "source_label": "meesage_black_075",
+    "message": "正是时候！！\r\n趁这时用合体剑！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_common_2_03_prin_u": {
+    "source_label": "meesage_black_075",
+    "message": "叽里咕噜……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_common_15_01_prin_u": {
+    "source_label": "meesage_black_075",
+    "message": "有幽灵\r\n绑着一圈圈的绷带",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_common_15_02_prin_u": {
+    "source_label": "meesage_black_075",
+    "message": "看上去受了重伤很辛苦的样子……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_common_9_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "（国王）\r\n口渴了……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_common_9_01_prin_u": {
+    "source_label": "meesage_black_075",
+    "message": "（王子）\r\n口渴了……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_common_9_01_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "（公主）\r\n口渴了……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_common_9_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "用蓝色魔法\r\n变出水来……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_common_15_01_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "石头人偶\r\n是怎么动起来的呢？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_common_15_02_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "真不可思议",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_common_11_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_common_11_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_common_2_01_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "唔……\r\n加油勇士大人！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_common_2_02_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "趁现在\r\n使用合体魔法！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_common_2_03_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "叽里咕噜……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_common_5_01_prin_u": {
+    "source_label": "meesage_black_075",
+    "message": "想把史莱姆当成枕头",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_common_5_02_prin_u": {
+    "source_label": "meesage_black_075",
+    "message": "软软乎乎的\r\n好像很舒服……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_common_5_01_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "穿着铠甲的幽灵\r\n正看着我！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_common_5_02_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "要是白马骑士大人的话\r\n就好了……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_common_15_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "居然挥舞镰刀！\r\n要是打到我可怎么办！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_common_15_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "真是乱世啊",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_lastghost_1_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "只要打倒这个幽灵\r\n就能拯救王国了！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_lastghost_2_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "（国王）\r\n唔唔……好恶心……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_lastghost_2_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "勇士啊快来救我！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_lastghost_3_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "（国王）\r\n总觉得有股腥味……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_lastghost_4_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "（国王）\r\n又大又强的幽灵！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_lastghost_4_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "但是，一定能打倒它！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_lastghost_5_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "（国王）\r\n这、这个幽灵！？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_lastghost_5_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "这家伙是幽灵们的\r\n老大！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_lastghost_5_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "还是一如既往长着\r\n一副吓人的脸啊！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_lastboss_1_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "巨大的翅膀和钩爪……\r\n简直就像巨大的鸟……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_lastboss_2_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "虽然敌人很可怕\r\n但我相信一定能打倒它！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_lastboss_3_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "（国王）\r\n这真的是最后的战斗……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_lastboss_3_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "只要不放弃\r\n就一定能胜利！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_lastboss_6_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "（国王）\r\n好、好痛苦……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_lastboss_6_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "快点，来救我……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_lastboss_7_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "从这么高的地方掉下去\r\n真是不敢想像啊……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_lastboss_7_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "开始头晕目眩了……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_heronothing_1_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "（国王）\r\n勇士怎么也不出现……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_heronothing_1_01_prin_u": {
+    "source_label": "meesage_black_075",
+    "message": "（王子）\r\n勇士怎么也不出现……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_heronothing_1_01_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "（公主）\r\n勇士大人怎么也不出现……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_heronothing_1_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "希望你能通过瞬缘连接\r\n召集勇士",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_heronothing_1_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "或许也可以用\r\n游戏币呼唤勇士大人",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_heronothing_1_04_u": {
+    "source_label": "meesage_black_075",
+    "message": "拜托了……快来救我！！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_heronothing_1_02_prin_u": {
+    "source_label": "meesage_black_075",
+    "message": "通过瞬缘连接\r\n召集勇士！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_heronothing_1_03_prin_u": {
+    "source_label": "meesage_black_075",
+    "message": "或许也可以用\r\n游戏币呼唤勇士",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_heronothing_1_02_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "请通过瞬缘连接\r\n召集勇士大人",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_heronothing_1_03_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "或许也可以用\r\n游戏币呼唤勇士大人",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_heronothing_1_04_pris_u": {
+    "source_label": "meesage_black_075",
+    "message": "拜托了……请快来救我……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_heronothing_2_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "（国王）\r\n唔唔……没有勇士吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_heronothing_2_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "希望你能通过瞬缘连接\r\n召集勇士",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_heronothing_2_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "或者用游戏币\r\n呼唤勇士",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_heronothing_2_04_u": {
+    "source_label": "meesage_black_075",
+    "message": "快来救我……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_heronothing_3_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "（国王）\r\n勇士啊希望你们快来！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_heronothing_3_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "能不能通过瞬缘连接\r\n帮我召集勇士？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_heronothing_3_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "用游戏币\r\n雇佣也行喔",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hint_heronothing_3_04_u": {
+    "source_label": "meesage_black_075",
+    "message": "拜托了，快点\r\n打倒这家伙！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  }
+}

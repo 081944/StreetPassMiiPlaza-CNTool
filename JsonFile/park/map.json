@@ -1,0 +1,247 @@
+{
+  "map_logo": {
+    "source_label": "std_black",
+    "message": "瞬缘地图",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "map_japan": {
+    "source_label": "std_black",
+    "message": "日本",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "map_newarea_info_u": {
+    "source_label": "map_new",
+    "message": "第一次来到这个地区！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "map_new_edge"
+  },
+  "map_newarea_info_u_sdw": {
+    "source_label": "map_new",
+    "message": "第一次来到这个地区！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "map_num_back"
+  },
+  "map_newnation_info_u": {
+    "source_label": "map_new",
+    "message": "第一次来到这个国家！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "map_new_edge"
+  },
+  "map_newnation_info_u_sdw": {
+    "source_label": "map_new",
+    "message": "第一次来到这个国家！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "map_num_back"
+  },
+  "map_newcountry_name_u": {
+    "source_label": "map_country",
+    "message": "[0]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "map_newarea_name_u": {
+    "source_label": "map_area",
+    "message": "[0]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "map_area_total": {
+    "source_label": "map_area_num",
+    "message": "地区数量",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "map_num"
+  },
+  "map_area_total_back": {
+    "source_label": "map_area_num",
+    "message": "地区数量",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "map_num_back"
+  },
+  "map_area_num": {
+    "source_label": "map_area_num",
+    "message": "[0]",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "map_num"
+  },
+  "map_area_num_back": {
+    "source_label": "map_area_num",
+    "message": "[0]",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "map_num_back"
+  },
+  "map_no_map_gate": {
+    "source_label": "map_nodata",
+    "message": "没有地图",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "map_no_map": {
+    "source_label": "std_black",
+    "message": "没有地图",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "map_no_confirm_info_u": {
+    "source_label": "std_black",
+    "message": "???",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_map_op_01_u": {
+    "source_label": "std_green_mid",
+    "message": "在瞬缘地图中…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_map_op_02_u": {
+    "source_label": "std_green_mid",
+    "message": "通过瞬缘而来的\r\nMii的地区信息…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_map_op_03_u": {
+    "source_label": "std_green_mid",
+    "message": "可以看到逐渐被填满颜色的地图",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_map_op_04_u": {
+    "source_label": "std_green_mid",
+    "message": "与许多来自不同地区的人\r\n瞬缘而遇",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_map_op_05_u": {
+    "source_label": "std_green_mid",
+    "message": "让白色的地图\r\n逐渐被填满颜色吧！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "map_repeat_": {
+    "source_label": "map_area_num",
+    "message": "##",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "map_num"
+  },
+  "map_repeat_time": {
+    "source_label": "map_area_num",
+    "message": "× [0]",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "map_num"
+  },
+  "map_repeat_time_edge": {
+    "source_label": "map_area_num",
+    "message": "× [0]",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "map_num_back"
+  },
+  "dlg_map_clear_00": {
+    "source_label": "std_green_mid",
+    "message": "恭喜你\r\n制霸了日本的所有地区！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_map_clear_01": {
+    "source_label": "std_green_mid",
+    "message": "其实…\r\n只有日本的地图…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_map_clear_02": {
+    "source_label": "std_green_mid",
+    "message": "可以反复填色！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_map_clear_03": {
+    "source_label": "std_green_mid",
+    "message": "在日本地图显示的界面中\r\n按下键…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_map_clear_04": {
+    "source_label": "std_green_mid",
+    "message": "再重新填色一次吧！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_map_repeat_caption_00": {
+    "source_label": "std_white_mid",
+    "message": "再来一次",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_map_repeat_00": {
+    "source_label": "std_green_mid",
+    "message": "要再重新填色一次\r\n瞬缘地图（日本）吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_map_repeat_yes_00": {
+    "source_label": "std_gray_mid",
+    "message": "再来一次！",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_map_repeat_no_00": {
+    "source_label": "std_gray_mid",
+    "message": "算了吧",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_map_repeat_01": {
+    "source_label": "std_green_mid",
+    "message": "会从头开始\r\n你确定吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_map_repeat_yes_01": {
+    "source_label": "std_gray_mid",
+    "message": "好啊！",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_map_repeat_no_01": {
+    "source_label": "std_gray_mid",
+    "message": "那还是算了…",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  }
+}

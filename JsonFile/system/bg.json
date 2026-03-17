@@ -1,0 +1,226 @@
+{
+  "home_menuT": {
+    "source_label": "bg_home_menu",
+    "message": "按返回HOME菜单",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "commandRT_00": {
+    "source_label": "std_white_mid",
+    "message": "OK",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "commandRT_01": {
+    "source_label": "std_white_mid",
+    "message": "返回",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "commandLT_00": {
+    "source_label": "std_white_mid",
+    "message": "选择",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "markRT_00": {
+    "source_label": "std_white",
+    "message": "",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "markRT_01": {
+    "source_label": "std_white",
+    "message": "",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "markLT_00": {
+    "source_label": "std_white",
+    "message": "",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "markLT_01": {
+    "source_label": "std_white",
+    "message": "",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "markLT_02": {
+    "source_label": "std_white",
+    "message": "",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "gamecoin_txt_00": {
+    "source_label": "bg_bottom",
+    "message": "游戏币",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "gamecoin_txt_01": {
+    "source_label": "bg_bottom",
+    "message": "[0]枚",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "piece_txt_00": {
+    "source_label": "bg_bottom",
+    "message": "收集到的拼图",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "piece_txt_01": {
+    "source_label": "bg_bottom",
+    "message": "[0]/[1]",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "traveler_txt_00": {
+    "source_label": "bg_bottom",
+    "message": "遇到的旅人",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "traveler_txt_01": {
+    "source_label": "bg_bottom",
+    "message": "[0]人",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "braveman_txt_00": {
+    "source_label": "bg_bottom",
+    "message": "来救助的勇士",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "braveman_txt_01": {
+    "source_label": "bg_bottom",
+    "message": "[0]人",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "room_txt_00": {
+    "source_label": "bg_bottom",
+    "message": "已突破的房间",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "room_txt_10": {
+    "source_label": "bg_bottom",
+    "message": "已攻破的房间",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "room_txt_01": {
+    "source_label": "bg_bottom",
+    "message": "[0]",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "room_txt_02": {
+    "source_label": "bg_bottom",
+    "message": "全部",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "colon_00": {
+    "source_label": "bg_bottom",
+    "message": ":",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "colon_01": {
+    "source_label": "bg_bottom",
+    "message": ":",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "colon_02": {
+    "source_label": "bg_bottom",
+    "message": ":",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "cmn_save_d": {
+    "source_label": "bg_home_menu",
+    "message": "正在保存……请不要关闭电源",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "cmn_putback_d": {
+    "source_label": "gate_low",
+    "message": "将手写笔\r\n放回主机里吧！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "cmn_putback_greeting_d": {
+    "source_label": "gate_low",
+    "message": "将手写笔放回主机里吧\r\n用选择问候表情",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_command_00": {
+    "source_label": "std_white_mid",
+    "message": "播放",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_command_01": {
+    "source_label": "std_white_mid",
+    "message": "停止",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_command_02": {
+    "source_label": "std_white_mid",
+    "message": "BGM设定",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_command_03": {
+    "source_label": "std_white_mid",
+    "message": "BGM解除",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_map_command_02": {
+    "source_label": "std_white_mid",
+    "message": "再来一圈",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  }
+}

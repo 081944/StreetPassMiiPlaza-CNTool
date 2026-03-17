@@ -1,0 +1,2655 @@
+{
+  "dlg_soundtest_op_00": {
+    "source_label": "std_green_mid",
+    "message": "在音乐列表里……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_op_01": {
+    "source_label": "std_green_mid",
+    "message": "可以听\r\n瞬缘Mii广场的音乐",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_op_02": {
+    "source_label": "std_green_mid",
+    "message": "请试着仔细听\r\n你喜爱的音乐",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_text": {
+    "source_label": "sound_text",
+    "message": "[0]",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "sound_text_edge"
+  },
+  "dlg_soundtest_list_text_sdw": {
+    "source_label": "sound_text",
+    "message": "[0]",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "sound_text_sdw_edge"
+  },
+  "dlg_soundtest_list_00_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘Mii广场\r\n入口",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_01_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘Mii广场\r\n主题曲 Ver.1",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_02_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘Mii广场\r\n主题曲 Ver.2",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_03_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘Mii广场\r\n主题曲 Ver.3",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_04_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘Mii广场\r\n主题曲 Ver.4",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_05_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘拼图\r\n标题",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_06_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘拼图\r\n收集到的拼图",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_07_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘传说\r\n标题",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_08_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘传说\r\n面板完成",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_09_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘拼图\r\n所有面板完成",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_12_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘传说\r\n本次的成果",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_13_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘传说\r\n王宫的主题",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_14_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘传说\r\n被劫了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_15_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘传说\r\n被俘的Mii",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_16_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘传说\r\n黑暗的房间",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_17_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘传说\r\n出击",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_18_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘传说\r\n战斗吧！勇士啊！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_19_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘传说\r\n继续战斗吧！勇士啊！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_20_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘传说\r\n铠甲魔王",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_21_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘传说\r\n最后的幽灵",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_22_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘传说\r\n结局",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_23_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘传说Ⅱ\r\n标题",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_24_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘传说Ⅱ\r\n出击 Ver.1",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_25_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘传说Ⅱ\r\n进一步战斗吧！勇士啊！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_26_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘传说Ⅱ\r\n本次的成果",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_27_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘传说Ⅱ\r\n拯救世界吧！勇士啊！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_28_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘传说Ⅱ\r\n铠甲大魔王",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_29_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘传说Ⅱ\r\n黑暗之王",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_30_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘传说Ⅱ\r\n结局",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_31_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘Mii广场\r\n主题曲 Ver.5",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_32_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘Mii广场\r\n主题曲 Ver.6",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_33_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘Mii广场\r\n主题曲 Ver.7",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_34_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘传说Ⅱ\r\n出击 Ver.2",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_35_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘传说Ⅱ\r\n出击 Ver.3",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_36_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘传说Ⅱ\r\n出击 Ver.4",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_37_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘Mii广场\r\n兔子售货员",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_38_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘Mii广场\r\n瞬缘生日",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_39_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘Mii广场\r\nVIP贵宾室",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgSht_00_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘射击\r\n标题",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgSht_01_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘射击\r\n白金海滩",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgSht_02_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘射击\r\n沙丘守望城堡",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgSht_03_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘射击\r\n蓝塔",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgSht_04_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘射击\r\n德洛克遗迹",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgSht_05_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘射击\r\n保护！Mii部队",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgSht_06_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘射击\r\n尼洛克遗迹",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgSht_07_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘射击\r\n骨头游行",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgSht_08_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘射击\r\n骨头过山车",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgSht_09_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘射击\r\n骨头轮盘",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgSht_10_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘射击\r\n诺奇拉的巢穴",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgSht_11_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘射击\r\n尤登海沟",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgSht_12_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘射击\r\nG·骨头站1",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgSht_13_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘射击\r\nG·骨头站2",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgSht_14_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘射击\r\n宇宙战舰G·骨头7世号",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgSht_15_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘射击\r\n挡路！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgSht_16_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘射击\r\n放马过来！！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgSht_17_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘射击\r\n黄金·骨头机器人",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgSht_18_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘射击\r\n巡逻",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgSht_19_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘射击\r\n全员集合！？",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgSht_20_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘射击\r\n感谢大家的聚集",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgSht_21_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘射击\r\n舰长的小知识",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgSht_22_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘射击\r\n欢迎来到瞬缘银河",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgSht_23_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘射击\r\n出动！Mii部队",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgSht_24_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘射击\r\n黄金·骨头的主题曲",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgSht_25_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘射击\r\n嘿嘿的问候",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgSht_26_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘射击\r\n苍蝇的悔悟",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgSht_27_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘射击\r\nBoss登场",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgSht_28_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘射击\r\n结局",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFlo_00_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘花园\r\n标题",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFlo_01_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘花园\r\n梦幻之花",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFlo_02_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘花园\r\n花之小镇",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFlo_03_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘花园\r\n花朵照料 开场",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFlo_04_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘花园\r\n花朵照料 开花前",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFlo_05_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘花园\r\n花朵照料 开花后",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFlo_06_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘花园\r\n花之工作室",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFlo_07_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘花园\r\n种子箱",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFlo_08_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘花园\r\n花之笔记",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFlo_09_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘花园\r\n入口",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFlo_10_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘花园\r\n花之中心",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFlo_11_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘花园\r\n花盆柜台",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFlo_12_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘花园\r\n工作柜台",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFlo_13_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘花园\r\n杂货柜台",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFlo_14_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘花园\r\n庭院咨询柜台",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFlo_15_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘花园\r\n选择庭院",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFlo_16_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘花园\r\n初始庭院",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFlo_17_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘花园\r\n简约庭院 茶色",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFlo_18_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘花园\r\n马赛克庭院",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFlo_19_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘花园\r\n简约庭院",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFlo_20_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘花园\r\n自然庭院",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFlo_21_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘花园\r\n露台庭院",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFlo_22_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘花园\r\n阳光房庭院",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFlo_23_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘花园\r\n欧式庭院",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFlo_25_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘花园\r\n本次报告",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFlo_27_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘花园\r\n大家的庭院",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFlo_29_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘花园\r\n盛开的梦幻之花",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFlo_30_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘花园\r\n盛开的新花",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFlo_31_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘花园\r\n盛开的新颜色之花",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFlo_32_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘花园\r\n盛开的花",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFlo_33_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘花园\r\n花之大师的帽子",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFlo_34_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘花园\r\n花之大师",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFlo_35_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘花园\r\n结局",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFlo_36_u": {
+    "source_label": "sound_text",
+    "message": "瞬缘花园\r\n种子柜台",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgPzd_Title1": {
+    "source_label": "sound_text",
+    "message": "瞬缘迷宫\r\n标题 Ver.1",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgPzd_Title2": {
+    "source_label": "sound_text",
+    "message": "瞬缘迷宫\r\n标题 Ver.2",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgPzd_Title3": {
+    "source_label": "sound_text",
+    "message": "瞬缘迷宫\r\n标题 Ver.3",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgPzd_Tips": {
+    "source_label": "sound_text",
+    "message": "瞬缘迷宫\r\n建议",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgPzd_Mii": {
+    "source_label": "sound_text",
+    "message": "瞬缘迷宫\r\n聚集的Mii们",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgPzd_Floor1": {
+    "source_label": "sound_text",
+    "message": "瞬缘迷宫\r\n西式房间",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgPzd_Floor2": {
+    "source_label": "sound_text",
+    "message": "瞬缘迷宫\r\n木质房间",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgPzd_Floor3": {
+    "source_label": "sound_text",
+    "message": "瞬缘迷宫\r\n石制房间",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgPzd_Floor4": {
+    "source_label": "sound_text",
+    "message": "瞬缘迷宫\r\n贵族们的房间",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgPzd_Floor5": {
+    "source_label": "sound_text",
+    "message": "瞬缘迷宫\r\n恐怖的房间",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgPzd_Event": {
+    "source_label": "sound_text",
+    "message": "瞬缘迷宫\r\n事件发生",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgPzd_Battle_N": {
+    "source_label": "sound_text",
+    "message": "瞬缘迷宫\r\n战斗开始！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgPzd_Battle_B": {
+    "source_label": "sound_text",
+    "message": "瞬缘迷宫\r\n对决！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgPzd_Battle_L": {
+    "source_label": "sound_text",
+    "message": "瞬缘迷宫\r\n最后的战斗！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgPzd_Result_W": {
+    "source_label": "sound_text",
+    "message": "瞬缘迷宫\r\n胜利",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgPzd_Result_L": {
+    "source_label": "sound_text",
+    "message": "瞬缘迷宫\r\n失败",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgPzd_Puzzle": {
+    "source_label": "sound_text",
+    "message": "瞬缘迷宫\r\n拼图组合1",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgPzd_Puzzle2": {
+    "source_label": "sound_text",
+    "message": "瞬缘迷宫\r\n拼图组合2",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgPzd_Staffroll": {
+    "source_label": "sound_text",
+    "message": "瞬缘迷宫\r\n结局",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgPzd_OP1": {
+    "source_label": "sound_text",
+    "message": "瞬缘迷宫\r\n通往洋馆的道路",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgPzd_OP2": {
+    "source_label": "sound_text",
+    "message": "瞬缘迷宫\r\n逼近的谜之手",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgPzd_OP3": {
+    "source_label": "sound_text",
+    "message": "瞬缘迷宫\r\n充满危险！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgPzd_Coin": {
+    "source_label": "sound_text",
+    "message": "瞬缘迷宫\r\n助手登场？！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgPzd_Ending1": {
+    "source_label": "sound_text",
+    "message": "瞬缘迷宫\r\n结局 千钧一发",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgPzd_Ending2": {
+    "source_label": "sound_text",
+    "message": "瞬缘迷宫\r\n结局 晴朗的洋馆",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgPzd_JIN_Item": {
+    "source_label": "sound_text",
+    "message": "瞬缘迷宫\r\n发现宝藏！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgPzd_JIN_LevelUp": {
+    "source_label": "sound_text",
+    "message": "瞬缘迷宫\r\n升级！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgPzd_JIN_Mii": {
+    "source_label": "sound_text",
+    "message": "瞬缘迷宫\r\n同行者",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgPzd_JIN_MaxUp": {
+    "source_label": "sound_text",
+    "message": "瞬缘迷宫\r\n最大等级提升！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgPzd_JIN_FClear": {
+    "source_label": "sound_text",
+    "message": "瞬缘迷宫\r\n楼层通关",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgPzd_JIN_MGStart": {
+    "source_label": "sound_text",
+    "message": "瞬缘迷宫\r\n小游戏开始",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgPzd_JIN_MGClear": {
+    "source_label": "sound_text",
+    "message": "瞬缘迷宫\r\n小游戏通关！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgPzd_JIN_Perfect": {
+    "source_label": "sound_text",
+    "message": "瞬缘迷宫\r\n楼层完美通关",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgPzd_PlayResult": {
+    "source_label": "sound_text",
+    "message": "瞬缘迷宫\r\n本次成果",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgBtl_BGM_TITLE": {
+    "source_label": "sound_text",
+    "message": "瞬缘合战\r\n标题",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgBtl_BGM_PROLOGUE": {
+    "source_label": "sound_text",
+    "message": "瞬缘合战\r\n从今天起成为国王",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgBtl_BGM_ENDING": {
+    "source_label": "sound_text",
+    "message": "瞬缘合战\r\n大家的国王",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgBtl_BGM_STAFF": {
+    "source_label": "sound_text",
+    "message": "瞬缘合战\r\n结局",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgBtl_BGM_MENU": {
+    "source_label": "sound_text",
+    "message": "瞬缘合战\r\n一直在等你",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgBtl_BGM_SHUTUGEKI": {
+    "source_label": "sound_text",
+    "message": "瞬缘合战\r\n您的出番",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgBtl_BGM_BOSS_CHOHATU": {
+    "source_label": "sound_text",
+    "message": "瞬缘合战\r\n决战！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgBtl_BGM_AREA1_EU": {
+    "source_label": "sound_text",
+    "message": "瞬缘合战\r\n夺取国家的主题1",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgBtl_BGM_AREA2_JP": {
+    "source_label": "sound_text",
+    "message": "瞬缘合战\r\n夺取国家的主题2",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgBtl_BGM_AREA3_SF": {
+    "source_label": "sound_text",
+    "message": "瞬缘合战\r\n夺取国家的主题3",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgBtl_BGM_AREA4_AL": {
+    "source_label": "sound_text",
+    "message": "瞬缘合战\r\n最后的夺取国家主题",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgBtl_BGM_JOUSHU": {
+    "source_label": "sound_text",
+    "message": "瞬缘合战\r\n敌人的挑衅",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgBtl_JG_JOUSHU": {
+    "source_label": "sound_text",
+    "message": "瞬缘合战\r\n爷爷的礼物",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgBtl_JG_RANKUP": {
+    "source_label": "sound_text",
+    "message": "瞬缘合战\r\n等级提升！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgBtl_JG_TASSEI": {
+    "source_label": "sound_text",
+    "message": "瞬缘合战\r\n达成！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgBtl_JG_TURN_WIN": {
+    "source_label": "sound_text",
+    "message": "瞬缘合战\r\n胜利",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgBtl_JG_TURN_LOSE": {
+    "source_label": "sound_text",
+    "message": "瞬缘合战\r\n失败",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgBtl_JG_RESOULT_WIN_L": {
+    "source_label": "sound_text",
+    "message": "瞬缘合战\r\n欢呼胜利",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgBtl_JG_RESOULT_LOSE_L": {
+    "source_label": "sound_text",
+    "message": "瞬缘合战\r\n投降",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgBtl_JG_KUNITORI_OK": {
+    "source_label": "sound_text",
+    "message": "瞬缘合战\r\n攻略",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgBtl_JG_KUNITORI_NG": {
+    "source_label": "sound_text",
+    "message": "瞬缘合战\r\n认输了",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgBtl_JG_COMPLETE_L": {
+    "source_label": "sound_text",
+    "message": "瞬缘合战\r\n天下统一",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgBtl_BGM_BOSS": {
+    "source_label": "sound_text",
+    "message": "瞬缘合战\r\n最后之王的主题",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgBtl_JG_BATTLESTART": {
+    "source_label": "sound_text",
+    "message": "瞬缘合战\r\n开始战斗！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgBtl_JG_ATARI": {
+    "source_label": "sound_text",
+    "message": "瞬缘合战\r\n有备无患",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgBtl_JG_KESSEN": {
+    "source_label": "sound_text",
+    "message": "瞬缘合战\r\n帝王降临",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgBtl_BGM_PROLOGUE2": {
+    "source_label": "sound_text",
+    "message": "瞬缘合战\r\n这可不行",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgBtl_BGM_PROLOGUE3": {
+    "source_label": "sound_text",
+    "message": "瞬缘合战\r\n目标是！天下统一！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgBtl_BGM_BOSS_LAST": {
+    "source_label": "sound_text",
+    "message": "瞬缘合战\r\n最后之王的最终主题",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgBtl_JG_NINJA": {
+    "source_label": "sound_text",
+    "message": "瞬缘合战\r\n忍者登场",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgBtl_JG_JAKUTAIKA": {
+    "source_label": "sound_text",
+    "message": "瞬缘合战\r\n状态极差…",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgBtl_JG_WIN_BOSS": {
+    "source_label": "sound_text",
+    "message": "瞬缘合战\r\n打倒帝王了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgBtl_JG_GOUKETU": {
+    "source_label": "sound_text",
+    "message": "瞬缘合战\r\n豪杰登场",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_premium_not_": {
+    "source_label": "nil",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_premium_not_cap": {
+    "source_label": "std_white_mid",
+    "message": "瞬缘Mii广场高级版",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_premium_not_00": {
+    "source_label": "std_green_mid",
+    "message": "如果您购买了瞬缘Mii广场高级版…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_premium_not_01": {
+    "source_label": "std_green_mid",
+    "message": "您对瞬缘Mii广场高级版感兴趣吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_premium_not_outline_00": {
+    "source_label": "std_green_mid",
+    "message": "可以将下屏画面显示的曲\r\n设置为广场的BGM",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_premium_ask": {
+    "source_label": "std_gray_mid",
+    "message": "是的",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_premium_ask_not": {
+    "source_label": "std_gray_mid",
+    "message": "不需要",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_premium_cec_off": {
+    "source_label": "std_green_mid",
+    "message": "如果不将瞬缘连接设置为“启用！”\r\n则无法选择",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_premium_not_euro": {
+    "source_label": "std_green_mid",
+    "message": "此功能瞬缘Mii广场高级版",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_00": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n标题（白天）",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_01": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n标题（夜晚）",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_02": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n流浪的钓鱼人",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_03": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n钓鱼日志",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_04": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n欢迎来到瞬缘群岛",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_05": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n第一次钓鱼",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_06": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n一起去钓鱼吧",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_07": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n船上的闲聊",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_08": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n科佩拉的父亲",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_09": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n出发去钓鱼！第1部分",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_10": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n出发去钓鱼！第2部分",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_11": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n出发去钓鱼！第3部分",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_12": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n出发去远方的岛屿！第1部分",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_13": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n出发去远方的岛屿！第2部分",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_14": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n出发去远方的岛屿！第3部分",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_15": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n新的钓鱼地点",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_16": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n钓鱼吧！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_17": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n钓大鱼吧！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_18": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n钓超大鱼吧！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_19": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n钓梦幻之鱼吧！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_20": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n狂热时间！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_21": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n大丰收！！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_22": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n钓到了垃圾…",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_23": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n钓到鱼了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_24": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n钓到大鱼了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_25": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n钓到超大鱼了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_26": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n钓到梦幻之鱼了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_27": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n今天的成果",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_28": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n科佩拉的俱乐部",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_29": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n来自宇宙的客人",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_30": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n结局",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_31": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n肖帕纳岩场",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_32": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n塞塞拉河",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_33": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n库里约湖",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_34": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n科恩佩基海巡游",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_35": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n伊莉埃纳海滩",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_36": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n科莫雷池塘",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_37": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n库塔维尔码头",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_38": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n诺多卡纳湖",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_39": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n奥沃罗河",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_40": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n基根海岸",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_41": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n顿滕沼泽",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_42": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n西格雷河",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_43": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n穆茨诺哈码头",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_44": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n科里海巡游",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_45": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n萨扎纳米纳海滩",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_46": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n西托西托岩场",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_47": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n帕拉图克湖",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_48": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n西奇塔沼泽",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_49": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n科约米戈罗河",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_50": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n斯米基里湖",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_51": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n阿萨莫码头",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_52": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n尤福德池塘",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_53": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n恩姆湖",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_54": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n凯留河",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_55": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n基里吉里湖",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_56": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n卡西米纳沼泽",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_57": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n里尤希海巡游",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_58": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n安杰拉帕码头",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_59": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n科汉湖",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_60": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n尤科克河",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_61": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n尼蒂博岩场",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_62": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n希罗海巡游",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_63": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n尤亚米湖",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_64": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n尤纳吉海滩",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_65": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n奥马加特湖",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_66": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n埃格雷塔海岸",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_67": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n希格雷特海巡游",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_68": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n马吉夸纳海滩",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_69": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n塔索加雷河",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_70": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n奥罗拉海巡游",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_71": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n尼吉罗海巡游",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_72": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n凯祖里海岸洞窟",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_73": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n巴克夫河",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_74": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n西盖尔丛林",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_75": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n托德洛克海巡游",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_76": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n希斯伊海巡游",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_77": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n西诺图克河",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_78": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n米图里丛林",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_79": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n斯威伦河",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_80": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n秘密洞窟",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_81": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n简单的水族箱",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_82": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n深蓝色的水族箱",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_83": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n天堂般的水族箱",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_84": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n绿色的水族箱",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_85": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n宝藏水族箱",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_86": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n亚特兰蒂斯水族箱",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgFsh_87": {
+    "source_label": "sound_text",
+    "message": "瞬缘钓鱼\r\n银河水族箱",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgZmb_00": {
+    "source_label": "sound_text",
+    "message": "瞬缘僵尸\r\n消灭僵尸！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgZmb_01": {
+    "source_label": "sound_text",
+    "message": "瞬缘僵尸\r\n逼近的僵尸",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgZmb_02": {
+    "source_label": "sound_text",
+    "message": "瞬缘僵尸\r\n要找的东西在哪里",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgZmb_03": {
+    "source_label": "sound_text",
+    "message": "瞬缘僵尸\r\n带着逃跑吧",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgZmb_04": {
+    "source_label": "sound_text",
+    "message": "瞬缘僵尸\r\n对决吧！！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgZmb_05": {
+    "source_label": "sound_text",
+    "message": "瞬缘僵尸\r\n满是僵尸的日常",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgZmb_06": {
+    "source_label": "sound_text",
+    "message": "瞬缘僵尸\r\n啊，出现了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgZmb_07": {
+    "source_label": "sound_text",
+    "message": "瞬缘僵尸\r\n打倒一个又一个",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgZmb_08": {
+    "source_label": "sound_text",
+    "message": "瞬缘僵尸\r\n辛苦了",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgZmb_09": {
+    "source_label": "sound_text",
+    "message": "瞬缘僵尸\r\n导航与被导航",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgZmb_10": {
+    "source_label": "sound_text",
+    "message": "瞬缘僵尸\r\n谢幕",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgZmb_11": {
+    "source_label": "sound_text",
+    "message": "瞬缘僵尸\r\n赛马德博士登场",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgZmb_12": {
+    "source_label": "sound_text",
+    "message": "瞬缘僵尸\r\n世界终结的开始",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgZmb_13": {
+    "source_label": "sound_text",
+    "message": "瞬缘僵尸\r\n你是僵尸吗？",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgZmb_14": {
+    "source_label": "sound_text",
+    "message": "瞬缘僵尸\r\n第一次遇到僵尸",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgZmb_15": {
+    "source_label": "sound_text",
+    "message": "瞬缘僵尸\r\n迎战吧！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgZmb_16": {
+    "source_label": "sound_text",
+    "message": "瞬缘僵尸\r\n和平的日常",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgZmb_17": {
+    "source_label": "sound_text",
+    "message": "瞬缘僵尸\r\nMAXIMUM饮料M",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgZmb_18": {
+    "source_label": "sound_text",
+    "message": "瞬缘僵尸\r\nMAXIMUM饮料Z",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgZmb_19": {
+    "source_label": "sound_text",
+    "message": "瞬缘僵尸\r\n大家一起跳舞",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgZmb_20": {
+    "source_label": "sound_text",
+    "message": "瞬缘僵尸\r\n世界僵尸化计划",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgZmb_21": {
+    "source_label": "sound_text",
+    "message": "瞬缘僵尸\r\n僵尸骚动告一段落",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgTrd_00": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！股票交易员\r\n目标是成为一流交易员！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgTrd_01": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！股票交易员\r\n独自工作也没问题",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgTrd_02": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！股票交易员\r\n股票交易到底是什么呢？",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgTrd_03": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！股票交易员\r\n直接准确预测吧",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgTrd_04": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！股票交易员\r\n开始日内交易！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgTrd_05": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！股票交易员\r\n请教教我，卡布奇诺",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgTrd_06": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！股票交易员\r\n该选哪个好呢？",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgTrd_07": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！股票交易员\r\n稍微休息片刻",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgTrd_08": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！股票交易员\r\n干劲十足地开始吧！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgTrd_09": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！股票交易员\r\n在意的结果如何？",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgTrd_10": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！股票交易员\r\n路途还很漫长",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgTrd_11": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！股票交易员\r\n大量收集吧",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgTrd_12": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！股票交易员\r\n您手头没有持股吗~？",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgTrd_13": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！股票交易员\r\n你是最棒的股票交易员",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgTrd_14": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！股票交易员\r\n一流交易员今天也要出发",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgCar_00": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！轨道车\r\n准备好了吗？",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgCar_01": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！轨道车\r\n开始的预感",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgCar_02": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！轨道车\r\n先试着做做看吧！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgCar_03": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！轨道车\r\n昨日的敌人是今日的朋友",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgCar_04": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！轨道车\r\n目标是冠军！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgCar_05": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！轨道车\r\n状态如何？",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgCar_06": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！轨道车\r\n只为追求唯一的目标",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgCar_07": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！轨道车\r\n通往冠军之路",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgCar_08": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！轨道车\r\n享受赛道",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgCar_09": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！轨道车\r\n童话森林",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgCar_10": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！轨道车\r\n起伏山脉",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgCar_11": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！轨道车\r\n旋转沙漠",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgCar_12": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！轨道车\r\n分支街道",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgCar_13": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！轨道车\r\n飞驰！快餐赛道",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgCar_14": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！轨道车\r\n蹦跳天空之路",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgCar_15": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！轨道车\r\n路途遥远",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgCar_16": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！轨道车\r\n还算不错吧？",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgCar_17": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！轨道车\r\n冠军已收入囊中！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgCar_18": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！轨道车\r\n激战！世界冠军！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgCar_19": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！轨道车\r\n纵横无阻！宇宙赛道",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgCar_20": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！轨道车\r\n战斗结束……",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgCar_21": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！轨道车\r\n新冠军诞生",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgChf_00": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！勇者食堂\r\n早晨的标题画面",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgChf_01": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！勇者食堂\r\n开场",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgChf_02": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！勇者食堂\r\n开始烹饪！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgChf_03": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！勇者食堂\r\n食谱书",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgChf_04": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！勇者食堂\r\n勇者新闻",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgChf_05": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！勇者食堂\r\n请收下食材！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgChf_06": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！勇者食堂\r\n美味地用餐！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgChf_07": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！勇者食堂\r\n愉快地用餐！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgChf_08": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！勇者食堂\r\n嗯…这顿饭…",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgChf_09": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！勇者食堂\r\n料理完成",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgChf_10": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！勇者食堂\r\n夜晚的标题画面",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgChf_11": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！勇者食堂\r\n料理研究",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgChf_12": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！勇者食堂\r\n料理研究 其1",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgChf_13": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！勇者食堂\r\n料理研究 其2",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgChf_14": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！勇者食堂\r\n派对！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgChf_15": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！勇者食堂\r\n制作人员名单",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgNja_00": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！大炮忍者\r\n标题",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgNja_01": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！大炮忍者\r\n妖怪军团复活",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgNja_02": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！大炮忍者\r\n秘传大炮",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgNja_03": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！大炮忍者\r\n前去退治妖怪",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgNja_04": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！大炮忍者\r\n忍者之里",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgNja_05": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！大炮忍者\r\n第一幕",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgNja_06": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！大炮忍者\r\n第二幕",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgNja_07": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！大炮忍者\r\n第三幕",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgNja_08": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！大炮忍者\r\n第四幕",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgNja_09": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！大炮忍者\r\n第五幕",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgNja_10": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！大炮忍者\r\n第六幕",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgNja_11": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！大炮忍者\r\n强敌出现",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgNja_12": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！大炮忍者\r\n机关将军",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgNja_13": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！大炮忍者\r\n正式上阵！！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgNja_14": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！大炮忍者\r\n关卡通关",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgNja_15": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！大炮忍者\r\n暂时撤退",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgNja_16": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！大炮忍者\r\n任务完成",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgNja_17": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！大炮忍者\r\n返回村庄",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgNja_18": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！大炮忍者\r\n结尾",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgExp_01": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！探险队\r\n标题",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgExp_02": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！探险队\r\n开场",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgExp_03": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！探险队\r\n选择探险区域",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgExp_04": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！探险队\r\n任务",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgExp_05": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！探险队\r\n丛林主题",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgExp_06": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！探险队\r\n古代遗迹主题",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgExp_07": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！探险队\r\n雪山主题",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgExp_08": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！探险队\r\n辛苦了",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgExp_09": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！探险队\r\n获得秘宝",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgExp_10": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！探险队\r\n抵达终点",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgExp_11": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！探险队\r\n本次结果",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgExp_12": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！探险队\r\n探险记录",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgExp_13": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！探险队\r\n解锁新区域",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgExp_14": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！探险队\r\n制作人员名单",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_soundtest_list_mgExp_15": {
+    "source_label": "sound_text",
+    "message": "轻松游玩！探险队\r\n结尾",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  }
+}

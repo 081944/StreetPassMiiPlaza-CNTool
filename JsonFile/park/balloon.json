@@ -1,0 +1,492 @@
+{
+  "balloon_": {
+    "source_label": "nil",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "balloon_default": {
+    "source_label": "card_gray_small",
+    "message": "普通的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_thinking": {
+    "source_label": "card_gray_small",
+    "message": "思考中的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_shock": {
+    "source_label": "card_gray_small",
+    "message": "震惊的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_disappointed": {
+    "source_label": "card_gray_small",
+    "message": "失望的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_impatient": {
+    "source_label": "card_gray_small",
+    "message": "焦急的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_shy": {
+    "source_label": "card_gray_small",
+    "message": "害羞的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_black": {
+    "source_label": "card_gray_small",
+    "message": "黑色的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_sleep": {
+    "source_label": "card_gray_small",
+    "message": "说梦话的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_fire": {
+    "source_label": "card_gray_small",
+    "message": "火焰的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_horror": {
+    "source_label": "card_gray_small",
+    "message": "恐怖的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_elegant": {
+    "source_label": "card_gray_small",
+    "message": "优雅的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_fancy": {
+    "source_label": "card_gray_small",
+    "message": "花哨的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_heart": {
+    "source_label": "card_gray_small",
+    "message": "心形的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_twinkle": {
+    "source_label": "card_gray_small",
+    "message": "闪闪发光的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_cake": {
+    "source_label": "card_gray_small",
+    "message": "蛋糕形状的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_travel": {
+    "source_label": "card_gray_small",
+    "message": "旅行的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_themepark": {
+    "source_label": "card_gray_small",
+    "message": "主题公园的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_money": {
+    "source_label": "card_gray_small",
+    "message": "金钱的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_letter": {
+    "source_label": "card_gray_small",
+    "message": "信件的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_note": {
+    "source_label": "card_gray_small",
+    "message": "笔记本的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_masking": {
+    "source_label": "card_gray_small",
+    "message": "胶带的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_craftpaper": {
+    "source_label": "card_gray_small",
+    "message": "牛皮纸的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_lace": {
+    "source_label": "card_gray_small",
+    "message": "蕾丝的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_stripe": {
+    "source_label": "card_gray_small",
+    "message": "条纹的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_dotpattern": {
+    "source_label": "card_gray_small",
+    "message": "圆点图案的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_check": {
+    "source_label": "card_gray_small",
+    "message": "格子的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_mario": {
+    "source_label": "card_gray_small",
+    "message": "马里奥的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_luigi": {
+    "source_label": "card_gray_small",
+    "message": "路易吉的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_peach": {
+    "source_label": "card_gray_small",
+    "message": "碧姬公主的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_yoshi": {
+    "source_label": "card_gray_small",
+    "message": "耀西的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_kinopio": {
+    "source_label": "card_gray_small",
+    "message": "奇诺比奥的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_koopa": {
+    "source_label": "card_gray_small",
+    "message": "库巴的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_dokan": {
+    "source_label": "card_gray_small",
+    "message": "管道的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_stage1_1": {
+    "source_label": "card_gray_small",
+    "message": "1-1关卡的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_hatenablock": {
+    "source_label": "card_gray_small",
+    "message": "问号方块的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_pikmin": {
+    "source_label": "card_gray_small",
+    "message": "皮克敏的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_link": {
+    "source_label": "card_gray_small",
+    "message": "林克的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_princesszelda": {
+    "source_label": "card_gray_small",
+    "message": "塞尔达公主的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_triforce": {
+    "source_label": "card_gray_small",
+    "message": "众神的三角力量2的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_samus": {
+    "source_label": "card_gray_small",
+    "message": "萨姆斯的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_animal_crossing": {
+    "source_label": "card_gray_small",
+    "message": "动物森友会的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_shizue": {
+    "source_label": "card_gray_small",
+    "message": "西施惠的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_kirby": {
+    "source_label": "card_gray_small",
+    "message": "卡比的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_donkey": {
+    "source_label": "card_gray_small",
+    "message": "森喜刚的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_bandbrosp": {
+    "source_label": "card_gray_small",
+    "message": "班卓熊的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_wiiu_pad": {
+    "source_label": "card_gray_small",
+    "message": "Wii U游戏手柄的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_3ds_card": {
+    "source_label": "card_gray_small",
+    "message": "3DS游戏卡带的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_famicon": {
+    "source_label": "card_gray_small",
+    "message": "红白机游戏卡带的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_hanafuda": {
+    "source_label": "card_gray_small",
+    "message": "花牌的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_hyakunin": {
+    "source_label": "card_gray_small",
+    "message": "百人一首的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_mahjong": {
+    "source_label": "card_gray_small",
+    "message": "麻将的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_trump": {
+    "source_label": "card_gray_small",
+    "message": "扑克的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_legend": {
+    "source_label": "card_gray_small",
+    "message": "瞬缘传说对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_piece": {
+    "source_label": "card_gray_small",
+    "message": "收集碎片的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_ticket": {
+    "source_label": "card_gray_small",
+    "message": "帽子票的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_dog": {
+    "source_label": "card_gray_small",
+    "message": "狗的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_cat": {
+    "source_label": "card_gray_small",
+    "message": "猫的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_rabbit": {
+    "source_label": "card_gray_small",
+    "message": "兔子的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_mgSht": {
+    "source_label": "card_gray_small",
+    "message": "瞬缘射击的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_mgFlo": {
+    "source_label": "card_gray_small",
+    "message": "瞬缘花园的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_mgBtl": {
+    "source_label": "card_gray_small",
+    "message": "瞬缘对战的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_mgPzd": {
+    "source_label": "card_gray_small",
+    "message": "瞬缘迷宫的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_mgFsh": {
+    "source_label": "card_gray_small",
+    "message": "瞬缘钓鱼的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_mgZmb": {
+    "source_label": "card_gray_small",
+    "message": "瞬缘僵尸的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_mgCar": {
+    "source_label": "card_gray_small",
+    "message": "轻松游玩！轨道车的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_mgTrd": {
+    "source_label": "card_gray_small",
+    "message": "轻松游玩！股票交易员的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_mgChf": {
+    "source_label": "card_gray_small",
+    "message": "轻松游玩！勇者食堂的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_mgNja": {
+    "source_label": "card_gray_small",
+    "message": "轻松游玩！大炮忍者的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_mgExp": {
+    "source_label": "card_gray_small",
+    "message": "轻松游玩！探险队的对话框",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  }
+}

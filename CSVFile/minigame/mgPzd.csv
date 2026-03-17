@@ -1,0 +1,1137 @@
+Tips0_1_1,さて先生、私たちの目的は この館の[System:Color name="red" ]30階[/System:Color]をめざすことです,那么老师\r\n我们的目标是到达这座建筑的[System:Color name="red" ]30层[/System:Color]
+Tips0_1_2,そのためにはフロアにかくされた [System:Color name="red" ]階段[/System:Color]を見つけださなきゃなりません,为此，我们必须找到隐藏在楼层中的[System:Color name="red" ]楼梯[/System:Color]
+Tips0_1_3,まずは　さっきの[System:Color name="red" ]ピース[/System:Color]をつなげて 調査できる場所を広げていきましょう!,首先，让我们把刚才的[System:Color name="red" ]拼图[/System:Color]连接起来\r\n扩大可以调查的区域吧！
+Tips0_2_1,このちょうしで館を調査して かくされた階段を見つけだしましょう!,让我们继续调查这座建筑\r\n找到隐藏的楼梯吧！
+Tips0_2_2,え？ ピースがもうない？,诶？拼图已经用完了？
+Tips0_2_3,大丈夫です!　この館には私たち以外にも 閉じこめられた人たちがいますから,没关系！这座建筑里除了我们之外\r\n还有其他被困的人
+Tips0_2_4,その人たちと[System:Color name="red" ]すれちがい通信[/System:Color]で出会って ピースをもらっちゃいましょう!,通过[System:Color name="red" ]瞬缘[/System:Color]遇到他们，拿到拼图吧！
+Tips0_3_1,先生　大丈夫ですか？! しっかりしてください!,老师，您没事吧？！\r\n请振作起来！
+Tips0_3_2,オバケに負けると　まだうけとっていない ピースまで全部なくなっちゃうみたいです,如果输给妖怪\r\n似乎连还没收到的拼图都会全部消失
+Tips0_3_3,今は練習なので大丈夫ですが 本番では気をつけてくださいね!　先生!,现在是练习所以没关系\r\n但在正式游戏中请小心！老师！
+Tips0_3_4,せっかくなので、もう一度はじめから おさらいしましょうか,既然有机会\r\n让我们从头再复习一遍吧
+Tips0_4_1,どうやらピースが1枚もないみたいですね…,看来一张拼图都没有了呢…
+Tips0_4_2,閉じこめられてる人たちと[System:Color name="red" ]すれちがい通信[/System:Color]で 出会ってピースをもらいましょう!,通过[System:Color name="red" ]瞬缘[/System:Color]遇到被困的人\r\n拿到拼图吧！
+Tips0_4_3,ゲームコインを使って調査員をよぶのも いいかもしれませんよ!　先生!,使用游戏币召唤调查员\r\n也是个不错的选择！老师！
+Tips0_5_1,[0] 先生! 目が覚めましたか？!,[0] 老师！您醒了吗？！
+Tips0_5_2,え　ここがどこかって？ …31階です,诶？这里是哪里？…31层
+Tips0_5_3,シーラの名推理によると、さっき見たのは すべてマボロシだったみたいです…,根据希拉的名推理\r\n刚才看到的似乎都是幻象…
+Tips0_5_4,あの巨大なオバケにダマされたんですよ! もう　許せません!,我们被那个巨大的妖怪骗了！\r\n真是不可原谅！
+Tips0_5_5,どうやらこの館 本当は[System:Color name="red" ]50階[/System:Color]まであるみたいです,看来这座建筑实际上有[System:Color name="red" ]50层[/System:Color]
+Tips0_5_6,まだまだ道のりは長いですけど いつかきっと　たどりつけるはずです!,虽然路途还很漫长\r\n但我们总有一天一定能到达的！
+Tips0_5_7,それじゃ私は一足お先に調査再開です! けんとうをいのります!,那我就先一步重新开始调查了！祝您好运！
+TutoM_1,ピースをセットしよう,设置拼图
+TutoM_3,部屋をつくろう,创建房间
+TutoM_5,バトル,战斗
+TutoM_10,階段,楼梯
+TutoM_11,クリスタル,水晶
+TutoM_12,武器,武器
+TutoM_13,チャージこうげき,蓄力攻击
+TutoM_14,コンビを組む,组队
+TutoM_15,パズルボックス,拼图盒子
+TutoM_16,新しいフロアに来たら,来到新楼层时
+TutoM_17,ゲームオーバーになったら,游戏结束时
+TutoM_18,武器タイプ,武器类型
+TutoListM_1,ピースをセットしよう その1,设置拼图 第1部分
+TutoListM_2,ピースをセットしよう その2,设置拼图 第2部分
+TutoListM_3,部屋をつくろう その1,创建房间 第1部分
+TutoListM_4,部屋をつくろう その2,创建房间 第2部分
+TutoListM_5,バトル その1,战斗 第1部分
+TutoListM_6,バトル その2,战斗 第2部分
+TutoListM_7,バトル その3,战斗 第3部分
+TutoListM_8,バトル その4,战斗 第4部分
+TutoListM_9,バトル その5,战斗 第5部分
+Tuto1_1,でピースを動かし でピースの回転です,用移动拼图，用旋转拼图
+Tuto1_2,でピースをその場に セットできます,按可以将拼图设置在当前位置
+Tuto1_3,まずは今いる部屋の前に ピースをセットしてみましょうか!,首先，让我们在当前房间前设置拼图吧！
+Tuto2_1,ピースをセットすると その形の[System:Color name="red" ]ろうか[/System:Color]ができて…,设置拼图后，会形成相应形状的[System:Color name="red" ]走廊[/System:Color]…
+Tuto2_1a,ピースをセットすると その形の[System:Color name="red" ]ろうか[/System:Color]ができて…,设置拼图后，会形成相应形状的[System:Color name="red" ]走廊[/System:Color]…
+Tuto2_2,セットした場所まで 自動的に[System:Color name="red" ]歩いていく[/System:Color]んです!,会自动[System:Color name="red" ]走到[/System:Color]设置的位置！
+Tuto2_3,だから　いま自分がいる場所と [System:Color name="red" ]つながっていないと[/System:Color]セットはできません,所以如果与当前位置[System:Color name="red" ]不相连[/System:Color]，就无法设置
+Tuto2_4,もう一度ためしてみましょうか!,让我们再试一次吧！
+Tuto3_1,こんなふうに　同じ色のピースを [System:Color name="red" ]四角形になるように[/System:Color]つなげると…,像这样将相同颜色的拼图\r\n[System:Color name="red" ]连接成四边形[/System:Color]的话…
+Tuto3_2,ろうか同士がくっついて そこが[System:Color name="red" ]部屋になる[/System:Color]んです!,走廊会连接起来，形成[System:Color name="red" ]房间[/System:Color]！
+Tuto4_1,部屋の中からは[System:Color name="red" ]宝箱[/System:Color]をはじめ いろいろな物が見つかります,在房间里可以找到[System:Color name="red" ]宝箱[/System:Color]等各种物品
+Tuto4_1a,部屋の中からは[System:Color name="red" ]宝箱[/System:Color]をはじめ いろいろな物が見つかります,在房间里可以找到[System:Color name="red" ]宝箱[/System:Color]等各种物品
+Tuto4_2,とにかく同じ色のピースをつなげて 部屋をつくる!　これがキホンですね!,总之，将相同颜色的拼图连接起来\r\n创建房间！这是基本操作！
+Tuto4_3,忘れないうちに もう一度ためしてみましょうか!,趁还没忘记，让我们再试一次吧！
+Tuto5_1,言い忘れてましたが　ちがう色のピースを つなげると[System:Color name="red" ]ドア[/System:Color]ができるみたいです,忘了说了，连接不同颜色的拼图会形成[System:Color name="red" ]门[/System:Color]
+Tuto5_1a,ちがう色のピースをつなげると その間に[System:Color name="red" ]ドア[/System:Color]ができます,连接不同颜色的拼图会在中间形成[System:Color name="red" ]门[/System:Color]
+Tuto5_2,ドアを開けると[System:Color name="red" ]オバケがおそってくる [/System:Color]ことがあるので気をつけてください!,打开门时，有时会有[System:Color name="red" ]妖怪袭击[/System:Color]，请小心！
+Tuto6_1,で[System:Color name="red" ]こうげき[/System:Color]です! バッテリーを[System:Color name="red" ]1個[/System:Color]使います!,按进行[System:Color name="red" ]攻击[/System:Color]！会消耗[System:Color name="red" ]1个[/System:Color]电池！
+Tuto7_1,を押し続けて[System:Color name="red" ]ガード[/System:Color]です! バッテリーが[System:Color name="red" ]少しずつ[/System:Color]減っていきます!,长按进行[System:Color name="red" ]防御[/System:Color]！\r\n电池会[System:Color name="red" ]逐渐减少[/System:Color]！
+Tuto7_2,バッテリーが1個もないと武器は使えません 回復するまで待ちましょう!,如果没有电池，武器就无法使用\r\n请等待恢复！
+Tuto8_1,先生!　ピンチになったらを押して [System:Color name="red" ]アイテム[/System:Color]を使ってください!,老师！遇到危险时按使用[System:Color name="red" ]道具[/System:Color]！
+Tuto8_1a,バトル中、ピンチになったら を押して[System:Color name="red" ]アイテム[/System:Color]を使ってください!,战斗中遇到危险时，按使用[System:Color name="red" ]道具[/System:Color]！
+Tuto8_2,や下画面のタッチでも すばやくアイテムを選べますよ!,通过或触摸下屏幕也可以快速选择道具！
+Tuto8_3,ちなみにをしばらく押し続けると 逃げだすこともできますから!,顺便说一下，长按可以逃跑！
+Tuto8_3a,をしばらく押し続けると バトルから逃げだすこともできます!,长按可以从战斗中逃跑！
+Tuto9_1,お見事です　先生! オバケをやっつけると 武器の[System:Color name="red" ]熟練度[/System:Color]が上がっていって…,干得漂亮，老师！\r\n击败妖怪后，武器的[System:Color name="red" ]熟练度[/System:Color]会提升…
+Tuto9_1a,オバケをやっつけると 武器の[System:Color name="red" ]熟練度[/System:Color]が上がっていきます,击败妖怪后，武器的[System:Color name="red" ]熟练度[/System:Color]会提升
+Tuto9_2,熟練度が一定に達すると 武器が[System:Color name="red" ]レベルアップ[/System:Color]して 強くなります!,当熟练度达到一定程度时\r\n武器会[System:Color name="red" ]升级[/System:Color]，变得更强大！
+Tuto9_3,ただし、武器にはそれぞれ [System:Color name="red" ]最大レベル[/System:Color]が決まっていて それ以上は強くなりませんからね!,不过，每种武器都有[System:Color name="red" ]最大等级[/System:Color]\r\n之后就无法变得更强！
+Tuto9_3a,ただし、武器にはそれぞれ [System:Color name="red" ]最大レベル[/System:Color]が決まっていて それ以上は強くなりません,不过，每种武器都有[System:Color name="red" ]最大等级[/System:Color]\r\n之后就无法变得更强
+Tuto10_1,かくされていた階段を見つけましたね! さすがです!　先生!,找到了隐藏的楼梯！真不愧是您！老师！
+Tuto10_1a,フロアにかくされていた階段を 見つけだすことができれば…,如果能够找到隐藏在楼层中的楼梯…
+Tuto10_2,この後は[System:Color name="red" ]いつでも階段へ行ける[/System:Color]から じっくりこのフロアを調査できますね!,之后可以[System:Color name="red" ]随时前往楼梯[/System:Color]\r\n所以可以仔细调查这个楼层了！
+Tuto10_2a,その後は[System:Color name="red" ]いつでも階段へ行ける[/System:Color]ので じっくりとそのフロアを 調査することができますよ!,之后可以[System:Color name="red" ]随时前往楼梯[/System:Color]\r\n所以可以仔细调查那个楼层了！
+Tuto11_1,私の調査によると　それは[System:Color name="red" ]クリスタル[/System:Color]ですね! 3つの不思議なチカラがありますよ!,根据我的调查，那是[System:Color name="red" ]水晶[/System:Color]！\r\n它有三种神奇的力量！
+Tuto11_1a,部屋の中に現れる[System:Color name="red" ]クリスタル[/System:Color]には 3つの不思議なチカラがあります,出现在房间里的[System:Color name="red" ]水晶[/System:Color]有三种神奇的力量
+Tuto11_2,まず、いらない武器と宝石を[System:Color name="red" ]そざい[/System:Color]にして 武器の[System:Color name="red" ]熟練度を上げる[/System:Color]ことができます!,首先，可以将不需要的武器和宝石作为[System:Color name="red" ]素材[/System:Color]\r\n提升武器的[System:Color name="red" ]熟练度[/System:Color]！
+Tuto11_3,きたえる武器と同じ武器がそざいにあれば 合体して[System:Color name="red" ]最大レベルがアップ[/System:Color]しますよ!,如果素材中有与强化的武器相同的武器\r\n可以合并并[System:Color name="red" ]提升最大等级[/System:Color]！
+Tuto11_4,さらに、持ちきれないアイテムを 異次元ボックスに預けて…,此外，可以将无法携带的道具存放在异次元箱子中…
+Tuto11_5,他のクリスタルから 取り出すこともできます!,也可以从其他水晶中取出！
+Tuto11_6,おまけに、いらない武器やアイテムを [System:Color name="red" ]宝石にかえる[/System:Color]こともできちゃいます!,而且，还可以将不需要的武器和道具\r\n[System:Color name="red" ]转化为宝石[/System:Color]！
+Tuto11_7,クリスタルを使いこなせば 調査もグンとラクになりますよ!　先生!,如果能够熟练使用水晶\r\n调查也会变得更加轻松！老师！
+Tuto12_1,新しい武器を手に入れましたね それは[System:Color name="red" ]チャージこうげき[/System:Color]ができますよ!,您获得了新武器\r\n它可以进行[System:Color name="red" ]蓄力攻击[/System:Color]！
+Tuto12_1a,館の中ではさまざまな武器を 手に入れることができますが…,在建筑中可以获得各种武器，但…
+Tuto12_2,お約束ですが、手に入れた武器は [System:Color name="red" ]そうび[/System:Color]しないと意味がありませんからね!,不过，获得的武器必须[System:Color name="red" ]装备[/System:Color]才有意义！
+Tuto12_2a,新しく手に入れた武器は [System:Color name="red" ]そうび[/System:Color]しないと意味がありませんからね!,新获得的武器必须[System:Color name="red" ]装备[/System:Color]才有意义！
+Tuto13_1,先生、[System:Color name="red" ]チャージこうげき[/System:Color]できる武器を そうびしてますね!,老师，您装备了可以进行[System:Color name="red" ]蓄力攻击[/System:Color]的武器！
+Tuto13_1a,[System:Color name="red" ]チャージこうげき[/System:Color]できる武器を そうびしている時は…,当装备了可以进行[System:Color name="red" ]蓄力攻击[/System:Color]的武器时…
+Tuto13_2,バトル中にを押し続けると チャージがはじまって…,在战斗中长按会开始蓄力…
+Tuto13_2a,バトル中にを押し続けると チャージがはじまります,在战斗中长按会开始蓄力
+Tuto13_3,ゲージがたまった時にをはなすと チャージこうげき発射です!,当蓄力槽满时松开，就会发动蓄力攻击！
+Tuto13_4,ふつうのこうげきでは歯が立たないオバケも これならイチコロですよ!,即使是普通攻击无法对付的妖怪\r\n用这个也能轻松击败！
+Tuto14_1,どうやら私たち以外にも 武器を手にして館を調べる ゆうかんな人たちがいるみたいですね,看来除了我们之外\r\n还有其他勇敢的人手持武器在调查这座建筑
+Tuto14_1a,部屋の中では　私たちのように 武器を手にして館を調べている人と 出会えることがあります,在房间里，可能会遇到像我们一样手持武器调查建筑的人
+Tuto14_2,そんな人たちと[System:Color name="red" ]コンビ[/System:Color]を組めば、オバケとの バトルもがぜん有利になっちゃいます!,与这些人[System:Color name="red" ]组队[/System:Color]\r\n与妖怪的战斗也会变得更加有利！
+Tuto14_3,ただしコンビは期間限定なので 注意してくださいね,不过组队是有限时的，请注意
+Tuto14_4,コンビを組まずにアイテムを もらうこともできますよ!,也可以不组队，直接获得道具！
+Tuto14_5,運が良ければ　相手がそうびしてる武器が もらえることもあるそうです!,运气好的话\r\n有时还能获得对方装备的武器！
+name_weapon_070,らいじんキング+1,雷神王+1,
+name_weapon_071,らいじんキング+2,雷神王+2,
+name_weapon_072,れいとうカッター,冷冻切割器,
+name_weapon_073,れいとうカッター+1,冷冻切割器+1,
+name_weapon_074,れいとうカッター+2,冷冻切割器+2,
+name_weapon_075,ひょうけつアタッカー,冰结攻击者,
+name_weapon_076,ひょうけつアタッカー+1,冰结攻击者+1,
+name_weapon_077,ひょうけつアタッカー+2,冰结攻击者+2,
+name_weapon_078,つららニードル,冰柱针,
+name_weapon_079,つららニードル+1,冰柱针+1,
+name_weapon_080,つららニードル+2,冰柱针+2,
+name_weapon_081,イエティクラッシャー,雪人粉碎者,
+name_weapon_082,イエティクラッシャー+1,雪人粉碎者+1,
+name_weapon_083,イエティクラッシャー+2,雪人粉碎者+2,
+name_weapon_084,コールドブレス,寒冷吐息,
+name_weapon_085,コールドブレス+1,寒冷吐息+1,
+name_weapon_086,コールドブレス+2,寒冷吐息+2,
+name_weapon_087,フリーズブリザード,冰冻暴风雪,
+name_weapon_088,フリーズブリザード+1,冰冻暴风雪+1,
+name_weapon_089,フリーズブリザード+2,冰冻暴风雪+2,
+name_weapon_090,いてつきアイスクリン,冰冻冰棒,
+name_weapon_091,いてつきアイスクリン+1,冰冻冰棒+1,
+name_weapon_092,いてつきアイスクリン+2,冰冻冰棒+2,
+name_weapon_093,はくぎんロッカ,白银火箭,
+name_weapon_094,はくぎんロッカ+1,白银火箭+1,
+name_weapon_095,はくぎんロッカ+2,白银火箭+2,
+name_weapon_096,ウィングエアー,翼风,
+name_weapon_097,ウィングエアー+1,翼风+1,
+name_weapon_098,ウィングエアー+2,翼风+2,
+name_weapon_099,コガラシストーム,小鸦风暴,
+name_weapon_100,コガラシストーム+1,小鸦风暴+1,
+name_weapon_101,コガラシストーム+2,小鸦风暴+2,
+name_weapon_102,バショーセンブラスト,芭蕉扇冲击,
+name_weapon_103,バショーセンブラスト+1,芭蕉扇冲击+1,
+name_weapon_104,バショーセンブラスト+2,芭蕉扇冲击+2,
+name_weapon_105,せんぷうウィンド,旋风,
+name_weapon_106,せんぷうウィンド+1,旋风+1,
+name_weapon_107,せんぷうウィンド+2,旋风+2,
+name_weapon_108,たつまきウェーブ,龙卷波浪,
+name_weapon_109,たつまきウェーブ+1,龙卷波浪+1,
+name_weapon_110,たつまきウェーブ+2,龙卷波浪+2,
+name_weapon_111,ふうじんトルネード,风神龙卷,
+name_weapon_112,ふうじんトルネード+1,风神龙卷+1,
+name_weapon_113,ふうじんトルネード+2,风神龙卷+2,
+name_weapon_114,ぼうふうエアポンプ,暴风空气泵,
+name_weapon_115,ぼうふうエアポンプ+1,暴风空气泵+1,
+name_weapon_116,ぼうふうエアポンプ+2,暴风空气泵+2,
+name_weapon_117,しっぷうカマイタチ,疾风镰鼬,
+name_weapon_118,しっぷうカマイタチ+1,疾风镰鼬+1,
+name_weapon_119,しっぷうカマイタチ+2,疾风镰鼬+2,
+name_weapon_a_000,[System:Color name="red" ]おんぼろシューター[/System:Color],[System:Color name="red" ]破旧射手[/System:Color],
+name_weapon_a_001,[System:Color name="red" ]おんぼろシューター+1[/System:Color],[System:Color name="red" ]破旧射手+1[/System:Color],
+name_weapon_a_002,[System:Color name="red" ]おんぼろシューター+2[/System:Color],[System:Color name="red" ]破旧射手+2[/System:Color],
+name_weapon_a_003,[System:Color name="red" ]ゴーストシューター[/System:Color],[System:Color name="red" ]幽灵射手[/System:Color],
+name_weapon_a_004,[System:Color name="red" ]ゴーストシューター+1[/System:Color],[System:Color name="red" ]幽灵射手+1[/System:Color],
+name_weapon_a_005,[System:Color name="red" ]ゴーストシューター+2[/System:Color],[System:Color name="red" ]幽灵射手+2[/System:Color],
+name_weapon_a_006,[System:Color name="red" ]ゴーストバニッシュ[/System:Color],[System:Color name="red" ]幽灵歼灭者[/System:Color],
+name_weapon_a_007,[System:Color name="red" ]ゴーストバニッシュ+1[/System:Color],[System:Color name="red" ]幽灵歼灭者+1[/System:Color],
+name_weapon_a_008,[System:Color name="red" ]ゴーストバニッシュ+2[/System:Color],[System:Color name="red" ]幽灵歼灭者+2[/System:Color],
+name_weapon_a_009,[System:Color name="red" ]アストロバスター[/System:Color],[System:Color name="red" ]宇宙破坏者[/System:Color],
+name_weapon_a_010,[System:Color name="red" ]アストロバスター+1[/System:Color],[System:Color name="red" ]宇宙破坏者+1[/System:Color],
+name_weapon_a_011,[System:Color name="red" ]アストロバスター+2[/System:Color],[System:Color name="red" ]宇宙破坏者+2[/System:Color],
+name_weapon_a_012,[System:Color name="red" ]レーザースナイパー[/System:Color],[System:Color name="red" ]激光狙击手[/System:Color],
+name_weapon_a_013,[System:Color name="red" ]レーザースナイパー+1[/System:Color],[System:Color name="red" ]激光狙击手+1[/System:Color],
+name_weapon_a_014,[System:Color name="red" ]レーザースナイパー+2[/System:Color],[System:Color name="red" ]激光狙击手+2[/System:Color],
+name_weapon_a_015,[System:Color name="red" ]ぐるぐるドリショット[/System:Color],[System:Color name="red" ]旋转钻头射击[/System:Color],
+name_weapon_a_016,[System:Color name="red" ]ぐるぐるドリショット+1[/System:Color],[System:Color name="red" ]旋转钻头射击+1[/System:Color],
+name_weapon_a_017,[System:Color name="red" ]ぐるぐるドリショット+2[/System:Color],[System:Color name="red" ]旋转钻头射击+2[/System:Color],
+name_weapon_a_018,[System:Color name="red" ]シュリケンビーム[/System:Color],[System:Color name="red" ]手里剑光束[/System:Color],
+name_weapon_a_019,[System:Color name="red" ]シュリケンビーム+1[/System:Color],[System:Color name="red" ]手里剑光束+1[/System:Color],
+name_weapon_a_020,[System:Color name="red" ]シュリケンビーム+2[/System:Color],[System:Color name="red" ]手里剑光束+2[/System:Color],
+name_weapon_a_021,[System:Color name="red" ]ラッパソニック[/System:Color],[System:Color name="red" ]喇叭音波[/System:Color],
+name_weapon_a_022,[System:Color name="red" ]ラッパソニック+1[/System:Color],[System:Color name="red" ]喇叭音波+1[/System:Color],
+name_weapon_a_023,[System:Color name="red" ]ラッパソニック+2[/System:Color],[System:Color name="red" ]喇叭音波+2[/System:Color],
+name_weapon_a_024,[System:Color name="red" ]かえんファイヤー[/System:Color],[System:Color name="red" ]火焰喷射器[/System:Color],
+name_weapon_a_025,[System:Color name="red" ]かえんファイヤー+1[/System:Color],[System:Color name="red" ]火焰喷射器+1[/System:Color],
+name_weapon_a_026,[System:Color name="red" ]かえんファイヤー+2[/System:Color],[System:Color name="red" ]火焰喷射器+2[/System:Color],
+name_weapon_a_027,[System:Color name="red" ]ランタンフレイム[/System:Color],[System:Color name="red" ]灯笼火焰[/System:Color],
+name_weapon_a_028,[System:Color name="red" ]ランタンフレイム+1[/System:Color],[System:Color name="red" ]灯笼火焰+1[/System:Color],
+name_weapon_a_029,[System:Color name="red" ]ランタンフレイム+2[/System:Color],[System:Color name="red" ]灯笼火焰+2[/System:Color],
+name_weapon_a_030,[System:Color name="red" ]おにびバースト[/System:Color],[System:Color name="red" ]鬼火爆发[/System:Color],
+name_weapon_a_031,[System:Color name="red" ]おにびバースト+1[/System:Color],[System:Color name="red" ]鬼火爆发+1[/System:Color],
+name_weapon_a_032,[System:Color name="red" ]おにびバースト+2[/System:Color],[System:Color name="red" ]鬼火爆发+2[/System:Color],
+name_weapon_a_033,[System:Color name="red" ]キャンドルキャノン[/System:Color],[System:Color name="red" ]蜡烛加农炮[/System:Color],
+name_weapon_a_034,[System:Color name="red" ]キャンドルキャノン+1[/System:Color],[System:Color name="red" ]蜡烛加农炮+1[/System:Color],
+name_weapon_a_035,[System:Color name="red" ]キャンドルキャノン+2[/System:Color],[System:Color name="red" ]蜡烛加农炮+2[/System:Color],
+name_weapon_a_036,[System:Color name="red" ]ジャックマグナム[/System:Color],[System:Color name="red" ]杰克马格南[/System:Color],
+name_weapon_a_037,[System:Color name="red" ]ジャックマグナム+1[/System:Color],[System:Color name="red" ]杰克马格南+1[/System:Color],
+name_weapon_a_038,[System:Color name="red" ]ジャックマグナム+2[/System:Color],[System:Color name="red" ]杰克马格南+2[/System:Color],
+name_weapon_a_039,[System:Color name="red" ]メラメラヒートガン[/System:Color],[System:Color name="red" ]熊熊热力枪[/System:Color],
+name_weapon_a_040,[System:Color name="red" ]メラメラヒートガン+1[/System:Color],[System:Color name="red" ]熊熊热力枪+1[/System:Color],
+name_weapon_a_041,[System:Color name="red" ]メラメラヒートガン+2[/System:Color],[System:Color name="red" ]熊熊热力枪+2[/System:Color],
+name_weapon_a_042,[System:Color name="red" ]ばくえんフェニックス[/System:Color],[System:Color name="red" ]爆炎凤凰[/System:Color],
+name_weapon_a_043,[System:Color name="red" ]ばくえんフェニックス+1[/System:Color],[System:Color name="red" ]爆炎凤凰+1[/System:Color],
+name_weapon_a_044,[System:Color name="red" ]ばくえんフェニックス+2[/System:Color],[System:Color name="red" ]爆炎凤凰+2[/System:Color],
+name_weapon_a_045,[System:Color name="red" ]ばくれつドラゴン[/System:Color],[System:Color name="red" ]爆裂龙[/System:Color],
+name_weapon_a_046,[System:Color name="red" ]ばくれつドラゴン+1[/System:Color],[System:Color name="red" ]爆裂龙+1[/System:Color],
+name_weapon_a_047,[System:Color name="red" ]ばくれつドラゴン+2[/System:Color],[System:Color name="red" ]爆裂龙+2[/System:Color],
+name_weapon_a_048,[System:Color name="red" ]らいめいサンダー[/System:Color],[System:Color name="red" ]雷鸣闪电[/System:Color],
+name_weapon_a_049,[System:Color name="red" ]らいめいサンダー+1[/System:Color],[System:Color name="red" ]雷鸣闪电+1[/System:Color],
+name_weapon_a_050,[System:Color name="red" ]らいめいサンダー+2[/System:Color],雷鸣雷霆+2
+name_weapon_a_051,[System:Color name="red" ]でんげきエレキテル[/System:Color],电击电气
+name_weapon_a_052,[System:Color name="red" ]でんげきエレキテル+1[/System:Color],电击电气+1
+name_weapon_a_053,[System:Color name="red" ]でんげきエレキテル+2[/System:Color],电击电气+2
+name_weapon_a_054,[System:Color name="red" ]らいげきスパーク[/System:Color],雷击火花
+name_weapon_a_055,[System:Color name="red" ]らいげきスパーク+1[/System:Color],雷击火花+1
+name_weapon_a_056,[System:Color name="red" ]らいげきスパーク+2[/System:Color],雷击火花+2
+name_weapon_a_057,[System:Color name="red" ]でんこうプラズマ[/System:Color],电光等离子
+name_weapon_a_058,[System:Color name="red" ]でんこうプラズマ+1[/System:Color],电光等离子+1
+name_weapon_a_059,[System:Color name="red" ]でんこうプラズマ+2[/System:Color],电光等离子+2
+name_weapon_a_060,[System:Color name="red" ]ライトニングボルト[/System:Color],闪电箭
+name_weapon_a_061,[System:Color name="red" ]ライトニングボルト+1[/System:Color],闪电箭+1
+name_weapon_a_062,[System:Color name="red" ]ライトニングボルト+2[/System:Color],闪电箭+2
+name_weapon_a_063,[System:Color name="red" ]ビリビリショッカー[/System:Color],电击震击
+name_weapon_a_064,[System:Color name="red" ]ビリビリショッカー+1[/System:Color],电击震击+1
+name_weapon_a_065,[System:Color name="red" ]ビリビリショッカー+2[/System:Color],电击震击+2
+name_weapon_a_066,[System:Color name="red" ]しびれライデン[/System:Color],麻痹雷电
+name_weapon_a_067,[System:Color name="red" ]しびれライデン+1[/System:Color],麻痹雷电+1
+name_weapon_a_068,[System:Color name="red" ]しびれライデン+2[/System:Color],麻痹雷电+2
+name_weapon_a_069,[System:Color name="red" ]らいじんキング[/System:Color],雷神之王
+name_weapon_a_070,[System:Color name="red" ]らいじんキング+1[/System:Color],雷神之王+1
+name_weapon_a_071,[System:Color name="red" ]らいじんキング+2[/System:Color],雷神之王+2
+name_weapon_a_072,[System:Color name="red" ]れいとうカッター[/System:Color],冷冻切割
+name_weapon_a_073,[System:Color name="red" ]れいとうカッター+1[/System:Color],冷冻切割+1
+name_weapon_a_074,[System:Color name="red" ]れいとうカッター+2[/System:Color],冷冻切割+2
+name_weapon_a_075,[System:Color name="red" ]ひょうけつアタッカー[/System:Color],冰结攻击
+name_weapon_a_076,[System:Color name="red" ]ひょうけつアタッカー+1[/System:Color],冰结攻击+1
+name_weapon_a_077,[System:Color name="red" ]ひょうけつアタッカー+2[/System:Color],冰结攻击+2
+name_weapon_a_078,[System:Color name="red" ]つららニードル[/System:Color],冰柱针
+name_weapon_a_079,[System:Color name="red" ]つららニードル+1[/System:Color],冰柱针+1
+name_weapon_a_080,[System:Color name="red" ]つららニードル+2[/System:Color],冰柱针+2
+name_weapon_a_081,[System:Color name="red" ]イエティクラッシャー[/System:Color],雪怪粉碎
+name_weapon_a_082,[System:Color name="red" ]イエティクラッシャー+1[/System:Color],雪怪粉碎+1
+name_weapon_a_083,[System:Color name="red" ]イエティクラッシャー+2[/System:Color],雪怪粉碎+2
+name_weapon_a_084,[System:Color name="red" ]コールドブレス[/System:Color],冷息
+name_weapon_a_085,[System:Color name="red" ]コールドブレス+1[/System:Color],冷息+1
+name_weapon_a_086,[System:Color name="red" ]コールドブレス+2[/System:Color],冷息+2
+name_weapon_a_087,[System:Color name="red" ]フリーズブリザード[/System:Color],冻结暴风
+name_weapon_a_088,[System:Color name="red" ]フリーズブリザード+1[/System:Color],冻结暴风+1
+name_weapon_a_089,[System:Color name="red" ]フリーズブリザード+2[/System:Color],冻结暴风+2
+name_weapon_a_090,[System:Color name="red" ]いてつきアイスクリン[/System:Color],冰冻冰晶
+name_weapon_a_091,[System:Color name="red" ]いてつきアイスクリン+1[/System:Color],冰冻冰晶+1
+name_weapon_a_092,[System:Color name="red" ]いてつきアイスクリン+2[/System:Color],冰冻冰晶+2
+name_weapon_a_093,[System:Color name="red" ]はくぎんロッカ[/System:Color],白银锁
+name_weapon_a_094,[System:Color name="red" ]はくぎんロッカ+1[/System:Color],白银锁+1
+name_weapon_a_095,[System:Color name="red" ]はくぎんロッカ+2[/System:Color],白银锁+2
+name_weapon_a_096,[System:Color name="red" ]ウィングエアー[/System:Color],翼风
+name_weapon_a_097,[System:Color name="red" ]ウィングエアー+1[/System:Color],翼风+1
+name_weapon_a_098,[System:Color name="red" ]ウィングエアー+2[/System:Color],翼风+2
+name_weapon_a_099,[System:Color name="red" ]コガラシストーム[/System:Color],小岚风暴
+name_weapon_a_100,[System:Color name="red" ]コガラシストーム+1[/System:Color],小岚风暴+1
+name_weapon_a_101,[System:Color name="red" ]コガラシストーム+2[/System:Color],小岚风暴+2
+name_weapon_a_102,[System:Color name="red" ]バショーセンブラスト[/System:Color],芭蕉扇冲击
+name_weapon_a_103,[System:Color name="red" ]バショーセンブラスト+1[/System:Color],芭蕉扇冲击+1
+name_weapon_a_104,[System:Color name="red" ]バショーセンブラスト+2[/System:Color],芭蕉扇冲击+2
+name_weapon_a_105,[System:Color name="red" ]せんぷうウィンド[/System:Color],旋风
+name_weapon_a_106,[System:Color name="red" ]せんぷうウィンド+1[/System:Color],旋风+1
+name_weapon_a_107,[System:Color name="red" ]せんぷうウィンド+2[/System:Color],旋风+2
+name_weapon_a_108,[System:Color name="red" ]たつまきウェーブ[/System:Color],龙卷波浪
+name_weapon_a_109,[System:Color name="red" ]たつまきウェーブ+1[/System:Color],龙卷波浪+1
+name_weapon_a_110,[System:Color name="red" ]たつまきウェーブ+2[/System:Color],龙卷波浪+2
+name_weapon_a_111,[System:Color name="red" ]ふうじんトルネード[/System:Color],风神龙卷
+name_weapon_a_112,[System:Color name="red" ]ふうじんトルネード+1[/System:Color],风神龙卷+1
+name_weapon_a_113,[System:Color name="red" ]ふうじんトルネード+2[/System:Color],风神龙卷+2
+name_weapon_a_114,[System:Color name="red" ]ぼうふうエアポンプ[/System:Color],暴风空气泵
+name_weapon_a_115,[System:Color name="red" ]ぼうふうエアポンプ+1[/System:Color],暴风空气泵+1
+name_weapon_a_116,[System:Color name="red" ]ぼうふうエアポンプ+2[/System:Color],暴风空气泵+2
+name_weapon_a_117,[System:Color name="red" ]しっぷうカマイタチ[/System:Color],疾风镰鼬
+name_weapon_a_118,[System:Color name="red" ]しっぷうカマイタチ+1[/System:Color],疾风镰鼬+1
+name_weapon_a_119,[System:Color name="red" ]しっぷうカマイタチ+2[/System:Color],疾风镰鼬+2
+name_item_000,ちいさなクスリ,小药
+name_item_001,おおきなクスリ,大药
+name_item_002,とくだいのクスリ,特大药
+name_item_006,よびバッテリー,备用电池
+name_item_007,ばいそくチャージ,快速充电
+name_item_008,ばんのうやく,万能药
+name_item_009,まよけのマント,护身斗篷
+name_item_010,まほうのペンキ,魔法油漆
+name_item_a_000,[System:Color name="red" ]ちいさなクスリ[/System:Color],小药
+name_item_a_001,[System:Color name="red" ]おおきなクスリ[/System:Color],大药
+name_item_a_002,[System:Color name="red" ]とくだいのクスリ[/System:Color],特大药
+name_item_a_003,[System:Color name="red" ]ハートカプセルS[/System:Color],心之胶囊S
+name_item_a_004,[System:Color name="red" ]ハートカプセルM[/System:Color],心之胶囊M
+name_item_a_005,[System:Color name="red" ]ハートカプセルL[/System:Color],心之胶囊L
+name_item_a_006,[System:Color name="red" ]よびバッテリー[/System:Color],备用电池
+name_item_a_007,[System:Color name="red" ]ばいそくチャージ[/System:Color],快速充电
+name_item_a_008,[System:Color name="red" ]ばんのうやく[/System:Color],万能药
+name_item_a_009,[System:Color name="red" ]まよけのマント[/System:Color],护身斗篷
+name_item_a_010,[System:Color name="red" ]まほうのペンキ[/System:Color],魔法油漆
+name_badge_000,ちからのバッヂ,力量徽章
+name_badge_001,ちからのバッヂ+1,力量徽章+1
+name_badge_002,ちからのバッヂ+2,力量徽章+2
+name_badge_003,まもりのバッヂ,守护徽章
+name_badge_004,まもりのバッヂ+1,守护徽章+1
+name_badge_005,まもりのバッヂ+2,守护徽章+2
+name_badge_006,チャージのバッヂ,充能徽章
+name_badge_007,チャージのバッヂ+1,充能徽章+1
+name_badge_008,チャージのバッヂ+2,充能徽章+2
+name_badge_009,バッテリーのバッヂ,电池徽章
+name_badge_010,バッテリーのバッヂ+1,电池徽章+1
+name_badge_011,バッテリーのバッヂ+2,电池徽章+2
+name_badge_012,スキルのバッヂ,技能徽章
+name_badge_013,スキルのバッヂ+1,技能徽章+1
+name_badge_014,スキルのバッヂ+2,技能徽章+2
+name_badge_015,じゅくれんバッヂ,熟练徽章
+name_badge_016,じゅくれんバッヂ+1,熟练徽章+1
+name_badge_017,じゅくれんバッヂ+2,熟练徽章+2
+name_badge_018,ほうせきバッヂ,宝石徽章
+name_badge_019,ほうせきバッヂ+1,宝石徽章+1
+name_badge_020,ほうせきバッヂ+2,宝石徽章+2
+name_badge_021,エスケープのバッヂ,逃脱徽章
+name_badge_022,エスケープのバッヂ+1,逃脱徽章+1
+name_badge_023,エスケープのバッヂ+2,逃脱徽章+2
+name_badge_a_000,[System:Color name="red" ]ちからのバッヂ[/System:Color],力量徽章
+name_badge_a_001,[System:Color name="red" ]ちからのバッヂ+1[/System:Color],力量徽章+1
+name_badge_a_002,[System:Color name="red" ]ちからのバッヂ+2[/System:Color],力量徽章+2
+name_badge_a_003,[System:Color name="red" ]まもりのバッヂ[/System:Color],守护徽章
+name_badge_a_004,[System:Color name="red" ]まもりのバッヂ+1[/System:Color],守护徽章+1
+name_badge_a_005,[System:Color name="red" ]まもりのバッヂ+2[/System:Color],守护徽章+2
+name_badge_a_006,[System:Color name="red" ]チャージのバッヂ[/System:Color],充能徽章
+name_badge_a_007,[System:Color name="red" ]チャージのバッヂ+1[/System:Color],充能徽章+1
+name_badge_a_008,[System:Color name="red" ]チャージのバッヂ+2[/System:Color],充能徽章+2
+name_badge_a_009,[System:Color name="red" ]バッテリーのバッヂ[/System:Color],电池徽章
+name_badge_a_010,[System:Color name="red" ]バッテリーのバッヂ+1[/System:Color],电池徽章+1
+name_badge_a_011,[System:Color name="red" ]バッテリーのバッヂ+2[/System:Color],电池徽章+2
+name_badge_a_012,[System:Color name="red" ]スキルのバッヂ[/System:Color],技能徽章
+name_badge_a_013,[System:Color name="red" ]スキルのバッヂ+1[/System:Color],技能徽章+1
+name_badge_a_014,[System:Color name="red" ]スキルのバッヂ+2[/System:Color],技能徽章+2
+name_badge_a_015,[System:Color name="red" ]じゅくれんバッヂ[/System:Color],熟练徽章
+name_badge_a_016,[System:Color name="red" ]じゅくれんバッヂ+1[/System:Color],熟练徽章+1
+name_badge_a_017,[System:Color name="red" ]じゅくれんバッヂ+2[/System:Color],熟练徽章+2
+name_badge_a_018,[System:Color name="red" ]ほうせきバッヂ[/System:Color],宝石徽章
+name_badge_a_019,[System:Color name="red" ]ほうせきバッヂ+1[/System:Color],宝石徽章+1
+name_badge_a_020,[System:Color name="red" ]ほうせきバッヂ+2[/System:Color],宝石徽章+2
+name_badge_a_021,[System:Color name="red" ]エスケープのバッヂ[/System:Color],逃脱徽章
+name_badge_a_022,[System:Color name="red" ]エスケープのバッヂ+1[/System:Color],逃脱徽章+1
+name_badge_a_023,[System:Color name="red" ]エスケープのバッヂ+2[/System:Color],逃脱徽章+2
+name_skill_001,おいうち!,追击!
+name_skill_002,ついげき!,追击!
+name_skill_003,クリティカル!,暴击!
+name_skill_004,みだれうち!,乱击!
+name_skill_005,でんきビリビリ!,电击!
+name_skill_006,ひょうけつ!,冻结!
+name_skill_007,ほのおメラメラ!,火焰!
+name_skill_008,じゅうでん!,充电!
+name_skill_009,きゅうしゅう!,吸收!
+name_skill_010,じょうか!,净化!
+name_skill_011,スナイパー!,狙击!
+name_skill_012,じゃくたい!,弱点!
+name_skill_013,やわらかボディ!,柔软身体!
+name_skill_014,ラッキーセブン!,幸运七!
+name_skill_015,こおりのカガミ!,冰之镜!
+name_skill_016,はんしゃ!,反射!
+name_skill_017,かえりうち!,反击!
+name_skill_018,おうきゅうてあて!,应急治疗!
+name_skill_019,きんきゅうてあて!,紧急治疗!
+name_skill_020,カンペキてあて!,完美治疗!
+name_skill_021,スーパーガード!,超级防御!
+name_skill_022,ちくでん!,蓄电!
+name_skill_023,がけっぷち!,绝境!
+name_skill_024,ごうわん!,豪腕!
+name_skill_025,はがねのボディ!,钢铁之躯!
+name_skill_026,リフレッシュ!,刷新!
+name_skill_027,ロングガード!,长时防御!
+name_enemy_00,ゴースト,幽灵
+name_enemy_01,ビッグゴースト,大幽灵
+name_enemy_02,ゴーストドッグ,幽灵犬
+name_enemy_03,ほねゴースト,骨幽灵
+name_enemy_04,ほねドッグ,骨犬
+name_enemy_05,うごくヨロイ,移动铠甲
+name_enemy_06,吸血コウモリ,吸血蝙蝠
+name_enemy_07,コウモリおとこ,蝙蝠男
+name_enemy_08,呪いの絵画,诅咒画
+name_enemy_09,ポルターガイスト,骚灵
+name_enemy_10,ミイラおとこ,木乃伊男
+name_enemy_11,オオカミおとこ,狼男
+name_enemy_12,ミミック,宝箱怪
+name_enemy_13,下級デーモン,下级恶魔
+name_enemy_14,上級デーモン,上级恶魔
+name_enemy_15,スケルトンナイト,骷髅骑士
+name_enemy_16,ドラキュラ,德古拉
+name_enemy_17,ビッグマミー,大木乃伊
+name_enemy_18,デーモンキング,恶魔王
+enemyatk_1_1,おどかす,恐吓
+enemyatk_1_2,なめまわす,舔舐
+enemyatk_3_1,ぶんなぐる,殴打
+enemyatk_3_2,たいあたり,冲撞
+enemyatk_5_1,ほえる,吼叫
+enemyatk_5_2,かみつく,咬击
+enemyatk_7_1,ほねビンタ,骨击
+enemyatk_7_2,ドクロなげ,投掷头骨
+enemyatk_8_3,とおぼえ,远吠
+enemyatk_9_1,きりつける,斩击
+enemyatk_9_2,守りをかためる,强化防御
+enemyatk_11_1,超音波,超声波
+enemyatk_11_2,吸血こうげき,吸血攻击
+enemyatk_12_1,コウモリアタック,蝙蝠攻击
+enemyatk_13_1,オバケタックル,幽灵冲撞
+enemyatk_13_2,マボロシアタック,幻影攻击
+enemyatk_14_1,書物アタック,书籍攻击
+enemyatk_14_2,グリモワール,魔法书
+enemyatk_15_1,ほうたいアタック,绷带攻击
+enemyatk_15_2,くさった息,腐臭气息
+enemyatk_16_1,するどいキバ,锐利獠牙
+enemyatk_16_2,するどいツメ,锐利爪子
+enemyatk_17_1,ガブリといく,猛咬
+enemyatk_17_2,ビンタ,巴掌
+enemyatk_17_3,びっくり箱,惊吓箱
+enemyatk_19_1,くろまじゅつ,黑魔法
+enemyatk_19_2,呪いの言葉,诅咒之语
+enemyatk_21_1,上級くろまじゅつ,上级黑魔法
+enemyatk_21_2,回復のまほう,回复魔法
+enemyatk_23_1,ランスこうげき,长枪攻击
+enemyatk_23_2,とつげきアタック,突击攻击
+enemyatk_23_3,きしどう精神,骑士道精神
+enemyatk_24_2,眠りのまほう,睡眠魔法
+enemyatk_25_1,たたきつけ,猛击
+enemyatk_25_2,ほうたいビーム,绷带光束
+enemyatk_25_3,毒の息,毒息
+enemyatk_26_1,キングパンチ,国王拳
+enemyatk_26_2,闇のまほう,暗黑魔法
+enemyatk_26_3,カガミのまほう,镜子魔法
+info_item_000,体力を20回復する,恢复20点体力
+info_item_001,体力を50回復する,恢复50点体力
+info_item_002,体力を100回復する,恢复100点体力
+info_item_006,しばらくの間 こうげきやガードをしても バッテリーが減らなくなる,一段时间内攻击或防御不会消耗电池
+info_item_007,しばらくの間 チャージスピードが倍になる,一段时间内充能速度加倍
+info_item_008,バトル中のオバケによる 悪い効果を消し去る,消除战斗中幽灵带来的负面效果
+info_item_009,ピースを3回セットする間 オバケにおそわれなくなる,在设置3次拼图期间不会被幽灵袭击
+info_item_010,もらったピースの色を 好きな色に変えることができる,可以将获得的拼图颜色更改为任意颜色
+info_badge_000,持っているだけで 【こうげき+[0]】になる 不思議なバッヂ,只需持有即可提升【攻击+[0]】的神奇徽章
+info_badge_001,持っているだけで 【ぼうぎょ+[0]】になる 不思議なバッヂ,只需持有即可提升【防御+[0]】的神奇徽章
+info_badge_002,持っているだけで 【チャージスピード+[0]%】になる 不思議なバッヂ,只需持有即可提升【充能速度+[0]%】的神奇徽章
+info_badge_003,持っているだけで 【バッテリー回復スピード+[0]%】 になる不思議なバッヂ,只需持有即可提升【电池恢复速度+[0]%】的神奇徽章
+info_badge_004,持っているだけで 【スキル発動率+[0]%】になる 不思議なバッヂ,只需持有即可提升【技能发动率+[0]%】的神奇徽章
+info_badge_005,持っているだけで 【バトルで上がる熟練度+[0]%】 になる不思議なバッヂ,只需持有即可提升【战斗中熟练度提升+[0]%】的神奇徽章
+info_badge_006,持っているだけで 【オバケからもらえる宝石+[0]%】 になる不思議なバッヂ,只需持有即可提升【从幽灵处获得的宝石+[0]%】的神奇徽章
+info_badge_007,持っているだけで 【バトルから逃げる速さ+[0]%】 になる不思議なバッヂ,只需持有即可提升【从战斗中逃跑的速度+[0]%】的神奇徽章
+info_skill_001,すこし強いこうげきで 追加ダメージをあたえる,以稍强的攻击造成额外伤害
+info_skill_002,かなり強いこうげきで 追加ダメージをあたえる,以相当强的攻击造成额外伤害
+info_skill_003,とても強いこうげきで 追加ダメージをあたえる,以非常强的攻击造成额外伤害
+info_skill_004,通常こうげき[0]回分の 追加ダメージをあたえる,造成相当于[0]次普通攻击的额外伤害
+info_skill_005,オバケをしびれさせて [0]秒間動けなくする,使幽灵麻痹[0]秒无法行动
+info_skill_006,オバケをこおらせて [0][1]秒間動けなくする,使幽灵冻结[0][1]秒无法行动
+info_skill_007,オバケをメラメラ状態にして ダメージをあたえ続ける,使幽灵进入燃烧状态持续受到伤害
+info_skill_008,バッテリーが[0]個回復する,恢复[0]个电池
+info_skill_009,あたえたダメージの半分 体力を回復する,恢复造成伤害的一半体力
+info_skill_010,オバケのパワーアップ効果を 消しさる,消除幽灵的强化效果
+info_skill_011,こうげき力3倍のこうげきで 追加ダメージをあたえる,以3倍攻击力的攻击造成额外伤害
+info_skill_012,オバケのこうげき力を [0][1]%ダウンさせる,降低幽灵的攻击力[0][1]%
+info_skill_013,オバケのぼうぎょ力を [0][1]%ダウンさせる,降低幽灵的防御力[0][1]%
+info_skill_014,通常こうげき7回分の 追加ダメージをあたえる,造成相当于7次普通攻击的额外伤害
+info_skill_015,ダメージの半分を オバケにはねかえす,将一半伤害反弹给幽灵
+info_skill_016,ダメージをそのまま オバケにはねかえす,将全部伤害反弹给幽灵
+info_skill_017,通常こうげきで オバケにはんげきする,以普通攻击反击幽灵
+info_skill_018,ダメージの25%を回復する,恢复25%的伤害
+info_skill_019,ダメージの50%を回復する,恢复50%的伤害
+info_skill_020,ダメージをまるごと回復する,完全恢复伤害
+info_skill_021,うけるはずだったダメージの 50%を回復する,恢复本应受到的50%伤害
+info_skill_022,バッテリーが[0]個回復する,恢复[0]个电池
+info_skill_023,力つきても、のこり体力1で ふんばることができる,即使力竭也能以1点体力坚持
+info_skill_024,しばらくの間こうげき力が [0][1]%アップする,一段时间内攻击力提升[0][1]%
+info_skill_025,しばらくの間ぼうぎょ力が [0][1]%アップする,一段时间内防御力提升[0][1]%
+info_skill_026,オバケによる悪い効果を 消しさる,消除幽灵带来的负面效果
+info_skill_027,ガード中のバッテリー消費が 少なくなる,防御时电池消耗减少
+Tuto14_6,みんなで力を合わせて どんどん館を調査しちゃいましょう!,大家一起齐心协力\r\n不断调查馆内吧！,
+Tuto15_1,[System:Color name="red" ]パズルボックス[/System:Color]をもらったみたいですね,看来你得到了一个[System:Color name="red" ]拼图盒子[/System:Color]呢,
+Tuto15_1a,部屋の中で出会った人からは [System:Color name="red" ]パズルボックス[/System:Color]がもらえることがあります,在房间里遇到的人有时会给你[System:Color name="red" ]拼图盒子[/System:Color],
+Tuto15_2,ワクの中にすべてのブロックを ピッタリとおさめることができたら…,如果能把所有方块都准确地放入框架中…,
+Tuto15_3,パズルボックスが開いて 中のアイテムをゲットできちゃいます!,拼图盒子会打开\r\n你就可以得到里面的物品！,
+Tuto15_4,[System:Color name="red" ]もくひょうタイム[/System:Color]より短い時間で パズルをとくことができれば よりごうかなアイテムが出てきますよ!,如果你能在[System:Color name="red" ]目标时间[/System:Color]内更快地解开拼图\r\n就能得到更豪华的物品哦！,
+Tuto16_1,無事に2階にたどりつきましたね! そのちょうしで30階をめざしましょう!,你顺利到达了2楼！\r\n继续保持这个势头，目标是30楼！,
+Tuto16_1a,どうやらこの館は 上のフロアにすすむほど オバケも手ごわくなるようです,看来这座馆越往上走\r\n怪物也会变得越难对付,
+Tuto16_2,新しいフロアに来て オバケが強すぎると思ったら 前のフロアにもどるのもいいですね,如果你来到新的楼层觉得怪物太强\r\n也可以回到之前的楼层,
+Tuto16_3,でもフロアをすべて埋めちゃうと それ以上ピースはセットできないので ピースのセットは計画的に、ですよ!,但是如果把楼层全部填满\r\n就无法再放置更多的拼图块了\r\n所以拼图块的放置要有计划性哦！,
+Tuto17_1,先生　大丈夫ですか？! しっかりしてください!,老师，你没事吧？！\r\n请振作起来！,
+Tuto17_2,そのようすでは しばらく調査は おあずけですね…,看这样子\r\n调查得暂时搁置了…,
+Tuto17_3,すれちがい通信でピースをあつめて もういちど挑戦しましょう!,通过擦肩通信收集拼图块\r\n再次挑战吧！,
+Tuto18_1,あっ　大切なことを忘れてました [System:Color name="red" ]武器タイプ[/System:Color]についてです!,啊，我忘了说一件重要的事情\r\n关于[System:Color name="red" ]武器类型[/System:Color]！,
+Tuto18_2,私の調査によると、この館で見つかる 武器には[System:Color name="red" ]5つのタイプ[/System:Color]があるみたいです,根据我的调查\r\n这座馆里的武器有[System:Color name="red" ]5种类型[/System:Color],
+Tuto18_3,オバケにも[System:Color name="red" ]5つのぞくせい[/System:Color]があって それぞれ弱点の武器タイプがあるんです!,怪物也有[System:Color name="red" ]5种属性[/System:Color]\r\n每种属性都有对应的弱点武器类型！,
+Tuto18_4,弱点となる武器を持っていると タイプのとなりに[System:Color name="red" ]やじるし[/System:Color]が出るので…,如果你持有弱点武器\r\n类型旁边会出现[System:Color name="red" ]箭头[/System:Color]…,
+Tuto18_5,弱点に合わせて武器をもちかえれば どんなオバケも怖いものなしです!,根据弱点更换武器\r\n任何怪物都不足为惧！,
+Tips2_1_1,一度つくった部屋でも、同じ色のピースを つなげるとさらに大きくなるんだって!,即使是已经建好的房间\r\n连接相同颜色的拼图块也能让它变得更大！,
+Tips2_2_1,ピースをセットする時にを押すと アイテム画面にきりかわるよ!,在放置拼图块时按下\r\n可以切换到物品画面哦！,
+Tips2_3_1,バトル中、アイテムを選んでいる間は 時間は止まるから安心していいよ!,在战斗中，选择物品时时间会停止\r\n所以不用担心！,
+Tips2_4_1,階段をのぼると体力が全回復! おまけに最大値も2アップするんだって!,爬上楼梯后体力会完全恢复！\r\n而且最大值还会增加2点！,
+Tips2_5_1,どうやらこの館、上の階にすすむほど 強いオバケが出てくるみたい!,看来这座馆越往上走\r\n出现的怪物会越强！,
+Tips2_6_1,同じ名前の武器でも、スキルや最大レベルは ひとつひとつちがうみたいだよ!,即使是同名的武器\r\n技能和最大等级也可能不同哦！,
+Tips2_7_1,武器にはいろんな種類があるから 自分にあうものをさがしてみよう!,武器有很多种类\r\n试着找到适合自己的吧！,
+Tips2_8_1,チャージスピードの★が多い武器は 短い時間でチャージこうげきできる!,蓄力速度★多的武器可以在更短时间内进行蓄力攻击！,
+Tips2_8_2,一発で大ダメージを狙いたいひとに オススメ!,推荐给想要一击造成大伤害的人！,
+Tips2_9_1,バッテリーかいふくスピードの★が 多い武器は　すぐバッテリーが回復する!,电池恢复速度★多的武器可以快速恢复电池！,
+Tips2_9_2,ガードをよく使ったり　 すばやく連射したいひとにオススメ!,推荐给经常使用防御或想要快速连射的人！,
+Tips2_10_1,武器の名前のとなりのアルファベットは [System:Color name="red" ]レアリティ[/System:Color]を表してるんだって,武器名称旁边的字母代表[System:Color name="red" ]稀有度[/System:Color],
+Tips2_10_2,D、C、B、A、S の5つに分かれてて Sランクはめったに出ないお宝らしいよ!,分为D、C、B、A、S五个等级\r\nS级是非常罕见的宝物哦！,
+Tips2_11_1,同じ武器でも、最大レベルやスキルによって レアリティが変わるときもあるんだって!,即使是相同的武器\r\n根据最大等级和技能，稀有度也可能会变化！,
+Tips2_12_1,武器には[System:Color name="red" ]5つの武器タイプ[/System:Color]があるらしいよ! アイコンの左下のマークをチェックしよう!,武器有[System:Color name="red" ]5种类型[/System:Color]！\r\n记得检查图标左下角的标记！,
+Tips2_13_1,オバケには弱点となる[System:Color name="red" ]武器タイプ[/System:Color]がある! 有利な武器にもちかえてバトルに勝とう!,怪物有弱点[System:Color name="red" ]武器类型[/System:Color]！\r\n换上有利的武器赢得战斗吧！,
+Tips2_14_1,武器についてるいろんな[System:Color name="red" ]スキル[/System:Color]は 発動のタイミングもいろいろなんだ,武器上的各种[System:Color name="red" ]技能[/System:Color]有不同的发动时机,
+Tips2_14_2,チャージこうげきした時や、ガードした時 ダメージをうけた時なんてのもあるみたい,比如在蓄力攻击时\r\n防御时或受到伤害时,
+Tips2_15_1,武器のスキルはいつも発動するわけじゃない 出るか出ないかは運しだい!,武器的技能并不总是发动\r\n能否发动要看运气！,
+Tips2_16_1,クリスタルで武器をきたえるときは そざいにする武器も重要なんだ,用水晶强化武器时\r\n作为材料的原武器也很重要,
+Tips2_16_2,そざいの武器のレベルやレアリティが高いと 熟練度がたくさん上がるよ!,如果材料武器的等级和稀有度高\r\n熟练度会大幅提升！,
+Tips2_17_1,クリスタルで武器をきたえるときは でたくさんのそざいを同時に選べるよ,用水晶强化武器时\r\n可以按同时选择多个材料,
+Tips2_18_1,クリスタルで武器をきたえるとき そざいにきたえる武器と同じものがあると…,用水晶强化武器时\r\n如果材料中有与强化武器相同的武器…,
+Tips2_18_2,なんと、その武器どうしが合体して [System:Color name="red" ]最大レベルがアップ[/System:Color]するんだって!,这些武器会合体\r\n[System:Color name="red" ]最大等级会提升[/System:Color]！,
+Tips2_19_1,クリスタルでは、いらない武器やアイテムを 宝石にかえることもできるんだよ,在水晶中\r\n不需要的武器和物品也可以转换成宝石,
+Tips2_20_1,はじめからオバケが見えているところに ろうかや部屋をつくってしまうと…,如果在怪物出现在建造的走廊或房间开始的地方…,
+Tips2_20_2,オバケがこちらに気づいて おそってくるから注意しよう!,怪物会注意到你并发动攻击，所以要小心！,
+Tips2_21_1,もしもオバケとのバトルに負けてしまっても 手に入れたアイテムや宝石は減らないよ!,如果在与怪物的战斗中输了\r\n获得的物品和宝石并不会减少！,
+Tips2_22_1,このオバケには勝てないと思ったら を押し続けて逃げるのが一番!,如果觉得打不过这个怪物\r\n按住逃跑是最好的选择！,
+Tips2_22_2,ただし、逃げられるようになるまで しばらく時間がかかるから気をつけて!,不过，逃跑需要一些时间\r\n所以要小心！,
+Tips2_23_1,どうやら一度に持ち歩けるアイテムは 8個までらしい!,看来一次只能携带8个物品！,
+Tips2_24_1,アイテムを8個持ってるときに 新しいアイテムを手に入れたら…,当你已经携带了8个物品时\r\n如果获得新物品…,
+Tips2_24_2,異次元ボックスに送るアイテムをひとつ その場で選べるんだって!,你可以当场选择一个物品\r\n送到异次元盒子！,
+Tips2_25_1,[System:Color name="red" ]異次元ボックス[/System:Color]には最大で99個まで アイテムを預けることができるんだ,[System:Color name="red" ]异次元盒子[/System:Color]最多可以存放99个物品,
+Tips2_26_1,手持ちのアイテムも異次元ボックスも いっぱいの時にアイテムを手に入れると…,当手持物品和异次元盒子都满了时\r\n如果获得新物品…,
+Tips2_26_2,そのアイテムはあきらめるしかなくなるから 気をつけよう!,你只能放弃那个物品，所以要小心！,
+Tips2_27_1,いろんなパラメータがアップする [System:Color name="red" ]バッヂ[/System:Color]っていうアイテムがあるらしい,有一种叫[System:Color name="red" ]徽章[/System:Color]的物品可以提升各种参数,
+Tips2_27_2,このアイテムのいいところは、使わなくても 持ってるだけで効果があるところ!,这个物品的好处是\r\n不需要使用，只要持有就有效果！,
+Tips2_28_1,[System:Color name="red" ]バッヂ[/System:Color]は便利だけど、その分他のアイテムを 持てるスペースが減るから注意しなきゃ,[System:Color name="red" ]徽章[/System:Color]虽然方便\r\n但会减少你能携带的其他物品的空间\r\n所以要注意,
+Tips2_29_1,部屋の中で出会った人と[System:Color name="red" ]コンビを組む[/System:Color]と 一緒にオバケと戦うことができるんだ,在房间里遇到的人可以[System:Color name="red" ]组队[/System:Color]\r\n一起与怪物战斗,
+Tips2_29_2,バトルのたびに回復してくれたり 少しだけ強くなったりいいことばかり!,每次战斗后他们会为你恢复\r\n还会变得更强，好处多多！,
+Tips2_30_1,部屋の中で出会った人からは [System:Color name="red" ]アイテムをもらう[/System:Color]こともできるよ,在房间里遇到的人有时会给你[System:Color name="red" ]物品[/System:Color],
+Tips2_30_2,運がよければ　その人が持ってる レアな武器が手に入っちゃうかも？,如果运气好，可能会得到他们持有的稀有武器哦？,
+Tips2_31_1,部屋の中で出会った人からは [System:Color name="red" ]パズルボックス[/System:Color]をもらえることがあるよ,在房间里遇到的人有时会给你[System:Color name="red" ]拼图盒子[/System:Color],
+Tips2_31_2,すべてのブロックをワクの中にピッタリと 収めることができればアイテムゲット!,如果能把所有方块准确地放入框架中\r\n就能获得物品！,
+Tips2_32_1,[System:Color name="red" ]パズルボックス[/System:Color]にチャレンジするとき もくひょうタイムより早くクリアできると,[System:Color name="red" ]拼图盒子[/System:Color]挑战时\r\n如果能比目标时间更快完成,
+Tips2_32_2,さらにいいアイテムがゲットできるらしい! これはチャレンジしがいがある!,就能得到更好的物品！\r\n这值得挑战！,
+Tips2_33_1,[System:Color name="red" ]パズルボックス[/System:Color]には　その持ち主の クリアタイムが残ってることがあるみたい,[System:Color name="red" ]拼图盒子[/System:Color]有时会保留原主人的通关时间,
+Tips2_33_2,その時は、その記録に勝つことができたら さらにいいアイテムがもらえるんだって!,如果你能打破这个记录\r\n就能得到更好的物品！,
+Tips2_34_1,ピースをもらう時、すれちがい回数が 10とか20とかキリのいい数字だと…,当你获得拼图块时\r\n如果擦肩次数是10、20等整数…,
+Tips2_34_2,記念にボーナスアイテムが もらえるんだって!,你会得到纪念性的奖励物品！,
+Tips2_35_1,ふつうのこうげきでは歯が立たない 強いオバケが相手でも…,即使是普通攻击无法对付的强大怪物…,
+Tips2_35_2,[System:Color name="red" ]チャージこうげき[/System:Color]ならダメージを 与えられるかもしれないよ!,[System:Color name="red" ]蓄力攻击[/System:Color]也许能造成伤害！,
+Tips2_36_1,オバケがこうげきしてきたタイミングで [System:Color name="red" ]チャージこうげき[/System:Color]を当てると…,在怪物攻击的瞬间使用[System:Color name="red" ]蓄力攻击[/System:Color]…,
+Tips2_36_2,[System:Color name="red" ]カウンター[/System:Color]となってオバケのこうげきを 止められるときがあるんだって!,有时会触发[System:Color name="red" ]反击[/System:Color]\r\n阻止怪物的攻击！,
+Tips2_37_1,どうやらこの館は一定のフロアごとに オバケのボスが待ちかまえてるみたい,看来这座馆每隔一定楼层就会有怪物Boss等着你,
+Tips2_37_2,たおさずに次のフロアへはすすめない! 準備をととのえていざ勝負しよう!,不打败Boss就无法前往下一层！\r\n做好准备，迎接挑战吧！,
+Tips2_38_1,ボスとのバトルからも逃げることはできる 危なくなったら迷わず逃げた方がいいよ,即使在与Boss的战斗中也可以逃跑\r\n如果情况不妙，果断逃跑比较好,
+Tips2_39_1,この館には、木の箱から金の箱まで ぜんぶで5種類の宝箱があるみたい,这座馆里有从木箱到金箱共5种宝箱,
+Tips2_39_2,ごうかな宝箱ほど、強い武器や 貴重なアイテムが入ってるらしいよ!,越豪华的宝箱\r\n里面的武器越强，物品也越珍贵！,
+Tips2_40_1,どうやら、大きな部屋をつくって 宝箱が一度にたくさん出てきた時ほど…,看来建造大房间时\r\n宝箱会一次性出现很多…,
+Tips2_40_2,ごうかな宝箱が出てくるみたい! がんばって大きな部屋をつくろう!,越豪华的宝箱越容易出现！\r\n努力建造大房间吧！,
+Tips2_41_1,小さな部屋ばかりをつくっていても いつも木の宝箱ばかりが出てきちゃう,如果只建造小房间\r\n总是会出现木箱,
+Tips2_41_2,はじめからフロアにあるろうかを利用して できるだけ大きな部屋をつくってみよう!,利用楼层一开始的走廊\r\n尽量建造大房间吧！,
+Tips2_42_1,[System:Color name="red" ]ハートカプセル[/System:Color]を手に入れると、その場で 体力の最大値がアップするんだって!,[System:Color name="red" ]心之胶囊[/System:Color]可以立即提升体力的最大值！,
+Tips2_43_1,[System:Color name="red" ]ハートカプセル[/System:Color]にはS、M、Lの 3つのサイズがあるみたいだよ!,[System:Color name="red" ]心之胶囊[/System:Color]有S、M、L三种尺寸哦！,
+Tips2_44_1,[System:Color name="red" ]まよけのマント[/System:Color]を使うと、しばらくの間 オバケに見つからないんだって!,[System:Color name="red" ]避邪斗篷[/System:Color]可以让你在一段时间内不被怪物发现！,
+Tips2_45_1,[System:Color name="red" ]まよけのマント[/System:Color]もオバケのボスには 効果がないらしい…　うーん残念!,[System:Color name="red" ]避邪斗篷[/System:Color]对怪物Boss无效…真遗憾！,
+Tips2_46_1,[System:Color name="red" ]まほうのペンキ[/System:Color]を使うと、ピースの色を 好きな色に変えられるらしいよ!,[System:Color name="red" ]魔法油漆[/System:Color]可以让你将拼图块的颜色变成你喜欢的颜色！,
+Tips2_47_1,同じ名前のオバケでも、レベルが高いと 強くなるから注意しよう!,即使是同名的怪物\r\n等级越高也会越强，要小心！,
+Tips2_48_1,すでにクリスタルがある部屋に、同じ色の ピースをつなげて部屋を大きくすると…,在已经有水晶的房间里\r\n连接相同颜色的拼图块扩大房间…,
+Tips2_48_2,そのクリスタルがまた使えるように なるんだって!,那个水晶会再次变得可用！,
+Tips2_49_1,バトル中に[System:Color name="red" ]よびバッテリー[/System:Color]を使うと 減ったバッテリーが全回復するうえに…,在战斗中使用[System:Color name="red" ]备用电池[/System:Color]\r\n可以完全恢复电池，而且…,
+Tips2_49_2,その後しばらくは　こうげきしても バッテリーが減らないらしいよ!,之后一段时间内\r\n即使攻击也不会消耗电池！,
+Tips2_50_1,バトル中に[System:Color name="red" ]ばいそくチャージ[/System:Color]を使えば チャージ時間をグンと短くできるよ!,在战斗中使用[System:Color name="red" ]快速充能[/System:Color]\r\n可以大幅缩短充能时间！,
+Tips2_51_1,バトル中にこちらの状態を悪化させる イヤなオバケもいるみたい,有些怪物会在战斗中恶化你的状态,
+Tips2_51_2,そんな時は、[System:Color name="red" ]ばんのうやく[/System:Color]を使えば 悪い効果がキレイに消えさるよ!,这时使用[System:Color name="red" ]万能药[/System:Color]可以消除所有负面效果！,
+Tips2_52_1,ダメージをうけずにオバケをやっつけると 熟練度がたくさん上がるらしいよ!,如果不受伤害就击败怪物\r\n熟练度会大幅提升！,
+Tips2_53_1,一発のこうげきでオバケをやっつけると もらえる宝石がアップするらしいよ!,如果一击击败怪物\r\n获得的宝石会增加！,
+Tips2_54_1,オバケの中には姿を消して かくれているヤツもいるらしいよ,有些怪物会隐身躲藏,
+Tips2_54_2,ろうかや部屋に入ったとたん、姿を現して おそってくることがあるから気をつけて!,当你进入走廊或房间时\r\n它们会突然现身攻击，要小心！,
+Tips2_55_1,同じ武器どうしをクリスタルで合体させると 最大レベルがアップするよね,用水晶将相同的武器合体\r\n最大等级会提升,
+Tips2_55_2,このとき名前に「+1」ってつくけど 最大は「+2」までらしいよ!,这时名字会加上「+1」\r\n但最大只能到「+2」哦！,
+Tips2_56_1,武器についているスキルには レベルが3段階あるらしいよ,武器上的技能似乎有3个等级,
+Tips2_56_2,同じスキルでも、レベルが高いほど 発動する確率が高くなるんだって!,即使是相同的技能\r\n等级越高，发动的概率也越高！,
+Ent_001,どうなってるの？!　この館! ピースあげるから何とかして!,这馆是怎么回事？！\r\n给你拼图块，快想办法！,
+Ent_002,もうこんなところイヤ! ピースあげるからオバケをやっつけて!,我受够这地方了！\r\n给你拼图块，快打败怪物！,
+Ent_003,早くここから出して! このピースあげるから!　お願い!,快让我离开这里！\r\n给你拼图块，拜托了！,
+Ent_004,一体どうしてこんな目に？! ピースあげるから何とかして!,为什么会遇到这种事？！\r\n给你拼图块，快想办法！,
+Ent_005,キミなら何とかしてくれそう! ピースをたくすからあとはたのんだよ!,你一定能搞定！\r\n给你拼图块，剩下的就拜托了！,
+Ent_006,みんなで調べたほうが心強いよね! ピースあげるから、おたがいがんばろう!,大家一起调查会更安心！\r\n给你拼图块，一起加油吧！,
+Ent_007,出口がちっとも見つからない! ピースあげるから手分けしてさがそう!,完全找不到出口！\r\n给你拼图块，分头找吧！,
+Ent_008,も、もういいかな？ ピースあげるからオバケをやっつけて!,差、差不多了吧？\r\n给你拼图块，快打败怪物！,
+Ent_009,キミだけがたよりなんだ! ピースあげるからオバケをやっつけて!,你是我唯一的依靠！\r\n给你拼图块，快打败怪物！,
+Ent_010,あれ？　ここさっきの場所？! せっかくだからこのピースもあげる!,咦？这不是刚才的地方吗？\r\n顺便给你这个拼图块！,
+Ent_011,迷子になってもどってきちゃった! せっかくだからこのピースもあげる!,迷路后又回来了！\r\n顺便给你这个拼图块！,
+Ent_sys_01,どのピースをもらう？,你要拿哪个拼图块？,
+Ent_sys_02,なんとピースをおける場所が どこにもない!,居然没有地方可以放拼图块！,
+Ent_sys_03,残念だけど 今はあきらめるしかなさそうだ,很遗憾，现在只能放弃了,
+Ent_sys_04,おや？ ピースといっしょに何かある!,哦？拼图块里好像有什么东西！,
+Ent_sys_05,このピースをおける場所が どこにもない!,这个拼图块没有地方可以放！,
+MapMake_00,いどう セット もどる アイテム かいてん,移动 放置 返回 物品 旋转,
+MapMake_01,いどう セット かいてん,移动 放置 旋转,
+MapMake_Exit_Find00,階段を見つけた!,找到了楼梯！,
+MapMake_Exit_Find01,階段を見つけた! しかしオバケのボスに守られている!,找到了楼梯！但被怪物Boss守着！,
+MapMake_Exit_Find03,階段を見つけた! どうやらこの先が最上階らしい…,找到了楼梯！看来前面就是顶层了…,
+MapMake_Exit_Sel00,次のフロアへすすむ,前往下一层,
+MapMake_Exit_Sel01,ボスとたたかう,与Boss战斗,
+MapMake_Exit_Sel02,最上階へすすむ,前往顶层,
+MapMake_Exit_Sel03,行きたいフロアを 下画面で選ぼう!,在下屏选择你想去的楼层！,
+MapMake_Exit_Sel04,やめる,取消,
+MapMake_Exit_Sel05,次のフロアへすすみますか？,要前往下一层吗？,
+MapMake_Exit_Sel06,ボスとたたかいますか？,要与Boss战斗吗？,
+MapMake_Exit_Sel07,最上階へすすみますか？,要前往顶层吗？,
+MapMake_Exit_Sel08,すすむ!,前进！,
+MapMake_Exit_Sel09,たたかう!,战斗！,
+MapMake_Exit_Sel10,まだここにいる,还留在这里,
+MapMake_Exit_Sel11,ほかのフロアへ,前往其他楼层,
+MapMake_Exit_Sel12,[0]Fにもどる,返回[0]F,
+MapMake_Exit_Sel13,[0]Fに行きますか？,要去[0]F吗？,
+MapMake_Exit_Sel14,行く!,去！,
+MapMake_Exit_Sel15,やめておく,算了,
+MapMake_Clear00,[0]Fをクリアした! 体力が全回復した! おまけに最大値がアップした!,已通关[0]F！\r\n体力完全恢复！而且最大值提升了！,
+MapMake_Clear01,[0]Fをクリアした! 体力が全回復した!,已通关[0]F！\r\n体力完全恢复！,
+EventTreasure_Get00,[0]を手に入れた! 効果は下画面でチェックしよう,获得了[0]！\r\n效果请在下屏查看,
+EventTreasure_Get01,[0]を手に入れた! しかし持ち物がいっぱいだ!,获得了[0]！\r\n但物品栏已满,
+EventTreasure_Get02,なんと異次元ボックスの中身もいっぱいだ!,异次元盒子也满了！,
+EventTreasure_Get04,残念だけど[System:Color name="red" ][0][/System:Color]は あきらめるしかなさそうだ,很遗憾，只能放弃[System:Color name="red" ][0][/System:Color]了,
+EventTreasure_Get05,宝石を[0]個手に入れた!,获得了[0]个宝石！,
+EventTreasure_Get06,[System:Color name="red" ]ぼうしチケット[/System:Color]を手に入れた!,获得了[System:Color name="red" ]帽子券[/System:Color]！,
+EventTreasure_Get07,[0]を手に入れた!,获得了[0]！,
+EventTreasure_Get08,体力の最大値が[0]アップした!,体力的最大值提升了[0]！,
+EventTreasure_Get09,異次元ボックスに預けるアイテムを 下画面で選ぼう!,请在下屏选择要存入异次元盒子的物品！,
+EventTreasure_Get10,[System:Color name="red" ][0][/System:Color]を 異次元ボックスに預けますか？,要将[System:Color name="red" ][0][/System:Color]存入异次元盒子吗？,
+EventTreasure_Get11,預ける,存入,
+EventTreasure_Get12,ちょっとまって,稍等一下,
+EventMii_Get00,[0] から 宝石を[1]個もらった!,从[0]那里得到了[1]个宝石！,
+EventMii_Puzzle00,さっきこんなの拾ったから これもあげる!,刚才捡到了这个，也给你吧！,
+EventMii_Puzzle01,[System:Color name="red" ]パズルボックス[/System:Color]をもらった! パズルがとけたらアイテムゲット!,得到了[System:Color name="red" ]拼图盒子[/System:Color]！\r\n解开拼图就能获得物品！,
+EventMii_Puzzle02,チャレンジする,挑战,
+EventMii_Puzzle03,やめておく,放弃,
+EventMii_Puzzle04,パズルボックス,拼图盒子,
+EventMii_Puzzle06,レベル,等级,
+EventMii_Puzzle07,もくひょうタイム,目标时间,
+EventMii_Puzzle08,ライバルタイム,对手时间,
+EventMii_Puzzle09,マイベストタイム,我的最佳时间,
+EventMii_Puzzle10,パズルをといた! アイテムをゲットできる!,解开了拼图！可以获得物品！,
+EventMii_Puzzle11,もくひょうタイム以内にパズルをといた! ステキなアイテムをゲットできる!,在目标时间内解开了拼图！可以获得很棒的道具！,
+EventMii_Puzzle12,クリアおめでとう!,恭喜通关！,
+EventMii_Puzzle13,もくひょうタイム達成 おめでとう!,恭喜达成目标时间！,
+EventMii_Puzzle14,クリアおめでとう! 次のチャレンジ待ってるよ!,恭喜通关！期待你的下一次挑战！,
+EventMii_Puzzle15,うーん負けちゃった! おめでとう!,嗯，输了！恭喜！,
+EventMii_Buddy00,おや　[0] も 武器を持っている,哦，[0]也拿着武器,
+EventMii_Buddy01,コンビを組めば　しばらくのあいだ いっしょに戦ってくれるにちがいない!,如果组队，他们一定会和你一起战斗一段时间！,
+EventMii_Buddy02,アイテムをもらう,获得物品,
+EventMii_Buddy03,コンビを組む,组队,
+EventMii_Buddy04,コンビこうたい,更换队友,
+EventMii_Buddy05,アイテムをひとつだけもらう 何がもらえるかはわからない,只能获得一个物品\r\n不知道会得到什么,
+EventMii_Buddy06,[0] とコンビを組む 強さは下画面でチェックしよう!,与[0]组队，强度请在下屏查看！,
+EventMii_Buddy07,[0] と新しいコンビを組む 強さは下画面でチェックしよう!,与[0]重新组队，强度请在下屏查看！,
+EventMii_Buddy08,これもあげる! ぼくの記録にチャレンジしてみて!,这个也给你！\r\n挑战我的记录吧！,
+EventMii_Buddy09,これもあげる! わたしの記録にチャレンジしてみて!,这个也给你！\r\n挑战我的记录吧！,
+EventMii_Buddy10,[0] と コンビを組んだ!,与[0]组队了！,
+EventMii_Buddy11,[0] と 新しくコンビを組んだ!,与[0]重新组队了！,
+EventMii_Buddy12,[0] と コンビを組むと…,与[0]组队后…,
+EventMii_Buddy13,バトルのたびに 体力が[0]回復!,每次战斗后体力恢复[0]！,
+EventMii_Buddy14,[0]をもらった! 効果は下画面でチェックしよう,获得了[0]！效果请在下屏查看,
+EventMii_Buddy15,[0]をもらった! しかし持ち物がいっぱいだ!,获得了[0]！但物品栏已满,
+EventMii_Buddy16,[System:Color name="red" ][0][/System:Color]は 異次元ボックスに吸い込まれていった,[System:Color name="red" ][0][/System:Color]被吸入了异次元盒子,
+EventMii_Buddy17,どうやら　[0] と いっしょに行動できるのはここまでらしい,看来和[0]一起行动只能到这里了,
+EventOrb_Menu00,武器をきたえる,强化武器,
+EventOrb_Menu01,アイテムせいり,整理物品,
+EventOrb_Menu02,宝石にかえる,换成宝石,
+EventOrb_Menu03,おわる,结束,
+EventOrb_Menu04,いらない武器と宝石をそざいにして 武器の熟練度を上げる,用不需要的武器和宝石作为材料提升武器的熟练度,
+EventOrb_Menu05,異次元ボックスにアイテムを預けたり 取り出したりする,将物品存入或取出异次元盒子,
+EventOrb_Menu06,いらないアイテムを宝石にかえる,将不需要的物品换成宝石,
+EventOrb_Menu07,クリスタルを使うのをおわる,结束使用水晶,
+EventOrb_Menu08,クリスタルを使うのを おわりますか？,要结束使用水晶吗？,
+EventOrb_Menu09,おわる,结束,
+EventOrb_Menu10,ちょっとまって,稍等一下,
+EventOrb_Weapon00,きたえる武器を下画面で選ぼう!,请在下屏选择要强化的武器！,
+EventOrb_Weapon01,武器のレベルが最大です これ以上きたえることはできません,武器的等级已达到最大\r\n无法继续强化,
+EventOrb_Weapon02,そざいにする武器を下画面で選ぼう!,请在下屏选择作为材料的武器！,
+EventOrb_Weapon03,そざいにする武器はいちどに 10個までしか選べません,作为材料的武器一次最多只能选择10个,
+EventOrb_Weapon04,宝石が足りません,宝石不足,
+EventOrb_Weapon05,そうび中の武器を そざいにすることはできません,装备中的武器不能作为材料,
+EventOrb_Weapon06,[0]個の武器をそざいにして [System:Color name="red" ][1][/System:Color]をきたえますか？,要用[0]个武器作为材料来强化[System:Color name="red" ][1][/System:Color]吗？,
+EventOrb_Weapon06_1,1個の武器をそざいにして [System:Color name="red" ][1][/System:Color]をきたえますか？,要用1个武器作为材料来强化[System:Color name="red" ][1][/System:Color]吗？,
+EventOrb_Weapon07,きたえる!,强化！,
+EventOrb_Weapon08,やめておく,放弃,
+EventOrb_Weapon09,そざいの中に　[System:Color name="red" ][0][/System:Color]と 同じ武器がふくまれている!,材料中包含与[System:Color name="red" ][0][/System:Color]相同的武器！,
+EventOrb_Weapon10,なんと　[System:Color name="red" ][0][/System:Color]どうしが 合体して　最大レベルがアップした!,没想到[System:Color name="red" ][0][/System:Color]合体了，最大等级提升了！,
+EventOrb_Weapon11,武器のレベルが最大になります これ以上そざいを増やす必要は ありません,武器的等级已达到最大\r\n不需要再增加材料,
+EventOrb_Weapon12,けってい もどる そうび,确定 返回 装备,
+EventOrb_Weapon13,けってい もどる チェック,确定 返回 查看,
+EventOrb_Weapon14,つづけて [System:Color name="red" ][0][/System:Color]をきたえるための [System:Color name="red" ]そざい[/System:Color]にする武器を選ぼう!,请继续选择作为[System:Color name="red" ]材料[/System:Color]的武器来强化[System:Color name="red" ][0][/System:Color]！,
+EventOrb_Weapon16,そうび,装备,
+EventOrb_Weapon18,[0]個,[0]个,
+EventOrb_Weapon20,そざいにする武器がないため 武器をきたえることはできません,没有作为材料的武器\r\n无法强化武器,
+EventOrb_Weapon21,[0]を手に入れた! 効果は下画面でチェックしよう,获得了[0]！效果请在下屏查看,
+EventOrb_Order00,アイテムはいちどに8個までしか 持ち歩くことができません,一次只能携带8个物品,
+EventOrb_Order01,異次元ボックスには99個までしか アイテムを預けられません,异次元盒子最多只能存放99个物品,
+EventOrb_Order02,そうび中の武器を 預けることはできません,装备中的武器不能存入,
+EventOrb_Order03,そうび中の武器を 宝石にかえることはできません,装备中的武器不能换成宝石,
+EventOrb_Order04,けってい もどる チェック そうび きりかえ,确定 返回 查看 装备 切换,
+EventOrb_Sell00,[0]個のアイテムを宝石にかえますか？ 選んだアイテムはなくなります,要将[0]个物品换成宝石吗？\r\n选择的物品会消失,
+EventOrb_Sell01,宝石にかえる,换成宝石,
+EventOrb_Sell02,やめておく,放弃,
+EventOrb_Sell03,宝石にかえるアイテムを下画面で選ぼう!,请在下屏选择要换成宝石的物品！,
+EventOrb_Sell04,けってい もどる チェック そうび きりかえ,确定 返回 查看 装备 切换,
+Pause_01,ゲームをつづける,继续游戏,
+Pause_02,タイトルにもどる,返回标题,
+Pause_03,タイトルにもどると、まだあそんでいない Miiとはあそべなくなります,返回标题后\r\n将无法与未玩过的Mii一起玩,
+Pause_04,タイトルにもどる,返回标题,
+Pause_05,まだつづける,继续,
+Puzzle_01,いどう セット もどる かいてん,移动 放置 返回 旋转,
+Puzzle_02,えらぶ けってい,选择 确定,
+Puzzle_03,リセット,重置,
+Puzzle_04,あきらめる,放弃,
+Puzzle_12,あきらめるとアイテムは もらえません,放弃后将无法获得物品,
+Puzzle_13,あきらめる,放弃,
+Puzzle_14,まだがんばる,继续努力,
+Puzzle_15,セットしたすべてのブロックを もとにもどしますか？,要将所有放置的方块恢复原状吗？,
+Puzzle_16,もとにもどす,恢复原状,
+Puzzle_17,やめておく,放弃,
+Puzzle_19,クリア!,完成！,
+Puzzle_20,クリアタイム,完成时间,
+Puzzle_21,もくひょうタイムたっせい!,达成目标时间！,
+Puzzle_22,ライバルに勝った!,战胜了对手！,
+GameOver_00,ゲームオーバー,游戏结束,
+GameOver_00E,ゲームオーバー,游戏结束,
+Battle_01,にげだした!,逃跑了！,
+Battle_02,こうげきアップ!,攻击提升！,
+Battle_03,ぼうぎょアップ!,防御提升！,
+Battle_04,こうげきダウン!,攻击下降！,
+Battle_05,ぼうぎょダウン!,防御下降！,
+Battle_07,チャージスピードダウン!,充能速度下降！,
+Battle_08,かいふくスピードダウン!,恢复速度下降！,
+Battle_09,しばらくうごけない!,暂时无法行动！,
+Battle_10,悪い効果が消えさった!,负面效果消失了！,
+Battle_11,パワーアップを消しさった!,强化效果消失了！,
+OP_1_1,[0] 先生! お仕事ですよ!　調査の依頼です!,[0]老师！有工作了！是调查委托！,
+OP_1_2,先生は知ってますか？ 森の奥にある古い館のウワサを…,老师知道吗？\r\n关于森林深处那座古老馆的传闻…,
+OP_1_3,近づいた人が次々と行方不明になって オバケやしきなんて言われてるあの館です!,靠近的人一个接一个失踪\r\n被称为鬼屋的那座馆！,
+OP_1_4,じつは今日　先生の留守中にあの館を 調査してほしいっていう電話があったんです,其实今天老师不在时\r\n有人打电话来希望调查那座馆,
+OP_1_5,私だって　名探偵[0] の助手 こんな依頼くらいひとりで楽勝ですよ!,我可是名侦探[0]的助手\r\n这种委托我一个人就能轻松搞定！,
+OP_1_6,というわけで、事件のナゾをときあかすため ひとっ走り行ってきます!,所以，为了揭开事件的谜团\r\n我这就去一趟！,
+OP_1_7,もしも夜までに事務所に戻らなかったら きっとそれはオバケのしわざなので…,如果晚上还没回事务所\r\n那一定是鬼怪作祟…,
+OP_1_8,その時は助けに来てくださいね! なーんちゃって☆,到时候请来救我哦！\r\n开玩笑的☆,
+OP_1_9,[0] 探偵事務所 　天才助手の シーラ・ベル より,[0]侦探事务所\r\n天才助手 希拉·贝尔 敬上,
+OP_2_1,[0] 先生! 大丈夫ですか？!,[0]老师！你没事吧？！,
+OP_2_2,もう　何やってたんですか! 助けに来るのがおそいですよ!,你到底在做什么！\r\n来救我也太慢了吧！,
+OP_2_3,…え、今のは何だって？,…咦，刚才那是什么？,
+OP_2_4,どうやらこの館、ウワサどおり 完全にオバケに呪われちゃってます,看来这座馆正如传闻所说\r\n完全被鬼怪诅咒了,
+OP_2_5,その扉は押しても引いても開きません いまやこの館は　カンペキな密室です!,那扇门无论推还是拉都打不开\r\n现在这座馆成了完美的密室！,
+OP_3_1,シーラの名推理によると、ここから出るには オバケの親玉をやっつけるしかありません,根据希拉的名推理\r\n要离开这里只能打败鬼怪头目,
+OP_3_2,そしてオバケの親玉はズバリ この館の最上階にいます!,而鬼怪头目就在这座馆的顶层！,
+OP_4_1,でもこの館、オバケの呪いのせいなのか 部屋も階段も消えちゃったんですよ,但这座馆可能因为鬼怪的诅咒\r\n房间和楼梯都消失了,
+OP_4_2,…ないんです、ここ以外 部屋も　ろうかも,…除了这里\r\n其他地方都没有房间和走廊,
+OP_4_3,でも私も　あそんでたわけじゃありません! 重大なてがかりを見つけたんです!,但我也没有闲着！\r\n我找到了重要的线索！,
+OP_4_4,知りたいですか？　しかたないですね 教えてあげます　これです!,想知道吗？没办法\r\n告诉你吧，就是这个！,
+OP_5_1,地図のきれはしを手に入れた!,获得了地图碎片！,
+OP_6_1,それはこの館の地図をつくるための [System:Color name="red" ]ピース[/System:Color]です,这是用来制作这座馆地图的[System:Color name="red" ]拼图块[/System:Color],
+OP_6_2,このピースをつなげると、そのとおりに ろうかや部屋ができていくんですよ!,把这些拼图块连接起来\r\n走廊和房间就会按照拼图的样子生成！,
+OP_6_3,この館には私たち以外にもたくさんの人が 閉じこめられているみたいなので…,这座馆里除了我们\r\n似乎还有很多人被困住了…,
+OP_6_4,館の中で出会った人たちから ピースをあつめて最上階をめざしましょう!,从馆里遇到的人那里收集拼图块\r\n向顶层进发吧！,
+OP_6_5,そうそう　これも先生に わたしておきます!,对了，这个也交给老师！,
+OP_7_1,[2]を手に入れた!,获得了[2]！,
+OP_8_1,それはオバケをやっつける道具みたいですね そんな物があちこちに落ちてます,那似乎是用来打败鬼怪的道具\r\n这种东西到处都有,
+OP_8_2,シーラの名推理によると、この館のあるじは ヘンテコ発明家だったにちがいありません!,根据希拉的名推理\r\n这座馆的主人一定是个古怪的发明家！,
+OP_8_3,それにしても この館でいったい何があったんでしょう…,话说回来，这座馆到底发生了什么…,
+OP_8_4,こうなったら　私たちで館を調査して 事件のナゾをときあかしましょう!,既然如此，我们就来调查这座馆\r\n揭开事件的谜团吧！,
+OP_8_5,ではあらためて調査のキホンを チェックしておきましょうか!　先生!,那么，我们再复习一下调查的基本方法吧！老师！,
+OP_8_6,…え？　そんなの知ってるから 必要ない？,…咦？你已经知道了\r\n所以不需要？,
+OP_9_1,さすが先生! 調査のすすめ方はバッチリですね!,不愧是老师！调查方法掌握得很熟练！,
+OP_9_2,でも私だって　いつまでもただの助手だと 思ってたら大間違いですよ？!,但如果你以为我永远只是个助手\r\n那就大错特错了！,
+OP_9_3,こんな事件　シーラの天才的な名推理で あっと言う間に解決してみせますから!,这种事件，我会用希拉的天才推理迅速解决给你看！,
+OP_9_4,というわけで二手にわかれて調査開始です! おたがい無事だったらまた会いましょう!,所以我们分头开始调查吧！\r\n如果大家都平安无事，再见面吧！,
+LastBoss_1_1,[0] 先生! もう　おそいですよ!,[0]老师！已经太晚了！,
+LastBoss_1_2,見てください　この凶悪そうな顔… こいつがオバケの親玉にちがいありません!,请看这张凶恶的脸…\r\n这家伙一定是鬼怪的头目！,
+LastBoss_2_2,こいつをやっつければ きっと私たちも外に出られるはずです!,如果打败这家伙\r\n我们一定能逃出去！,
+LastBoss_2_3,準備はいいですか？　先生! ゆだんしちゃダメですよ!,准备好了吗？\r\n老师！不能大意哦！,
+LastBoss_3_1,[0] 先生! 無事でしたか!　もう心配したんですから!,[0]老师！你没事吧！\r\n我都担心死了！,
+LastBoss_3_2,見てください　これがオバケたちの親玉 デーモンキングです,请看，这就是鬼怪们的头目——恶魔王,
+LastBoss_3_3,さっきこの研究室で こんな日誌を見つけました,刚才在这个研究室里找到了这样的日志,
+LastBoss_4_1,かつてこの館にはオバケの研究者が 住んでいました　しかし…,曾经有一位研究鬼怪的学者住在这座馆里，但是…,
+LastBoss_4_2,ある時　彼の幼い娘が 病気で亡くなってしまったんです,有一天，他年幼的女儿因病去世了,
+LastBoss_5_1,そこで彼はオバケたちと契約をしました,于是他与鬼怪们签订了契约,
+LastBoss_5_2,娘を生き返らせる代わりに、オバケを この世によびだすという恐ろしい契約を…,为了让女儿复活\r\n他签订了将鬼怪召唤到这个世界的可怕契约…,
+LastBoss_5_3,やがて彼自身も　その肉体と記憶を デーモンキングにうばわれてしまったんです,最终，他自己的肉体和记忆也被恶魔王夺走了,
+LastBoss_6_1,もしかしたら　何年ものあいだ 人間をこの館にさらい続けてきたのは…,也许这么多年来\r\n他一直将人类抓进这座馆…,
+LastBoss_6_2,誰かが自分を封印してくれる日を 待っていたからなのかもしれませんね,可能是在等待有人来封印他的那一天,
+LastBoss_6_3,[0] 先生! 私たちで何とかしてあげましょう!,[0]老师！我们来想办法帮助他吧！,
+ED_1_1,アイタタタ… はっ　[0] 先生!,哎呀呀…啊！[0]老师！,
+ED_1_2,あいつをやっつけたんですか!　さすがです! これでオバケの呪いも消えますね!,你打败了那家伙！真厉害！\r\n这样鬼怪的诅咒也会消失吧！,
+ED_1_3,もうこんなところに用はありません いそいで逃げましょう!,这里已经没什么事了\r\n赶快逃吧！,
+ED_2_1,どうやら助かったみたいですね…,看来我们得救了…,
+ED_2_2,結局あの巨大なオバケの正体が何だったのか シーラの名推理でもナゾのままですが…,虽然希拉的名推理也没能解开那个巨大鬼怪的真面目…,
+ED_2_3,まあ細かいことはおいておきましょう めでたしめでたしです　先生!,不过细节就不管了\r\n总之是皆大欢喜，老师！,
+ED_3_1,アイタタタ… はっ　[0] 先生!,哎呀呀…啊！[0]老师！,
+ED_3_2,デーモンキングを封印できたんですね! さすがです　シーラは信じてました!,你成功封印了恶魔王！\r\n真厉害，希拉一直相信你！,
+ED_3_3,これで館の呪いも消えて　閉じこめられてた 人たちも逃げ出してるはず…,这样馆的诅咒也会消失\r\n被困的人们应该也能逃出去了…,
+ED_3_4,私たちもいそいで脱出しましょう!,我们也赶快逃出去吧！,
+ED_4_1,どうやら助かったみたいですね…,看来我们得救了…,
+ED_4_2,結局　私は何の役にも立ちませんでしたね ぜんぶ先生のおかげです,结果我一点忙都没帮上\r\n全是老师的功劳,
+ED_4_3,いや先生だけじゃないか　館の中で出会った [System:Color name="red" ][1][/System:Color]人の協力あってこそですね!,不，不只是老师\r\n还有在馆里遇到的[System:Color name="red" ][1][/System:Color]人的帮助！,
+ED_4_4,えっ　なんでそんなこと知ってるかって？ 私の情報収集力をあなどっちゃいけません!,咦，为什么我知道这些？\r\n别小看我的情报收集能力！,
+ED_4_5,ほかにも色々知ってますよ やっつけたオバケは[System:Color name="red" ][3][/System:Color]体で…,我还知道很多哦，\r\n打败的鬼怪有[System:Color name="red" ][3][/System:Color]只…,
+ED_4_6,開けた宝箱は[System:Color name="red" ][4][/System:Color]個 コンビを組んだ回数は[System:Color name="red" ][5][/System:Color]回,打开的宝箱有[System:Color name="red" ][4][/System:Color]个\r\n组队的次数是[System:Color name="red" ][5][/System:Color]次,
+ED_4_6_10,開けた宝箱は[System:Color name="red" ]1[/System:Color]個 コンビを組んだ回数は[System:Color name="red" ]0[/System:Color]回,打开的宝箱有[System:Color name="red" ]1[/System:Color]个\r\n组队的次数是[System:Color name="red" ]0[/System:Color]次,
+ED_4_6_11,開けた宝箱は[System:Color name="red" ]1[/System:Color]個 コンビを組んだ回数は[System:Color name="red" ]1[/System:Color]回,打开的宝箱有[System:Color name="red" ]1[/System:Color]个\r\n组队的次数是[System:Color name="red" ]1[/System:Color]次,
+ED_4_6_1x,開けた宝箱は[System:Color name="red" ]1[/System:Color]個 コンビを組んだ回数は[System:Color name="red" ][5][/System:Color]回,打开的宝箱有[System:Color name="red" ]1[/System:Color]个\r\n组队的次数是[System:Color name="red" ][5][/System:Color]次,
+ED_4_6_x0,開けた宝箱は[System:Color name="red" ][4][/System:Color]個 コンビを組んだ回数は[System:Color name="red" ]0[/System:Color]回,打开的宝箱有[System:Color name="red" ][4][/System:Color]个\r\n组队的次数是[System:Color name="red" ]0[/System:Color]次,
+ED_4_6_x1,開けた宝箱は[System:Color name="red" ][4][/System:Color]個 コンビを組んだ回数は[System:Color name="red" ]1[/System:Color]回,打开的宝箱有[System:Color name="red" ][4][/System:Color]个\r\n组队的次数是[System:Color name="red" ]1[/System:Color]次,
+ED_4_7,オバケから逃げた回数は[System:Color name="red" ][6][/System:Color]回 オバケに負けちゃったのは[System:Color name="red" ][7][/System:Color]次,从鬼怪那里逃跑的次数是[System:Color name="red" ][6][/System:Color]次\r\n输给鬼怪的次数是[System:Color name="red" ][7][/System:Color]次,
+ED_4_7_00,オバケから逃げた回数は[System:Color name="red" ]0[/System:Color]回 オバケに負けちゃったのは[System:Color name="red" ]0[/System:Color]次,从鬼怪那里逃跑的次数是[System:Color name="red" ]0[/System:Color]次\r\n输给鬼怪的次数是[System:Color name="red" ]0[/System:Color]次,
+ED_4_7_01,オバケから逃げた回数は[System:Color name="red" ]0[/System:Color]回 オバケに負けちゃったのは[System:Color name="red" ]1[/System:Color]次,从鬼怪那里逃跑的次数是[System:Color name="red" ]0[/System:Color]次\r\n输给鬼怪的次数是[System:Color name="red" ]1[/System:Color]次,
+ED_4_7_0x,オバケから逃げた回数は[System:Color name="red" ]0[/System:Color]回 オバケに負けちゃったのは[System:Color name="red" ][7][/System:Color]次,从鬼怪那里逃跑的次数是[System:Color name="red" ]0[/System:Color]次\r\n输给鬼怪的次数是[System:Color name="red" ][7][/System:Color]次,
+ED_4_7_10,オバケから逃げた回数は[System:Color name="red" ]1[/System:Color]回 オバケに負けちゃったのは[System:Color name="red" ]0[/System:Color]次,从鬼怪那里逃跑的次数是[System:Color name="red" ]1[/System:Color]次\r\n输给鬼怪的次数是[System:Color name="red" ]0[/System:Color]次,
+ED_4_7_11,オバケから逃げた回数は[System:Color name="red" ]1[/System:Color]回 オバケに負けちゃったのは[System:Color name="red" ]1[/System:Color]次,从鬼怪那里逃跑的次数是[System:Color name="red" ]1[/System:Color]次\r\n输给鬼怪的次数是[System:Color name="red" ]1[/System:Color]次,
+ED_4_7_1x,オバケから逃げた回数は[System:Color name="red" ]1[/System:Color]回 オバケに負けちゃったのは[System:Color name="red" ][7][/System:Color]次,从鬼怪那里逃跑的次数是[System:Color name="red" ]1[/System:Color]次\r\n输给鬼怪的次数是[System:Color name="red" ][7][/System:Color]次,
+ED_4_7_x0,オバケから逃げた回数は[System:Color name="red" ][6][/System:Color]回 オバケに負けちゃったのは[System:Color name="red" ]0[/System:Color]次,从鬼怪那里逃跑的次数是[System:Color name="red" ][6][/System:Color]次\r\n输给鬼怪的次数是[System:Color name="red" ]0[/System:Color]次,
+ED_4_7_x1,オバケから逃げた回数は[System:Color name="red" ][6][/System:Color]回 オバケに負けちゃったのは[System:Color name="red" ]1[/System:Color]次,从鬼怪那里逃跑的次数是[System:Color name="red" ][6][/System:Color]次\r\n输给鬼怪的次数是[System:Color name="red" ]1[/System:Color]次,
+ED_4_8,…え？　そんなことより？,…咦？比起这些？,
+ED_5_1,先生　これ… 研究室にあった日誌じゃないですか,老师，这是…\r\n研究室的日志吧,
+ED_5_2,えっ　最後のページ？,咦？最后一页？,
+ED_5_3,“許してくれ　シーラ 　どうか君だけでも幸せな人生を”,“原谅我，希拉…\r\n希望你至少能过上幸福的人生”,
+ED_5_5,そういえば先生　私まだとけてないナゾが ひとつだけあるんです,对了老师，我还有一个未解之谜,
+ED_5_6,昨日かかってきた電話の依頼… あれ　誰からの電話だったんでしょう,昨天打来的委托电话…\r\n那到底是谁打来的呢,
+ED_5_7,どこかなつかしい感じがする声でした,声音听起来有点熟悉,
+ED_5_8,もしかして…,难道是…,
+Title_06,「すれちがい迷宮」とは…,关于“瞬缘迷宫”…,
+Title_07,すれちがった人たちと協力しながら オバケの館を探検するゲームです!,这是一款与瞬缘到的人合作\r\n探索鬼怪馆的游戏！,
+Title_08,準備はいいですか？,准备好了吗？,
+Title_09,はい!,是的！,
+Title_10,いまはちょっと…,现在有点…,
+Title_11,それでは　ナゾと恐怖にみちた 一夜の幕開けです!,那么，充满谜团与恐怖的一夜开始了！,
+Title_12,気がむいたら また来てくださいね!,有兴趣的话，请再来哦！,
+Title_13,調査をはじめる,开始调查,
+Title_14,調査員をよぶ,召唤调查员,
+Title_15,もどる,返回,
+Title_16,調査をやりなおす,重新调查,
+Title_17,エンディングを見る,观看结局,
+Title_18,調査記録を見る,查看调查记录,
+Title_19,さらに調査する,继续调查,
+Title_20,真のエンディングを見る,观看真结局,
+Title_21,大変です!　どうやらこの館は 50階まであるみたいです!,糟糕！看来这座馆有50层！,
+Title_22,ナゾをときあかすためにも さらに調査するしかありません!,为了揭开谜团\r\n只能继续调查！,
+Title_23,恐怖の一夜は まだまだ続きますよ!,恐怖的一夜还在继续！,
+Title_24,もういちど1階からやりなおして この館をすみずみまで調べましょう!,从1楼重新开始\r\n彻底调查这座馆吧！,
+Title_25,最後にそうびしていた武器と 体力はひきつがれますよ!,最后装备的武器和体力会继承哦！,
+Title_26,今すぐ調査をやりなおしますか？,要立即重新开始调查吗？,
+Title_27,やりなおす,重新开始,
+Title_28,それでは私も　一足お先に 調査に行ってきます!,那么我也先一步去调查了！,
+Title_29,うけとったピースを使って 館の中を調査します,使用收到的拼图块，调查馆内,
+Title_30,ゲームコインを使って 調査員をよびよせます,使用游戏币召唤调查员,
+Title_31,すれちがいMii広場にもどります,返回瞬缘Mii广场,
+Title_32,武器と体力をひきついで 1階から調査をやりなおします,继承武器和体力\r\n从1楼重新开始调查,
+Title_33,エンディングをもう一度 見ることができます,可以再次观看结局,
+Title_34,これまでの調査のいろんなデータを 見ることができます,可以查看至今为止的各种调查数据,
+Title_35,真相をつきとめるため さらなる調査にでかけます,为了查明真相\r\n继续进行调查,
+Title_36,ぼうしチケットを見る,查看帽子券,
+Title_37,広場にもどると ゲームコインでよんだ調査員は いなくなってしまいます,返回广场后\r\n用游戏币召唤的调查员会消失,
+Title_37_2,広場にもどると ゲームコインでよんだ調査員は いなくなってしまいます,返回广场后\r\n用游戏币召唤的调查员会消失,
+Title_38,広場にもどりますか？,要返回广场吗？,
+Title_39,はい!,是的！,
+Title_40,それはちょっと…,那还是算了…,
+Title_41,調査のキホンを見る,查看调查基础,
+TitleHat_00,「[System:Color name="red" ][0][/System:Color]」 を、達成!,达成了“[System:Color name="red" ][0][/System:Color]”！,
+TitleHat_01,「[System:Color name="red" ]ぼうしチケット[/System:Color]」を手に入れました 広場で交換しましょう!,获得了“[System:Color name="red" ]帽子券[/System:Color]”\r\n请在广场兑换！,
+TitleHat_02,「[System:Color name="red" ]デーモンキングのぼうし[/System:Color]」を手に入れた!,获得了“[System:Color name="red" ]恶魔王的帽子[/System:Color]”！,
+TitleHat_03,広場にいる 自分のすれちがいMiiを選んで…,选择广场上自己的瞬缘Mii…,
+TitleHat_04,「Miiの設定」から,从“Mii设置”中,
+TitleHat_05,自分のすれちがいMiiに かぶらせてみましょう!,试着给自己的瞬缘Mii戴上吧！,
+Guest_00,ゲームコイン2枚で 館の外から調査員をよぶことが できますよ!,使用2枚游戏币可以从馆外召唤调查员！,
+Guest_01,ゲームコイン2枚を使って 調査員をよびますか？,要使用2枚游戏币召唤调查员吗？,
+Guest_03,使う,使用,
+Guest_04,やめておく,放弃,
+Guest_05,もうひとり調査員をよべますけど…,还可以再召唤一名调查员…,
+Guest_06,よぶ,召唤,
+Guest_07,それでは「調査をはじめる」を 選んでください!,那么请选择“开始调查”！,
+Guest_08,まずは「調査をはじめる」を 選んでください!,请先选择“开始调查”！,
+Guest_09,もう調査員は十分あつまってる みたいですよ,调查员似乎已经足够多了,
+Guest_10,どうやらゲームコインが 足りないようですね,看来游戏币不够了,
+Guest_11,まとめてよぶ,一次性召唤,
+Guest_12,ゲームコイン[0]枚を使って 調査員を[1]人よびますか？,要使用[0]枚游戏币召唤[1]名调查员吗？,
+Guest_13,[0]人の調査員をよびました,召唤了[0]名调查员,
+Guest_14,よぶ,召唤,
+Ticket_00,1Fをクリアした!,已通关1楼！,
+Ticket_01,5Fをクリアした!,已通关5楼！,
+Ticket_02,15Fをクリアした!,已通关15楼！,
+Ticket_03,30Fをクリアした!,已通关30楼！,
+Ticket_04,ピースを合計100枚セットした!,已放置总计100块拼图！,
+Ticket_05,ひとつのフロアをすべて ピースで埋めた!,已用拼图填满整个楼层！,
+Ticket_06,宝箱を合計100個開けた!,已打开总计100个宝箱！,
+Ticket_07,オバケを合計100体やっつけた!,已击败总计100只鬼怪！,
+Ticket_08,コンビを10回組んだ!,已组队10次！,
+Ticket_09,パズルボックスを10個クリアした!,已解开10个拼图盒子！,
+Ticket_10,パズルボックスをすべてクリアした!,已解开所有拼图盒子！,
+Ticket_11,すべての種類の武器をあつめた!,已收集所有种类的武器！,
+Ticket_12,木の宝箱から1枚目を発見! ,从木箱中发现了第1张！,
+Ticket_13,木の宝箱から2枚目を発見!,从木箱中发现了第2张！,
+Ticket_14,鉄の宝箱から1枚目を発見! ,从铁箱中发现了第1张！,
+Ticket_15,鉄の宝箱から2枚目を発見! ,从铁箱中发现了第2张！,
+Ticket_16,銅の宝箱から1枚目を発見! ,从铜箱中发现了第1张！,
+Ticket_17,銅の宝箱から2枚目を発見! ,从铜箱中发现了第2张！,
+Ticket_18,銀の宝箱から1枚目を発見! ,从银箱中发现了第1张！,
+Ticket_19,銀の宝箱から2枚目を発見! ,从银箱中发现了第2张！,
+Ticket_20,金の宝箱から1枚目を発見! ,从金箱中发现了第1张！,
+Ticket_21,金の宝箱から2枚目を発見! ,从金箱中发现了第2张！,
+TutorialList_00,ピースをセットしよう その1,放置拼图块 第1部分,
+TutorialList_01,ピースをセットしよう その2,放置拼图块 第2部分,
+TutorialList_02,部屋をつくろう その1,创建房间 第1部分,
+TutorialList_03,部屋をつくろう その2,创建房间 第2部分,
+TutorialList_04,バトル その1,战斗 第1部分,
+TutorialList_05,バトル その2,战斗 第2部分,
+TutorialList_06,バトル その3,战斗 第3部分,
+TutorialList_07,バトル その4,战斗 第4部分,
+TutorialList_08,バトル その5,战斗 第5部分,
+TutorialList_09,武器,武器,
+TutorialList_10,チャージこうげき,蓄力攻击,
+TutorialList_11,武器タイプ,武器类型,
+TutorialList_12,クリスタル,水晶,
+TutorialList_13,コンビを組む,组队,
+TutorialList_14,パズルボックス,拼图盒子,
+TutorialList_15,阶段,楼梯,
+TutorialList_16,新しいフロアに来たら,来到新楼层时,
+pzd_0011_T00,祝!,恭喜！,
+pzd_0011_T00E,祝!,恭喜！,
+pzd_0011_T01,ぼうしチケット　ゲット!,获得帽子券！,
+pzd_0011_T01E,ぼうしチケット　ゲット!,获得帽子券！,
+Demo_00,スキップ,跳过,
+Accept_00,どのピースをもらう？,要拿哪个拼图块？,
+Record_01,ぼうしチケットを見る,查看帽子券,
+WeaponInfo_00,スキル,技能,
+WeaponInfo_01,バッテリー,电池,
+WeaponInfo_02,かいふくスピード,恢复速度,
+WeaponInfo_03,チャージこうげき,蓄力攻击,
+WeaponInfo_04,発動条件 / 発動率,发动条件 / 发动率,
+WeaponInfo_05,ダメージ,伤害,
+WeaponInfo_06,ガード,防御,
+WeaponInfo_08,もどる,返回,
+WeaponInfo_09,Lv.[0]/最大Lv.[1],Lv.[0]/最大Lv.[1],
+WeaponInfo_10,チャージスピード,充能速度,
+ItemSel_00,[System:Color name="red" ][0][/System:Color]を 使いますか？,要使用[System:Color name="red" ][0][/System:Color]吗？,
+ItemSel_01,使う,使用,
+ItemSel_02,やめておく,放弃,
+ItemSel_03,[System:Color name="red" ][0][/System:Color]を そうびしますか？,要装备[System:Color name="red" ][0][/System:Color]吗？,
+ItemSel_04,そうびする,装备,
+ItemSel_05,けってい もどる そうび,确定 返回 装备,
+ItemSel_06,あずける そうび,寄存 装备,
+ItemGet_00,NEW!,新！,
+ItemGet_00E,NEW!,新！,
+ItemError_00,このアイテムはバトル中しか 使えません,这个物品只能在战斗中使用,
+ItemError_01,このアイテムはバトル中には 使えません,这个物品不能在战斗中使用,
+ItemError_02,体力が減っていないので 使う必要はありません,体力没有减少，不需要使用,
+ItemError_04,このアイテムはすでに 使用中です,这个物品已经在使用中,
+ItemError_05,この武器はすでに そうび中です,这个武器已经装备中,
+ItemError_06,バッヂは持っているだけで 効果があるので使う必要はありません,徽章只要持有就有效果，不需要使用,
+ItemError_07,今は使う必要はありません,现在不需要使用,
+ItemError_08,目が覚めるまで使えない!,在醒来之前无法使用！,
+ItemError_09,このアイテムはピースをうけとった あとでしか使えません,这个物品只能在收到拼图块后使用,
+ItemError_10,このアイテムはチャージこうげきが できる武器のそうび中しか使えません,这个物品只能在装备了可以蓄力攻击的武器时使用,
+Save_00,準備しています。電源を切らないでください,正在准备。请不要关闭电源,
+Save_01,セーブ中です。電源を切らないでください,正在保存。请不要关闭电源,
+pzd_1205_T03,うけとったピース,收到的拼图块,
+pzd_1205_T05,やっつけたオバケ,击败的鬼怪,
+pzd_1205_T07,開けた宝箱,打开的宝箱,
+pzd_1205_T09,コンビを組んだ回数,组队次数,
+pzd_1205_T11,解いたパズルボックス,解开的拼图盒子,
+pzd_1205_T13,あつめた武器,收集的武器,
+pzd_1205_T00_2,今回の成果,本次成果,
+pzd_1205_T01_2,クリアしたフロア,通关的楼层,
+TextBox_00_atk, こうげき, 攻击,
+TextBox_00_charge, チャージ, 蓄力,
+TextBox_00_def, ガード, 防御,
+TextBox_00_esc, にげる, 逃跑,
+TextBox_00_use, つかう, 使用,
+TextBox_00_moti, もちかえる, 更换,
+TextBox_00_item, アイテム, 物品,
+TextBox_00_back, もどる, 返回,
+TextBox_00_counter,カウンター!,反击！,
+pzd_0122_T02,こうげき,攻击,
+pzd_0122_T04,ぼうぎょ,防御,
+pzd_0501_T00,どのピースをもらう？,要拿哪个拼图块？,
+pzd_0509_T00,ピースをうけとる,接收拼图块,
+pzd_0509_T00E,ピースをうけとる,接收拼图块,
+pzd_0509_T01,あとで,稍后,
+pzd_0509_T01E,あとで,稍后,
+pzd_0509_T10,階段へむかう,前往楼梯,
+pzd_0509_T10E,階段へむかう,前往楼梯,
+pzd_0509_T20,あきらめる,放弃,
+pzd_0509_T20E,あきらめる,放弃,
+pzd_0509_T30,アイテムを使う,使用物品,
+pzd_0509_T30E,アイテムを使う,使用物品,
+pzd_0509_T03,すれちがい回数 [0]回,瞬缘次数 [0]次,
+pzd_0201_T20,こうげき,攻击,
+pzd_0201_T21,ぼうぎょ,防御,
+pzd_0213_T01,[System:Color name="red" ][0][/System:Color]/[1]個,[System:Color name="red" ][0][/System:Color]/[1]个,
+pzd_0300_T04,[0]個,[0]个,
+pzd_0300_T05,こうげき,攻击,
+pzd_0300_T06,ぼうぎょ,防御,
+pzd_0322_T00,[0]Fのようす,[0]F的情况,
+pzd_0601_T03,最大Lv.[0],最大Lv.[0],
+pzd_0601_T05,熟練度,熟练度,
+pzd_0602_T01,宝石,宝石,
+pzd_0603_T00,レベルアップ!,等级提升！,
+pzd_0603_T00E,レベルアップ!,等级提升！,
+pzd_0606_T02,+[0]個,+[0]个,
+pzd_0606_T02E,+[0]個,+[0]个,
+pzd_0606_T03,[0]個,[0]个,
+pzd_0606_T03E,[0]個,[0]个,
+pzd_0609_T02,こうげき,攻击,
+pzd_0609_T03,ぼうぎょ,防御,
+result_Bonus_nodmg,ノーダメージ!,无伤！,
+result_Bonus_oneshot,ワンショット!,一击必杀！,
+pzd_0608_T02,+[0]個,+[0]个,
+pzd_0608_T02E,+[0]個,+[0]个,
+pzd_0611_T02,最大Lv.,最大Lv.,
+pzd_0611_T04,最大レベルアップ!,最大等级提升！,
+pzd_0611_T04E,最大レベルアップ!,最大等级提升！,
+pzd_0700_T02,そざい,材料,
+pzd_0700_T04,[0]/[1]個,[0]/[1]个,
+pzd_0700_T06,Lv.[0]/最大Lv.[1],Lv.[0]/最大Lv.[1],
+pzd_0700_T06R,Lv.[System:Color name="red" ][0][/System:Color]/最大Lv.[1],Lv.[System:Color name="red" ][0][/System:Color]/最大Lv.[1],
+pzd_0700_T07R,[System:Color name="red" ][0][/System:Color]/[1],[System:Color name="red" ][0][/System:Color]/[1],
+pzd_0700_T08,[0]個,[0]个,
+pzd_0700_T09,[0]個,[0]个,
+pzd_0900_T00,てもちアイテム,手持物品,
+pzd_0900_T02,異次元ボックス,异次元盒子,
+pzd_1200_T00,すれちがい迷宮,瞬缘迷宫,
+pzd_1200_T00E,すれちがい迷宮,瞬缘迷宫,
+pzd_1200_T01,PRESS ,按下,
+pzd_1200_T02,すれちがった人からピースをあつめて オバケの館の最上階をめざそう!,从擦肩而过的人那里收集拼图块\r\n目标是鬼怪馆的顶层！,
+pzd_1211_T00,ぼうしチケット獲得数,获得的帽子券数量,
+pzd_1211_T00_2,調査のキホン,调查基础,
+pzd_1302_T00,を押すとHOMEメニューにもどります,按下返回HOME菜单,
+pzd_1302_T01,ゲームコイン : ,游戏币：,
+pzd_1302_T02,うけとったピース : ,收到的拼图块：,
+pzd_1302_T03,クリアしたフロア : ,通关的楼层：,
+pzd_1302_T04,[0]枚,[0]枚,
+pzd_1302_T05,[0]枚,[0]枚,
+pzd_1400_T08,こうげき,攻击,
+pzd_1400_T09,ぼうぎょ,防御,
+pzd_1400_T10,バトルのたびに体力が[System:Color name="red" ][0][/System:Color]回復!,每次战斗后体力恢复[System:Color name="red" ][0][/System:Color]！,
+pzd_1401_T00,パズルボックス,拼图盒子,
+pzd_1401_T02,レベル,等级,
+pzd_1401_T04,もくひょう,目标,
+pzd_1401_T04_2,ライバル,对手,
+pzd_1401_T06,マイベスト,我的最佳,
+pzd_1501_T00,下画面からブロックを選ぼう!,请从下屏选择方块！,
+pzd_1502_T03,スタート!,开始！,
+pzd_1503_T00,もくひょうタイムたっせい!,达成目标时间！,
+pzd_1503_T00_1,ライバルに勝った!,战胜了对手！,
+pzd_1503_T01,クリアタイム,完成时间,
+pzd_1503_T04,ベスト!,最佳！,
+pzd_1503_T04E,ベスト!,最佳！,
+pzd_1504_T00,クリア!,完成！,
+pzd_1504_T00E,クリア!,完成！,
+pzd_1600_T00,パズルボックス,拼图盒子,
+pzd_1600_T02,レベル,等级,
+pzd_1600_T03,マイベスト,我的最佳,
+pzd_1700_T00,PAUSE,暂停,
+pzd_1700_T00E,PAUSE,暂停,
+pzd_1700_T01,ゲームをつづける,继续游戏,
+pzd_1700_T01E,ゲームをつづける,继续游戏,
+pzd_1700_T02,タイトルにもどる,返回标题,
+pzd_1700_T02E,タイトルにもどる,返回标题,
+pzd_1702_T00,武器には5つのタイプがあります,武器有5种类型,
+pzd_1702_T01,バトル中、オバケの弱点のタイプの武器には やじるしのマークがつきます,战斗中，对鬼怪弱点类型的武器会带有箭头标记,
+pzd_1702_T02,武器タイプについて,关于武器类型,
+pzd_2000_T01,フロアクリア,楼层通关,
+pzd_2000_T01E,フロアクリア,楼层通关,
+pzd_2001_T00,フロアパーフェクト!,楼层完美！,
+pzd_2001_T00E,フロアパーフェクト!,楼层完美！,
+pzd_2100_T00,どの色にかえる？,要换成什么颜色？,
+pzd_2300_T00,[0]個,[0]个,
+pzd_2300_T01,[0]個,[0]个,
+pzd_2300_T02,てもちアイテム,手持物品,
+pzd_2300_T04,異次元ボックス,异次元盒子,
+pzd_2300_T06,合計,总计,
+pzd_2302_T01,[0]個,[0]个,
+pzd_2400_T00,おわり,结束,
+name_weapon_000,おんぼろシューター,破旧射手,
+name_weapon_001,おんぼろシューター+1,破旧射手+1,
+name_weapon_002,おんぼろシューター+2,破旧射手+2,
+name_weapon_003,ゴーストシューター,幽灵射手,
+name_weapon_004,ゴーストシューター+1,幽灵射手+1,
+name_weapon_005,ゴーストシューター+2,幽灵射手+2,
+name_weapon_006,ゴーストバニッシュ,幽灵歼灭者,
+name_weapon_007,ゴーストバニッシュ+1,幽灵歼灭者+1,
+name_weapon_008,ゴーストバニッシュ+2,幽灵歼灭者+2,
+name_weapon_009,アストロバスター,宇宙破坏者,
+name_weapon_010,アストロバスター+1,宇宙破坏者+1,
+name_weapon_011,アストロバスター+2,宇宙破坏者+2,
+name_weapon_012,レーザースナイパー,激光狙击手,
+name_weapon_013,レーザースナイパー+1,激光狙击手+1,
+name_weapon_014,レーザースナイパー+2,激光狙击手+2,
+name_weapon_015,ぐるぐるドリショット,旋转钻头射击,
+name_weapon_016,ぐるぐるドリショット+1,旋转钻头射击+1,
+name_weapon_017,ぐるぐるドリショット+2,旋转钻头射击+2,
+name_weapon_018,シュリケンビーム,手里剑光束,
+name_weapon_019,シュリケンビーム+1,手里剑光束+1,
+name_weapon_020,シュリケンビーム+2,手里剑光束+2,
+name_weapon_021,ラッパソニック,喇叭音波,
+name_weapon_022,ラッパソニック+1,喇叭音波+1,
+name_weapon_023,ラッパソニック+2,喇叭音波+2,
+name_weapon_024,かえんファイヤー,火焰喷射器,
+name_weapon_025,かえんファイヤー+1,火焰喷射器+1,
+name_weapon_026,かえんファイヤー+2,火焰喷射器+2,
+name_weapon_027,ランタンフレイム,灯笼火焰,
+name_weapon_028,ランタンフレイム+1,灯笼火焰+1,
+name_weapon_029,ランタンフレイム+2,灯笼火焰+2,
+name_weapon_030,おにびバースト,鬼火爆发,
+name_weapon_031,おにびバースト+1,鬼火爆发+1,
+name_weapon_032,おにびバースト+2,鬼火爆发+2,
+name_weapon_033,キャンドルキャノン,蜡烛加农炮,
+name_weapon_034,キャンドルキャノン+1,蜡烛加农炮+1,
+name_weapon_035,キャンドルキャノン+2,蜡烛加农炮+2,
+name_weapon_036,ジャックマグナム,杰克马格南,
+name_weapon_037,ジャックマグナム+1,杰克马格南+1,
+name_weapon_038,ジャックマグナム+2,杰克马格南+2,
+name_weapon_039,メラメラヒートガン,熊熊热力枪,
+name_weapon_040,メラメラヒートガン+1,熊熊热力枪+1,
+name_weapon_041,メラメラヒートガン+2,熊熊热力枪+2,
+name_weapon_042,ばくえんフェニックス,爆炎凤凰,
+name_weapon_043,ばくえんフェニックス+1,爆炎凤凰+1,
+name_weapon_044,ばくえんフェニックス+2,爆炎凤凰+2,
+name_weapon_045,ばくれつドラゴン,爆裂龙,
+name_weapon_046,ばくれつドラゴン+1,爆裂龙+1,
+name_weapon_047,ばくれつドラゴン+2,爆裂龙+2,
+name_weapon_048,らいめいサンダー,雷鸣闪电,
+name_weapon_049,らいめいサンダー+1,雷鸣闪电+1,
+name_weapon_050,らいめいサンダー+2,雷鸣闪电+2,
+name_weapon_051,でんげきエレキテル,电击电疗器,
+name_weapon_052,でんげきエレキテル+1,电击电疗器+1,
+name_weapon_053,でんげきエレキテル+2,电击电疗器+2,
+name_weapon_054,らいげきスパーク,雷击火花,
+name_weapon_055,らいげきスパーク+1,雷击火花+1,
+name_weapon_056,らいげきスパーク+2,雷击火花+2,
+name_weapon_057,でんこうプラズマ,电光等离子,
+name_weapon_058,でんこうプラズマ+1,电光等离子+1,
+name_weapon_059,でんこうプラズマ+2,电光等离子+2,
+name_weapon_060,ライトニングボルト,闪电箭,
+name_weapon_061,ライトニングボルト+1,闪电箭+1,
+name_weapon_062,ライトニングボルト+2,闪电箭+2,
+name_weapon_063,ビリビリショッカー,电击休克器,
+name_weapon_064,ビリビリショッカー+1,电击休克器+1,
+name_weapon_065,ビリビリショッカー+2,电击休克器+2,
+name_weapon_066,しびれライデン,麻痹雷电,
+name_weapon_067,しびれライデン+1,麻痹雷电+1,
+name_weapon_068,しびれライデン+2,麻痹雷电+2,
+name_weapon_069,らいじんキング,雷神王,

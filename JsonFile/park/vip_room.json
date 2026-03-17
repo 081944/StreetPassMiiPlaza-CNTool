@@ -1,0 +1,86 @@
+{
+  "dlg_": {
+    "source_label": "nil",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_no_one_00": {
+    "source_label": "std_green_mid",
+    "message": "目前还没有VIP的Mii",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_no_one_01": {
+    "source_label": "std_green_small",
+    "message": "将你喜欢的Mii\r\n设置为VIP吧",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_remove_00": {
+    "source_label": "std_green_mid",
+    "message": "已将此Mii从VIP中移除",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "low_": {
+    "source_label": "nil",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "low_miis_num": {
+    "source_label": "bg_bottom",
+    "message": "VIP的Mii : [0]人 / 100人",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_vip_op_": {
+    "source_label": "nil",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_vip_op_00": {
+    "source_label": "std_green_mid",
+    "message": "感谢您购买\r\n瞬缘Mii广场高级版！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_vip_op_01": {
+    "source_label": "std_green_mid",
+    "message": "在这里…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_vip_op_02": {
+    "source_label": "std_green_mid",
+    "message": "可以集中查看设为VIP的Mii",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_vip_op_03": {
+    "source_label": "std_green_mid",
+    "message": "设为VIP的Mii即使多次瞬缘而过\r\n也会一直留在广场中",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_vip_op_04": {
+    "source_label": "std_green_mid",
+    "message": "请将你喜欢的Mii设为VIP吧",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  }
+}

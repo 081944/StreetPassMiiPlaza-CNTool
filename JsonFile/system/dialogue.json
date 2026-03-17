@@ -1,0 +1,37 @@
+{
+  "dialogue_select_text": {
+    "source_label": "select_text",
+    "message": "[0]",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "select_text_edge"
+  },
+  "dialogue_select_menu": {
+    "source_label": "std_gray_mid",
+    "message": "[0]",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "piece_secret_u": {
+    "source_label": "std_white_mid",
+    "message": "（秘密！）",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "coinT_00": {
+    "source_label": "std_white",
+    "message": "[0]枚",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "dlg_mini_info_message": {
+    "source_label": "gate_mini_info",
+    "message": "[0]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  }
+}

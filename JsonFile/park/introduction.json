@@ -1,0 +1,884 @@
+{
+  "style_": {
+    "source_label": "nil",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "select_text": {
+    "source_label": "select_text",
+    "message": "nil",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "select_text_edge"
+  },
+  "first_": {
+    "source_label": "nil",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "first_welcome_00": {
+    "source_label": "std_green_mid",
+    "message": "欢迎来到\r\n瞬缘Mii广场！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "first_welcome_01": {
+    "source_label": "std_green_mid",
+    "message": "这里是多多收集Mii\r\n来游玩的广场",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "first_welcome_02": {
+    "source_label": "std_green_mid",
+    "message": "如果有Mii来……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "first_welcome_03": {
+    "source_label": "std_green_mid",
+    "message": "可以让许多Mii排列起来……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "first_welcome_04": {
+    "source_label": "std_green_mid",
+    "message": "从其他人那里收集拼图……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "first_welcome_05": {
+    "source_label": "std_green_mid",
+    "message": "或打倒幽灵\r\n得到帽子",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "first_cec_00": {
+    "source_label": "std_green_mid",
+    "message": "如果要问怎样才能\r\n收集到Mii的话……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "first_cec_01": {
+    "source_label": "std_green_mid",
+    "message": "那就要使用瞬缘连接了",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "first_cec_02": {
+    "source_label": "std_green_mid",
+    "message": "瞬缘连接指的是……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "first_cec_03": {
+    "source_label": "std_green_mid",
+    "message": "与其他持有任天堂3DS的人\r\n瞬缘时可以连接的功能！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "first_cec_04": {
+    "source_label": "std_green_mid",
+    "message": "于是……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "first_mii_select_00": {
+    "source_label": "std_green_mid",
+    "message": "接下来……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "first_mii_select_01": {
+    "source_label": "std_green_mid",
+    "message": "瞬缘的Mii设置成\r\n[MII_NAME]\r\n了！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "first_greeting_00": {
+    "source_label": "std_green_mid",
+    "message": "最后……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "first_greeting_01": {
+    "source_label": "std_green_mid",
+    "message": "请决定对其他人的Mii\r\n要说的问候语！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "first_end_00": {
+    "source_label": "std_green_mid",
+    "message": "辛苦了！\r\n这样就准备OK了",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "first_cec_expl_00": {
+    "source_label": "std_green_mid",
+    "message": "那么……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "first_cec_expl_01": {
+    "source_label": "std_green_mid",
+    "message": "我来告诉你如何\r\n让[MII_NAME]\r\n瞬缘到其他的Mii",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "first_cec_expl_02": {
+    "source_label": "std_green_mid",
+    "message": "竟然！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "first_cec_expl_03": {
+    "source_label": "std_green_mid",
+    "message": "不用关闭电源\r\n只是合上主机而已！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "first_cec_expl_04": {
+    "source_label": "std_green_mid",
+    "message": "而且！\r\n在玩其他游戏的时候也OK！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "first_cec_expl_05": {
+    "source_label": "std_green_mid",
+    "message": "甚至！有时即使\r\n不合上主机也可以瞬缘！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "first_cec_expl_06": {
+    "source_label": "std_green_small",
+    "message": "（不过要根据游戏和情况而定）",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "first_cec_expl_07": {
+    "source_label": "std_green_mid",
+    "message": "然后，如果\r\n瞬缘连接成功后",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "first_cec_expl_08": {
+    "source_label": "std_green_mid",
+    "message": "提醒指示灯就会\r\n亮起绿色……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "first_cec_expl_09": {
+    "source_label": "std_green_mid",
+    "message": "瞬缘连接的通知\r\n会到达通知列表里",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "first_cec_expl_10": {
+    "source_label": "std_green_mid",
+    "message": "来吧！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "first_cec_expl_11": {
+    "source_label": "std_green_mid",
+    "message": "到有可能和其他人\r\n瞬缘的地方去吧！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "first_invite_00": {
+    "source_label": "std_green_mid",
+    "message": "最后……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "first_invite_01": {
+    "source_label": "std_green_mid",
+    "message": "除了瞬缘连接以外\r\n也可以将在其他游戏中遇到的Mii",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "first_invite_02": {
+    "source_label": "std_green_mid",
+    "message": "邀请到这个广场中来……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_": {
+    "source_label": "nil",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "event_new_plaza_00": {
+    "source_label": "std_green_mid",
+    "message": "瞬缘Mii广场…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_new_plaza_01": {
+    "source_label": "std_green_mid",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_new_plaza_02": {
+    "source_label": "std_green_mid",
+    "message": "焕然一新了!",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_boss_expl_00": {
+    "source_label": "std_green_mid",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_boss_expl_01": {
+    "source_label": "std_green_mid",
+    "message": "在焕然一新的广场中",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_boss_expl_02": {
+    "source_label": "std_green_mid",
+    "message": "可以使用悄然连接",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_boss_expl_03": {
+    "source_label": "std_green_mid",
+    "message": "如果使用悄然连接……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_boss_expl_04": {
+    "source_label": "std_green_mid",
+    "message": "通过可以连接互联网的\r\n无线LAN接入点",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_boss_expl_05": {
+    "source_label": "std_green_mid",
+    "message": "会有特别的Mii过来……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_boss_expl_06": {
+    "source_label": "std_green_mid",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_boss_expl_07": {
+    "source_label": "std_green_mid",
+    "message": "还能得到\r\n“瞬缘拼图”的新面板",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_boss_expl_08": {
+    "source_label": "std_green_mid",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_boss_expl_09": {
+    "source_label": "std_green_mid",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_boss_00": {
+    "source_label": "std_green_mid",
+    "message": "于是……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_boss_01": {
+    "source_label": "std_green_mid",
+    "message": "可以从设置画面里\r\n随时更改悄然连接",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_invite_00": {
+    "source_label": "std_green_mid",
+    "message": "最后……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_invite_01": {
+    "source_label": "std_green_mid",
+    "message": "除了瞬缘连接以外\r\n也可以将在其他游戏中遇到的Mii",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_invite_02": {
+    "source_label": "std_green_mid",
+    "message": "邀请到这个广场中来……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_end_00": {
+    "source_label": "std_green_mid",
+    "message": "那么",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_end_01": {
+    "source_label": "std_green_mid",
+    "message": "请试着多多收集Mii！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_ecom_expl_00": {
+    "source_label": "std_green_mid",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_ecom_expl_01": {
+    "source_label": "std_green_mid",
+    "message": "在变得更宽敞的空地上…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_ecom_expl_02": {
+    "source_label": "std_green_mid",
+    "message": "可以添加新的游戏",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_ecom_expl_03": {
+    "source_label": "std_green_mid",
+    "message": "瞬缘Mii广场的游戏…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_ecom_expl_04": {
+    "source_label": "std_green_mid",
+    "message": "不仅仅是原有的游戏…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_ecom_expl_05": {
+    "source_label": "std_green_mid",
+    "message": "通过您的购买！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_ecom_expl_06": {
+    "source_label": "std_green_mid",
+    "message": "可以增加更多内容！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_ecom_expl_07": {
+    "source_label": "std_green_mid",
+    "message": "在现有的游戏基础上…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_ecom_expl_08": {
+    "source_label": "std_green_mid",
+    "message": "可以添加轻松游玩的新游戏",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_ecom_expl_09": {
+    "source_label": "std_green_mid",
+    "message": "第1弹游戏…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_ecom_expl_10": {
+    "source_label": "std_green_mid",
+    "message": "第2弹游戏…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_ecom_expl_11": {
+    "source_label": "std_green_mid",
+    "message": "第3弹游戏…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_ecom_expl_12": {
+    "source_label": "std_green_mid",
+    "message": "而且！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_ecom_expl_13": {
+    "source_label": "std_green_mid",
+    "message": "轻松游玩！轨道车…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_ecom_expl_14": {
+    "source_label": "std_green_mid",
+    "message": "轻松游玩！股票交易员…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_ecom_expl_15": {
+    "source_label": "std_green_mid",
+    "message": "其中一款游戏可以免费获得！！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_ecom_dlg_cap": {
+    "source_label": "std_white_mid",
+    "message": "新的广场",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_ecom_dlg_notice": {
+    "source_label": "std_green_mid",
+    "message": "要看看是什么样的游戏吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_ecom_dlg_ok": {
+    "source_label": "std_gray_mid",
+    "message": "要看",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_ecom_dlg_ng": {
+    "source_label": "std_gray_mid",
+    "message": "稍后再说",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_ecom_00": {
+    "source_label": "std_green_mid",
+    "message": "是吗……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_ecom_01": {
+    "source_label": "std_green_mid",
+    "message": "如果您有兴趣的话\r\n请去看看",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_ecom_02": {
+    "source_label": "std_green_mid",
+    "message": "和兔子对话的话\r\n可以看到是什么样的游戏哦！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_cap_expl_00": {
+    "source_label": "std_green_mid",
+    "message": "话说回来……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_cap_expl_01": {
+    "source_label": "std_green_mid",
+    "message": "购买的第一弹\r\n和第二弹游戏中…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_cap_expl_02": {
+    "source_label": "std_green_mid",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_cap_expl_03": {
+    "source_label": "std_green_mid",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_cap_expl_04": {
+    "source_label": "std_green_small",
+    "message": "只有第一弹和第二弹的游戏\r\n可以获得帽子票",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_cap_expl_05": {
+    "source_label": "std_green_mid",
+    "message": "那么\r\n作为重新上线的纪念！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_cap_expl_06": {
+    "source_label": "std_green_mid",
+    "message": "即使没有帽子票\r\n也赠送您\r\n[System:Color name=\"red\" ]像素马里奥帽子[/System:Color]！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_cap_expl_07": {
+    "source_label": "std_green_mid",
+    "message": "有时还能获得\r\n能交换新帽子与对话框的\r\n帽子票！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_cap_expl_08": {
+    "source_label": "std_green_mid",
+    "message": "即使没有帽子票\r\n也赠送您\r\n[System:Color name=\"red\" ]瞬缘传说对话框[/System:Color]！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_cap_expl_09": {
+    "source_label": "std_green_mid",
+    "message": "寻找您喜欢的帽子和对话框吧！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_re_cap_expl_00": {
+    "source_label": "std_green_mid",
+    "message": "此外\r\n在第一弹和第二弹的游戏中…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_re_cap_expl_01": {
+    "source_label": "std_green_mid",
+    "message": "请一定要试试新的游戏！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_quick_00": {
+    "source_label": "std_green_mid",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_quick_01": {
+    "source_label": "std_green_mid",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_quick_02": {
+    "source_label": "std_green_mid",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_premium_00": {
+    "source_label": "std_green_mid",
+    "message": "那个…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_premium_01": {
+    "source_label": "std_green_mid",
+    "message": "如果您有兴趣的话\r\n请去问问看",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_premium_02": {
+    "source_label": "std_green_mid",
+    "message": "瞬缘Mii广场中\r\n加入了更多有趣的内容…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_premium_03": {
+    "source_label": "std_green_mid",
+    "message": "有瞬缘Mii广场高级版哦！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_premium_04": {
+    "source_label": "std_green_mid",
+    "message": "在您购买的瞬缘Mii广场高级版中…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_premium_05": {
+    "source_label": "std_green_mid",
+    "message": "新增了许多内容！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_premium_06": {
+    "source_label": "std_green_mid",
+    "message": "可以将瞬缘到的Mii\r\n存储到入口处…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_premium_07": {
+    "source_label": "std_green_mid",
+    "message": "队伍",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_premium_08": {
+    "source_label": "std_green_mid",
+    "message": "让您更容易找到设为VIP的Mii…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_premium_09": {
+    "source_label": "std_green_mid",
+    "message": "还增加了筛选等功能",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_premium_10": {
+    "source_label": "std_green_small",
+    "message": "筛选只能在大家的广场中使用",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_premium_11": {
+    "source_label": "std_green_mid",
+    "message": "在购买了瞬缘Mii广场高级版的Mii中…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_premium_12": {
+    "source_label": "std_green_mid",
+    "message": "会附上徽章",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_miiverse_00": {
+    "source_label": "std_green_mid",
+    "message": "话说…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_miiverse_01": {
+    "source_label": "std_green_mid",
+    "message": "在Miiverse中…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_miiverse_02": {
+    "source_label": "std_green_mid",
+    "message": "成立了瞬缘Mii广场社区哦！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_miiverse_03": {
+    "source_label": "std_green_mid",
+    "message": "请多多投稿广场中的趣事\r\n和游戏结果等内容哦！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_miiverse_04": {
+    "source_label": "std_green_mid",
+    "message": "按下键\r\n可以从HOME菜单进入Miiverse",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_piece_00": {
+    "source_label": "std_green_mid",
+    "message": "话说回来…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_piece_01": {
+    "source_label": "std_green_mid",
+    "message": "瞬缘拼图中",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_piece_02": {
+    "source_label": "std_green_mid",
+    "message": "新增了可以获得大量拼图的\r\n“机会时间！”功能",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_piece_03": {
+    "source_label": "std_green_mid",
+    "message": "当您收集的拼图较少时\r\n会触发“机会时间”！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_piece_04": {
+    "source_label": "std_green_small",
+    "message": "在瞬缘拼图中\r\n选择拼图时会显示“机会时间！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_piece_05": {
+    "source_label": "std_green_mid",
+    "message": "如果刚开始游玩\r\n或暂时停止了拼图收集…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_piece_06": {
+    "source_label": "std_green_mid",
+    "message": "可能会触发“机会时间”哦！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_piece_07": {
+    "source_label": "std_green_mid",
+    "message": "运气好的话\r\n一次瞬缘而过就能完成一个拼图！？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_map_00": {
+    "source_label": "std_green_mid",
+    "message": "在瞬缘地图中…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_map_01": {
+    "source_label": "std_green_mid",
+    "message": "如果将日本地图全部填满颜色…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_map_02": {
+    "source_label": "std_green_mid",
+    "message": "可以再重新游玩一次",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_map_03": {
+    "source_label": "std_green_mid",
+    "message": "顺便一提…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_map_04": {
+    "source_label": "std_green_mid",
+    "message": "可以再重新游玩一次",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_swap_00": {
+    "source_label": "std_green_mid",
+    "message": "在设置画面中…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "event_swap_01": {
+    "source_label": "std_green_mid",
+    "message": "可以重新排列游戏的顺序",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  }
+}

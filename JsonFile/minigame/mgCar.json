@@ -1,0 +1,5728 @@
+{
+  "game_": {
+    "source_label": "mgCar_white05",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "game_timeT": {
+    "source_label": "mgCar_edge065",
+    "message": "[0]:[1].[2]",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_gray3_white_edge"
+  },
+  "game_timeT_warning": {
+    "source_label": "mgCar_edge065",
+    "message": "##",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_red_white_edge"
+  },
+  "game_time_capT": {
+    "source_label": "mgCar_edge04",
+    "message": "##",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_green_lb_edge"
+  },
+  "game_rankT": {
+    "source_label": "mgCar_edge085",
+    "message": "[0]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_gray3_white_edge"
+  },
+  "game_rankT_1st": {
+    "source_label": "mgCar_edge085",
+    "message": "[0]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_1st_edge"
+  },
+  "game_rankT_2nd": {
+    "source_label": "mgCar_edge085",
+    "message": "[0]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_2nd_edge"
+  },
+  "game_rankT_3rd": {
+    "source_label": "mgCar_edge085",
+    "message": "[0]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_3rd_edge"
+  },
+  "game_lap_capT": {
+    "source_label": "mgCar_edge04",
+    "message": "##",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_green_lb_edge"
+  },
+  "game_lap_numT": {
+    "source_label": "mgCar_edge05",
+    "message": "[0]/[1]",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_green_lb_edge"
+  },
+  "game_lap_time_capT": {
+    "source_label": "mgCar_edge04",
+    "message": "##",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_green_lb_edge"
+  },
+  "game_lap_timeT": {
+    "source_label": "mgCar_edge04",
+    "message": "LAP [0]- [1]:[2].[3]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_gray3_white_edge"
+  },
+  "game_lap_time_col": {
+    "source_label": "mgCar_edge04",
+    "message": "LAP [0]- [1]:[2].[3]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_1st_edge"
+  },
+  "game_lap_time_pmT": {
+    "source_label": "mgCar_edge04",
+    "message": "##",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_gray3_white_edge"
+  },
+  "game_lap_time_pm_col": {
+    "source_label": "mgCar_edge04",
+    "message": "##",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_1st_edge"
+  },
+  "game_best_capT": {
+    "source_label": "mgCar_white05",
+    "message": "比赛最佳时间",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "game_free_capT": {
+    "source_label": "mgCar_white05",
+    "message": "单人游玩",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "game_free_capT_00": {
+    "source_label": "mgCar_white05",
+    "message": "与幽灵比赛",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "game_best_timeT": {
+    "source_label": "mgCar_white06",
+    "message": "[0]:[1].[2]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "game_rival_capT": {
+    "source_label": "mgCar_white05",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "game_rival_timeT": {
+    "source_label": "mgCar_white06",
+    "message": "##",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "game_best_lapT": {
+    "source_label": "mgCar_edge04",
+    "message": "##",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_gray3_white_edge"
+  },
+  "game_best_lap_col": {
+    "source_label": "mgCar_edge04",
+    "message": "##",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_1st_edge"
+  },
+  "game_total_time_capT": {
+    "source_label": "mgCar_white07",
+    "message": "total",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "game_total_timeT": {
+    "source_label": "mgCar_white07",
+    "message": "[0]:[1].[2]",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "game_speed_numT": {
+    "source_label": "mgCar_edge075",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_green_lb_edge"
+  },
+  "game_countT": {
+    "source_label": "mgCar_edge10",
+    "message": "[0]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_gray3_white_edge"
+  },
+  "game_telopT_00": {
+    "source_label": "mgCar_edge09",
+    "message": "开始",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_gray3_white_edge"
+  },
+  "game_telopT_01": {
+    "source_label": "mgCar_edge075",
+    "message": "终点",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_gray3_white_edge"
+  },
+  "game_telopT_02": {
+    "source_label": "mgCar_edge075",
+    "message": "胜利",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_gray3_white_edge"
+  },
+  "game_telopT_03": {
+    "source_label": "mgCar_edge075",
+    "message": "失败...",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_gray3_white_edge"
+  },
+  "game_telop_timeoverT": {
+    "source_label": "mgCar_edge075",
+    "message": "超时",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_gray3_white_edge"
+  },
+  "game_warningT": {
+    "source_label": "mgCar_white06",
+    "message": "还剩[0]秒!",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "game_corner_rankT": {
+    "source_label": "mgCar_edge085",
+    "message": "[0]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_gray3_white_edge"
+  },
+  "game_corner_rankT_00": {
+    "source_label": "mgCar_edge085",
+    "message": "优秀!",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_gray3_white_edge"
+  },
+  "game_corner_rankT_01": {
+    "source_label": "mgCar_edge085",
+    "message": "酷",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_gray3_white_edge"
+  },
+  "game_corner_rankT_02": {
+    "source_label": "mgCar_edge085",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_gray3_white_edge"
+  },
+  "game_corner_rankT_03": {
+    "source_label": "mgCar_edge085",
+    "message": "撞车!",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_gray3_white_edge"
+  },
+  "game_corner_rankT_04": {
+    "source_label": "mgCar_edge085",
+    "message": "松开[ACCELE_TYPE]！！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_gray3_white_edge"
+  },
+  "goal_text_retryT": {
+    "source_label": "mgCar_white07",
+    "message": "重试",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "goal_text_otherT": {
+    "source_label": "mgCar_white07",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "goal_text_counterT": {
+    "source_label": "mgCar_white07",
+    "message": "放弃!",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "game_cam_typeT_00": {
+    "source_label": "mgCar_red05",
+    "message": "Mii",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "game_cam_typeT_01": {
+    "source_label": "mgCar_red05",
+    "message": "追逐",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "game_jump_iconT": {
+    "source_label": "mgCar_edge04",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_gray3_white_edge"
+  },
+  "game_jump_iconT_00": {
+    "source_label": "mgCar_edge04",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_gray3_white_edge"
+  },
+  "game_cam_changeT": {
+    "source_label": "mgCar_white05",
+    "message": " 视角切换",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "rank_": {
+    "source_label": "mgCar_white05",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "rank_00": {
+    "source_label": "mgCar_white05",
+    "message": "1st",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "rank_01": {
+    "source_label": "mgCar_white05",
+    "message": "2nd",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "rank_02": {
+    "source_label": "mgCar_white05",
+    "message": "3rd",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "rank_03": {
+    "source_label": "mgCar_white05",
+    "message": "[0]th",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "rank_none": {
+    "source_label": "mgCar_white05",
+    "message": "##",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "result_": {
+    "source_label": "mgCar_white05",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "result_result_capT": {
+    "source_label": "mgCar_edge06",
+    "message": "比赛结果",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_gray3_white_edge"
+  },
+  "result_rankT": {
+    "source_label": "mgCar_edge06",
+    "message": "[0]位",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_gray3_white_edge"
+  },
+  "result_rankT_00": {
+    "source_label": "mgCar_edge06",
+    "message": "[0]位",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_gray3_white_edge"
+  },
+  "result_rankT_01": {
+    "source_label": "mgCar_edge06",
+    "message": "[0]位",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_gray3_white_edge"
+  },
+  "result_rankT_02": {
+    "source_label": "mgCar_edge06",
+    "message": "[0]位",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_gray3_white_edge"
+  },
+  "result_rank_bonusT": {
+    "source_label": "mgCar_white05",
+    "message": "排名奖励",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "result_rank_bonus_pT": {
+    "source_label": "mgCar_white06",
+    "message": "[0]P",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "result_corner_capT": {
+    "source_label": "mgCar_white05",
+    "message": "##",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "result_corner_00T": {
+    "source_label": "mgCar_white045",
+    "message": "优秀",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "result_corner_num_00T": {
+    "source_label": "mgCar_white05",
+    "message": "[0]",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "result_corner_point_00T": {
+    "source_label": "mgCar_white05",
+    "message": "[0]P",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "result_corner_01T": {
+    "source_label": "mgCar_white045",
+    "message": "酷",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "result_corner_num_01T": {
+    "source_label": "mgCar_white05",
+    "message": "[0]",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "result_corner_point_01T": {
+    "source_label": "mgCar_white05",
+    "message": "[0]P",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "result_corner_02T": {
+    "source_label": "mgCar_white045",
+    "message": "##",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "result_corner_num_02T": {
+    "source_label": "mgCar_white05",
+    "message": "##",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "result_corner_point_02T": {
+    "source_label": "mgCar_white05",
+    "message": "##",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "result_bonus_capT": {
+    "source_label": "mgCar_white05",
+    "message": "##",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "result_bonus_00T": {
+    "source_label": "mgCar_white045",
+    "message": "[0]",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "result_bonus_01T": {
+    "source_label": "mgCar_white045",
+    "message": "[0]",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "result_bonus_02T": {
+    "source_label": "mgCar_white045",
+    "message": "[0]",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "result_bonus_02T_": {
+    "source_label": "mgCar_white045",
+    "message": "##",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "result_bonus_point_00T": {
+    "source_label": "mgCar_white045",
+    "message": "[0]P",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "result_bonus_point_01T": {
+    "source_label": "mgCar_white045",
+    "message": "[0]P",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "result_bonus_point_02T": {
+    "source_label": "mgCar_white045",
+    "message": "[0]P",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "result_exp_rank_capT": {
+    "source_label": "mgCar_white05",
+    "message": "##",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "result_exp_rankT": {
+    "source_label": "mgCar_edge065",
+    "message": "[0]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_gray3_white_edge"
+  },
+  "result_exp_rank_s_numT": {
+    "source_label": "mgCar_edge04",
+    "message": "[System:Size percent=\"100\" ][0][/System:Size]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_gray3_white_edge"
+  },
+  "result_moneyT": {
+    "source_label": "mgCar_edge055",
+    "message": "##",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_gray3_white_edge"
+  },
+  "result_exp_capT": {
+    "source_label": "mgCar_white05",
+    "message": "本次评价",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "result_expT": {
+    "source_label": "mgCar_edge05",
+    "message": "[0]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_gray3_white_edge"
+  },
+  "result_exp_unitT": {
+    "source_label": "mgCar_white05",
+    "message": "P",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "result_exp_effT": {
+    "source_label": "mgCar_edge05",
+    "message": "##",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_gray3_white_edge"
+  },
+  "result_exp_max_numT": {
+    "source_label": "mgCar_white045",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "result_exp_max_numT_01": {
+    "source_label": "mgCar_white045",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "result_exp_max_numT_00": {
+    "source_label": "mgCar_white045",
+    "message": "还差 [0]P",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "result_streetpass_capT": {
+    "source_label": "mgCar_edge05",
+    "message": "瞬缘排名",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_gray3_white_edge"
+  },
+  "result_random_bonusT": {
+    "source_label": "mgCar_edge04",
+    "message": "x[0]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_red_white_edge"
+  },
+  "bonus_": {
+    "source_label": "mgCar_white05",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "bonus_000": {
+    "source_label": "mgCar_white045",
+    "message": "##",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "bonus_001": {
+    "source_label": "mgCar_white045",
+    "message": "##",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "bonus_002": {
+    "source_label": "mgCar_white045",
+    "message": "##",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "result_parts_": {
+    "source_label": "mgCar_white05",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "result_parts_rankT": {
+    "source_label": "mgCar_edge04",
+    "message": "[0]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_green_lb_edge"
+  },
+  "result_parts_mii_nameT": {
+    "source_label": "mgCar_white06",
+    "message": "[NAME]",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "result_parts_timeT": {
+    "source_label": "mgCar_white06",
+    "message": "[0]:[1].[2]",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "intro_": {
+    "source_label": "mgCar_white05",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "intro_mii_list_capT": {
+    "source_label": "mgCar_edge05",
+    "message": "参赛玩家",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_gray3_white_edge"
+  },
+  "intro_parts_mii_nameT": {
+    "source_label": "mgCar_white06",
+    "message": "[NAME]",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "intro_parts_mii_nameT_00": {
+    "source_label": "mgCar_white06",
+    "message": "冰人",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "intro_parts_laneT": {
+    "source_label": "mgCar_white05",
+    "message": "[0]车道",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "intro_lane_capT": {
+    "source_label": "mgCar_white06",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "intro_infoT": {
+    "source_label": "mgCar_white05",
+    "message": "触摸名字显示车辆",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "stage_": {
+    "source_label": "mgCar_white05",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "game_stage_nameT": {
+    "source_label": "mgCar_edge05",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "stage_stage_nameT": {
+    "source_label": "mgCar_edge05",
+    "message": "[0]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_gray3_white_edge"
+  },
+  "stage_stage_name_00": {
+    "source_label": "mgCar_white065",
+    "message": "教程",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "stage_stage_name_01": {
+    "source_label": "mgCar_white065",
+    "message": "享受赛道",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "stage_stage_name_01_1": {
+    "source_label": "mgCar_white065",
+    "message": "享受夜晚赛道",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "stage_stage_name_02": {
+    "source_label": "mgCar_white065",
+    "message": "童话森林",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "stage_stage_name_02_1": {
+    "source_label": "mgCar_white065",
+    "message": "童话之秋",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "stage_stage_name_03": {
+    "source_label": "mgCar_white065",
+    "message": "起伏山脉",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "stage_stage_name_03_1": {
+    "source_label": "mgCar_white065",
+    "message": "黄昏起伏山脉",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "stage_stage_name_04": {
+    "source_label": "mgCar_white065",
+    "message": "旋转沙漠",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "stage_stage_name_04_1": {
+    "source_label": "mgCar_white065",
+    "message": "夜晚旋转沙漠",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "stage_stage_name_05": {
+    "source_label": "mgCar_white065",
+    "message": "刺激岛",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "stage_stage_name_05_1": {
+    "source_label": "mgCar_white065",
+    "message": "日落刺激岛",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "stage_stage_name_06": {
+    "source_label": "mgCar_white065",
+    "message": "分支街",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "stage_stage_name_06_1": {
+    "source_label": "mgCar_white065",
+    "message": "夜晚分支街",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "stage_stage_name_07": {
+    "source_label": "mgCar_white065",
+    "message": "疾驰!垃圾食品!",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "stage_stage_name_07_1": {
+    "source_label": "mgCar_white065",
+    "message": "疾驰!晚餐食品!",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "stage_stage_name_08": {
+    "source_label": "mgCar_white065",
+    "message": "森林旋转赛道",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "stage_stage_name_08_1": {
+    "source_label": "mgCar_white065",
+    "message": "深林旋转赛道",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "stage_stage_name_09": {
+    "source_label": "mgCar_white065",
+    "message": "跳跃天空之路",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "stage_stage_name_09_1": {
+    "source_label": "mgCar_white065",
+    "message": "跳跃云之路",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "stage_stage_name_10": {
+    "source_label": "mgCar_white065",
+    "message": "纵横无尽!宇宙赛道",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "title_": {
+    "source_label": "mgCar_white05",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "title_logoT": {
+    "source_label": "mgCar_title",
+    "message": "轻松游玩! 轨道车",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_title_edge"
+  },
+  "title_logo_sdwT": {
+    "source_label": "mgCar_title_sdw",
+    "message": "轻松游玩! 轨道车",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_title_sdw_edge"
+  },
+  "title_copyrightT": {
+    "source_label": "mgCar_white05",
+    "message": "©2016 Nintendo  Developed by Good-Feel",
+    "x_scale": 1,
+    "y_scale": 2,
+    "secondary_source_label": "nil"
+  },
+  "title_pressT": {
+    "source_label": "mgCar_edge055",
+    "message": "按下 ",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_red_white_edge"
+  },
+  "title_textT": {
+    "source_label": "mgCar_white065",
+    "message": "与瞬缘到的对手们一起\r\n向着世界最快轨道车为目标冲刺",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "title_item_capT_00": {
+    "source_label": "mgCar_white065",
+    "message": "游戏币",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "title_item_capT_01": {
+    "source_label": "mgCar_white065",
+    "message": "本次对手",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "title_itemT_00": {
+    "source_label": "mgCar_edge06",
+    "message": "[0]枚",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_gray3_white_edge"
+  },
+  "title_itemT_01": {
+    "source_label": "mgCar_edge06",
+    "message": "[0]/[1]人",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_gray3_white_edge"
+  },
+  "menu_": {
+    "source_label": "mgCar_edge065",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "menu_buttonT": {
+    "source_label": "mgCar_edge065",
+    "message": "[0]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_yellow2_red_edge"
+  },
+  "menu_main_00": {
+    "source_label": "mgCar_edge065",
+    "message": "前往比赛会场",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_yellow2_red_edge"
+  },
+  "menu_main_01": {
+    "source_label": "mgCar_edge065",
+    "message": "前往柜台",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_yellow2_red_edge"
+  },
+  "menu_main_02": {
+    "source_label": "mgCar_edge065",
+    "message": "呼叫对手",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_yellow2_red_edge"
+  },
+  "menu_main_03": {
+    "source_label": "mgCar_edge065",
+    "message": "返回广场",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_yellow2_red_edge"
+  },
+  "menu_main_09": {
+    "source_label": "mgCar_edge065",
+    "message": "和大家一起比赛",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_yellow2_red_edge"
+  },
+  "menu_main_10": {
+    "source_label": "mgCar_edge065",
+    "message": "游玩教程",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_gray2_red_edge"
+  },
+  "menu_main_05": {
+    "source_label": "mgCar_edge065",
+    "message": "进行自由比赛",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_yellow2_red_edge"
+  },
+  "menu_main_06": {
+    "source_label": "mgCar_edge065",
+    "message": "制作自己的赛车",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_yellow2_red_edge"
+  },
+  "menu_main_07": {
+    "source_label": "mgCar_edge065",
+    "message": "比赛报告",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_yellow2_red_edge"
+  },
+  "menu_main_08": {
+    "source_label": "mgCar_edge065",
+    "message": "返回",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_gray2_red_edge"
+  },
+  "stage_select_": {
+    "source_label": "mgCar_edge065",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "stage_select_rank_capT": {
+    "source_label": "mgCar_edge05",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_gray3_white_edge"
+  },
+  "stage_select_rank_capT_00": {
+    "source_label": "mgCar_edge05",
+    "message": "新手赛",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_gray3_white_edge"
+  },
+  "stage_select_rank_capT_01": {
+    "source_label": "mgCar_edge05",
+    "message": "常规赛",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_gray3_white_edge"
+  },
+  "stage_select_rank_capT_02": {
+    "source_label": "mgCar_edge05",
+    "message": "专家赛",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_gray3_white_edge"
+  },
+  "stage_select_rank_capT_03": {
+    "source_label": "mgCar_edge05",
+    "message": "大师赛",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_gray3_white_edge"
+  },
+  "stage_select_mission_capT": {
+    "source_label": "mgCar_white05",
+    "message": "任务",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "stage_select_mission_capT_00": {
+    "source_label": "mgCar_white05",
+    "message": "执照认证任务",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "stage_select_mission_capT_01": {
+    "source_label": "mgCar_white05",
+    "message": "EX赛道解锁任务",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "stage_select_mission_capT_02": {
+    "source_label": "mgCar_white05",
+    "message": "冠军战任务",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "stage_select_mission_00T": {
+    "source_label": "mgCar_white05",
+    "message": "[0]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "stage_select_mission_01T": {
+    "source_label": "mgCar_yellow05",
+    "message": "[0]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "stage_select_l_guideT": {
+    "source_label": "mgCar_white05",
+    "message": "  变更比赛",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "stage_select_r_guideT": {
+    "source_label": "mgCar_white05",
+    "message": "##",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "stage_select_noteT": {
+    "source_label": "mgCar_white05",
+    "message": "##",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "stage_select_free_capT": {
+    "source_label": "mgCar_white05",
+    "message": "自由比赛",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "stage_select_best_time_capT": {
+    "source_label": "mgCar_white045",
+    "message": "比赛最佳时间",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "stage_select_best_timeT": {
+    "source_label": "mgCar_white06",
+    "message": "[0]:[1].[2]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "stage_select_random_capT": {
+    "source_label": "mgCar_white05",
+    "message": "奖励",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "stage_select_randomT": {
+    "source_label": "mgCar_white05",
+    "message": "[0]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "stage_select_randomT_00": {
+    "source_label": "mgCar_white05",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "stage_select_randomT_01": {
+    "source_label": "mgCar_white05",
+    "message": "获得评价点数2倍!",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "stage_select_randomT_02": {
+    "source_label": "mgCar_white05",
+    "message": "获得评价点数3倍!",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "stage_select_randomT_03": {
+    "source_label": "mgCar_white05",
+    "message": "优秀\r\n的评价点数2倍!",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "stage_select_rank_partsT": {
+    "source_label": "mgCar_edge055",
+    "message": "[0]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_gray3_white_edge"
+  },
+  "stage_select_exT": {
+    "source_label": "mgCar_white045",
+    "message": "EX",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "stage_select_bossT": {
+    "source_label": "mgCar_white045",
+    "message": "BOSS",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "stage_select_rankupT": {
+    "source_label": "mgCar_white045",
+    "message": "UP",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "stage_select_tag_randomT": {
+    "source_label": "mgCar_white045",
+    "message": "RANDOM",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "stage_select_finalT": {
+    "source_label": "mgCar_white045",
+    "message": "FINAL",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "stage_select_rankup_pictT": {
+    "source_label": "mgCar_white045",
+    "message": "LICENSE UP",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "car_select_changeT": {
+    "source_label": "mgCar_white07",
+    "message": "##",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "stage_select_exp_rankT": {
+    "source_label": "mgCar_edge065",
+    "message": "[0][System:Size percent=\"80\" ][1][/System:Size]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_gray3_white_edge"
+  },
+  "booster_select_": {
+    "source_label": "mgCar_edge065",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "booster_select_booster_cap_00T": {
+    "source_label": "mgCar_white05",
+    "message": "速度 :",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "booster_select_booster_cap_01T": {
+    "source_label": "mgCar_white05",
+    "message": "性能 :",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "booster_select_booster_cap_02T": {
+    "source_label": "mgCar_white05",
+    "message": "操控 :",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "booster_select_booster_specT": {
+    "source_label": "mgCar_white05",
+    "message": "+ [0]",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "booster_select_booster_spec_col": {
+    "source_label": "mgCar_yellow05",
+    "message": "+ [0]",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "booster_select_booster_typeT_00": {
+    "source_label": "mgCar_white05",
+    "message": "一次性强化部件",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "booster_select_booster_typeT_01": {
+    "source_label": "mgCar_white05",
+    "message": "一次性强化部件",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "booster_select_booster_typeT_02": {
+    "source_label": "mgCar_white05",
+    "message": "一次性稀有强化部件",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "text_button_": {
+    "source_label": "mgCar_edge065",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "text_button_text_00": {
+    "source_label": "mgCar_white07",
+    "message": "OK",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "text_button_text_01": {
+    "source_label": "mgCar_white07",
+    "message": "好的",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "text_button_text_02": {
+    "source_label": "mgCar_white07",
+    "message": "不行!",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "text_button_text_07": {
+    "source_label": "mgCar_white07",
+    "message": "干吧!",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "text_button_text_08": {
+    "source_label": "mgCar_white07",
+    "message": "暂时算了…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "text_button_text_09": {
+    "source_label": "mgCar_white07",
+    "message": "拜托!",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "text_button_text_10": {
+    "source_label": "mgCar_white07",
+    "message": "这次就算了吧…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "demo_skip_": {
+    "source_label": "mgCar_edge065",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "demo_skip_profT_00": {
+    "source_label": "mgCar_white07",
+    "message": "跳过",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon__00": {
+    "source_label": "mgCar_edge065",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_balloon_text_champ": {
+    "source_label": "mgCar_gray3_065",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_text_champ_00_00": {
+    "source_label": "mgCar_gray3_065",
+    "message": "那边的家伙",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_text_champ_00_01": {
+    "source_label": "mgCar_gray3_065",
+    "message": "我在寻找更快的人\r\n变得更快吧…!",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_text_champ_00": {
+    "source_label": "mgCar_gray3_065",
+    "message": "刚才的比赛我看了…\r\n你似乎很有天赋啊",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_text_champ_01": {
+    "source_label": "mgCar_gray3_065",
+    "message": "看来你的实力确实在稳步提升啊",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_text_champ_01_01": {
+    "source_label": "mgCar_gray3_065",
+    "message": "你应该还能更快\r\n让我看看你的极限吧",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_text_champ_02": {
+    "source_label": "mgCar_gray3_065",
+    "message": "我就知道\r\n你一定会走这一步",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_text_champ_02_01": {
+    "source_label": "mgCar_gray3_065",
+    "message": "让我再考验一下你的实力吧",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_text_champ_03": {
+    "source_label": "mgCar_gray3_065",
+    "message": "你已具备成为我对手的实力…\r\n我等这一刻很久了!",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_text_champ_04_01": {
+    "source_label": "mgCar_gray3_065",
+    "message": "[System:Size percent=\"150\" ]来和我单挑吧![/System:Size]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_text_champ_04_02": {
+    "source_label": "mgCar_gray3_065",
+    "message": "我在宇宙赛道等你\r\n一定要来啊!!",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_text_champ_04_04": {
+    "source_label": "mgCar_gray3_065",
+    "message": "真是精彩的驾驶\r\n好久没这么热血沸腾了…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_text_champ_04_07": {
+    "source_label": "mgCar_gray3_065",
+    "message": "收下这个吧",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_text_champ_04_06": {
+    "source_label": "mgCar_gray3_065",
+    "message": "这辆车\r\n是世界最快者的证明…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_text_champ_04_05": {
+    "source_label": "mgCar_gray3_065",
+    "message": "也就是说 从现在起你…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_text_champ_04_08": {
+    "source_label": "mgCar_gray3_065",
+    "message": "[System:Size percent=\"150\" ][System:Color name=\"mgCar_red\" ]世界冠军!![/System:Color][/System:Size]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_text_champ_05": {
+    "source_label": "mgCar_gray3_065",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_text_champ_05_00": {
+    "source_label": "mgCar_gray3_065",
+    "message": "你变得更快了…!\r\n你的成长似乎永无上限!",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_text_champ_05_01": {
+    "source_label": "mgCar_gray3_065",
+    "message": "我偶然来到店里\r\n看到你的驾驶后\r\n我也想跑一圈了",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_text_champ_05_03": {
+    "source_label": "mgCar_gray3_065",
+    "message": "再和我比一场如何？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_text_champ_05_04": {
+    "source_label": "mgCar_gray3_065",
+    "message": "这样啊…真遗憾\r\n下次再找你吧",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_text_champ_05_02": {
+    "source_label": "mgCar_gray3_065",
+    "message": "那么\r\n我在宇宙赛道等你!",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_": {
+    "source_label": "mgCar_edge065",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_balloon_textT": {
+    "source_label": "mgCar_gray3_065",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_textT_00": {
+    "source_label": "mgCar_gray3_065",
+    "message": "今天要做什么？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_textT_00_00": {
+    "source_label": "mgCar_gray3_065",
+    "message": "要玩哪场比赛？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_textT_02": {
+    "source_label": "mgCar_gray3_065",
+    "message": "可以玩轨道车比赛哦！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_textT_02_00": {
+    "source_label": "mgCar_gray3_065",
+    "message": "可以制造自己的赛车\r\n查看比赛记录和现有车辆列表！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_textT_02_01": {
+    "source_label": "mgCar_gray3_065",
+    "message": "用游戏币\r\n可以呼叫新对手！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_textT_02_02": {
+    "source_label": "mgCar_gray3_065",
+    "message": "今天要回去了吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_textT_07": {
+    "source_label": "mgCar_gray3_065",
+    "message": "在柜台要做什么？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_textT_07_00": {
+    "source_label": "mgCar_gray3_065",
+    "message": "要做其他事情吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_textT_07_01": {
+    "source_label": "mgCar_gray3_065",
+    "message": "可以在已跑过的赛道练习\r\n或测试一次性强化部件的性能！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_textT_07_02": {
+    "source_label": "mgCar_gray3_065",
+    "message": "可以自己制造车辆\r\n或改变已有车辆的颜色！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_textT_07_03": {
+    "source_label": "mgCar_gray3_065",
+    "message": "可以查看战绩排名或更改操作设置！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_textT_07_04": {
+    "source_label": "mgCar_gray3_065",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_textT_07_05": {
+    "source_label": "mgCar_gray3_065",
+    "message": "能看到比赛战绩！\r\n在这里确认你的成绩吧！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_textT_07_06": {
+    "source_label": "mgCar_gray3_065",
+    "message": "这是大家的最佳时间排名！\r\n你能拿第一吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_textT_07_07": {
+    "source_label": "mgCar_gray3_065",
+    "message": "可以更改轨道车的操作设置！\r\n按你的喜好选择吧！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_textT_07_08": {
+    "source_label": "mgCar_gray3_065",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_textT_07_09": {
+    "source_label": "mgCar_gray3_065",
+    "message": "要练习吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_textT_09": {
+    "source_label": "nil",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "balloon_balloon_textT_08": {
+    "source_label": "mgCar_gray3_065",
+    "message": "今后也请继续努力！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_textT_08_00": {
+    "source_label": "mgCar_gray3_065",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_textT_08_01": {
+    "source_label": "mgCar_gray3_065",
+    "message": "新增了可以在[System:Color name=\"mgCar_red\" ]常规赛[/System:Color]的“兴奋岛”游玩！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_textT_08_03": {
+    "source_label": "mgCar_gray3_065",
+    "message": "新增了可以在[System:Color name=\"mgCar_red\" ]专家赛[/System:Color]的“疾驰!垃圾食品!”游玩！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_textT_08_04": {
+    "source_label": "mgCar_gray3_065",
+    "message": "新增了可以在[System:Color name=\"mgCar_red\" ]大师赛[/System:Color]的“黄昏起伏山脉”游玩！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_textT_08_02": {
+    "source_label": "mgCar_gray3_065",
+    "message": "终于能在[System:Color name=\"mgCar_red\" ]新手赛[/System:Color]的“享受赛道”游玩了！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_textT_08_05": {
+    "source_label": "mgCar_gray3_065",
+    "message": "新增了可以在[COURSE]游玩！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_textT_03_04": {
+    "source_label": "mgCar_gray3_065",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_textT_03": {
+    "source_label": "mgCar_gray3_065",
+    "message": "恭喜！执照认证通过！\r\n下次可以挑战新赛道了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "balloon_balloon_textT_03_00": {
+    "source_label": "mgCar_gray3_065",
+    "message": "大哥今天看了你的比赛！\r\n真难得啊！…那么！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_textT_03_01": {
+    "source_label": "mgCar_gray3_065",
+    "message": "大哥今天也看了比赛！\r\n他似乎很关注你！…那么！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_textT_03_02": {
+    "source_label": "mgCar_gray3_065",
+    "message": "大哥今天又看比赛了呢！\r\n他好像很期待你的成长！…那么！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_textT_04": {
+    "source_label": "mgCar_gray3_065",
+    "message": "看来任务没完成…!\r\n[System:Color name=\"mgCar_red\" ]执照升级失败[/System:Color]… 把这份不甘化为动力再挑战吧！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_textT_10": {
+    "source_label": "mgCar_gray3_065",
+    "message": "这是庆祝用的车！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_textT_05": {
+    "source_label": "mgCar_gray3_065",
+    "message": "用瞬缘通信叫人来吧！\r\n用游戏币召唤也行哦！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_textT_05_03": {
+    "source_label": "mgCar_gray3_065",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_textT_05_04": {
+    "source_label": "mgCar_gray3_065",
+    "message": "大哥一直很期待和你比赛\r\n所以才会那么热血吧…!",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_textT_05_05": {
+    "source_label": "mgCar_gray3_065",
+    "message": "[System:Size percent=\"150\" ]啊！等等！大哥！[/System:Size]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_textT_05_10": {
+    "source_label": "mgCar_gray3_065",
+    "message": "…走掉了",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_textT_05_07": {
+    "source_label": "mgCar_gray3_065",
+    "message": "如果能打败大哥\r\n你就是[System:Color name=\"mgCar_red\" ]世界冠军[/System:Color]了！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_textT_05_06": {
+    "source_label": "mgCar_gray3_065",
+    "message": "真遗憾…\r\n但这就是世界冠军的实力啊！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_textT_05_06_00": {
+    "source_label": "mgCar_gray3_065",
+    "message": "想再挑战的话\r\n先选纵横无尽！宇宙赛道\r\n和对手Mii们比赛后再来吧！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_textT_05_15": {
+    "source_label": "mgCar_gray3_065",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_textT_05_08": {
+    "source_label": "mgCar_gray3_065",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_textT_05_09": {
+    "source_label": "mgCar_gray3_065",
+    "message": "居然打败了大哥！\r\n太厉害了！真是精彩的驾驶！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_textT_05_09_00": {
+    "source_label": "mgCar_gray3_065",
+    "message": "作为弟弟虽然有点不甘心\r\n但一直看着你的驾驶呢…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_textT_05_09_01": {
+    "source_label": "mgCar_gray3_065",
+    "message": "[System:Size percent=\"150\" ]我也很开心！[/System:Size]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_textT_05_11": {
+    "source_label": "mgCar_gray3_065",
+    "message": "好车啊！超帅气的！\r\n冠军！！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_textT_05_12": {
+    "source_label": "mgCar_gray3_065",
+    "message": "真心恭喜你！冠军！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_textT_05_14": {
+    "source_label": "mgCar_gray3_065",
+    "message": "这是我送你的贺礼！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_textT_05_13": {
+    "source_label": "mgCar_gray3_065",
+    "message": "今后也要和对手们一起\r\n作为世界冠军\r\n追求更快的速度吧！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_textT_07_": {
+    "source_label": "mgCar_gray3_065",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_endtextT_07_08": {
+    "source_label": "mgCar_gray3_065",
+    "message": "又打败了大哥…！\r\n不愧是你！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_endtextT_07_09": {
+    "source_label": "mgCar_gray3_065",
+    "message": "今后也会期待你的表现！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_endtextT_07_10": {
+    "source_label": "mgCar_gray3_065",
+    "message": "大哥又燃起来了！\r\n能再看一次你们的比赛\r\n我很开心！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_endtextT_07_11": {
+    "source_label": "mgCar_gray3_065",
+    "message": "大哥也[System:Color name=\"mgCar_red\" ]变得更快了[/System:Color]\r\n要让他看看你成长后的实力！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_endtextT_08_00": {
+    "source_label": "mgCar_gray3_065",
+    "message": "即使已经是冠军\r\n为了追求速度的你\r\n我把执照数值化啦！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_endtextT_08_01": {
+    "source_label": "mgCar_gray3_065",
+    "message": "这样就能更详细地了解你的实力了！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_endtextT_08_03": {
+    "source_label": "mgCar_gray3_065",
+    "message": "还为冠军制作了特别赛道！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_endtextT_08_04": {
+    "source_label": "mgCar_gray3_065",
+    "message": "名字就叫“[System:Color name=\"mgCar_red\" ]随机赛道[/System:Color]”",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_endtextT_08_05": {
+    "source_label": "mgCar_gray3_065",
+    "message": "赛道由我选\r\n但能获得大量评价点数！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_endtextT_08_06": {
+    "source_label": "mgCar_gray3_065",
+    "message": "提升实力需要评价点数\r\n好好利用吧！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_endtextT_09": {
+    "source_label": "mgCar_gray3_065",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_endtextT_09_00": {
+    "source_label": "mgCar_gray3_065",
+    "message": "对了！作为第一名的奖励\r\n我正给你在意的对手制做车辆！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_endtextT_09_01": {
+    "source_label": "mgCar_gray3_065",
+    "message": "但像特殊车型这样的特别车辆做不了",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_endtextT_09_02": {
+    "source_label": "mgCar_gray3_065",
+    "message": "如果是我能做出来的车\r\n我一定会完美地复刻给你！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_endtextT_09_03": {
+    "source_label": "mgCar_gray3_065",
+    "message": "这次有我能做的车…\r\n怎样？要试着做吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_endtextT_09_13": {
+    "source_label": "mgCar_gray3_065",
+    "message": "这次没有我能做的车\r\n但希望你能继续争取第一名！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_endtextT_09_04": {
+    "source_label": "mgCar_gray3_065",
+    "message": "啊！拿了第一名？\r\n作为奖励\r\n要制作你在意的对手车辆吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_endtextT_09_05": {
+    "source_label": "mgCar_gray3_065",
+    "message": "那辆车应该能做！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_endtextT_09_06": {
+    "source_label": "mgCar_gray3_065",
+    "message": "抱歉！那辆车是特殊款\r\n做不了…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_endtextT_09_12": {
+    "source_label": "mgCar_gray3_065",
+    "message": "要保存在哪里？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_endtextT_09_07": {
+    "source_label": "mgCar_gray3_065",
+    "message": "保存到那里会覆盖现有车辆\r\n可以吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_endtextT_09_08": {
+    "source_label": "mgCar_gray3_065",
+    "message": "名字叫什么？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_endtextT_09_09": {
+    "source_label": "mgCar_gray3_065",
+    "message": "好的！我会制作\r\n之后请查看[System:Color name=\"mgCar_red\" ]我的赛车创造[/System:Color]！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_endtextT_09_10": {
+    "source_label": "mgCar_gray3_065",
+    "message": "拿了第一名就能制作\r\n随时告诉我吧！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_endtextT_09_11": {
+    "source_label": "mgCar_gray3_065",
+    "message": "啊！恭喜夺冠！\r\n但…这次没有我能做的车\r\n下次比赛继续努力吧！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_textT_06": {
+    "source_label": "mgCar_gray3_065",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_textT_06_01": {
+    "source_label": "mgCar_gray3_065",
+    "message": "对手已经呼叫够多了",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_textT_06_02": {
+    "source_label": "mgCar_gray3_065",
+    "message": "游戏币不足\r\n至少需要2枚",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_textT_06_03": {
+    "source_label": "mgCar_gray3_065",
+    "message": "瞬缘Mii广场好像没有Mii！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_textT_06_05": {
+    "source_label": "mgCar_gray3_065",
+    "message": "要使用2枚游戏币呼叫对手吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_textT_06_04": {
+    "source_label": "mgCar_gray3_065",
+    "message": "好的！那我叫对手来！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_textT_06_06": {
+    "source_label": "mgCar_gray3_065",
+    "message": "呼叫了[0]名对手！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_textT_06_07": {
+    "source_label": "mgCar_gray3_065",
+    "message": "来吧！去比赛会场吧！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "balloon_balloon_textT_06_08": {
+    "source_label": "mgCar_gray3_065",
+    "message": "用[0]枚游戏币呼叫[1]名对手吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_balloon_textT_06_09": {
+    "source_label": "mgCar_gray3_065",
+    "message": "用2枚游戏币呼叫更多对手吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_balloon_textT_06_10": {
+    "source_label": "mgCar_gray3_065",
+    "message": "要停止呼叫对手吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "balloon_balloon_textT_06_11": {
+    "source_label": "mgCar_gray3_065",
+    "message": "要停止大量呼叫对手吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "employl_info_title_00": {
+    "source_label": "mgCar_white065",
+    "message": "确认",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "employ_info_message_00": {
+    "source_label": "mgCar_white06",
+    "message": "用游戏币叫来的Mii会消失\r\n可以吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "navi_talk_": {
+    "source_label": "mgCar_edge065",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "navi_talk_confirmation_00": {
+    "source_label": "mgCar_white07",
+    "message": "真的确定吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_confirmation_01": {
+    "source_label": "mgCar_white07",
+    "message": "选择要用的车辆吧！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_confirmation_02": {
+    "source_label": "mgCar_white07",
+    "message": "选择赛道吧！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_confirmation_03": {
+    "source_label": "mgCar_white07",
+    "message": "要开始和幽灵比赛\r\n还是独自练习？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_conditions00": {
+    "source_label": "mgCar_white07",
+    "message": "这次可以挑战执照认定的\r\n“起伏山脉赛道”！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_conditions00_01": {
+    "source_label": "mgCar_white07",
+    "message": "这次可以挑战执照认定的\r\n“旋转沙漠赛道”！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_conditions00_02": {
+    "source_label": "mgCar_white07",
+    "message": "这次可以挑战执照认定的\r\n“森林旋转赛道”！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_conditions04": {
+    "source_label": "mgCar_white07",
+    "message": "执照认证任务是\r\n[System:Color name=\"mgCar_red\" ]在终点前弯道取得优秀[/System:Color]和\r\n[System:Color name=\"mgCar_red\" ]5次撞车内完赛[/System:Color]哦！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_conditions01": {
+    "source_label": "mgCar_white07",
+    "message": "执照认证任务是\r\n[System:Color name=\"mgCar_red\" ]44秒内完赛[/System:Color]和\r\n[System:Color name=\"mgCar_red\" ]连续3次优秀[/System:Color]哦！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_conditions02": {
+    "source_label": "mgCar_white07",
+    "message": "执照认证任务是\r\n[System:Color name=\"mgCar_red\" ]44秒内完赛[/System:Color]和\r\n[System:Color name=\"mgCar_red\" ]连续3次优秀[/System:Color]哦！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_conditions03": {
+    "source_label": "mgCar_white07",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_01": {
+    "source_label": "mgCar_white07",
+    "message": "这是有基础弯道的赛道！\r\n要重视性能哦！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_01_01": {
+    "source_label": "mgCar_white07",
+    "message": "这是享受赛道的逆向赛道！\r\n要重视性能哦！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_01_02": {
+    "source_label": "mgCar_white07",
+    "message": "完成享受赛道所有任务就能解锁此赛道！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_02": {
+    "source_label": "mgCar_white07",
+    "message": "特点是缓坡和跳跃！\r\n用速度进攻吧！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_02_01": {
+    "source_label": "mgCar_white07",
+    "message": "这是童话森林的逆向赛道！\r\n加速冲过去吧！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_02_02": {
+    "source_label": "mgCar_white07",
+    "message": "完成童话森林所有任务就能解锁此赛道！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_03": {
+    "source_label": "mgCar_white07",
+    "message": "这是起伏剧烈的赛道！\r\n操控非常重要！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage03_01": {
+    "source_label": "mgCar_white07",
+    "message": "这是起伏山脉的逆向赛道！\r\n注意上坡减速\r\n提升操控技巧吧！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage03_02": {
+    "source_label": "mgCar_white07",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_04": {
+    "source_label": "mgCar_white07",
+    "message": "特点是旋转弯道！\r\n提升操控才能顺利转弯哦！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_04_01": {
+    "source_label": "mgCar_white07",
+    "message": "这是旋转沙漠的逆向赛道！\r\n上坡旋转有点难\r\n好好操控吧！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_04_02": {
+    "source_label": "mgCar_white07",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_05": {
+    "source_label": "mgCar_white07",
+    "message": "这是有特殊机关的赛道！\r\n利用跳跃后加速\r\n同时注重性能！！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_05_01": {
+    "source_label": "mgCar_white07",
+    "message": "这是刺激岛的逆向赛道！\r\n看好机关松按钮\r\n以速度为重冲击最快！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_05_02": {
+    "source_label": "mgCar_white07",
+    "message": "完成刺激岛所有任务就能解锁此赛道！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_05_03": {
+    "source_label": "mgCar_white07",
+    "message": "这里会出现“[System:Color name=\"mgCar_red\" ]蓄力加速装置[/System:Color]”哦！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_05_05": {
+    "source_label": "mgCar_white07",
+    "message": "绿色区域按住按钮蓄力\r\n彩虹区域松开就能加速！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_05_04": {
+    "source_label": "mgCar_white07",
+    "message": "但松开时机错误会无法加速\r\n要小心！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_06": {
+    "source_label": "mgCar_white07",
+    "message": "每圈赛道都会变化的特点赛道！\r\n有很多90度的直角弯道\r\n调整操控吧！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_06_01": {
+    "source_label": "mgCar_white07",
+    "message": "这是分支街的逆向赛道！\r\n赛道每圈变化\r\n注意操控避免撞车！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_06_02": {
+    "source_label": "mgCar_white07",
+    "message": "完成分支街所有任务就能解锁此赛道！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_07": {
+    "source_label": "mgCar_white07",
+    "message": "这是用加速装置加速的赛道！\r\n速度与平时不同\r\n要重视性能 避免撞车！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_07_01": {
+    "source_label": "mgCar_white07",
+    "message": "这是疾驰！垃圾食品的逆向赛道！\r\n提升速度 冲击最快时间吧！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_07_02": {
+    "source_label": "mgCar_white07",
+    "message": "完成疾驰！垃圾食品所有任务\r\n就能解锁此赛道！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_08": {
+    "source_label": "mgCar_white07",
+    "message": "赛道非常复杂\r\n弯道多 要重视性能 避免撞车！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_08_01": {
+    "source_label": "mgCar_white07",
+    "message": "这是森林旋转赛道的逆向赛道！\r\n注意上下坡 以性能为重驾驶吧！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_08_02": {
+    "source_label": "mgCar_white07",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_09": {
+    "source_label": "mgCar_white07",
+    "message": "这是跳跃的赛道！\r\n为提升跳跃机关的加速\r\n注重速度吧！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_09_01": {
+    "source_label": "mgCar_white07",
+    "message": "这是跳跃天空之路的逆向赛道！\r\n注意连续跳跃弯道\r\n用速度冲过去吧！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_09_02": {
+    "source_label": "mgCar_white07",
+    "message": "完成跳跃天空之路所有任务\r\n就能解锁此赛道！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_10": {
+    "source_label": "mgCar_white07",
+    "message": "特点是直角墙后的弯道！\r\n为拉开与对手差距\r\n注重速度吧！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_11": {
+    "source_label": "mgCar_white07",
+    "message": "这是与冰人的对决！\r\n用上你所有的实力吧！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_11_00": {
+    "source_label": "mgCar_white07",
+    "message": "完成此赛道任务就能挑战世界冠军！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_12": {
+    "source_label": "mgCar_white07",
+    "message": "大哥说想再战！\r\n就先和其他对手比赛吧！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_14": {
+    "source_label": "mgCar_white07",
+    "message": "我来随机选赛道！\r\n比赛开始前不知道是哪条赛道！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_15": {
+    "source_label": "mgCar_white07",
+    "message": "这是还不能玩的赛道！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_18": {
+    "source_label": "mgCar_white07",
+    "message": "这条赛道在大家一起玩过后就能玩了！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_16": {
+    "source_label": "mgCar_white07",
+    "message": "要挑战认证赛需[System:Color name=\"mgCar_red\" ]完成左侧两条赛道[/System:Color]并\r\n[System:Color name=\"mgCar_red\" ]攒满评价点数[/System:Color]！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_17": {
+    "source_label": "mgCar_white07",
+    "message": "要挑战最终战需[System:Color name=\"mgCar_red\" ]\r\n完成大师赛所有赛道[/System:Color]并\r\n[System:Color name=\"mgCar_red\" ]攒满评价点数[/System:Color]！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_13": {
+    "source_label": "mgCar_white07",
+    "message": "[System:Size percent=\"120\" ]欢迎！来得正好！[/System:Size]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_13_00": {
+    "source_label": "mgCar_white07",
+    "message": "嗯？对那个人感兴趣吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_13_11": {
+    "source_label": "mgCar_white07",
+    "message": "这个人是轨道赛车的\r\n世界冠军“冰人”！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_13_01": {
+    "source_label": "mgCar_white07",
+    "message": "这是我大哥！厉害吧！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_13_10": {
+    "source_label": "mgCar_white07",
+    "message": "这里是和瞬缘对手们玩轨道赛车比赛的店！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_13_05": {
+    "source_label": "mgCar_white07",
+    "message": "我是店长尼可·火焰！\r\n轨道赛车的事尽管问我！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_13_02": {
+    "source_label": "mgCar_white07",
+    "message": "你是“[MII_NAME]”吧？\r\n准备就绪了\r\n来柜台吧！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_13_03": {
+    "source_label": "mgCar_white07",
+    "message": "听说你想玩轨道赛车\r\n要先练习吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_13_04": {
+    "source_label": "mgCar_white07",
+    "message": "好的！先用这辆车试试！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_13_06": {
+    "source_label": "mgCar_white07",
+    "message": "那马上到赛道上跑一圈吧！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_13_12_00": {
+    "source_label": "mgCar_white07",
+    "message": "这样啊…\r\n那我简单说明下",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_13_12_02": {
+    "source_label": "mgCar_white07",
+    "message": "操作是[ACCELE_TYPE]键加速\r\n弯道不减速会[System:Color name=\"mgCar_red\" ]撞车[/System:Color]哦！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_13_12_04": {
+    "source_label": "mgCar_white07",
+    "message": "想听详细说明就选\r\n“游玩教程”！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_13_12_05": {
+    "source_label": "mgCar_white07",
+    "message": "比赛先用这辆车试试！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_13_13": {
+    "source_label": "mgCar_white07",
+    "message": "辛苦了！\r\n怎么样？难吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_13_14": {
+    "source_label": "mgCar_white07",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_13_15": {
+    "source_label": "mgCar_white07",
+    "message": "嗯？想知道试用车怎么处理？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_13_07": {
+    "source_label": "mgCar_white07",
+    "message": "试用车是我送你的礼物！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_13_08": {
+    "source_label": "mgCar_white07",
+    "message": "那辆车是[System:Color name=\"mgCar_red\" ]我的赛车创造[/System:Color]里\r\n我做的车！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_13_09": {
+    "source_label": "mgCar_white07",
+    "message": "可以自由设计造型\r\n想改的话来[System:Color name=\"mgCar_red\" ]柜台[/System:Color]吧！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_14_01": {
+    "source_label": "mgCar_white07",
+    "message": "还有其他东西要给你！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_14_02": {
+    "source_label": "mgCar_white07",
+    "message": "[System:Color name=\"mgCar_red\" ]一次性强化部件[/System:Color]\r\n能提升赛车性能！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_14_02_00": {
+    "source_label": "mgCar_white07",
+    "message": "新强化部件赛后由对手制作\r\n放心用吧！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_14_03": {
+    "source_label": "mgCar_white07",
+    "message": "不同部件效果不同\r\n[System:Color name=\"mgCar_red\" ]用一次就消失[/System:Color]哦！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_14_14": {
+    "source_label": "mgCar_white07",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_14_04": {
+    "source_label": "mgCar_white07",
+    "message": "恭喜首战！\r\n这是贺礼！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_14_05": {
+    "source_label": "mgCar_white07",
+    "message": "原型车是\r\n[System:Color name=\"mgCar_red\" ]特殊车型[/System:Color]之一！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_14_06": {
+    "source_label": "mgCar_white07",
+    "message": "更换车型后\r\n非自创车也能参赛！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_14_13": {
+    "source_label": "mgCar_white07",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_14_07": {
+    "source_label": "mgCar_white07",
+    "message": "好！这是最后的了！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_14_10": {
+    "source_label": "mgCar_white07",
+    "message": "这是你作为车手实力的证明！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_14_08": {
+    "source_label": "mgCar_white07",
+    "message": "先参加新手赛提升实力\r\n积累经验后…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_14_11": {
+    "source_label": "mgCar_white07",
+    "message": "可挑战[System:Color name=\"mgCar_red\" ]执照认证赛[/System:Color]\r\n完成任务就给你新执照！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_14_09": {
+    "source_label": "mgCar_white07",
+    "message": "我说完了！\r\n今后全力支持你！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_14_12": {
+    "source_label": "mgCar_white07",
+    "message": "[System:Size percent=\"150\" ]目标！[/System:Size][System:Size percent=\"150\" ][System:Color name=\"mgCar_red\" ]世界最快冠军！[/System:Color][/System:Size]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_14_15": {
+    "source_label": "mgCar_white07",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_14_16_00": {
+    "source_label": "mgCar_white07",
+    "message": "自由赛可练习已玩过的赛道！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_14_16_02": {
+    "source_label": "mgCar_white07",
+    "message": "可无时间限制单人练习或与幽灵竞速！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "navi_talk_stage_14_16_01": {
+    "source_label": "mgCar_white07",
+    "message": "[System:Color name=\"mgCar_red\" ]一次性部件不会消耗[/System:Color]\r\n多练习吧！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "confirmation_": {
+    "source_label": "mgCar_edge065",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "confirmation_stage_capT": {
+    "source_label": "mgCar_white05",
+    "message": "##",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "confirmation_stageT": {
+    "source_label": "mgCar_white05",
+    "message": "[0]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "confirmation_booster_capT": {
+    "source_label": "mgCar_white05",
+    "message": "##",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "confirmation_boosterT_00": {
+    "source_label": "mgCar_white05",
+    "message": "##",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "confirmation_boosterT_01": {
+    "source_label": "mgCar_white05",
+    "message": "##",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "confirmation_rival_capT": {
+    "source_label": "mgCar_white05",
+    "message": "##",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "confirmation_rival_timeT": {
+    "source_label": "mgCar_white06",
+    "message": "##",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "confirmation_rival_timeT_00": {
+    "source_label": "mgCar_white07",
+    "message": "与幽灵比赛",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "confirmation_rival_timeT_01": {
+    "source_label": "mgCar_white07",
+    "message": "独自练习",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "trade_": {
+    "source_label": "mgCar_edge065",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "trade_normal_textT": {
+    "source_label": "mgCar_gray3_06",
+    "message": "[0]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "trade_special_textT": {
+    "source_label": "mgCar_brown06",
+    "message": "[0]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "trade_balloon_normal_00": {
+    "source_label": "mgCar_gray3_06",
+    "message": "窸窸窣窣…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "trade_balloon_normal_01": {
+    "source_label": "mgCar_gray3_06",
+    "message": "这样弄的话…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "trade_balloon_normal_02": {
+    "source_label": "mgCar_gray3_06",
+    "message": "嗯？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "trade_balloon_normal_03": {
+    "source_label": "mgCar_gray3_06",
+    "message": "不错呢",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "trade_balloon_normal_04": {
+    "source_label": "mgCar_gray3_06",
+    "message": "大概这样？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "trade_balloon_normal_05": {
+    "source_label": "mgCar_gray3_06",
+    "message": "好～嘞！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "trade_balloon_normal_06": {
+    "source_label": "mgCar_gray3_06",
+    "message": "感觉不错！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "trade_balloon_normal_07": {
+    "source_label": "mgCar_gray3_06",
+    "message": "这样才对嘛！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "trade_balloon_normal_08": {
+    "source_label": "mgCar_gray3_06",
+    "message": "好好！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "trade_balloon_special_00": {
+    "source_label": "mgCar_brown06",
+    "message": "完美调校！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "trade_balloon_special_01": {
+    "source_label": "mgCar_brown06",
+    "message": "这是倾注心血的杰作！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "trade_balloon_special_02": {
+    "source_label": "mgCar_brown06",
+    "message": "调整得非常棒！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "trade_balloon_special_03": {
+    "source_label": "mgCar_brown06",
+    "message": "我可能是天才！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "trade_balloon_special_04": {
+    "source_label": "mgCar_brown06",
+    "message": "这个做得超好！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "trade_balloon_special_05": {
+    "source_label": "mgCar_brown06",
+    "message": "超棒！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "trade_balloon_special_06": {
+    "source_label": "mgCar_brown06",
+    "message": "这是自信作品！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "trade_capT": {
+    "source_label": "mgCar_white06",
+    "message": "本次获得的一次性强化部件",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "ed_balloon_": {
+    "source_label": "mgCar_edge065",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "ed_balloon_normal_01_00": {
+    "source_label": "mgCar_gray3_06",
+    "message": "好帅啊！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "ed_balloon_normal_01_01": {
+    "source_label": "mgCar_gray3_06",
+    "message": "真是激战！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "ed_balloon_normal_01_02": {
+    "source_label": "mgCar_gray3_06",
+    "message": "不愧是你～！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "ed_balloon_normal_01_03": {
+    "source_label": "mgCar_gray3_06",
+    "message": "看得入迷了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "ed_balloon_normal_01_04": {
+    "source_label": "mgCar_gray3_06",
+    "message": "好向往啊！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "ed_balloon_normal_01_05": {
+    "source_label": "mgCar_gray3_06",
+    "message": "看得起鸡皮疙瘩了…！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "ed_balloon_normal_01_06": {
+    "source_label": "mgCar_gray3_06",
+    "message": "我也想那样驾驶",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "ed_balloon_normal_01_07": {
+    "source_label": "mgCar_gray3_06",
+    "message": "刚才的比赛太精彩了～",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "pause_": {
+    "source_label": "mgCar_edge065",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "pause_best_lap_capT": {
+    "source_label": "mgCar_white05",
+    "message": "最佳时间",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "pause_best_lapT": {
+    "source_label": "mgCar_white05",
+    "message": "[0]:[1].[2]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "pause_rival_capT": {
+    "source_label": "mgCar_white05",
+    "message": "最快时间",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "pause_rival_timeT": {
+    "source_label": "mgCar_white05",
+    "message": "[0]:[1].[2]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "pause_lap_time_capT": {
+    "source_label": "mgCar_white05",
+    "message": "圈速",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "pause_lap_time_capT_00": {
+    "source_label": "mgCar_white05",
+    "message": "上周圈速",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "pause_lap_timeT": {
+    "source_label": "mgCar_white05",
+    "message": "（[0]）[1]:[2].[3]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "pause_lap_timeT_00": {
+    "source_label": "mgCar_white05",
+    "message": " [1]:[2].[3]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "pause_lap_time_offT": {
+    "source_label": "mgCar_white05",
+    "message": "-",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "pause_explain_capT": {
+    "source_label": "mgCar_white05",
+    "message": "操作说明",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "pause_explainT_00": {
+    "source_label": "mgCar_white05",
+    "message": "：加速",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "pause_explainT_00_00": {
+    "source_label": "mgCar_white05",
+    "message": "：加速",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "pause_explainT_01": {
+    "source_label": "mgCar_white05",
+    "message": "：喇叭",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "pause_explainT_02": {
+    "source_label": "mgCar_white05",
+    "message": "：切换视角",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "pause_info_titleT": {
+    "source_label": "mgCar_white065",
+    "message": "确认",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "pause_info_textT": {
+    "source_label": "mgCar_white06",
+    "message": "与本次瞬缘玩家的游玩将结束\r\n确定吗？\r\n\r\n[System:Color name=\"mgCar_red\" ][System:Size percent=\"75\" ]一次性强化部件也会消失[/System:Size][/System:Color]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "pause_text_button_00": {
+    "source_label": "mgCar_white07",
+    "message": "继续",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "pause_text_button_01": {
+    "source_label": "mgCar_white07",
+    "message": "放弃！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "pause_text_button_02": {
+    "source_label": "mgCar_white07",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "pause_text_button_03": {
+    "source_label": "mgCar_white07",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "pause_mission_capT": {
+    "source_label": "mgCar_white05",
+    "message": "任务",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "pause_mission_00T": {
+    "source_label": "mgCar_white05",
+    "message": "[0]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "pause_mission_01T": {
+    "source_label": "mgCar_white05",
+    "message": "[0]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "car_list_": {
+    "source_label": "mgCar_edge065",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "car_list_capT": {
+    "source_label": "mgCar_white05",
+    "message": "我的车辆列表",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "car_list_capT_01": {
+    "source_label": "mgCar_white05",
+    "message": "自创车列表",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "car_list_capT_00": {
+    "source_label": "mgCar_white05",
+    "message": "特殊车型列表",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "listT": {
+    "source_label": "mgCar_white055",
+    "message": "[0]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "mycar_": {
+    "source_label": "mgCar_edge065",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "mycar_name_changeT": {
+    "source_label": "mgCar_white06",
+    "message": "改名",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "mycar_text_button_edit": {
+    "source_label": "mgCar_white07",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "mycar_car_nameT": {
+    "source_label": "mgCar_white06",
+    "message": "[0]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "mycar_operationT": {
+    "source_label": "mgCar_gray06",
+    "message": " 缩放    旋转",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "mycar_displayT": {
+    "source_label": "mgCar_white06",
+    "message": " 显示切换",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "mycar_page_titleT": {
+    "source_label": "mgCar_white06",
+    "message": "[0]",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "mycar_page_title_model": {
+    "source_label": "mgCar_white06",
+    "message": "选择车型",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "mycar_page_title_type_00": {
+    "source_label": "mgCar_white06",
+    "message": "选择角类型",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "mycar_page_title_type_01": {
+    "source_label": "mgCar_white06",
+    "message": "选择车顶类型",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "mycar_page_title_type_02": {
+    "source_label": "mgCar_white06",
+    "message": "选择货箱类型",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "mycar_page_title_form": {
+    "source_label": "mgCar_white06",
+    "message": "修改形状",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "mycar_page_title_color": {
+    "source_label": "mgCar_white06",
+    "message": "改色·改图案",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "mycar_page_title_parts": {
+    "source_label": "mgCar_white06",
+    "message": "更换部件",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "mycar_page_title_variety": {
+    "source_label": "mgCar_white06",
+    "message": "##",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "mycar_modelT": {
+    "source_label": "mgCar_white05",
+    "message": "[0]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "mycar_modelT_00": {
+    "source_label": "mgCar_white05",
+    "message": "轿车",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "mycar_modelT_01": {
+    "source_label": "mgCar_white05",
+    "message": "旅行车",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "mycar_modelT_02": {
+    "source_label": "mgCar_white05",
+    "message": "跑车",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "mycar_modelT_03": {
+    "source_label": "mgCar_white05",
+    "message": "货车",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "mycar_modelT_04": {
+    "source_label": "mgCar_white05",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "mycar_type_edgeT": {
+    "source_label": "mgCar_white06",
+    "message": "[0]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "mycar_type_edgeT_00": {
+    "source_label": "mgCar_white06",
+    "message": "普通",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "mycar_type_edgeT_01": {
+    "source_label": "mgCar_white06",
+    "message": "棱角",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "mycar_type_edgeT_02": {
+    "source_label": "mgCar_white06",
+    "message": "圆滑",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "mycar_type_optT": {
+    "source_label": "mgCar_white06",
+    "message": "[0]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "mycar_type_optT_00": {
+    "source_label": "mgCar_white06",
+    "message": "带车顶",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "mycar_type_optT_01": {
+    "source_label": "mgCar_white06",
+    "message": "无车顶",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "mycar_type_optT_02": {
+    "source_label": "mgCar_white06",
+    "message": "带货箱",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "mycar_type_optT_03": {
+    "source_label": "mgCar_white06",
+    "message": "无货箱",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "mycar_random_buttonT": {
+    "source_label": "mgCar_white05",
+    "message": "随机",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "mycar_slide_okT": {
+    "source_label": "mgCar_white06",
+    "message": "OK",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "mycar_col_capT": {
+    "source_label": "mgCar_edge05",
+    "message": "[0]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_gray3_white_edge"
+  },
+  "mycar_col_capT_00": {
+    "source_label": "mgCar_edge05",
+    "message": "R",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_gray3_white_edge"
+  },
+  "mycar_col_capT_01": {
+    "source_label": "mgCar_edge05",
+    "message": "G",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_gray3_white_edge"
+  },
+  "mycar_col_capT_02": {
+    "source_label": "mgCar_edge05",
+    "message": "B",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_gray3_white_edge"
+  },
+  "mycar_parts_txtT": {
+    "source_label": "mgCar_white06",
+    "message": "[0]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "mycar_parts_txtT_00": {
+    "source_label": "mgCar_white06",
+    "message": "前轮",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "mycar_parts_txtT_01": {
+    "source_label": "mgCar_white06",
+    "message": "前格栅",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "mycar_parts_txtT_02": {
+    "source_label": "mgCar_white06",
+    "message": "前车灯",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "mycar_parts_txtT_03": {
+    "source_label": "mgCar_white06",
+    "message": "尾灯",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "mycar_parts_txtT_04": {
+    "source_label": "mgCar_white06",
+    "message": "前车牌",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "mycar_parts_txtT_05": {
+    "source_label": "mgCar_white06",
+    "message": "车顶部件",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "mycar_parts_txtT_06": {
+    "source_label": "mgCar_white06",
+    "message": "前保险杠",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "mycar_parts_txtT_07": {
+    "source_label": "mgCar_white06",
+    "message": "后轮",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "mycar_parts_txtT_08": {
+    "source_label": "mgCar_white06",
+    "message": "后车牌",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "mycar_text_save": {
+    "source_label": "mgCar_white065",
+    "message": "按此内容保存吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "mycar_text_button_save": {
+    "source_label": "mgCar_white07",
+    "message": "保存",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "mycar_text_button_return": {
+    "source_label": "mgCar_white07",
+    "message": "返回",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "mycar_text_save_result": {
+    "source_label": "mgCar_white065",
+    "message": "已保存至自创车列表！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "mycar_text_save_result_00": {
+    "source_label": "mgCar_white065",
+    "message": "已保存至特殊车型列表！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "mycar_text_saver_label": {
+    "source_label": "mgCar_white065",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "mycar_type_infoT": {
+    "source_label": "mgCar_gray06",
+    "message": "※无车顶时不可安装车顶部件",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "mycar_model_penT": {
+    "source_label": "mgCar_white065",
+    "message": "请用触控笔操作",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "mycar_list_buttonT": {
+    "source_label": "mgCar_white05",
+    "message": "[0]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "mycar_tutorial_text_talk_save_00": {
+    "source_label": "mgCar_white065",
+    "message": "对了，可以给车命名\r\n要试试吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "mycar_tutorial_text_talk_save_01": {
+    "source_label": "mgCar_white065",
+    "message": "用[System:Color name=\"mgCar_red\" ]键[/System:Color]可改名\r\n想改时试试吧！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "mycar_text_button_set": {
+    "source_label": "mgCar_white07",
+    "message": "装备！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "mycar_text_button_set_no": {
+    "source_label": "mgCar_white07",
+    "message": "保持原样",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "mycar_text_button_ok": {
+    "source_label": "mgCar_white07",
+    "message": "好的",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "mycar_text_button_no": {
+    "source_label": "mgCar_white07",
+    "message": "不行！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "mycar_text_cancel": {
+    "source_label": "mgCar_white065",
+    "message": "取消后内容将不保存\r\n确定吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "mycar_text_car_change": {
+    "source_label": "mgCar_white065",
+    "message": "更换车型将重置当前内容\r\n确定吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "mycar_change_list_buttonT_00": {
+    "source_label": "mgCar_white05",
+    "message": "特殊车型列表",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "mycar_change_list_buttonT_01": {
+    "source_label": "mgCar_white05",
+    "message": "自创车列表",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "mission_": {
+    "source_label": "mgTrd_navy06",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "mission__00": {
+    "source_label": "mgCar_white045",
+    "message": "[0]秒内完成",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "mission__01": {
+    "source_label": "mgCar_white045",
+    "message": "获得[0]次优秀",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "mission__02": {
+    "source_label": "mgCar_white045",
+    "message": "连续[0]次优秀",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "mission__03": {
+    "source_label": "mgCar_white045",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "mission__04": {
+    "source_label": "mgCar_white045",
+    "message": "在[0]次撞车以内完赛",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "mission__05": {
+    "source_label": "mgCar_white045",
+    "message": "无撞车完赛",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "mission__06": {
+    "source_label": "mgCar_white045",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "mission__07": {
+    "source_label": "mgCar_white045",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "mission__08": {
+    "source_label": "mgCar_white045",
+    "message": "使用[0]驾驶",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "mission__09": {
+    "source_label": "mgCar_white045",
+    "message": "在第[0]弯道获得优秀",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "mission__10": {
+    "source_label": "mgCar_white045",
+    "message": "击败冰人",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "employ_": {
+    "source_label": "mgCar_edge065",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "employ_coinT": {
+    "source_label": "mgCar_edge06",
+    "message": "[0]枚",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "employ_rival_capT": {
+    "source_label": "mgCar_white06",
+    "message": "已收集对手",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "employ_text_button_00": {
+    "source_label": "mgCar_white07",
+    "message": "收集",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "employ_text_button_01": {
+    "source_label": "mgCar_white07",
+    "message": "大量收集",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "employ_text_button_02": {
+    "source_label": "mgCar_white07",
+    "message": "停止",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "tutorial_": {
+    "source_label": "mgCar_edge065",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "tutorial_explain_capT": {
+    "source_label": "mgCar_white06",
+    "message": "按[System:Color name=\"mgCar_red\" ]START[/System:Color]键结束",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "tutorial_info_titleT": {
+    "source_label": "mgCar_white065",
+    "message": "教程",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "tutorial_choice2_textT": {
+    "source_label": "mgCar_white06",
+    "message": "要结束练习吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "tutorial_button_choice_00": {
+    "source_label": "mgCar_white065",
+    "message": "结束！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "tutorial_button_choice_01": {
+    "source_label": "mgCar_white065",
+    "message": "继续练习",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "tutorial_text_talk_23": {
+    "source_label": "mgCar_white065",
+    "message": "轨道车是沿单轨行驶的车辆\r\n最多支持11人同场竞技！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "tutorial_text_talk_00": {
+    "source_label": "mgCar_white065",
+    "message": "操作简单！\r\n按[ACCELE_TYPE]键加速即可启动",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "tutorial_text_talk_01": {
+    "source_label": "mgCar_white065",
+    "message": "先试着在过弯前保持按住按钮不放？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "tutorial_text_talk_01_00": {
+    "source_label": "mgCar_white065",
+    "message": "现在开始倒计时！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "tutorial_text_talk_02": {
+    "source_label": "mgCar_white065",
+    "message": "按住[ACCELE_TYPE]键直到电量槽蓄满！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "tutorial_text_talk_03": {
+    "source_label": "mgCar_white065",
+    "message": "继续按住！\r\n不要松开！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "tutorial_text_talk_04": {
+    "source_label": "mgCar_white065",
+    "message": "吓到了吗？\r\n想让你体验轨道赛车的核心机制",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "tutorial_text_talk_04_00": {
+    "source_label": "mgCar_white065",
+    "message": "弯道若不松开[ACCELE_TYPE]键减速就会\r\n[System:Color name=\"mgCar_red\" ]撞车[/System:Color]...",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "tutorial_text_talk_05": {
+    "source_label": "mgCar_white065",
+    "message": "撞车后恢复耗时\r\n过弯请减速！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "tutorial_text_talk_06": {
+    "source_label": "mgCar_white065",
+    "message": "嘿！教你过弯技巧！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "tutorial_text_talk_07": {
+    "source_label": "mgCar_white065",
+    "message": "先加速到极限！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "tutorial_text_talk_08": {
+    "source_label": "mgCar_white065",
+    "message": "快到[System:Color name=\"mgCar_red\" ]弯道入口[/System:Color]时减速...",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "tutorial_text_talk_09": {
+    "source_label": "mgCar_white065",
+    "message": "在[System:Color name=\"mgCar_red\" ]出弯瞬间[/System:Color]\r\n再次按下[ACCELE_TYPE]键加速!!",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "tutorial_text_talk_10": {
+    "source_label": "mgCar_white065",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "tutorial_text_talk_10_00": {
+    "source_label": "mgCar_white065",
+    "message": "松开太早了！\r\n保持最大速度入弯",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "tutorial_text_talk_10_00_00": {
+    "source_label": "mgCar_white065",
+    "message": "出弯后再加速！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "tutorial_text_talk_10_01": {
+    "source_label": "mgCar_white065",
+    "message": "松开太早了！\r\n保持到弯道边缘再松",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "tutorial_text_talk_10_02": {
+    "source_label": "mgCar_white065",
+    "message": "出弯后按键太迟…\r\n按快点！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "tutorial_text_talk_10_03": {
+    "source_label": "mgCar_white065",
+    "message": "不错！\r\n但二次加速稍慢\r\n再提前些！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "tutorial_text_talk_10_04": {
+    "source_label": "mgCar_white065",
+    "message": "手感很棒！\r\n保持这种感觉！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "tutorial_text_talk_10_05": {
+    "source_label": "mgCar_white065",
+    "message": "松键太晚了！\r\n早点松开再按！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "tutorial_text_talk_10_06": {
+    "source_label": "mgCar_white065",
+    "message": "出弯后按键太早！\r\n再晚点按！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "tutorial_text_talk_13": {
+    "source_label": "mgCar_white065",
+    "message": "弯道评价分为“[System:Color name=\"mgCar_yellow\" ]优秀[/System:Color]”和“[System:Color name=\"mgCar_3rd_col_00\" ]酷[/System:Color]”",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "tutorial_text_talk_15": {
+    "source_label": "mgCar_white065",
+    "message": "用技巧冲击“优秀”吧！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "tutorial_text_talk_14": {
+    "source_label": "mgCar_white065",
+    "message": "比赛共3圈！\r\n按键鸣喇叭",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "tutorial_text_talk_14_00": {
+    "source_label": "mgCar_white065",
+    "message": "按键切换视角...",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "tutorial_text_talk_14_01": {
+    "source_label": "mgCar_white065",
+    "message": "可切换[System:Color name=\"mgCar_red\" ]Mii视角[/System:Color]或\r\n[System:Color name=\"mgCar_red\" ]追尾视角[/System:Color]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "tutorial_text_talk_16": {
+    "source_label": "mgCar_white065",
+    "message": "多练习掌握轨道赛车技巧！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "tutorial_text_talk_17": {
+    "source_label": "mgCar_white065",
+    "message": "在自创模式中可自由设计车辆！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "tutorial_text_talk_18": {
+    "source_label": "mgCar_white065",
+    "message": "造型颜色不影响\r\n[System:Color name=\"mgCar_red\" ]性能[/System:Color]\r\n请随意创作！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "tutorial_text_talk_20": {
+    "source_label": "mgCar_white065",
+    "message": "看来对手们为你制作了强化部件！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "tutorial_text_talk_21": {
+    "source_label": "mgCar_white065",
+    "message": "对手越多部件性能越强！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "tutorial_text_talk_22": {
+    "source_label": "mgCar_white065",
+    "message": "[System:Size percent=\"150\" ]但请注意！[/System:Size]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "tutorial_text_talk_24": {
+    "source_label": "mgCar_white065",
+    "message": "使用后强化部件会\r\n[System:Color name=\"mgCar_red\" ]消失[/System:Color]！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "syokai_info_title_02": {
+    "source_label": "nil",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "result_info_mission_title_01": {
+    "source_label": "mgCar_white065",
+    "message": "执照认证！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "result_info_mission_title_02": {
+    "source_label": "mgCar_white065",
+    "message": "新赛道开放！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "reslut_info_message_01": {
+    "source_label": "mgCar_white06",
+    "message": "完成赛道！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "reslut_info_message_02": {
+    "source_label": "mgCar_white06",
+    "message": "完成所有执照认证任务！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "reslut_info_message_03": {
+    "source_label": "mgCar_white06",
+    "message": "完成所有任务！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "reslut_info_message_04": {
+    "source_label": "mgCar_white06",
+    "message": "已满足开放条件！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "syokai_info_title_01": {
+    "source_label": "nil",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "syokai_info_title_00": {
+    "source_label": "mgCar_white065",
+    "message": "轻松游玩！轨道车",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "syokai_info_message_00": {
+    "source_label": "mgCar_white06",
+    "message": "[System:Color name=\"mgCar_red\" ]轻松游玩！轨道车[/System:Color]\r\n是一款以轨道车竞速\r\n目标成为世界冠军的游戏",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "syokai_info_create_message_00": {
+    "source_label": "mgCar_white06",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "syokai_info_message_01": {
+    "source_label": "mgCar_white06",
+    "message": "准备好了吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "syokai_info_answer_00": {
+    "source_label": "mgCar_white055",
+    "message": "开始！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "syokai_info_answer_01": {
+    "source_label": "mgCar_white055",
+    "message": "暂时算了…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "syokai_info_message_02": {
+    "source_label": "mgCar_white06",
+    "message": "那么开始吧！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "syokai_info_message_03": {
+    "source_label": "mgCar_white06",
+    "message": "这样啊…\r\n想玩的时候随时再来哦",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "tutorial_info_mission_title_00": {
+    "source_label": "mgCar_white065",
+    "message": "获得了一次性强化部件！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "tutorial_info_mission_title_01": {
+    "source_label": "mgCar_white065",
+    "message": "获得了特殊车型！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "tutorial_info_mission_title_02": {
+    "source_label": "mgCar_white065",
+    "message": "获得了执照！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "tutorial_info_mission_title_03": {
+    "source_label": "mgCar_white065",
+    "message": "获得了试用车！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "tutorial_info_message_00": {
+    "source_label": "mgCar_white05",
+    "message": "一次性强化部件",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "tutorial_info_message_00_00": {
+    "source_label": "mgCar_white06",
+    "message": "尼可·火焰的礼物！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "tutorial_info_message_01": {
+    "source_label": "mgCar_white05",
+    "message": "[0]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "tutorial_info_message_02": {
+    "source_label": "mgCar_white05",
+    "message": "[0]级执照",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "tutorial_info_message_02_00": {
+    "source_label": "mgCar_white06",
+    "message": "轨道车竞赛之旅开始！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "last_info_mission_title_01": {
+    "source_label": "nil",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "last_info_mission_title_00": {
+    "source_label": "mgCar_white065",
+    "message": "获得了尼可·火焰的帽子！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "lastl_info_message_00": {
+    "source_label": "mgCar_white05",
+    "message": "尼可·火焰的帽子",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "report_": {
+    "source_label": "mgCar_edge065",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "report_menu_button_text_00": {
+    "source_label": "mgCar_white06",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "report_menu_button_text_01": {
+    "source_label": "mgCar_white06",
+    "message": "战绩",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "report_menu_button_text_02": {
+    "source_label": "mgCar_white06",
+    "message": "瞬缘排名",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "report_menu_button_text_03": {
+    "source_label": "mgCar_white06",
+    "message": "操作设置",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "report_menu_button_text_button_a": {
+    "source_label": "mgCar_white07",
+    "message": "",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_menu_button_text_button_r": {
+    "source_label": "mgCar_white07",
+    "message": "",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_record_nameT": {
+    "source_label": "mgCar_white07",
+    "message": "[NAME]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_record_item_cap_00": {
+    "source_label": "mgCar_white06",
+    "message": "夺冠次数",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "report_record_item_00": {
+    "source_label": "mgCar_white06",
+    "message": "[0]次",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "report_record_item_cap_01": {
+    "source_label": "mgCar_white06",
+    "message": "连胜记录",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "report_record_item_01": {
+    "source_label": "mgCar_white06",
+    "message": "[0]连胜",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "report_record_item_cap_02": {
+    "source_label": "mgCar_white06",
+    "message": "##",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "report_record_item_02": {
+    "source_label": "mgCar_white06",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "report_record_mission_capT": {
+    "source_label": "mgCar_white06",
+    "message": "完成任务数",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "report_record_missionT": {
+    "source_label": "mgCar_white06",
+    "message": "[0]/[1]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "report_record_vc_capT": {
+    "source_label": "mgCar_white06",
+    "message": "特殊车型获得数",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "report_record_vcT": {
+    "source_label": "mgCar_white06",
+    "message": "[0]/[1]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "report_record_parts_dateT": {
+    "source_label": "mgCar_white05",
+    "message": "[0]/[1]/[2]",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "report_record_parts_timeT": {
+    "source_label": "mgCar_white05",
+    "message": "[0]:[1].[2]",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "report_record_parts_record_00": {
+    "source_label": "mgCar_white05",
+    "message": "[0]在\r\n[1]人比赛中获得[2]名",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "report_record_parts_record_01": {
+    "source_label": "mgCar_white05",
+    "message": "[0]在\r\n[1]人比赛中获得[2]名！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "report_record_parts_record_02": {
+    "source_label": "mgCar_white05",
+    "message": "[0]在\r\n[1]人比赛中获得[2]名…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "report_record_exp_total_capT": {
+    "source_label": "mgCar_white045",
+    "message": "总评价点数",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "report_record_exp_total_numT": {
+    "source_label": "mgCar_edge04",
+    "message": "[0]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_gray3_white_edge"
+  },
+  "report_record_exp_total_unitT": {
+    "source_label": "mgCar_white045",
+    "message": "P",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "report_ranking_stage_nameT": {
+    "source_label": "mgCar_edge05",
+    "message": "[0]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_gray3_white_edge"
+  },
+  "report_ranking_rankT": {
+    "source_label": "mgCar_edge06",
+    "message": "第1名",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_gray3_white_edge"
+  },
+  "report_ranking_mii_nameT": {
+    "source_label": "mgCar_white07",
+    "message": "[0]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_nameT": {
+    "source_label": "mgCar_white07",
+    "message": "[0]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_nameT_00": {
+    "source_label": "mgCar_white07",
+    "message": "原型车",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_nameT_01": {
+    "source_label": "mgCar_white07",
+    "message": "赛车",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_nameT_02": {
+    "source_label": "mgCar_white07",
+    "message": "经典车",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_nameT_03": {
+    "source_label": "mgCar_white07",
+    "message": "挖掘机",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_nameT_04": {
+    "source_label": "mgCar_white07",
+    "message": "迈拉斯BOSS车",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_nameT_05": {
+    "source_label": "mgCar_white07",
+    "message": "消防车",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_nameT_06": {
+    "source_label": "mgCar_white07",
+    "message": "跑车",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_nameT_07": {
+    "source_label": "mgCar_white07",
+    "message": "长颈鹿",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_nameT_08": {
+    "source_label": "mgCar_white07",
+    "message": "瓢虫",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_nameT_09": {
+    "source_label": "mgCar_white07",
+    "message": "船",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_nameT_10": {
+    "source_label": "mgCar_white07",
+    "message": "小龙虾",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_nameT_11": {
+    "source_label": "mgCar_white07",
+    "message": "金枪鱼",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_nameT_12": {
+    "source_label": "mgCar_white07",
+    "message": "寿司",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_nameT_13": {
+    "source_label": "mgCar_white07",
+    "message": "火箭",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_nameT_14": {
+    "source_label": "mgCar_white07",
+    "message": "轨道车",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_nameT_15": {
+    "source_label": "mgCar_white07",
+    "message": "直线霸王",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_nameT_16": {
+    "source_label": "mgCar_white07",
+    "message": "和平使者",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_nameT_17": {
+    "source_label": "mgCar_white07",
+    "message": "兔兔号",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_nameT_18": {
+    "source_label": "mgCar_white07",
+    "message": "小即是正义",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_nameT_19": {
+    "source_label": "mgCar_white07",
+    "message": "八字胡君",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_nameT_20": {
+    "source_label": "mgCar_white07",
+    "message": "绅士车",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_nameT_21": {
+    "source_label": "mgCar_white07",
+    "message": "飞梭车",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_nameT_22": {
+    "source_label": "mgCar_white07",
+    "message": "赤红车",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_nameT_23": {
+    "source_label": "mgCar_white07",
+    "message": "哪边是前？车",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_nameT_24": {
+    "source_label": "mgCar_white07",
+    "message": "试用车",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_nameT_25": {
+    "source_label": "mgCar_white07",
+    "message": "试用车",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_nameT_26": {
+    "source_label": "mgCar_white07",
+    "message": "奖励车",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_textT": {
+    "source_label": "mgCar_white06",
+    "message": "[0]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_textT_00": {
+    "source_label": "mgCar_white06",
+    "message": "首次参加比赛",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_textT_01": {
+    "source_label": "mgCar_white06",
+    "message": "完成新手赛执照认证赛",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_textT_02": {
+    "source_label": "mgCar_white06",
+    "message": "完成常规赛执照认证赛",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_textT_03": {
+    "source_label": "mgCar_white06",
+    "message": "完成专家赛执照认证赛",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_textT_04": {
+    "source_label": "mgCar_white06",
+    "message": "击败世界冠军！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_textT_05": {
+    "source_label": "mgCar_white06",
+    "message": "获得3次第一名",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_textT_06": {
+    "source_label": "mgCar_white06",
+    "message": "挑战随机大赛！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_textT_07": {
+    "source_label": "mgCar_white06",
+    "message": "完成新手赛非EX赛道任务",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_textT_08": {
+    "source_label": "mgCar_white06",
+    "message": "完成新手赛所有任务",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_textT_09": {
+    "source_label": "mgCar_white06",
+    "message": "完成常规赛非EX赛道任务",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_textT_10": {
+    "source_label": "mgCar_white06",
+    "message": "完成常规赛所有任务",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_textT_11": {
+    "source_label": "mgCar_white06",
+    "message": "完成专家赛非EX赛道任务",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_textT_12": {
+    "source_label": "mgCar_white06",
+    "message": "完成专家赛所有任务",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_textT_13": {
+    "source_label": "mgCar_white06",
+    "message": "完成大师赛所有任务",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_textT_14": {
+    "source_label": "mgCar_white06",
+    "message": "执照数值达到10",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_textT_15": {
+    "source_label": "mgCar_white06",
+    "message": "执照数值达到20",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_textT_16": {
+    "source_label": "mgCar_white06",
+    "message": "执照数值达到30",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_textT_17": {
+    "source_label": "mgCar_white06",
+    "message": "执照数值达到40",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_textT_18": {
+    "source_label": "mgCar_white06",
+    "message": "执照数值达到50",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_textT_19": {
+    "source_label": "mgCar_white06",
+    "message": "执照数值达到60",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_textT_20": {
+    "source_label": "mgCar_white06",
+    "message": "执照数值达到70",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_textT_21": {
+    "source_label": "mgCar_white06",
+    "message": "执照数值达到80",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_textT_22": {
+    "source_label": "mgCar_white06",
+    "message": "执照数值达到90",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_textT_23": {
+    "source_label": "mgCar_white06",
+    "message": "执照数值达到99",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_textT_00_00": {
+    "source_label": "mgCar_white06",
+    "message": "基础赛车\r\n其经过计算的曲线造型\r\n完美诠释了功能美",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_textT_01_01": {
+    "source_label": "mgCar_white06",
+    "message": "追求速度的赛车\r\n摒弃冗余、执着于速度\r\n其姿态令人感动！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_textT_02_02": {
+    "source_label": "mgCar_white06",
+    "message": "充满怀旧与优雅的车\r\n其造型仿佛能听到厚重的引擎声！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_textT_03_03": {
+    "source_label": "mgCar_white06",
+    "message": "力量型工程车\r\n强劲伸展的机械臂能粉碎岩石！\r\n在轨道赛车中体验这份憧憬吧！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_textT_04_04": {
+    "source_label": "mgCar_white06",
+    "message": "世界最快的车\r\n唯有战胜世界冠军者方可拥有\r\n是追求速度的骄傲车手的象征",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_textT_05_05": {
+    "source_label": "mgCar_white06",
+    "message": "灾害中大显身手的车\r\n有火之处必有此车！\r\n可靠的外形是其坚固的证明",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_textT_06_06": {
+    "source_label": "mgCar_white06",
+    "message": "具有攻击性设计的车\r\n细长的前灯与造型充满冲击力",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_textT_07_07": {
+    "source_label": "mgCar_white06",
+    "message": "摇头摆尾的长颈鹿车\r\n前后移动保持平衡\r\n展现平衡感十足的驾驶",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_textT_08_08": {
+    "source_label": "mgCar_white06",
+    "message": "可爱外形的昆虫车\r\n红黑圆点图案令人印象深刻\r\n看似即将起飞、实则无法飞行",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_textT_09_09": {
+    "source_label": "mgCar_white06",
+    "message": "悬挂骷髅标志的船车\r\n仿佛在海上前进\r\n大胆而狂野地行驶",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_textT_10_10": {
+    "source_label": "mgCar_white06",
+    "message": "拥有特色双钳的小龙虾车\r\n因装有锋利钳子\r\n切勿从前方触碰",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_textT_11_11": {
+    "source_label": "mgCar_white06",
+    "message": "海中速度惊人的鱼车\r\n时速约80公里\r\n在陆地上也能展现惊人速度！大概吧？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_textT_12_12": {
+    "source_label": "mgCar_white06",
+    "message": "为何会跑？无人知晓\r\n做得很好\r\n但不能吃\r\n小心为好！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_textT_13_13": {
+    "source_label": "mgCar_white06",
+    "message": "飞越宇宙的火箭车\r\n凭借穿越宇宙的喷气引擎\r\n如流星般驰骋赛道",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_textT_14_14": {
+    "source_label": "mgCar_white06",
+    "message": "适合崎岖道路的车\r\n大轮胎与稳定重心\r\n山路也不在话下！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_textT_15_15": {
+    "source_label": "mgCar_white06",
+    "message": "适合直线冲刺的车\r\n低车身减少空气阻力\r\n在直线狂飙吧！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_textT_16_16": {
+    "source_label": "mgCar_white06",
+    "message": "适合街道行驶的车\r\n为维护街道治安\r\n今日也驰骋赛道！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_textT_17_17": {
+    "source_label": "mgCar_white06",
+    "message": "适合跳跃的车\r\n如兔子般在赛道上蹦跳",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_textT_18_18": {
+    "source_label": "mgCar_white06",
+    "message": "适合绕圈行驶的车\r\n灵活移动\r\n尽情漂移",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_textT_19_19": {
+    "source_label": "mgCar_white06",
+    "message": "粗眉毛为特色的车\r\n厚重的存在感压倒对手",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_textT_20_20": {
+    "source_label": "mgCar_white06",
+    "message": "浓密胡须为魅力的车\r\n兼具绅士与运动风格",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_textT_21_21": {
+    "source_label": "mgCar_white06",
+    "message": "哭脸车\r\n与怒脸车同期制作\r\n以哭脸博取对手同情",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_textT_22_22": {
+    "source_label": "mgCar_white06",
+    "message": "怒脸车\r\n与哭脸车同期制作\r\n以怒脸挑衅对手",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_vc_list_vc_textT_23_23": {
+    "source_label": "mgCar_white06",
+    "message": "近看便知\r\n远观却难辨前后！\r\n如此神奇的车！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_guide_titleT": {
+    "source_label": "mgCar_white065",
+    "message": "操作设置",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_guide_choice2_textT": {
+    "source_label": "mgCar_white06",
+    "message": "已将按键设置更改为\r\n[System:Color name=\"mgCar_yellow\" ][0]键加速[/System:Color]！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_guide_text_button_00": {
+    "source_label": "mgCar_white055",
+    "message": "键加速",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_guide_text_button_01": {
+    "source_label": "mgCar_white055",
+    "message": "键加速",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "report_guide_choice2_textT_00": {
+    "source_label": "mgCar_white06",
+    "message": "已将按键设置更改为\r\n[System:Color name=\"mgCar_yellow\" ][0]键加速[/System:Color]！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "reward_": {
+    "source_label": "mgCar_edge065",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "reward_mii_list_capT": {
+    "source_label": "mgCar_edge05",
+    "message": "参赛玩家",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "mgCar_gray3_white_edge"
+  },
+  "reward_mii_nameT": {
+    "source_label": "mgCar_white06",
+    "message": "[NAME]",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "reward_rankT": {
+    "source_label": "mgCar_white05",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "reward_infoT": {
+    "source_label": "mgCar_white05",
+    "message": "触摸名字显示车辆",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "staff_credit_": {
+    "source_label": "mgCar_white065",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_name_000": {
+    "source_label": "mgCar_white065",
+    "message": "Tomoya Sugiyama",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_name_001": {
+    "source_label": "mgCar_white065",
+    "message": "Mari Nishizaka",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_name_002": {
+    "source_label": "mgCar_white065",
+    "message": "Sulki Kim",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_name_003": {
+    "source_label": "mgCar_white065",
+    "message": "Tatsushi Watanabe",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_name_004": {
+    "source_label": "mgCar_white065",
+    "message": "Daisuke Kobayashi",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_name_005": {
+    "source_label": "mgCar_white065",
+    "message": "Takuma Miura",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_name_006": {
+    "source_label": "mgCar_white065",
+    "message": "Hiroki Komura",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_name_007": {
+    "source_label": "mgCar_white065",
+    "message": "Tatsunori Wada",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_name_008": {
+    "source_label": "mgCar_white065",
+    "message": "Erika Tsukahara",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_name_009": {
+    "source_label": "mgCar_white065",
+    "message": "Yui Namizaki",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_name_010": {
+    "source_label": "mgCar_white065",
+    "message": "Makoto Kawatori",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_name_011": {
+    "source_label": "mgCar_white065",
+    "message": "Miho Takahashi",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_name_012": {
+    "source_label": "mgCar_white065",
+    "message": "Masashi Tsuboyama",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_name_013": {
+    "source_label": "mgCar_white065",
+    "message": "Tadanori Tsukawaki",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_name_014": {
+    "source_label": "mgCar_white065",
+    "message": "Yoshiaki Sano",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_name_015": {
+    "source_label": "mgCar_white065",
+    "message": "Takeharu Umada",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_name_016": {
+    "source_label": "mgCar_white065",
+    "message": "Akihiro Juichiya",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_name_017": {
+    "source_label": "mgCar_white065",
+    "message": "Misaki Asada",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_name_018": {
+    "source_label": "mgCar_white065",
+    "message": "Tomoya Tomita",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_name_019": {
+    "source_label": "mgCar_white065",
+    "message": "Etsunobu Ebisu",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_name_100": {
+    "source_label": "mgCar_white065",
+    "message": "Kouichi Kawamoto",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_name_101": {
+    "source_label": "mgCar_white065",
+    "message": "Toyokazu Nonaka",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_name_102": {
+    "source_label": "mgCar_white065",
+    "message": "Ryusuke Niitani",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_name_103": {
+    "source_label": "mgCar_white065",
+    "message": "Yoshiaki Onishi",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_name_104": {
+    "source_label": "mgCar_white065",
+    "message": "Masahiro Shiotani",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_name_105": {
+    "source_label": "mgCar_white065",
+    "message": "Kazuyuki Gofuku",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_name_106": {
+    "source_label": "mgCar_white065",
+    "message": "Kenji Yamamoto",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_name_107": {
+    "source_label": "mgCar_white065",
+    "message": "Minako Hamano",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_name_108": {
+    "source_label": "mgCar_white065",
+    "message": "Yuto Sasaki",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_name_109": {
+    "source_label": "mgCar_white065",
+    "message": "Shingo Okamoto",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_name_110": {
+    "source_label": "mgCar_white065",
+    "message": "Tomohiro Umeda",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_name_111": {
+    "source_label": "mgCar_white065",
+    "message": "Takehiro Oyama",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_name_112": {
+    "source_label": "mgCar_white065",
+    "message": "Manabu Matumoto",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_name_113": {
+    "source_label": "mgCar_white065",
+    "message": "Kanta Yokota",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_name_114": {
+    "source_label": "mgCar_white065",
+    "message": "Masaki Mori",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_name_115": {
+    "source_label": "mgCar_white065",
+    "message": "Mario Club",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_name_116": {
+    "source_label": "mgCar_white065",
+    "message": "NOA Product Testing",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_name_117": {
+    "source_label": "mgCar_white065",
+    "message": "NOE Quality Assurance",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_name_118": {
+    "source_label": "mgCar_white065",
+    "message": "NOE Localisation",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_name_119": {
+    "source_label": "mgCar_white065",
+    "message": "NOA Localization",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_name_120": {
+    "source_label": "mgCar_white065",
+    "message": "Shinya Takahashi",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_name_121": {
+    "source_label": "mgCar_white065",
+    "message": "Tatsumi Kimishima",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_title_000": {
+    "source_label": "mgCar_credit_title",
+    "message": "Director",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_title_001": {
+    "source_label": "mgCar_credit_title",
+    "message": "Planning Director",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_title_002": {
+    "source_label": "mgCar_credit_title",
+    "message": "Planning",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_title_003": {
+    "source_label": "mgCar_credit_title",
+    "message": "Programming Director",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_title_004": {
+    "source_label": "mgCar_credit_title",
+    "message": "Programming",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_title_005": {
+    "source_label": "mgCar_credit_title",
+    "message": "Art Director",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_title_006": {
+    "source_label": "mgCar_credit_title",
+    "message": "Graphic Design",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_title_007": {
+    "source_label": "mgCar_credit_title",
+    "message": "Technical Design",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_title_008": {
+    "source_label": "mgCar_credit_title",
+    "message": "Music & Sound Effects",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_title_009": {
+    "source_label": "mgCar_credit_title",
+    "message": "Producer",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_title_100": {
+    "source_label": "mgCar_credit_title",
+    "message": "Producers",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_title_101": {
+    "source_label": "mgCar_credit_title",
+    "message": "Associate Producers",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_title_102": {
+    "source_label": "mgCar_credit_title",
+    "message": "Project Management",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_title_103": {
+    "source_label": "mgCar_credit_title",
+    "message": "Sound Director",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_title_104": {
+    "source_label": "mgCar_credit_title",
+    "message": "Sound Coordination",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_title_105": {
+    "source_label": "mgCar_credit_title",
+    "message": "Technical Supports",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_title_106": {
+    "source_label": "mgCar_credit_title",
+    "message": "Testing",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_title_107": {
+    "source_label": "mgCar_credit_title",
+    "message": "European Localisation",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_title_108": {
+    "source_label": "mgCar_credit_title",
+    "message": "North American Localization",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_title_109": {
+    "source_label": "mgCar_credit_title",
+    "message": "General Producer",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_title_110": {
+    "source_label": "mgCar_credit_title",
+    "message": "Executive Producer",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_top_000": {
+    "source_label": "mgCar_credit_top",
+    "message": "Developer Good-Feel Co., Ltd.",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_top_001": {
+    "source_label": "mgCar_credit_top",
+    "message": "Nintendo",
+    "x_scale": 1,
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_top_002": {
+    "source_label": "mgCar_credit_title",
+    "message": "STAFF CREDITS",
+    "x_scale": 1,
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_tail_000": {
+    "source_label": "mgCar_credit_small",
+    "message": "Nintendo and Good-Feel are the authors of\r\nthis software for the purpose of copyright. \r\nAll rights reserved.\r\n© 2016 Nintendo.",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "staff_credit_pressT": {
+    "source_label": "mgCar_edge06",
+    "message": "按下 ",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "saveload_": {
+    "source_label": "nil",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "saveload_wait_messageT": {
+    "source_label": "mgZmb_saveload_low",
+    "message": "正在准备中。请不要关闭电源",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "saveload_msg_txt": {
+    "source_label": "mgZmb_loading",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "saveload_low_msg_txt": {
+    "source_label": "mgZmb_saveload_low",
+    "message": "[0]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "common": {
+    "source_label": "nil",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "common_unknown": {
+    "source_label": "mgCar_white07",
+    "message": "???",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  }
+}

@@ -1,0 +1,704 @@
+game_timeT,[0]:[1].[2],游戏时间,[0]:[1].[2]
+game_rankT,[0],游戏排名,[0]
+game_rankT_1st,[0],第一名,[0]
+game_rankT_2nd,[0],第二名,[0]
+game_rankT_3rd,[0],第三名,[0]
+game_lap_numT,[0]/[1],圈数,[0]/[1]
+game_lap_timeT,LAP [0]- [1]:[2].[3],圈速,LAP [0]- [1]:[2].[3]
+game_lap_time_col,LAP [0]- [1]:[2].[3],圈速,LAP [0]- [1]:[2].[3]
+game_best_capT,レースでのベストタイム,比赛最佳时间
+game_free_capT,ひとりであそぶ,单人游玩
+game_free_capT_00,ゴーストとレース,与幽灵比赛
+game_best_timeT,[0]:[1].[2],最佳时间,[0]:[1].[2]
+game_total_time_capT,total,总时间
+game_total_timeT,[0]:[1].[2],总时间,[0]:[1].[2]
+game_countT,[0],计数,[0]
+game_telopT_00,スタート!,开始!
+game_telopT_01,ゴール!,终点!
+game_telopT_02,WIN!,胜利!
+game_telopT_03,LOSE...,失败...
+game_telop_timeoverT,タイムオーバー,超时
+game_warningT,あと[0]秒!,还剩[0]秒!
+game_corner_rankT,[0],弯道排名,[0]
+game_corner_rankT_00,Excellent!,优秀!
+game_corner_rankT_01,Cool,酷
+game_corner_rankT_03,Crash!,撞车!
+game_corner_rankT_04,[ACCELE_TYPE]はなせ!!,松开[ACCELE_TYPE]!!
+goal_text_retryT,リトライ,重试
+goal_text_counterT,やめる!,放弃!
+game_cam_typeT_00,Mii,Mii
+game_cam_typeT_01,おっかけ,追逐
+game_cam_changeT, 視点変更, 视角切换
+rank_00,1st,第一名
+rank_01,2nd,第二名
+rank_02,3rd,第三名
+rank_03,[0]th,第[0]名
+result_result_capT,レース結果,比赛结果
+result_rankT,[0]位,第[0]位
+result_rankT_00,[0]位,第[0]位
+result_rankT_01,[0]位,第[0]位
+result_rankT_02,[0]位,第[0]位
+result_rank_bonusT,順位ボーナス,排名奖励
+result_rank_bonus_pT,[0]P,[0]P
+result_corner_00T,Excellent,优秀
+result_corner_num_00T,[0],[0]
+result_corner_point_00T,[0]P,[0]P
+result_corner_01T,Cool,酷
+result_corner_num_01T,[0],[0]
+result_corner_point_01T,[0]P,[0]P
+result_bonus_00T,[0],[0]
+result_bonus_01T,[0],[0]
+result_bonus_02T,[0],[0]
+result_bonus_point_00T,[0]P,[0]P
+result_bonus_point_01T,[0]P,[0]P
+result_bonus_point_02T,[0]P,[0]P
+result_exp_rankT,[0],[0]
+result_exp_rank_s_numT,[System:Size percent="100" ][0][/System:Size ],[System:Size percent="100" ][0][/System:Size ]
+result_exp_capT,今回の評価,本次评价
+result_expT,[0],[0]
+result_exp_unitT,P,P
+result_exp_max_numT_00,あと [0]P,还差 [0]P
+result_streetpass_capT,すれちがいランキング,擦肩而过排名
+result_random_bonusT,x[0],x[0]
+result_parts_rankT,[0],[0]
+result_parts_mii_nameT,[NAME],[NAME]
+result_parts_timeT,[0]:[1].[2],[0]:[1].[2]
+intro_mii_list_capT,参加プレイヤー,参赛玩家
+intro_parts_mii_nameT,[NAME],[NAME]
+intro_parts_mii_nameT_00,アイスマン,冰人
+intro_parts_laneT,[0]レーン,[0]车道
+intro_infoT,名前をタッチで車を表示,触摸名字显示车辆
+stage_stage_nameT,[0],[0]
+stage_stage_name_00,チュートリアル,教程
+stage_stage_name_01,エンジョイサーキット,享受赛道
+stage_stage_name_01_1,エンジョイナイトサーキット,享受夜晚赛道
+stage_stage_name_02,メルヘンの森,童话森林
+stage_stage_name_02_1,メルヘンの秋,童话之秋
+stage_stage_name_03,アップダウンマウンテン,起伏山脉
+stage_stage_name_03_1,夕ぐれのアップダウンマウンテン,黄昏起伏山脉
+stage_stage_name_04,くるっとデザート,旋转沙漠
+stage_stage_name_04_1,夜のくるっとデザート,夜晚旋转沙漠
+stage_stage_name_05,エキサイトアイランド,兴奋岛
+stage_stage_name_05_1,サンセットエキサイトアイランド,日落兴奋岛
+stage_stage_name_06,ブランチストリート,分支街
+stage_stage_name_06_1,ナイトブランチストリート,夜晚分支街
+stage_stage_name_07,疾走!ジャンクフード,疾驰!垃圾食品!
+stage_stage_name_07_1,疾走!ディナーフード!,疾驰!晚餐食品!
+stage_stage_name_08,森のぐるぐるかいてんコース,森林旋转赛道
+stage_stage_name_08_1,深い森のぐるぐるかいてんコース,深林旋转赛道
+stage_stage_name_09,ぴょんぴょんスカイロード,跳跃天空之路
+stage_stage_name_09_1,ぴょんぴょんクラウディロード,跳跃云路
+stage_stage_name_10,縦横無尽!うちゅうコース,纵横无尽!宇宙赛道
+title_logoT,サクッと! スロットカー,轻松! 轨道赛车
+title_logo_sdwT,サクッと! スロットカー,轻松! 轨道赛车
+title_copyrightT,©2016 Nintendo Developed by Good-Feel,©2016 任天堂 由 Good-Feel 开发
+title_pressT,PRESS ,按下 
+title_textT,すれちがったライバル達と スロットカーの世界最速を目指そう,与擦肩而过的对手们一起 瞄准轨道赛车的世界最快
+title_item_capT_00,ゲームコイン,游戏币
+title_item_capT_01,今回のライバル,本次对手
+title_itemT_00,[0]枚,[0]枚
+title_itemT_01,[0]/[1]人,[0]/[1]人
+menu_buttonT,[0],按钮,[0]
+menu_main_00,レース会場へいく,前往比赛会场
+menu_main_01,カウンターへいく,前往柜台
+menu_main_02,ライバルをあつめる,收集对手
+menu_main_03,広場へもどる,返回广场
+menu_main_09,みんなとレースであそぶ,和大家一起比赛游玩
+menu_main_10,チュートリアルであそぶ,游玩教程
+menu_main_05,フリーレースであそぶ,进行自由比赛
+menu_main_06,マイカークリエイト,我的赛车创造
+menu_main_07,レースレポート,比赛报告
+menu_main_08,もどる,返回
+stage_select_rank_capT_00,ビギナーズレース,新手赛
+stage_select_rank_capT_01,レギュラーレース,常规赛
+stage_select_rank_capT_02,エキスパートレース,专家赛
+stage_select_rank_capT_03,マスターズレース,大师赛
+stage_select_mission_capT,ミッション,任务
+stage_select_mission_capT_00,ライセンス認定ミッション,执照认证任务
+stage_select_mission_capT_01,EXコース解放ミッション,EX赛道解锁任务
+stage_select_mission_capT_02,チャンピオン戦へのミッション,冠军战任务
+stage_select_mission_00T,[0],[0]
+stage_select_mission_01T,[0],[0]
+stage_select_l_guideT,　レース変更,　变更比赛
+stage_select_free_capT,フリーレース,自由比赛
+stage_select_best_time_capT,レースのベストタイム,比赛最佳时间
+stage_select_best_timeT,[0]:[1].[2],[0]:[1].[2]
+stage_select_random_capT,ボーナス,奖励
+stage_select_randomT,[0],[0]
+stage_select_randomT_01,獲得評価ポイント2倍!,获得评价点数2倍!
+stage_select_randomT_02,獲得評価ポイント3倍!,获得评价点数3倍!
+stage_select_randomT_03,Excellentの 評価ポイント2倍!,优秀评价点数2倍!
+stage_select_rank_partsT,[0],[0]
+stage_select_exT,EX,EX
+stage_select_bossT,BOSS,BOSS
+stage_select_rankupT,UP,升级
+stage_select_tag_randomT,RANDOM,随机
+stage_select_finalT,FINAL,最终
+stage_select_rankup_pictT,LICENSE　UP,执照升级
+stage_select_exp_rankT,[0][System:Size percent="100" ][1][/System:Size ],[0][System:Size percent="100" ][1][/System:Size ]
+booster_select_booster_cap_00T,スピード :,速度 :
+booster_select_booster_cap_01T,パフォーマンス :,性能 :
+booster_select_booster_cap_02T,コントロール :,操控 :
+booster_select_booster_specT,+ [0],+ [0]
+booster_select_booster_spec_col,+ [0],+ [0]
+booster_select_booster_typeT_00,使いきり強化パーツ,一次性强化部件
+booster_select_booster_typeT_01,使いきり強化パーツ,一次性强化部件
+booster_select_booster_typeT_02,使いきりレア強化パーツ,一次性稀有强化部件
+text_button_text_00,OK,确定
+text_button_text_01,いいよ,好的
+text_button_text_02,だめ!,不行!
+text_button_text_07,やる!,干吧!
+text_button_text_08,今はやめておく…,暂时算了…
+text_button_text_09,お願い!,拜托!
+text_button_text_10,今回はいいや…,这次就算了吧…
+demo_skip_profT_00,スキップ,跳过
+balloon_balloon_text_champ_00_00,そこのおまえ,那边的你
+balloon_balloon_text_champ_00_01,オレは速いやつを求めている もっと速くなれ…!,我在寻找更快的人 变得更快吧…!
+balloon_balloon_text_champ_00,さっきのレースを見ていた… なかなかセンスがあるようだな,刚才的比赛我看了… 你似乎很有天赋啊
+balloon_balloon_text_champ_01,着実にチカラをつけて きているようだな,看来你确实在稳步提升实力啊
+balloon_balloon_text_champ_01_01,おまえならもっと速くなれるだろう その走りを極めてみせろ,你应该还能更快 让我看看你的极限吧
+balloon_balloon_text_champ_02,おまえならここまで 来るだろうと思っていた,我就知道你一定会走到这一步
+balloon_balloon_text_champ_02_01,だがもう少しおまえのチカラを 見させてもらうぞ,但让我再考验一下你的实力吧
+balloon_balloon_text_champ_03,オレのライバルにふさわしいチカラを 身につけたようだな… 待っていたぞこの時を!,你已具备成为我对手的实力… 我等这一刻很久了!
+balloon_balloon_text_champ_04_01,[System:Size percent="150" ]オレと一対一で勝負しろ![/System:Size ],[System:Size percent="150" ]来和我单挑吧![/System:Size ]
+balloon_balloon_text_champ_04_02,うちゅうコースで待っている 必ず来い!!,我在宇宙赛道等你 一定要来!!
+balloon_balloon_text_champ_04_04,見事な走りだった 久々だ…こんなに熱くなったのは…,真是精彩的驾驶 好久没这么热血沸腾了…
+balloon_balloon_text_champ_04_07,これをうけとってくれ,收下这个吧
+balloon_balloon_text_champ_04_06,この車は世界最速の者のみが 持つことを許される勝者の証…,这辆车是只允许世界最快者持有的胜利证明…
+balloon_balloon_text_champ_04_05,つまり、今からおまえが…,也就是说 从现在起你…
+balloon_balloon_text_champ_04_08,[System:Size percent="150" ][System:Color name="mgCar_red" ]世界チャンピオンだ!![/System:Color ][/System:Size ],[System:Size percent="150" ][System:Color name="mgCar_red" ]世界冠军!![/System:Color ][/System:Size ]
+balloon_balloon_text_champ_05_00,さらに、速くなっているようだな…! おまえの成長はとどまることをしらないようだ!,你变得更快了…! 你的成长似乎永无止境!
+balloon_balloon_text_champ_05_01,たまたま店に寄ったんだが おまえの走りを見ていたら オレも走りたくなってきた,我偶然来到店里 看到你的驾驶后 我也想跑一圈了
+balloon_balloon_text_champ_05_03,またオレと戦ってくれないか？,再和我比一场如何？
+balloon_balloon_text_champ_05_04,そうか…残念だ また声をかけるからな,这样啊…真遗憾 下次再找你吧
+balloon_balloon_text_champ_05_02,では、うちゅうコースで おまえを待っている!,那么 我在宇宙赛道等你!
+balloon_balloon_textT_00,今日はどうする？,今天要做什么？
+balloon_balloon_textT_00_00,どのレースであそぶんだい？,要玩哪场比赛？
+balloon_balloon_textT_02,スロットカーレースであそべるよ！,可以玩轨道赛车比赛哦！
+balloon_balloon_textT_02_00,自分の車をつくったり、レース記録や 持っている車の一覧が確認できるよ！,可以创造自己的赛车、查看比赛记录和现有车辆列表！
+balloon_balloon_textT_02_01,ゲームコインを使って 新しいライバルがあつめられるよ！,用游戏币可以收集新对手！
+balloon_balloon_textT_02_02,今日はもう帰るのかい？,今天要回去了吗？
+balloon_balloon_textT_07,カウンターで何する？,在柜台要做什么？
+balloon_balloon_textT_07_00,他のことをするかい？,要做其他事情吗？
+balloon_balloon_textT_07_01,走ったことのあるコースの練習や 使いきり強化パーツの 性能を試したりできるよ！,可以练习已跑过的赛道 或测试一次性强化部件的性能！
+balloon_balloon_textT_07_02,自分で車をつくったり バラエティカーの色を変えたりできるよ！,可以自己造车或改变已有车辆的颜色！
+balloon_balloon_textT_07_03,戦績・ランキングの確認や 操作設定を変更できるよ！,可以查看战绩排名或更改操作设置！
+balloon_balloon_textT_07_05,レースの戦績が見れるよ! 君の調子をここで確認してくれ！,能看到比赛战绩！在这里确认你的状态吧！
+balloon_balloon_textT_07_06,みんなのベストタイムのランキングだ! 君は1位になれているかな？,这是大家的最佳时间排名！你能拿第一吗？
+balloon_balloon_textT_07_07,スロットカーの操作設定が変えられるよ! 君の好みで選んでくれ！,可以更改轨道赛车的操作设置！按你的喜好选吧！
+balloon_balloon_textT_07_09,練習するかい？,要练习吗？
+balloon_balloon_textT_08,これからもがんばってくれ！,今后也请继续努力！
+balloon_balloon_textT_08_01,新しく[System:Color name="mgCar_red" ]レギュラーレース[/System:Color ]の 『エキサイトアイランド』で あそべるようになったぞ！,新增了可以在[System:Color name="mgCar_red" ]常规赛[/System:Color ]的『兴奋岛』游玩！
+balloon_balloon_textT_08_03,新しく[System:Color name="mgCar_red" ]エキスパートレース[/System:Color ]の 『疾走!ジャンクフード』で あそべるようになったぞ！,新增了可以在[System:Color name="mgCar_red" ]专家赛[/System:Color ]的『疾驰!垃圾食品!』游玩！
+balloon_balloon_textT_08_04,新しく[System:Color name="mgCar_red" ]マスターズレース[/System:Color ]の 『夕ぐれのアップダウンマウンテン』で あそべるようになったぞ！,新增了可以在[System:Color name="mgCar_red" ]大师赛[/System:Color ]的『黄昏起伏山脉』游玩！
+balloon_balloon_textT_08_02,いよいよ[System:Color name="mgCar_red" ]ビギナーズレース[/System:Color ]の 『エンジョイサーキット』で あそべるようになったぞ！,终于能在[System:Color name="mgCar_red" ]新手赛[/System:Color ]的『享受赛道』游玩了！
+balloon_balloon_textT_08_05,新しく[COURSE]で あそべるようになったぞ！,新增了可以在[COURSE]游玩！
+balloon_balloon_textT_03,おめでとう!ライセンス認定だ! 次回から新しいコースに挑戦できるよ！,恭喜！执照认证通过！下次可以挑战新赛道了！
+balloon_balloon_textT_03_00,兄さん今日のレース見てたんだ! めずらしいなぁ!…さて！,大哥今天看了你的比赛！真难得啊！…那么！
+balloon_balloon_textT_03_01,兄さん今日のレースも見てたんだ! 君のこと一目置いてるみたいだね!…さて！,大哥今天也看了比赛！他似乎很关注你！…那么！
+balloon_balloon_textT_03_02,兄さん今日もレース見てたんだね! 君の成長を楽しみにしている みたいだよ!…さて！,大哥今天又看比赛了呢！他好像很期待你的成长！…那么！
+balloon_balloon_textT_04,ミッションをクリアできなかったみたいだね…! [System:Color name="mgCar_red" ]ライセンスアップ失敗[/System:Color ]だ… このくやしさをバネにまた挑戦してみてくれ！,看来任务没完成…![System:Color name="mgCar_red" ]执照升级失败[/System:Color ]… 把这份不甘化为动力再挑战吧！
+balloon_balloon_textT_10,これはお祝いの車だよ!,这是庆祝用的车！
+balloon_balloon_textT_05,すれちがい通信でだれか呼んできてくれ! ゲームコインで呼ぶのもありだね!,用擦肩通信叫人来吧！用游戏币召唤也行哦！
+balloon_balloon_textT_05_04,兄さんは君とレースするのを すごく楽しみにしていたから あんなに熱くなってるんだろうな…!,大哥一直很期待和你比赛 所以才会那么热血吧…!
+balloon_balloon_textT_05_05,[System:Size percent="150" ]あ!ちょっと!兄さん![/System:Size ],[System:Size percent="150" ]啊！等等！大哥！[/System:Size ]
+balloon_balloon_textT_05_10,…いっちゃった,…走掉了
+balloon_balloon_textT_05_07,兄さんに勝つことができれば 君が[System:Color name="mgCar_red" ]世界チャンピオン[/System:Color ]だ!,如果能打败大哥 你就是[System:Color name="mgCar_red" ]世界冠军[/System:Color ]了！
+balloon_balloon_textT_05_06,残念だったね… でもこれが世界チャンピオンのチカラなんだ!,真遗憾… 但这就是世界冠军的实力啊！
+balloon_balloon_textT_05_06_00,再挑戦したければ、もう一度 縦横無尽!うちゅうコースを選んで ライバルのMii達とあそんでから挑もう!,想再挑战的话 先选纵横无尽！宇宙赛道 和对手Mii们比赛后再来吧！
+balloon_balloon_textT_05_09,兄さんに勝ってしまうなんて! 本当にすごい!素晴らしい走りだった!,居然打败了大哥！太厉害了！真是精彩的驾驶！
+balloon_balloon_textT_05_09_00,弟としてちょっと、くやしいけど ずっと君の走りを見てきたからね…,作为弟弟虽然有点不甘心 但一直看着你的驾驶呢…
+balloon_balloon_textT_05_09_01,[System:Size percent="150" ]ボクもうれしいよ![/System:Size ],[System:Size percent="150" ]我也很开心！[/System:Size ]
+balloon_balloon_textT_05_11,いい車だね! すっごくかっこいいぞ! チャンピオン!,好车啊！超帅气的！冠军！
+balloon_balloon_textT_05_12,本当におめでとう!チャンピオン!,真心恭喜你！冠军！
+balloon_balloon_textT_05_14,これはボクからのお祝いだよ!,这是我送你的贺礼！
+balloon_balloon_textT_05_13,これからもライバルといっしょに 世界チャンピオンとして さらに最速を目指そう!,今后也要和对手们一起 作为世界冠军 追求更快的速度吧！
+balloon_balloon_endtextT_07_08,また兄さんを打ち負かすなんて…! さすがだよ!,又打败了大哥…！不愧是你！
+balloon_balloon_endtextT_07_09,これからも君の走りを楽しみにしているよ!,今后也会期待你的驾驶表现！
+balloon_balloon_endtextT_07_10,兄さんまた熱くなってたね! 君達のレースが、もう一度見れるなんて ボクはうれしいよ!,大哥又燃起来了！能再看一次你们的比赛 我很高兴！
+balloon_balloon_endtextT_07_11,兄さんも、[System:Color name="mgCar_red" ]もっと速くなっているし[/System:Color ] 成長した君のチカラを見せるんだ!,大哥也[System:Color name="mgCar_red" ]变得更快了[/System:Color ] 要让他看看你成长后的实力！
+balloon_balloon_endtextT_08_00,チャンピオンになっても 速さを求める君のためにライセンスを 数字にしてみたよ!,即使成为冠军 为了追求速度的你 我把执照数值化啦！
+balloon_balloon_endtextT_08_01,君のうで前がより細かくわかるようになった ってことだね!,这样就能更详细地了解你的实力了！
+balloon_balloon_endtextT_08_03,あとチャンピオンのために 特別なコースもつくったんだ!,还为冠军制作了特别赛道！
+balloon_balloon_endtextT_08_04,その名も『[System:Color name="mgCar_red" ]ランダムコース[/System:Color ]』,名字就叫『[System:Color name="mgCar_red" ]随机赛道[/System:Color ]』
+balloon_balloon_endtextT_08_05,あそぶコースはボクが選ぶけど その代わり評価ポイントが たくさんもらえるんだ!,赛道由我选 但能获得大量评价点数！
+balloon_balloon_endtextT_08_06,うで前を上げるのに評価ポイントが 必要だから、うまく使ってくれ!,提升实力需要评价点数 好好利用吧！
+balloon_balloon_endtextT_09_00,そうだ! 1位になった『ごほうび』として 気になったライバルの車を ボクがつくってるんだ!,对了！作为第一名的奖励 我正制作你在意的对手车辆！
+balloon_balloon_endtextT_09_01,バラエティカーみたいな特別な車は つくってあげられないんだけど,但像特殊车型这样的特别车辆做不了
+balloon_balloon_endtextT_09_02,ボクがつくれそうな車なら ばっちり真似してみせるよ!,我能做的车一定完美复刻！
+balloon_balloon_endtextT_09_03,今回ボクがつくれそうな車が あるんだけど… どうだい？つくってみようか？,这次有我能做的车…如何？要试着做吗？
+balloon_balloon_endtextT_09_13,今回ボクがつくれそうな車はなかったけど また1位を取れるようにがんばってほしいな!,这次没有我能做的车 但希望你继续争取第一名！
+balloon_balloon_endtextT_09_04,あ! 1位になったんだね？ ごほうびに、君が気になった ライバルの車をつくろうか？,啊！拿了第一名？作为奖励 要制作你在意的对手车辆吗？
+balloon_balloon_endtextT_09_05,その車ならつくれそうだ!,那辆车应该能做！
+balloon_balloon_endtextT_09_06,ごめん! その車は特別なものだ つくってあげられないよ…,抱歉！那辆车是特殊款 做不了…
+balloon_balloon_endtextT_09_12,どこに保存する？,要保存在哪里？
+balloon_balloon_endtextT_09_07,そこに保存すると、今ある車を つくり変えることになるけどいいかな？,保存到那里会覆盖现有车辆 可以吗？
+balloon_balloon_endtextT_09_08,名前はどうする？,名字怎么定？
+balloon_balloon_endtextT_09_09,オーケイ! つくっておくから あとで[System:Color name="mgCar_red" ]マイカークリエイト[/System:Color ]を確認してくれ!,好的！我会制作 之后请查看[System:Color name="mgCar_red" ]我的赛车创造[/System:Color ]！
+balloon_balloon_endtextT_09_10,1位を取った時につくるから 気軽に言ってくれよ!,拿了第一名就能制作 随时告诉我吧！
+balloon_balloon_endtextT_09_11,あ! 1位おめでとう! だけど… 今回ボクがつくれそうな車はないみたいだ また次のレースがんばってくれ!,啊！恭喜夺冠！但…这次没有我能做的车 下次比赛继续努力吧！
+balloon_balloon_textT_06_01,ライバルは十分あつまっているよ,对手已经收集够多了
+balloon_balloon_textT_06_02,ゲームコインが足りないみたいだ 少なくとも2枚必要だよ,游戏币不足 至少需要2枚
+balloon_balloon_textT_06_03,すれちがいMii広場に Miiがいないみたいだよ!,擦肩Mii广场好像没有Mii！
+balloon_balloon_textT_06_05,ゲームコインを2枚使って ライバルをあつめるかい？,要使用2枚游戏币收集对手吗？
+balloon_balloon_textT_06_04,オーケイ! じゃあライバルを呼ぶよ!,好的！那我叫对手来！
+balloon_balloon_textT_06_06,ライバルを[0]人あつめたよ!,收集了[0]名对手！
+balloon_balloon_textT_06_07,さぁ! レース会場へいってみよう!,来吧！去比赛会场吧！
+balloon_balloon_textT_06_08,ゲームコインを[0]枚使って ライバルを[1]人あつめるかい？,用[0]枚游戏币收集[1]名对手吗？
+balloon_balloon_textT_06_09,ゲームコインを2枚使って もっとライバルをあつめるかい？,用2枚游戏币收集更多对手吗？
+balloon_balloon_textT_06_10,ライバルをあつめるのを やめるかい？,要停止收集对手吗？
+balloon_balloon_textT_06_11,ライバルをたくさんあつめるのを やめるかい？,要停止大量收集对手吗？
+employl_info_title_00,確認,确认
+employ_info_message_00,ゲームコインで呼んだMiiは いなくなりますがいいですか？,用游戏币叫来的Mii会消失 可以吗？
+navi_talk_confirmation_00,本当にこれでいいかい？,真的确定吗？
+navi_talk_confirmation_01,どの車であそぶか選んでくれ！,选择要用的车辆吧！
+navi_talk_confirmation_02,コースを選んでくれ！,选择赛道吧！
+navi_talk_confirmation_03,ゴーストとレースを開始するか 1人で練習するか 選んでくれるかい？,要开始和幽灵比赛 还是独自练习？
+navi_talk_conditions00,今回は、ライセンス認定戦の 『アップダウンマウンテンコース』 に挑戦できるぞ！,这次可以挑战执照认定的『起伏山脉赛道』！
+navi_talk_conditions00_01,今回は、ライセンス認定戦の 『くるっとデザートコース』 に挑戦できるぞ！,这次可以挑战执照认定的『旋转沙漠赛道』！
+navi_talk_conditions00_02,今回は、ライセンス認定戦の 『森のぐるぐるかいてんコース』 に挑戦できるぞ！,这次可以挑战执照认定的『森林旋转赛道』！
+navi_talk_conditions04,ライセンス認定ミッションは、 [System:Color name="mgCar_red" ]ゴール前のカーブでExcellentを取る[/System:Color ]ことと [System:Color name="mgCar_red" ]Crashを5回以内にゴールする[/System:Color ]ことだよ！,执照认证任务是[System:Color name="mgCar_red" ]在终点前弯道取得Excellent[/System:Color ]和[System:Color name="mgCar_red" ]5次Crash内完赛[/System:Color ]哦！
+navi_talk_conditions01,ライセンス認定ミッションは [System:Color name="mgCar_red" ]44秒以内にゴールする[/System:Color ]ことと [System:Color name="mgCar_red" ]Excellentを3回連続で取る[/System:Color ]ことだよ！,执照认证任务是[System:Color name="mgCar_red" ]44秒内完赛[/System:Color ]和[System:Color name="mgCar_red" ]连续3次Excellent[/System:Color ]哦！
+navi_talk_conditions02,ライセンス認定ミッションは [System:Color name="mgCar_red" ]44秒以内にゴールする[/System:Color ]ことと [System:Color name="mgCar_red" ]Excellentを3回連続で取る[/System:Color ]ことだよ！,同上（重复内容）
+navi_talk_stage_01,基本的なコーナーがあるコースだよ! パフォーマンスを大切にするのがいいね！,这是有基础弯道的赛道！要重视性能哦！
+navi_talk_stage_01_01,エンジョイサーキットを逆走するコースだよ! パフォーマンスを大切にしてみよう！,这是享受赛道的逆向赛道！要重视性能哦！
+navi_talk_stage_01_02,このコースは、エンジョイサーキットの ミッションを全部クリアするとあそべるよ！,完成享受赛道所有任务就能解锁此赛道！
+navi_talk_stage_02,ゆるやかな坂道とジャンプがとくちょうだ! スピードで攻めていこう！,特点是缓坡和跳跃！用速度进攻吧！
+navi_talk_stage_02_01,メルヘンの森を逆走するコースだよ! スピードを上げてかけぬけよう！,这是童话森林的逆向赛道！加速冲过去吧！
+navi_talk_stage_02_02,このコースは、メルヘンの森の ミッションを全部クリアするとあそべるよ！,完成童话森林所有任务就能解锁此赛道！
+navi_talk_stage_03,アップダウンが激しいコースだね! コントロールがとても大事だ！,这是起伏剧烈的赛道！操控非常重要！
+navi_talk_stage03_01,アップダウンマウンテンを逆走するコースだよ! 登り坂は減速してしまうから速度のちがいに 注意して、コントロールを高めてくれ！,这是起伏山脉的逆向赛道！注意上坡减速 提升操控技巧吧！
+navi_talk_stage_04,くるっと回転しているコーナーがとくちょうだ! コントロールをあげるとうまく回転できるよ！,特点是旋转弯道！提升操控才能顺利转弯哦！
+navi_talk_stage_04_01,くるっとデザートを逆走するコースだよ! 登りながらの回転が少しむずかしいから うまくコントロールしてみよう！,这是旋转沙漠的逆向赛道！上坡旋转有点难 好好操控吧！
+navi_talk_stage_05,特別なギミックがあるコースだよ ジャンプ後の加速を利用しつつ パフォーマンスを大切にしてみよう！！,这是有特殊机关的赛道！利用跳跃后加速 同时注重性能！！
+navi_talk_stage_05_01,エキサイトアイランドを逆走するコースだ! ギミックをよく見て、ボタンを離そう! スピードを意識して最速を目指そう！,这是兴奋岛的逆向赛道！看好机关松按钮 以速度为重冲击最快！
+navi_talk_stage_05_02,このコースは、エキサイトアイランドの ミッションを全部クリアするとあそべるよ！,完成兴奋岛所有任务就能解锁此赛道！
+navi_talk_stage_05_03,ここでは『[System:Color name="mgCar_red" ]ためる加速装置[/System:Color ]』が 登場するよ！,这里会出现『[System:Color name="mgCar_red" ]蓄力加速装置[/System:Color ]』哦！
+navi_talk_stage_05_05,緑の所では、ボタンを離さずに電力をためて 虹色の所でボタンを離せば加速するよ！,绿色区域按住按钮蓄力 彩虹区域松开就能加速！
+navi_talk_stage_05_04,ただし、ボタンを離すタイミングを 失敗すると加速できないから 注意してくれ！,但松开时机错误会无法加速 要小心！
+navi_talk_stage_06,1周ごとに走るコースが変わる とくちょう的なコースだよ! 90度のコーナーも 多いからコントロールを調整しよう！,每圈赛道都会变化的特点赛道！多直角弯道 调整操控吧！
+navi_talk_stage_06_01,ブランチストリートを逆走するコースだ! ここも1周ごとにコースが変わるから クラッシュしないように、コントロールが大事だ！,这是分支街的逆向赛道！赛道每圈变化 注意操控避免撞车！
+navi_talk_stage_06_02,このコースは、ブランチストリートの ミッションを全部クリアするとあそべるよ！,完成分支街所有任务就能解锁此赛道！
+navi_talk_stage_07,加速装置で加速するコースだ!いつもとちがう スピードで走るから、パフォーマンスを大切に してクラッシュしないようにしてみよう!,这是用加速装置加速的赛道！速度与平时不同 要重视性能 避免撞车！
+navi_talk_stage_07_01,疾走!ジャンクフードを逆走するコースだ! スピードを高めて最速タイムを目指してみよう,这是疾驰！垃圾食品的逆向赛道！提升速度 冲击最快时间吧！
+navi_talk_stage_07_02,このコースは、疾走!ジャンクフードの ミッションを全部クリアするとあそべるよ！,完成疾驰！垃圾食品所有任务就能解锁此赛道！
+navi_talk_stage_08,コースがかなり入り組んでいるよ! コーナーが多いから パフォーマンスを大切にしてクラッシュに備えよう！,赛道非常复杂！弯道多 要重视性能 避免撞车！
+navi_talk_stage_08_01,森のぐるぐるかいてんコースを逆走する コースだ!登り坂や下り坂を意識して パフォーマンス第一で走ってみてくれ！,这是森林旋转赛道的逆向赛道！注意上下坡 以性能为重驾驶吧！
+navi_talk_stage_09,ぴょんぴょん飛び回るコースだよ! ジャンプするギミックの加速を高めるために スピードを意識してみよう！,这是跳跃的赛道！为提升跳跃机关的加速 注重速度吧！
+navi_talk_stage_09_01,ぴょんぴょんスカイロードを逆走するコースだ! 連続ジャンプコーナーに注意しつつ、 スピードで走りぬけよう！,这是跳跃天空之路的逆向赛道！注意连续跳跃弯道 用速度冲过去吧！
+navi_talk_stage_09_02,このコースは、ぴょんぴょんスカイロードの ミッションを全部クリアするとあそべるよ！,完成跳跃天空之路所有任务就能解锁此赛道！
+navi_talk_stage_10,直角の壁を登った先にあるコーナーが とくちょうのコースだ! ライバルと差を つけるために、スピードを大切にしてみよう！,特点是直角墙后的弯道！为拉开与对手差距 注重速度吧！
+navi_talk_stage_11,アイスマンとの対決だ! 君の持てるすべてを使ってくれ！,这是与冰人的对决！用上你所有的实力吧！
+navi_talk_stage_11_00,このコースのミッションをクリアすれば 世界チャンピオンに挑戦できるぞ！,完成此赛道任务就能挑战世界冠军！
+navi_talk_stage_12,兄さんがまた戦いたいと 言っていたよ!まずは 他のライバルと戦おう！,大哥说想再战！先和其他对手比赛吧！
+navi_talk_stage_14,ボクがランダムであそぶコースを決めるよ! レースがはじまるまでどのコースかわからないぞ！,我来随机选赛道！比赛开始前不知道是哪条赛道！
+navi_talk_stage_15,まだあそべないコースだよ！,这是还不能玩的赛道！
+navi_talk_stage_18,このコースはみんなであそんだあとに あそべるようになるよ！,这条赛道在大家一起玩过后就能玩了！
+navi_talk_stage_16,認定戦に挑戦するには[System:Color name="mgCar_red" ]左のコース2つをクリア[/System:Color ]して [System:Color name="mgCar_red" ]評価ポイントをいっぱい[/System:Color ]にするんだ！,要挑战认证赛需[System:Color name="mgCar_red" ]完成左侧两条赛道[/System:Color ]并[System:Color name="mgCar_red" ]攒满评价点数[/System:Color ]！
+navi_talk_stage_17,最終戦に挑戦するには[System:Color name="mgCar_red" ] マスターズレースのコースをすべてクリア[/System:Color ]して [System:Color name="mgCar_red" ]評価ポイントをいっぱい[/System:Color ]にするんだ！,要挑战最终战需[System:Color name="mgCar_red" ]完成大师赛所有赛道[/System:Color ]并[System:Color name="mgCar_red" ]攒满评价点数[/System:Color ]！
+navi_talk_stage_13,[System:Size percent="120" ]いらっしゃい!よく来たね![/System:Size ],[System:Size percent="120" ]欢迎！来得正好！[/System:Size ]
+navi_talk_stage_13_00,ん？その人が気になるかい？,嗯？对那个人感兴趣吗？
+navi_talk_stage_13_11,この人は、スロットカーの 世界チャンピオン『アイスマン』だよ!,这个人是轨道赛车的世界冠军『冰人』！
+navi_talk_stage_13_01,ボクの兄なんだ!すごいだろ!,这是我大哥！厉害吧！
+navi_talk_stage_13_10,ここはすれちがったライバル達と スロットカーでレースを楽しむお店だよ!,这里是和擦肩对手们玩轨道赛车比赛的店！
+navi_talk_stage_13_05,ボクは店長のニコ・ファイア! スロットカーのことなら なんでも聞いてくれ！,我是店长尼可・火焰！轨道赛车的事尽管问我！
+navi_talk_stage_13_02,君は『[MII_NAME]』だよね？ いろいろ準備しておいたから カウンターまで来てくれ！,你是『[MII_NAME]』吧？准备就绪了 来柜台吧！
+navi_talk_stage_13_03,さて、スロットカーを やってみたいって聞いたけど 一度練習してみるかい？,听说你想玩轨道赛车 要先练习吗？
+navi_talk_stage_13_04,オーケイ!まずは この車を使ってくれ！,好的！先用这辆车试试！
+navi_talk_stage_13_06,じゃあ早速コースで走らせてみよう！,那马上到赛道上跑一圈吧！
+navi_talk_stage_13_12_00,そうかい… じゃあ簡単に説明しておくね,这样啊…那我简单说明下
+navi_talk_stage_13_12_02,操作は[ACCELE_TYPE]ボタンがアクセルで コーナーでは減速しないと[System:Color name="mgCar_red" ]クラッシュ[/System:Color ]するぞ！,操作是[ACCELE_TYPE]键加速 弯道不减速会[System:Color name="mgCar_red" ]撞车[/System:Color ]哦！
+navi_talk_stage_13_12_04,くわしい説明が聞きたくなったら 『チュートリアルであそぶ』を選んでくれ！,想听详细说明就选『游玩教程』！
+navi_talk_stage_13_12_05,レースにはまずこの車を使ってみて！,比赛先用这辆车试试！
+navi_talk_stage_13_13,お疲れ様! どうだい？難しかったかい？,辛苦了！怎么样？难吗？
+navi_talk_stage_13_15,ん？おためしマイカーは どうしたらいいかって？,嗯？想知道试用车怎么处理？
+navi_talk_stage_13_07,おためしマイカーは ボクからのプレゼントだよ！,试用车是我送你的礼物！
+navi_talk_stage_13_08,その車は[System:Color name="mgCar_red" ]マイカークリエイト[/System:Color ]で ボクがつくった車なんだ！,那辆车是[System:Color name="mgCar_red" ]我的赛车创造[/System:Color ]里我做的车！
+navi_talk_stage_13_09,好きな形をつくることができるから 変えてみたくなったら [System:Color name="mgCar_red" ]カウンター[/System:Color ]まで来てくれ！,可以自由设计造型 想改的话来[System:Color name="mgCar_red" ]柜台[/System:Color ]！
+navi_talk_stage_14_01,あと、君にわたしたいものが 他にもあるんだ！,还有其他东西要给你！
+navi_talk_stage_14_02,[System:Color name="mgCar_red" ]使いきり強化パーツ[/System:Color ]は スロットカーの能力を 強化することができるんだ！,[System:Color name="mgCar_red" ]一次性强化部件[/System:Color ]能提升赛车性能！
+navi_talk_stage_14_02_00,新しい強化パーツは、レース後に ライバルがつくってくれるから安心してくれ！,新强化部件赛后由对手制作 放心用吧！
+navi_talk_stage_14_03,パーツによって効果がちがっていて [System:Color name="mgCar_red" ]一度使うと無くなってしまう[/System:Color ]ぞ！,不同部件效果不同 [System:Color name="mgCar_red" ]用一次就消失[/System:Color ]哦！
+navi_talk_stage_14_04,初レースおめでとう! これはそのお祝いだよ！,恭喜首战！这是贺礼！
+navi_talk_stage_14_05,プロトタイプカーは [System:Color name="mgCar_red" ]バラエティカー[/System:Color ]の1つだ！,原型车是[System:Color name="mgCar_red" ]特殊车型[/System:Color ]之一！
+navi_talk_stage_14_06,車種変更をすると、つくった車以外でも レースに参加できるからね！,更换车型后 非自创车也能参赛！
+navi_talk_stage_14_07,さて!これが最後だ！,好！这是最后的了！
+navi_talk_stage_14_10,これは君のレーサーとしての うで前を表すものだよ！,这是你作为车手实力的证明！
+navi_talk_stage_14_08,最初はビギナーズレースに参加して うで前を上げてくれ! 経験を積んだら…,先参加新手赛提升实力 积累经验后…
+navi_talk_stage_14_11,[System:Color name="mgCar_red" ]ライセンス認定戦[/System:Color ]に挑戦できるから ミッションをクリアすれば 次のライセンスをわたすよ！,可挑战[System:Color name="mgCar_red" ]执照认证赛[/System:Color ] 完成任务就给你新执照！
+navi_talk_stage_14_09,ボクからは以上だ! これからも君を全力でサポートするぞ！,我说完了！今后全力支持你！
+navi_talk_stage_14_12,[System:Size percent="150" ]目指せ![/System:Size ][System:Size percent="150" ][System:Color name="mgCar_red" ]世界最速チャンピオン![/System:Color ][/System:Size ],[System:Size percent="150" ]目标！[/System:Size ][System:Size percent="150" ][System:Color name="mgCar_red" ]世界最快冠军！[/System:Color ][/System:Size ]
+navi_talk_stage_14_16_00,フリーレースでは 一度あそんだコースを練習できるよ！,自由赛可练习已玩过的赛道！
+navi_talk_stage_14_16_02,時間制限を気にせず1人であそんだり 自分のゴーストと競い合ったりできるんだ！,可无时间限制单人练习或与幽灵竞速！
+navi_talk_stage_14_16_01,[System:Color name="mgCar_red" ]使いきり強化パーツも無くならない[/System:Color ]から たくさん練習してみよう！,[System:Color name="mgCar_red" ]一次性部件不会消耗[/System:Color ] 多练习吧！
+confirmation_stageT,[0],确认阶段,[0]
+confirmation_rival_timeT_00,ゴーストとレース,与幽灵比赛
+confirmation_rival_timeT_01,1人で練習,独自练习
+trade_normal_textT,[0],普通交易,[0]
+trade_special_textT,[0],特别交易,[0]
+trade_balloon_normal_00,がさごそ…,窸窸窣窣…
+trade_balloon_normal_01,これを こうして…,这样弄的话…
+trade_balloon_normal_02,ん？,嗯？
+trade_balloon_normal_03,いいねー,不错呢
+trade_balloon_normal_04,こんなもんかな？,大概这样？
+trade_balloon_normal_05,よぉ～し！,好～嘞！
+trade_balloon_normal_06,いい感じ！,感觉不错！
+trade_balloon_normal_07,こうすれば いいね！,这样才对嘛！
+trade_balloon_normal_08,よしよし！,好好！
+trade_balloon_special_00,最高の チューニングだ！,完美调校！
+trade_balloon_special_01,こんしんの力作ができたよ！,这是倾注心血的杰作！
+trade_balloon_special_02,すごくいい調整できたよ！,调整得非常棒！
+trade_balloon_special_03,天才かも！,我可能是天才！
+trade_balloon_special_04,これはうまくできた！,这个做得超好！
+trade_balloon_special_05,けっさくだ！,超棒！
+trade_balloon_special_06,自信作だ！,这是自信作！
+trade_capT,今回もらった使いきり強化パーツ,本次获得的一次性强化部件
+ed_balloon_normal_01_00,かっこよかったね！,好帅啊！
+ed_balloon_normal_01_01,熱いバトルだった！,真是激战！
+ed_balloon_normal_01_02,さすがだなぁ～！,不愧是你～！
+ed_balloon_normal_01_03,夢中で見ちゃったよ！,看得入迷了！
+ed_balloon_normal_01_04,あこがれちゃうな！,好向往啊！
+ed_balloon_normal_01_05,しびれちゃった…！,看得起鸡皮疙瘩了…！
+ed_balloon_normal_01_06,あんな風に走ってみたいよ,我也想那样驾驶
+ed_balloon_normal_01_07,さっきのレース すごかった～,刚才的比赛太精彩了～
+pause_best_lap_capT,ベストタイム,最佳时间
+pause_best_lapT,[0]:[1].[2],[0]:[1].[2]
+pause_rival_capT,最速タイム,最快时间
+pause_rival_timeT,[0]:[1].[2],[0]:[1].[2]
+pause_lap_time_capT,ラップタイム,圈速
+pause_lap_time_capT_00,前周のラップタイム,上周圈速
+pause_lap_timeT,（[0]）[1]:[2].[3],（[0]）[1]:[2].[3]
+pause_lap_timeT_00, [1]:[2].[3], [1]:[2].[3]
+pause_lap_time_offT,-,-
+pause_explain_capT,操作説明,操作说明
+pause_explainT_00,:アクセル,:加速
+pause_explainT_00_00,:アクセル,:加速
+pause_explainT_01,:クラクション,:喇叭
+pause_explainT_02,:視点変更,:切换视角
+pause_info_titleT,確認,确认
+pause_info_textT,今回すれちがった人とは あそび終わったことになりますが よろしいですか？ [System:Color name="mgCar_red" ][System:Size percent="75" ]使いきり強化パーツも使い終わったことになります[/System:Size ][/System:Color ],与本次擦肩玩家的游玩将结束 确定吗？[System:Color name="mgCar_red" ][System:Size percent="75" ]一次性强化部件也会消耗[/System:Size ][/System:Color ]
+pause_text_button_00,つづける,继续
+pause_text_button_01,やめる！,放弃！
+pause_mission_capT,ミッション,任务
+pause_mission_00T,[0],[0]
+pause_mission_01T,[0],[0]
+car_list_capT,マイカーリスト,我的车辆列表
+car_list_capT_01,クリエイトカーリスト,自创车列表
+car_list_capT_00,バラエティカーリスト,特殊车型列表
+listT,[0],列表,[0]
+mycar_name_changeT,名前変更,改名
+mycar_car_nameT,[0],车辆名称,[0]
+mycar_operationT, ズーム　　 回転, 缩放　　 旋转
+mycar_displayT, 表示変更, 显示切换
+mycar_page_titleT,[0],页面标题,[0]
+mycar_page_title_model,車種選択,选择车型
+mycar_page_title_type_00,角タイプ選択,选择角类型
+mycar_page_title_type_01,屋根タイプ選択,选择车顶类型
+mycar_page_title_type_02,荷台タイプ選択,选择货箱类型
+mycar_page_title_form,形状変更,修改形状
+mycar_page_title_color,色・柄変更,改色/改图案
+mycar_page_title_parts,パーツ変更,更换部件
+mycar_modelT,[0],我的车型,[0]
+mycar_modelT_00,セダン,轿车
+mycar_modelT_01,ワゴン,旅行车
+mycar_modelT_02,スポーツカー,跑车
+mycar_modelT_03,貨物車,货车
+mycar_type_edgeT,[0],边缘类型,[0]
+mycar_type_edgeT_00,ふつう,普通
+mycar_type_edgeT_01,かくかく,棱角
+mycar_type_edgeT_02,なめらか,圆滑
+mycar_type_optT,[0],选项类型,[0]
+mycar_type_optT_00,屋根あり,带车顶
+mycar_type_optT_01,屋根なし,无车顶
+mycar_type_optT_02,荷台あり,带货箱
+mycar_type_optT_03,荷台なし,无货箱
+mycar_random_buttonT,ランダム,随机
+mycar_slide_okT,OK,确定
+mycar_col_capT,[0],颜色参数,[0]
+mycar_col_capT_00,R,红
+mycar_col_capT_01,G,绿
+mycar_col_capT_02,B,蓝
+mycar_parts_txtT,[0],部件名称,[0]
+mycar_parts_txtT_00,タイヤ(まえ),前轮
+mycar_parts_txtT_01,フロントグリル,前格栅
+mycar_parts_txtT_02,ヘッドライト,前车灯
+mycar_parts_txtT_03,テールライト,尾灯
+mycar_parts_txtT_04,ナンバープレート(まえ),前车牌
+mycar_parts_txtT_05,屋根パーツ,车顶部件
+mycar_parts_txtT_06,フロントバンパー,前保险杠
+mycar_parts_txtT_07,タイヤ(うしろ),后轮
+mycar_parts_txtT_08,ナンバープレート(うしろ),后车牌
+mycar_text_save,この内容で保存しますか？,按此内容保存吗？
+mycar_text_button_save,保存する,保存
+mycar_text_button_return,もどる,返回
+mycar_text_save_result,クリエイトカーリストに保存しました！,已保存至自创车列表！
+mycar_text_save_result_00,バラエティカーリストに保存しました！,已保存至特殊车型列表！
+mycar_type_infoT,※「屋根なし」は屋根パーツをつけられません,※无车顶时不可安装车顶部件
+mycar_model_penT,タッチペンで操作してください,请用触控笔操作
+mycar_list_buttonT,[0],列表按钮,[0]
+mycar_tutorial_text_talk_save_00,そういえば、車に名前を つけられるんだけど、つけてみない？,对了，可以给车命名，要试试吗？
+mycar_tutorial_text_talk_save_01,[System:Color name="mgCar_red" ]ボタン[/System:Color ]で名前を変えられるから 気が向いたらやってみてくれ！,用[System:Color name="mgCar_red" ]键[/System:Color ]可改名，想改时试试吧！
+mycar_text_button_set,つける！,装备！
+mycar_text_button_set_no,このままで,保持原样
+mycar_text_button_ok,いいよ,好的
+mycar_text_button_no,だめ！,不行！
+mycar_text_cancel,やめるとつくった内容は 保存されませんがよろしいですか？,取消后内容将不保存，确定吗？
+mycar_text_car_change,車種を変えるとつくった内容は リセットされますがよろしいですか？,更换车型将重置当前内容，确定吗？
+mycar_change_list_buttonT_00,バラエティカーリスト,特殊车型列表
+mycar_change_list_buttonT_01,クリエイトカーリスト,自创车列表
+mission__00,[0]秒以内にゴール,[0]秒内完成
+mission__01,Excellentを[0]回とる,获得[0]次优秀
+mission__02,Excellentを [0]回連続でとる,连续[0]次优秀
+mission__04,Crashを [0]回以内にゴール,最多[0]次撞车后完赛
+mission__05,Crashをせずにゴール,无撞车完赛
+mission__08,[0]で走る,使用[0]驾驶
+mission__09,[0]番目のコーナーで Excellentをとる,在第[0]弯道获得优秀
+mission__10,アイスマンに勝利する,击败冰人
+employ_coinT,[0]枚,[0]枚
+employ_rival_capT,あつまったライバル,已收集对手
+employ_text_button_00,あつめる,收集
+employ_text_button_01,たくさんあつめる,大量收集
+employ_text_button_02,やめておく,停止
+tutorial_explain_capT,[System:Color name="mgCar_red" ]START[/System:Color ]ボタンで終了,按[System:Color name="mgCar_red" ]START键[/System:Color ]结束
+tutorial_info_titleT,チュートリアル,教程
+tutorial_choice2_textT,練習をやめますか？,要结束练习吗？
+tutorial_button_choice_00,やめる！,结束！
+tutorial_button_choice_01,まだつづける,继续练习
+tutorial_text_talk_23,スロットカーは、1本のみぞに沿って走る車で 最大11人でレースをしてあそべるんだ！,轨道赛车是沿单轨行驶的车辆，最多支持11人同场竞技！
+tutorial_text_talk_00,操作は簡単! [ACCELE_TYPE]ボタンがアクセルで走り出すから,操作简单！按[ACCELE_TYPE]键加速即可启动
+tutorial_text_talk_01,まずは、コーナーを曲がるまで ボタンを離さずに、押し続けてくれないか？,先试着在过弯前保持按住按钮不放？
+tutorial_text_talk_01_00,じゃあカウントダウンをはじめるよ！,现在开始倒计时！
+tutorial_text_talk_02,電気ゲージがいっぱいになるまで [ACCELE_TYPE]ボタンを離さずに、押し込もう！,按住[ACCELE_TYPE]键直到电量槽蓄满！
+tutorial_text_talk_03,もっともっと!ボタンを離さずに 押し続けてくれ！,继续按住！不要松开！
+tutorial_text_talk_04,びっくりしたかい？スロットカーで 大切なことを一度体験してほしかったんだ,吓到了吗？想让你体验轨道赛车的核心机制
+tutorial_text_talk_04_00,コーナーでは[System:Color name="mgCar_red" ][ACCELE_TYPE]ボタンを離して速度を 落とさないとクラッシュ[/System:Color ]してしまうんだ…,弯道若不松开[ACCELE_TYPE]键减速就会[System:Color name="mgCar_red" ]撞车[/System:Color ]...
+tutorial_text_talk_05,クラッシュしたら復帰までに時間が かかってしまうからコーナーでは減速してくれ！,撞车后恢复耗时，过弯请减速！
+tutorial_text_talk_06,ねぇ!コーナーをうまく曲がる コツを教えてあげるよ！,嘿！教你过弯技巧！
+tutorial_text_talk_07,まずは最大までスピードをあげてみよう！,先加速到极限！
+tutorial_text_talk_08,[System:Color name="mgCar_red" ]コーナー手前[/System:Color ]に来たら減速して…,快到[System:Color name="mgCar_red" ]弯道入口[/System:Color ]时减速...
+tutorial_text_talk_09,[System:Color name="mgCar_red" ]コーナーを抜けた瞬間[/System:Color ]に [ACCELE_TYPE]ボタンを押しこんで もういっかい、加速するんだ!!,在[System:Color name="mgCar_red" ]出弯瞬间[/System:Color ]再次按下[ACCELE_TYPE]键加速!!
+tutorial_text_talk_10_00,ボタンを早く離しすぎたみたいだね! 最大まで加速したままコーナーに突入してくれ,松开太早了！保持最大速度入弯
+tutorial_text_talk_10_00_00,その後コーナーを抜けたらもう一度加速だよ！,出弯后再加速！
+tutorial_text_talk_10_01,ボタンを早く離しすぎたみたいだね コーナーギリギリまでボタンを押し続けてくれ！,松开太早了！保持到弯道边缘再松
+tutorial_text_talk_10_02,コーナーをぬけてからボタンを、もう一度 押すのが遅すぎるみたいだ…もっと早く押そう！,出弯后按键太迟…按快点！
+tutorial_text_talk_10_03,いいね!でもボタンをもう一度押す タイミングがちょっとだけ遅いみたいだ もう少し早めに押そう！,不错！但二次加速稍慢，再提前些！
+tutorial_text_talk_10_04,すごくいい感じだ! その感覚忘れないで！,手感很棒！保持这种感觉！
+tutorial_text_talk_10_05,ボタンを離すタイミングがとても遅いみたいだ 早くボタンを離して、もう一度押し込もう！,松键太晚了！早点松开再按！
+tutorial_text_talk_10_06,コーナーをぬけてから、ボタンをもう一度 押すタイミングが早過ぎるみたいだ! もっと遅めに押そう！,出弯后按键太早！再晚点按！
+tutorial_text_talk_13,コーナーは『[System:Color name="mgCar_yellow" ]Excellent[/System:Color ]』と『[System:Color name="mgCar_3rd_col_00" ]Cool[/System:Color ]』 で評価しているから,弯道评价分为『[System:Color name="mgCar_yellow" ]优秀[/System:Color ]』和『[System:Color name="mgCar_3rd_col_00" ]酷[/System:Color ]』
+tutorial_text_talk_15,コツを活かして 『Excellent』を目指してみよう！,用技巧冲击『优秀』吧！
+tutorial_text_talk_14,レースは3周で終わりだよ! 他にはボタンでクラクション,比赛共3圈！按键鸣喇叭
+tutorial_text_talk_14_00,ボタンで視点を 変えることができて…,按键切换视角...
+tutorial_text_talk_14_01,Miiから見た[System:Color name="mgCar_red" ]Mii視点[/System:Color ]と、後ろから 車についていく[System:Color name="mgCar_red" ]おっかけ視点[/System:Color ]になるよ,可切换[System:Color name="mgCar_red" ]Mii视角[/System:Color ]或[System:Color name="mgCar_red" ]追尾视角[/System:Color ]
+tutorial_text_talk_16,たくさんさわって、スロットカーの 練習をしてみてくれ！,多练习掌握轨道赛车技巧！
+tutorial_text_talk_17,マイカークリエイトでは 自分で好きな車をつくれるよ！,在自创模式中可自由设计车辆！
+tutorial_text_talk_18,どんな形や色にしても [System:Color name="mgCar_red" ]性能は変わらない[/System:Color ]から 自由につくってみてくれ！,造型颜色不影响[System:Color name="mgCar_red" ]性能[/System:Color ]，请随意创作！
+tutorial_text_talk_20,使いきり強化パーツをライバル達に つくってもらえたみたいだね！,看来对手们为你制作了强化部件！
+tutorial_text_talk_21,ライバルの数が多ければ多いほど パーツの性能が上がるよ！,对手越多部件性能越强！
+tutorial_text_talk_22,[System:Size percent="150" ]ただし注意してほしい![/System:Size ],[System:Size percent="150" ]但请注意！[/System:Size ]
+tutorial_text_talk_24,一度使うと強化してもらった パーツは[System:Color name="mgCar_red" ]無くなってしまう[/System:Color ]よ！,使用后强化部件会[System:Color name="mgCar_red" ]消失[/System:Color ]！
+result_info_mission_title_01,ライセンス認定！,执照认证！
+result_info_mission_title_02,新しいコースがオープン!,新赛道开放！
+reslut_info_message_01,コースを走破！,完成赛道！
+reslut_info_message_02,ライセンス認定ミッションを 全部クリア！,完成所有执照认证任务！
+reslut_info_message_03,ミッションを全部クリア！,完成所有任务！
+reslut_info_message_04,オープン条件をクリアした！,已满足开放条件！
+syokai_info_title_00,サクッと! スロットカー,轻松！轨道赛车
+syokai_info_message_00,[System:Color name="mgCar_red" ]サクッと! スロットカー[/System:Color ]とは スロットカーで世界チャンピオンを 目指すゲームです,[System:Color name="mgCar_red" ]轻松！轨道赛车[/System:Color ]是一款以轨道赛车竞速、目标成为世界冠军的游戏
+syokai_info_message_01,準備はよろしいですか？,准备好了吗？
+syokai_info_answer_00,はじめる！,开始！
+syokai_info_answer_01,今はやめとく…,暂时算了…
+syokai_info_message_02,それでは、はじめましょう！,那么开始吧！
+syokai_info_message_03,そうですか… 気が向いたら、また来てくださいね,这样啊…想玩的时候随时再来哦
+tutorial_info_mission_title_00,使いきり強化パーツをGET！,获得一次性强化部件！
+tutorial_info_mission_title_01,バラエティカーをGET！,获得特殊车型！
+tutorial_info_mission_title_02,ライセンスをGET！,获得执照！
+tutorial_info_mission_title_03,おためしマイカーをGET！,获得试用车！
+tutorial_info_message_00,使いきり強化パーツ,一次性强化部件
+tutorial_info_message_00_00,ニコ・ファイアのプレゼント！,尼可·火焰的礼物！
+tutorial_info_message_01,[0],[0]
+tutorial_info_message_02,ライセンス[0]級,[0]级执照
+tutorial_info_message_02_00,スロットカーレースをはじめた！,轨道赛车之旅开始！
+last_info_mission_title_00,ニコ・ファイアのぼうしをGET！,获得尼可·火焰的帽子！
+lastl_info_message_00,ニコ・ファイアのぼうし,尼可·火焰的帽子
+report_menu_button_text_01,戦績,战绩
+report_menu_button_text_02,すれちがいランキング,擦肩而过排名
+report_menu_button_text_03,操作設定,操作设置
+report_menu_button_text_button_a,,
+report_menu_button_text_button_r,,
+report_record_nameT,[NAME],[NAME]
+report_record_item_cap_00,優勝回数,夺冠次数
+report_record_item_00,[0]回,[0]次
+report_record_item_cap_01,連勝記録,连胜记录
+report_record_item_01,[0]連勝,[0]连胜
+report_record_mission_capT,ミッション達成数,完成任务数
+report_record_missionT,[0]/[1],[0]/[1]
+report_record_vc_capT,バラエティカー獲得数,特殊车型获得数
+report_record_vcT,[0]/[1],[0]/[1]
+report_record_parts_dateT,[0]/[1]/[2],[0]/[1]/[2]
+report_record_parts_timeT,[0]:[1].[2],[0]:[1].[2]
+report_record_parts_record_00,[0]で [1]人中[2]位だった,在[0]以[1]人中第[2]名
+report_record_parts_record_01,[0]で [1]人中[2]位だった！,在[0]以[1]人中第[2]名！
+report_record_parts_record_02,[0]で [1]人中[2]位だった…,在[0]以[1]人中第[2]名…
+report_record_exp_total_capT,合計評価ポイント,总评价点数
+report_record_exp_total_numT,[0],[0]
+report_record_exp_total_unitT,P,P
+report_ranking_stage_nameT,[0],[0]
+report_ranking_rankT,1位,第1名
+report_ranking_mii_nameT,[0],[0]
+report_vc_list_vc_nameT,[0],[0]
+report_vc_list_vc_nameT_00,プロトタイプカー,原型车
+report_vc_list_vc_nameT_01,レーシングカー,赛车
+report_vc_list_vc_nameT_02,クラシックカー,经典车
+report_vc_list_vc_nameT_03,ショベルカー,挖掘机
+report_vc_list_vc_nameT_04,マイラスボスカー,マイラスBOSS车
+report_vc_list_vc_nameT_05,消防車,消防车
+report_vc_list_vc_nameT_06,スピードカー,速度车
+report_vc_list_vc_nameT_07,キリン,长颈鹿
+report_vc_list_vc_nameT_08,てんとう虫,瓢虫
+report_vc_list_vc_nameT_09,船,船
+report_vc_list_vc_nameT_10,ザリガニ,小龙虾
+report_vc_list_vc_nameT_11,マグロ,金枪鱼
+report_vc_list_vc_nameT_12,寿司,寿司
+report_vc_list_vc_nameT_13,ロケット,火箭
+report_vc_list_vc_nameT_14,フォーバイフォー,四驱车
+report_vc_list_vc_nameT_15,直線番長,直线霸王
+report_vc_list_vc_nameT_16,ピースメーカー,和平使者
+report_vc_list_vc_nameT_17,うさぴょん号,兔兔号
+report_vc_list_vc_nameT_18,小さいは正義,小即是正义
+report_vc_list_vc_nameT_19,ゲジマユくん,ゲジマユ君
+report_vc_list_vc_nameT_20,ジェントルカー,绅士车
+report_vc_list_vc_nameT_21,ひそうカーん,飞梭车
+report_vc_list_vc_nameT_22,真っ赤っカー,鲜红车
+report_vc_list_vc_nameT_23,どっちが前だ？カー,哪边是前？车
+report_vc_list_vc_nameT_24,おためしマイカー,试用车
+report_vc_list_vc_nameT_25,おためしマイカー,试用车
+report_vc_list_vc_nameT_26,ごほうびカー,奖励车
+report_vc_list_vc_textT,[0],[0]
+report_vc_list_vc_textT_00,はじめてレースに参加,首次参加比赛
+report_vc_list_vc_textT_01,ビギナーズレースのライセンス 認定戦をクリア,完成新手赛执照认证赛
+report_vc_list_vc_textT_02,レギュラーレースのライセンス 認定戦をクリア,完成常规赛执照认证赛
+report_vc_list_vc_textT_03,エキスパートレースのライセンス 認定戦をクリア,完成专家赛执照认证赛
+report_vc_list_vc_textT_04,世界チャンピオンに勝利！,击败世界冠军
+report_vc_list_vc_textT_05,3回1位になった,获得3次第一名
+report_vc_list_vc_textT_06,ランダム大会に挑戦！,挑战随机大赛
+report_vc_list_vc_textT_07,ビギナーズレースのEXコース以外の ミッションをクリア,完成新手赛非EX赛道任务
+report_vc_list_vc_textT_08,ビギナーズレースのミッションをすべてクリア,完成新手赛所有任务
+report_vc_list_vc_textT_09,レギュラーレースのEXコース以外の ミッションをクリア,完成常规赛非EX赛道任务
+report_vc_list_vc_textT_10,レギュラーレースのミッションをすべてクリア,完成常规赛所有任务
+report_vc_list_vc_textT_11,エキスパートレースのEXコース以外の ミッションをクリア,完成专家赛非EX赛道任务
+report_vc_list_vc_textT_12,エキスパートレースのミッションをすべてクリア,完成专家赛所有任务
+report_vc_list_vc_textT_13,マスターズレースのミッションをすべてクリア,完成大师赛所有任务
+report_vc_list_vc_textT_14,ライセンスの数値が10になった,执照数值达到10
+report_vc_list_vc_textT_15,ライセンスの数値が20になった,执照数值达到20
+report_vc_list_vc_textT_16,ライセンスの数値が30になった,执照数值达到30
+report_vc_list_vc_textT_17,ライセンスの数値が40になった,执照数值达到40
+report_vc_list_vc_textT_18,ライセンスの数値が50になった,执照数值达到50
+report_vc_list_vc_textT_19,ライセンスの数値が60になった,执照数值达到60
+report_vc_list_vc_textT_20,ライセンスの数値が70になった,执照数值达到70
+report_vc_list_vc_textT_21,ライセンスの数値が80になった,执照数值达到80
+report_vc_list_vc_textT_22,ライセンスの数値が90になった,执照数值达到90
+report_vc_list_vc_textT_23,ライセンスの数値が99になった,执照数值达到99
+report_vc_list_vc_textT_00_00,基本的なレースカー 計算された曲線フォルムには 機能美という言葉がぴったり,基础赛车 其经过计算的曲线造型 完美诠释了功能美
+report_vc_list_vc_textT_01_01,速さをもとめつづけるレースカー ムダなものをそぎ落とし、ストイックに速さだけ をもとめる姿に感動せずにはいられない！,追求速度的赛车 摒弃冗余、执着于速度 其姿态令人感动！
+report_vc_list_vc_textT_02_02,なつかしさとエレガントさを感じさせる車 そのフォルムから 重厚なエンジン音が聞こえそう！,充满怀旧与优雅的车 其造型仿佛能听到厚重的引擎声！
+report_vc_list_vc_textT_03_03,力じまんのはたらく車 力強く、くり出されるアームは岩をもくだく！ あこがれの存在をスロットカーでぜひ！,力量型工程车 强劲伸展的机械臂能粉碎岩石！ 在轨道赛车中体验这份憧憬吧！
+report_vc_list_vc_textT_04_04,世界最速を証明する車 世界チャンピオンに勝った者だけが持つことを 許される、速さを求める誇り高きレーサーの証,证明世界最快的车 唯有战胜世界冠军者方可拥有 是追求速度的骄傲车手的象征
+report_vc_list_vc_textT_05_05,災害時に大かつやくの車 火があるところにこの車あり！ 頼りがいのあるフォルムはがんじょうさの証,灾害中大显身手的车 有火之处必有此车！ 可靠的外形是其坚固的证明
+report_vc_list_vc_textT_06_06,攻撃的なデザインをしている車 切れ長のヘッドライトとフォルムが インパクトを感じる,攻击性设计的车 细长的前灯与造型充满冲击力
+report_vc_list_vc_textT_07_07,首としっぽをフリフリ動かすキリンカー 前後に動かすことでバランスを ととのえ、バランス感のある走りを見せる,摇头摆尾的长颈鹿车 前后移动保持平衡 展现平衡感十足的驾驶
+report_vc_list_vc_textT_08_08,キュートな見た目の昆虫カー 赤と黒の水玉もようが印象的 今にも飛びそうだが、飛ぶことはできない,可爱外形的昆虫车 红黑圆点图案令人印象深刻 看似即将起飞 实则无法飞行
+report_vc_list_vc_textT_09_09,ドクロマークがかかげられた船の車 まるで海の上を進むかのように だいたんかつ荒々しく走る,悬挂骷髅标志的船车 仿佛在海上前进 大胆而狂野地行驶
+report_vc_list_vc_textT_10_10,両手のハサミがとくちょうのザリガニカー とてもするどいハサミがついているため 前から持ってはいけない,双钳为特色的小龙虾车 因装有锋利钳子 切勿从前方触碰
+report_vc_list_vc_textT_11_11,海の中での速さはすばらしいお魚カー 時速にして約80キロで走るその速度は 陸でもとてつもない速さをみせる！　かな？,海中速度惊人的鱼车 时速约80公里 在陆地上也能展现惊人速度！大概吧？
+report_vc_list_vc_textT_12_12,なぜ走るのか？ その理由を知るものはいない よく出来てるけど、食べられないので注意！,为何会跑？无人知晓原因 做得很好 但不能吃 请注意！
+report_vc_list_vc_textT_13_13,宇宙を飛ぶロケットカー 宇宙を駆け抜けるためのジェットエンジンで コースを流れ星のように走り抜ける,飞越宇宙的火箭车 凭借穿越宇宙的喷气引擎 如流星般驰骋赛道
+report_vc_list_vc_textT_14_14,デコボコ道を走るならこの車 タイヤが大きく重心の安定したこの車なら 山道もへっちゃら！,适合崎岖道路的车 大轮胎与稳定重心 山路也不在话下！
+report_vc_list_vc_textT_15_15,ストレートを攻めるならこの車 車高を低くして空気抵抗をなくしたこの車で 直線をぶっちぎろう！,适合直线冲刺的车 低车身减少空气阻力 直线狂飙吧！
+report_vc_list_vc_textT_16_16,街中を走るならこの車 ストリートの治安を守るため 今日もコースに出動だ！,适合街道行驶的车 为维护街道治安 今日也驰骋赛道！
+report_vc_list_vc_textT_17_17,飛び回るならこの車 ウサギになったようにコースを ぴょんぴょん飛びまわろう,适合跳跃的车 如兔子般在赛道上蹦跳
+report_vc_list_vc_textT_18_18,くるくる走り回るならこの車 ちょこまか動きまわるこの車で がんがんドリフトを決めよう,适合绕圈行驶的车 灵活移动 尽情漂移
+report_vc_list_vc_textT_19_19,太い眉毛がとくちょうの車 ずっしりとした存在感が 相手を圧倒する,粗眉为特色的车 厚重的存在感压倒对手
+report_vc_list_vc_textT_20_20,立派なおヒゲがチャームポイントの車 紳士的な面とスポーティな面を あわせ持つ車,浓密胡须为魅力的车 兼具绅士与运动风格
+report_vc_list_vc_textT_21_21,泣き顔の車 怒り顔の車と同時期に作成された 泣き顔で相手の同情をさそう,哭脸车 与怒脸车同期制作 以哭脸博取对手同情
+report_vc_list_vc_textT_22_22,怒り顔の車 泣き顔の車と同時期に作成された 怒り顔で相手を挑発する,怒脸车 与哭脸车同期制作 以怒脸挑衅对手
+report_vc_list_vc_textT_23_23,よく見ればわかるのに 遠くから見るとどっちが前なのかわからない！ そんな不思議な車！,近看便知 远观却难辨前后！如此神奇的车！
+report_guide_titleT,操作設定,操作设置
+report_guide_choice2_textT,アクセルのボタン設定を 変更することができます [System:Color name="mgCar_yellow" ]現在:[0]ボタン[/System:Color ],可更改加速键设置 [System:Color name="mgCar_yellow" ]当前:[0]键[/System:Color ]
+report_guide_text_button_00,でアクセル,键加速
+report_guide_text_button_01,でアクセル,键加速
+report_guide_choice2_textT_00,ボタン設定を [System:Color name="mgCar_yellow" ][0]でアクセル[/System:Color ] に変更しました！,已将按键设置更改为 [System:Color name="mgCar_yellow" ][0]键加速[/System:Color ]！
+reward_mii_list_capT,参加プレイヤー,参赛玩家
+reward_mii_nameT,[NAME],[NAME]
+reward_infoT,名前をタッチで車を表示,触摸名字显示车辆
+staff_credit_name_000,Tomoya Sugiyama,
+staff_credit_name_001,Mari Nishizaka,
+staff_credit_name_002,Sulki Kim,
+staff_credit_name_003,Tatsushi Watanabe,
+staff_credit_name_004,Daisuke Kobayashi,
+staff_credit_name_005,Takuma Miura,
+staff_credit_name_006,Hiroki Komura,
+staff_credit_name_007,Tatsunori Wada,
+staff_credit_name_008,Erika Tsukahara,
+staff_credit_name_009,Yui Namizaki,
+staff_credit_name_010,Makoto Kawatori,
+staff_credit_name_011,Miho Takahashi,
+staff_credit_name_012,Masashi Tsuboyama,
+staff_credit_name_013,Tadanori Tsukawaki,
+staff_credit_name_014,Yoshiaki Sano,
+staff_credit_name_015,Takeharu Umada,
+staff_credit_name_016,Akihiro Juichiya,
+staff_credit_name_017,Misaki Asada,
+staff_credit_name_018,Tomoya Tomita,
+staff_credit_name_019,Etsunobu Ebisu,
+staff_credit_name_100,Kouichi Kawamoto,
+staff_credit_name_101,Toyokazu Nonaka,
+staff_credit_name_102,Ryusuke Niitani,
+staff_credit_name_103,Yoshiaki Onishi,
+staff_credit_name_104,Masahiro Shiotani,
+staff_credit_name_105,Kazuyuki Gofuku,
+staff_credit_name_106,Kenji Yamamoto,
+staff_credit_name_107,Minako Hamano,
+staff_credit_name_108,Yuto Sasaki,
+staff_credit_name_109,Shingo Okamoto,
+staff_credit_name_110,Tomohiro Umeda,
+staff_credit_name_111,Takehiro Oyama,
+staff_credit_name_112,Manabu Matumoto,
+staff_credit_name_113,Kanta Yokota,
+staff_credit_name_114,Masaki Mori,
+staff_credit_name_115,Mario Club,
+staff_credit_name_116,NOA Product Testing,
+staff_credit_name_117,NOE Quality Assurance,
+staff_credit_name_118,NOE Localisation,
+staff_credit_name_119,NOA Localization,
+staff_credit_name_120,Shinya Takahashi,
+staff_credit_name_121,Tatsumi Kimishima,
+staff_credit_title_000,Director,
+staff_credit_title_001,Planning Director,
+staff_credit_title_002,Planning,
+staff_credit_title_003,Programming Director,
+staff_credit_title_004,Programming,
+staff_credit_title_005,Art Director,
+staff_credit_title_006,Graphic Design,
+staff_credit_title_007,Technical Design,
+staff_credit_title_008,Music & Sound Effects,
+staff_credit_title_009,Producer,
+staff_credit_title_100,Producers,
+staff_credit_title_101,Associate Producers,
+staff_credit_title_102,Project Management,
+staff_credit_title_103,Sound Director,
+staff_credit_title_104,Sound Coordination,
+staff_credit_title_105,Technical Supports,
+staff_credit_title_106,Testing,
+staff_credit_title_107,European Localisation,
+staff_credit_title_108,North American Localization,
+staff_credit_title_109,General Producer,
+staff_credit_title_110,Executive Producer,
+staff_credit_top_000,Developer Good-Feel Co., Ltd.,
+staff_credit_top_001,Nintendo,
+staff_credit_top_002,STAFF CREDITS,
+staff_credit_tail_000,Nintendo and Good-Feel are the authors of this software for the purpose of copyright.  All rights reserved. © 2016 Nintendo.,
+staff_credit_pressT,PRESS ,
+saveload_wait_messageT,準備しています。電源を切らないでください,
+saveload_low_msg_txt,[0],
+common_unknown,???,

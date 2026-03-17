@@ -1,0 +1,926 @@
+{
+    "logoT_00": {
+        "source_label": "piece_title",
+        "message": "瞬缘拼图",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "piece_title_edge"
+    },
+    "logo_sdwT_00": {
+        "source_label": "piece_title_shadow",
+        "message": "瞬缘拼图",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "piece_title_shadow_edge"
+    },
+    "pressT": {
+        "source_label": "piece_press",
+        "message": "按下  ",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "piece_press_edge"
+    },
+    "beltT": {
+        "source_label": "piece_white_small",
+        "message": "收集碎片完成3D图画!",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "menu_00_txt": {
+        "source_label": "piece_menu",
+        "message": "查看旅程",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "piece_menu_edge"
+    },
+    "menu_00_edge": {
+        "source_label": "piece_menu_shadow",
+        "message": "查看旅程",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "piece_menu_shadow_edge"
+    },
+    "menu_01_txt": {
+        "source_label": "piece_menu",
+        "message": "获取碎片",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "piece_menu_edge"
+    },
+    "menu_01_edge": {
+        "source_label": "piece_menu_shadow",
+        "message": "获取碎片",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "piece_menu_shadow_edge"
+    },
+    "menu_02_txt": {
+        "source_label": "piece_menu",
+        "message": "查看收集的碎片",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "piece_menu_edge"
+    },
+    "menu_02_edge": {
+        "source_label": "piece_menu_shadow",
+        "message": "查看收集的碎片",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "piece_menu_shadow_edge"
+    },
+    "menu_03_txt": {
+        "source_label": "piece_menu",
+        "message": "返回",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "piece_menu_edge"
+    },
+    "menu_03_edge": {
+        "source_label": "piece_menu_shadow",
+        "message": "返回",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "piece_menu_shadow_edge"
+    },
+    "messageT_00": {
+        "source_label": "piece_black_small",
+        "message": "与[0]的[1]相遇了!",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "messageT_01": {
+        "source_label": "piece_black_small",
+        "message": "从哪个面板获取？",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nameT": {
+        "source_label": "piece_name",
+        "message": "[0]",
+        "x_scale": 0,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nameT_metroid_u": {
+        "source_label": "piece_name",
+        "message": "密特罗德 另一个M",
+        "x_scale": 0,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nameT_m_k_u": {
+        "source_label": "piece_name",
+        "message": "马里奥＆库巴",
+        "x_scale": 0,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nameT_zelda_u": {
+        "source_label": "piece_name",
+        "message": "塞尔达传说",
+        "x_scale": 0,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nameT_galaxy2_u": {
+        "source_label": "piece_name",
+        "message": "超级马里奥银河 2",
+        "x_scale": 0,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nameT_pikmin_u": {
+        "source_label": "piece_name",
+        "message": "皮克敏",
+        "x_scale": 0,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nameT_kirby_u": {
+        "source_label": "piece_name",
+        "message": "星之卡比",
+        "x_scale": 0,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nameT_newmario_u": {
+        "source_label": "piece_name",
+        "message": "New 超级马里奥兄弟 Wii",
+        "x_scale": 0,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nameT_donkeyreturn_u": {
+        "source_label": "piece_name",
+        "message": "森喜刚 回归",
+        "x_scale": 0,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nameT_starfox_u": {
+        "source_label": "piece_name",
+        "message": "星际火狐643D",
+        "x_scale": 0,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nameT_zeldaocarina3d_u": {
+        "source_label": "piece_name",
+        "message": "塞尔达传说 时之笛3D",
+        "x_scale": 0,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nameT_mario3dland_u": {
+        "source_label": "piece_name",
+        "message": "超级马里奥 3D大陆",
+        "x_scale": 0,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nameT_mariocart7_u": {
+        "source_label": "piece_name",
+        "message": "马里奥赛车7",
+        "x_scale": 0,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nameT_rhythmheaven_u": {
+        "source_label": "piece_name",
+        "message": "大家的节奏天国",
+        "x_scale": 0,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nameT_pilotwings_u": {
+        "source_label": "piece_name",
+        "message": "飞行俱乐部 度假胜地",
+        "x_scale": 0,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nameT_dotmario_u": {
+        "source_label": "piece_name",
+        "message": "像素马里奥",
+        "x_scale": 0,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nameT_ques_u": {
+        "source_label": "piece_name",
+        "message": "???",
+        "x_scale": 0,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nothingT_no_piece_u": {
+        "source_label": "piece_nothing",
+        "message": "（没有）",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "msg_panel_question_piece_u": {
+        "source_label": "piece_nothing",
+        "message": "（???）",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "msg_panel_no_get_piece_u": {
+        "source_label": "piece_black_small",
+        "message": "该面板没有可获取的碎片",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "messageT_xx": {
+        "source_label": "piece_black_small",
+        "message": "[0]",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "messageT_02": {
+        "source_label": "piece_black_small",
+        "message": "获得了[0]的新碎片!",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "msg_panel_new_piece_u": {
+        "source_label": "piece_black_small",
+        "message": "获得了新碎片!",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "msg_panel_choice_piece_u": {
+        "source_label": "piece_black_small",
+        "message": "“？”是对方持有的碎片\r\n请选择要获取的碎片!",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "msg_panel_no_new_piece_u": {
+        "source_label": "piece_black_small",
+        "message": "似乎没有新碎片…",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "msg_panel_new_piece_common_00": {
+        "source_label": "std_white_mid",
+        "message": "[0]",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "numeratorT": {
+        "source_label": "piece_get",
+        "message": "[0]",
+        "x_scale": 2,
+        "y_scale": 1,
+        "secondary_source_label": "piece_get_edge"
+    },
+    "numerator_sdwT": {
+        "source_label": "piece_get_shadow",
+        "message": "[0]",
+        "x_scale": 2,
+        "y_scale": 1,
+        "secondary_source_label": "piece_get_shadow_edge"
+    },
+    "denominatorT": {
+        "source_label": "piece_get",
+        "message": "/ [0]",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "piece_get_edge"
+    },
+    "denominator_sdwT": {
+        "source_label": "piece_get_shadow",
+        "message": "/ [0]",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "piece_get_shadow_edge"
+    },
+    "pieceT_00": {
+        "source_label": "piece_get",
+        "message": "新碎片!!",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "piece_get_edge"
+    },
+    "piece_sdwT_00": {
+        "source_label": "piece_get_shadow",
+        "message": "新碎片!!",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "piece_get_shadow_edge"
+    },
+    "pieceT_ef_00": {
+        "source_label": "piece_get_effect",
+        "message": "新碎片!!",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "piece_get_effect_edge"
+    },
+    "pieceT_01": {
+        "source_label": "piece_get",
+        "message": "新面板!!",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "piece_get_edge"
+    },
+    "piece_sdwT_01": {
+        "source_label": "piece_get_shadow",
+        "message": "新面板!!",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "piece_get_shadow_edge"
+    },
+    "pieceT_ef_01": {
+        "source_label": "piece_get_effect",
+        "message": "新面板!!",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "piece_get_effect_edge"
+    },
+    "pieceT_02": {
+        "source_label": "piece_get",
+        "message": "面板完成!!",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "piece_get_edge"
+    },
+    "piece_sdwT_02": {
+        "source_label": "piece_get_shadow",
+        "message": "面板完成!!",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "piece_get_shadow_edge"
+    },
+    "pieceT_ef_02": {
+        "source_label": "piece_get_effect",
+        "message": "面板完成!!",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "piece_get_effect_edge"
+    },
+    "dlg_panel_no_data_u": {
+        "source_label": "piece_white",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "dialogue_txt": {
+        "source_label": "piece_white",
+        "message": "遗憾…\r\n旅程中没有遇到任何人",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "piece_green"
+    },
+    "dialogue_txt_01": {
+        "source_label": "piece_white",
+        "message": "通过瞬缘\r\n与更多的Mii瞬缘吧!",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "piece_green"
+    },
+    "dialogue_txt_02": {
+        "source_label": "piece_white",
+        "message": "使用游戏币\r\n可以获取持有的面板的碎片!",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "piece_green"
+    },
+    "dialogue_txt_03": {
+        "source_label": "piece_white",
+        "message": "使用2枚游戏币\r\n可以获取持有的面板的碎片",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "piece_green"
+    },
+    "coin_01_txt": {
+        "source_label": "piece_white",
+        "message": "使用2枚游戏币吗？",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "piece_green"
+    },
+    "coin_00_txt": {
+        "source_label": "std_white_mid",
+        "message": "获取碎片",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "0"
+    },
+    "coin_menu_00_txt": {
+        "source_label": "std_gray_mid",
+        "message": "使用",
+        "x_scale": 0,
+        "y_scale": 1,
+        "secondary_source_label": "0"
+    },
+    "coin_menu_01_txt": {
+        "source_label": "std_gray_mid",
+        "message": "放弃",
+        "x_scale": 0,
+        "y_scale": 1,
+        "secondary_source_label": "0"
+    },
+    "coinT_00": {
+        "source_label": "std_white",
+        "message": "[0]枚",
+        "x_scale": 2,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "dialogue_txt_05": {
+        "source_label": "piece_white",
+        "message": "再次使用游戏币获取碎片吗？",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "piece_green"
+    },
+    "dialogue_txt_06": {
+        "source_label": "piece_white",
+        "message": "遗憾\r\n游戏币不足",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "piece_green"
+    },
+    "dialogue_txt_07": {
+        "source_label": "piece_white",
+        "message": "游戏币可获取的碎片\r\n已经全部获取完毕",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "piece_green"
+    },
+    "dialogue_txt_08": {
+        "source_label": "piece_white",
+        "message": "剩余的碎片通过\r\n瞬缘获取吧!",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "piece_green"
+    },
+    "dialogue_txt_09": {
+        "source_label": "piece_black_small",
+        "message": "粉色的“？”是特殊碎片\r\n只能通过瞬缘获取",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "piece_green"
+    },
+    "messageT_03": {
+        "source_label": "piece_black_small",
+        "message": "获得了[0]的特殊碎片!",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "dlg_panel_newpanel_op_01_u": {
+        "source_label": "piece_white",
+        "message": "悄然连接中…",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "piece_green"
+    },
+    "dlg_panel_newpanel_op_02_u": {
+        "source_label": "piece_white",
+        "message": "出现了新的面板!",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "piece_green"
+    },
+    "dlg_panel_newpanel_op_03_u": {
+        "source_label": "piece_white",
+        "message": "更加细分的面板…",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "piece_green"
+    },
+    "dlg_panel_newpanel_op_04_u": {
+        "source_label": "piece_white",
+        "message": "游戏币无法获取的粉色碎片等",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "piece_green"
+    },
+    "dlg_panel_newpanel_op_05_u": {
+        "source_label": "piece_white",
+        "message": "收集起来更具挑战性的面板也会出现",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "piece_green"
+    },
+    "dlg_panel_newpanel_op_06_u": {
+        "source_label": "piece_white",
+        "message": "作为纪念\r\n新面板的…",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "piece_green"
+    },
+    "dlg_panel_newpanel_op_07_u": {
+        "source_label": "std_black",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "dlg_panel_newpanel_op_08_u": {
+        "source_label": "std_black",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "dlg_panel_newpanel_op_09_u": {
+        "source_label": "std_black",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "dlg_panel_v2_ce_00_u": {
+        "source_label": "std_green_mid",
+        "message": "这是你还未见过的新面板",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "dlg_panel_v2_ce_01_u": {
+        "source_label": "std_green_mid",
+        "message": "会在悄然连接中出现",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "dlg_3018panel_coinpanel_full_01": {
+        "source_label": "piece_white",
+        "message": "带有大问号的面板碎片无法用游戏币购买",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "piece_green"
+    },
+    "dlg_3018panel_coinpanel_full_02": {
+        "source_label": "piece_white",
+        "message": "通过瞬缘收集碎片吧!",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "piece_green"
+    },
+    "result_00_txt": {
+        "source_label": "piece_white_small",
+        "message": "本次成果",
+        "x_scale": 0,
+        "y_scale": 1,
+        "secondary_source_label": "0"
+    },
+    "result_01_txt": {
+        "source_label": "piece_white_small",
+        "message": "本次遇到的旅人",
+        "x_scale": 0,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "result_02_txt": {
+        "source_label": "piece_white_big",
+        "message": "[0]人",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "piece_white_big_edge"
+    },
+    "result_03_txt": {
+        "source_label": "piece_white_small",
+        "message": "新碎片",
+        "x_scale": 0,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "result_04_txt": {
+        "source_label": "piece_white_big",
+        "message": "[0]枚",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "piece_white_big_edge"
+    },
+    "dlg_1panel_comp_u": {
+        "source_label": "std_white_mid",
+        "message": "面板完成了!\r\n在“查看收集的碎片”中查看吧!",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "piece_green"
+    },
+    "dlg_panel_no_new_u": {
+        "source_label": "std_white_mid",
+        "message": "没有新面板就无法获取碎片",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "piece_green"
+    },
+    "dlg_panel_comp_u": {
+        "source_label": "piece_white",
+        "message": "恭喜! 所有碎片都已收集完毕",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "piece_green"
+    },
+    "dlg_panel_op_01_u": {
+        "source_label": "piece_white",
+        "message": "瞬缘拼图是…",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "piece_green"
+    },
+    "dlg_panel_op_02_u": {
+        "source_label": "piece_white",
+        "message": "通过瞬缘收集交换的碎片",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "piece_green"
+    },
+    "dlg_panel_op_03_u": {
+        "source_label": "piece_white",
+        "message": "完成面板的游戏",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "piece_green"
+    },
+    "dlg_panel_op_04_u": {
+        "source_label": "piece_white",
+        "message": "…想看看吗？",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "piece_green"
+    },
+    "dlg_panel_op_05_u": {
+        "source_label": "piece_white",
+        "message": "要开始收集碎片的旅程吗？",
+        "x_scale": 1,
+        "y_scale": 0,
+        "secondary_source_label": "piece_green"
+    },
+    "dlg_panel_op_06_u": {
+        "source_label": "piece_white",
+        "message": "是吗…\r\n有兴趣的时候再开始吧!",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "piece_green"
+    },
+    "dlg_panel_op_07_u": {
+        "source_label": "piece_white",
+        "message": "那么\r\n首先…",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "piece_green"
+    },
+    "dlg_panel_op_08_u": {
+        "source_label": "piece_white",
+        "message": "赠送1枚碎片!",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "piece_green"
+    },
+    "dlg_panel_op_09_u": {
+        "source_label": "piece_white",
+        "message": "通过瞬缘\r\n最近来到广场的Mii",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "piece_green"
+    },
+    "dlg_panel_op_10_u": {
+        "source_label": "piece_white",
+        "message": "会成为旅人并赠送碎片!",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "piece_green"
+    },
+    "dlg_panel_op_11_u": {
+        "source_label": "piece_white",
+        "message": "别忘了经常检查哦!",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "piece_green"
+    },
+    "dlg_panel_op_12_u": {
+        "source_label": "piece_white",
+        "message": "完成的面板可以变成可旋转的3D图像!",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "piece_green"
+    },
+    "dlg_panel_plus_op_01_u": {
+        "source_label": "piece_white",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "dlg_panel_plus_op_02_u": {
+        "source_label": "piece_white",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "dlg_panel_plus_op_03_u": {
+        "source_label": "piece_white",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "dlg_panel_plus_op_04_u": {
+        "source_label": "piece_white",
+        "message": "不知不觉通信中面板增加了!",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "piece_green"
+    },
+    "dlg_panel_plus_op_05_u": {
+        "source_label": "piece_white",
+        "message": "因此…",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "piece_green"
+    },
+    "dlg_panel_plus_spotpassget_01_u": {
+        "source_label": "piece_white",
+        "message": "悄然通信中…",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "piece_green"
+    },
+    "dlg_panel_plus_spotpassget_02_u": {
+        "source_label": "piece_white",
+        "message": "出现了新的面板!",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "piece_green"
+    },
+    "dlg_panel_plus_spotpassget_03_u": {
+        "source_label": "piece_white",
+        "message": "作为纪念\r\n新面板的…",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "piece_green"
+    },
+    "dlg_panel_plus_spotpassget_04_u": {
+        "source_label": "piece_white",
+        "message": "悄然连接中\r\n出现了新的面板!",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "piece_green"
+    },
+    "dlg_panel_plus_spotpassget_05_u": {
+        "source_label": "piece_white",
+        "message": "作为纪念\r\n新面板的…",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "piece_green"
+    },
+    "dlg_panel_plus_spotpassget_06_u": {
+        "source_label": "piece_white",
+        "message": "再来一个!",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "piece_green"
+    },
+    "dlg_choice_begin_u": {
+        "source_label": "std_gray_mid",
+        "message": "开始",
+        "x_scale": 0,
+        "y_scale": 1,
+        "secondary_source_label": "0"
+    },
+    "dlg_choice_not_begin_u": {
+        "source_label": "std_gray_mid",
+        "message": "不开始",
+        "x_scale": 0,
+        "y_scale": 1,
+        "secondary_source_label": "0"
+    },
+    "cap_piece": {
+        "source_label": "std_white_mid",
+        "message": "瞬缘拼图",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "dlg_choice_exp_coin_u": {
+        "source_label": "std_gray_mid",
+        "message": "想知道!",
+        "x_scale": 0,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "dlg_choice_not_exp_coin_u": {
+        "source_label": "std_gray_mid",
+        "message": "不太想",
+        "x_scale": 0,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "dlg_coin_exp_piece_00_u": {
+        "source_label": "piece_white",
+        "message": "想知道游戏币是什么吗？",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "piece_green"
+    },
+    "dlg_coin_exp_piece_01_u": {
+        "source_label": "piece_white",
+        "message": "游戏币是…",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "piece_green"
+    },
+    "dlg_coin_exp_piece_02_u": {
+        "source_label": "piece_white",
+        "message": "可以在各种游戏中使用的优惠币",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "piece_green"
+    },
+    "dlg_coin_exp_03_u": {
+        "source_label": "piece_white",
+        "message": "保持电源开启\r\n合上主机并携带…",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "piece_green"
+    },
+    "dlg_coin_exp_piece_04_u": {
+        "source_label": "piece_white",
+        "message": "每天最多可以获得10枚!",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "piece_green"
+    },
+    "dlg_coin_exp_piece_05_u": {
+        "source_label": "piece_white",
+        "message": "请随时携带任天堂3DS!",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "piece_green"
+    },
+    "zoom_info": {
+        "source_label": "mini_info",
+        "message": ":缩放",
+        "x_scale": 0,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "dlg_slideshow_op_01_u": {
+        "source_label": "std_green_mid",
+        "message": "在幻灯片中…",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "dlg_slideshow_op_02_u": {
+        "source_label": "std_green_mid",
+        "message": "可以查看在瞬缘拼图中完成的面板",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "dlg_slideshow_op_03_u": {
+        "source_label": "std_green_mid",
+        "message": "可以依次查看",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "dlg_slideshow_op_04_u": {
+        "source_label": "std_green_mid",
+        "message": "请享受可旋转的3D图像!",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "bonus_occurrence": {
+        "source_label": "gate_skip",
+        "message": "机会时间!",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "bonus_numT": {
+        "source_label": "piece_bonus_num",
+        "message": "获得了[0]枚!",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "piece_get_edge"
+    },
+    "bonus_num_sdwT": {
+        "source_label": "piece_bonus_num_sdw",
+        "message": "获得了[0]枚!",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "piece_get_shadow_edge"
+    }
+}

@@ -1,0 +1,121 @@
+{
+  "select_text": {
+    "source_label": "select_text",
+    "message": "nil",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "select_text_edge"
+  },
+  "hat_shop_00": {
+    "source_label": "std_green_mid",
+    "message": "要用帽子票交换\r\n[System:Color name=\"select_text\" ][0][/System:Color]吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_shop_01": {
+    "source_label": "std_gray_mid",
+    "message": "要交换！",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_shop_02": {
+    "source_label": "std_gray_mid",
+    "message": "返回",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_shop_03": {
+    "source_label": "std_green_mid",
+    "message": "用帽子票交换了\r\n[System:Color name=\"select_text\" ][0][/System:Color]！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_shop_04": {
+    "source_label": "std_green_mid",
+    "message": "没有票了\r\n\r\n通过玩游戏获得帽子票吧！",
+    "x_scale": 1,
+    "y_scale": 0,
+    "secondary_source_label": "nil"
+  },
+  "hat_shop_05": {
+    "source_label": "std_green_small",
+    "message": "在“瞬缘传说”“瞬缘传说Ⅱ”\r\n以及“瞬缘拼图”中无法获得",
+    "x_scale": 1,
+    "y_scale": 0,
+    "secondary_source_label": "nil"
+  },
+  "hat_shop_06": {
+    "source_label": "std_green_mid",
+    "message": "没有可以交换的\r\n新帽子了",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_shop_07": {
+    "source_label": "std_green_mid",
+    "message": "没有可以交换的\r\n新对话框了",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "cap_hat_shop_conf_u": {
+    "source_label": "std_white_mid",
+    "message": "确认帽子",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "cap_balloon_shop_conf_u": {
+    "source_label": "std_white_mid",
+    "message": "确认对话框",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "cap_hat_shop_u": {
+    "source_label": "std_white_mid",
+    "message": "今天的帽子",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "cap_balloon_shop_u": {
+    "source_label": "std_white_mid",
+    "message": "今天的对话框",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "cap_hat_ticket": {
+    "source_label": "std_white_small",
+    "message": "[0]枚",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_shop_item_00": {
+    "source_label": "card_gray_small",
+    "message": "[0]",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_shop_item_01": {
+    "source_label": "card_gray_small_pale",
+    "message": "[0]",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "hat_shop_item_02": {
+    "source_label": "card_gray_small_pale",
+    "message": "-",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  }
+}

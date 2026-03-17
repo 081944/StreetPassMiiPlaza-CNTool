@@ -1,0 +1,723 @@
+{
+  "select_text": {
+    "source_label": "select_text",
+    "message": "nil",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "select_text_edge"
+  },
+  "title_meet_logo": {
+    "source_label": "nil",
+    "message": "瞬缘Mii广场",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "0"
+  },
+  "news_meet": {
+    "source_label": "nil",
+    "message": "有人来了！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "0"
+  },
+  "dlg_save_u": {
+    "source_label": "std_green_mid",
+    "message": "正在保存……\r\n请不要关闭电源",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "parental_warning_age_00": {
+    "source_label": "nil",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "parental_warning_age": {
+    "source_label": "std_green_mid",
+    "message": "由于家长设定的‘年龄限制’\r\n该软件无法启动",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "parental_warning_age_to_buy": {
+    "source_label": "std_green_mid",
+    "message": "由于家长设定的‘年龄限制’\r\n该软件无法启动",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "parental_warning_number": {
+    "source_label": "std_green_mid",
+    "message": "如果要暂时解除\r\n请输入密码",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "parental_warning_qc": {
+    "source_label": "std_green_mid",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "connect_00": {
+    "source_label": "std_green_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "connect_01": {
+    "source_label": "std_green_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "connect_02": {
+    "source_label": "std_green_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_wake_up_u": {
+    "source_label": "std_green_mid",
+    "message": "正在准备……\r\n请不要关闭电源\r\n[System:Size percent=\"72\" ][System:Color name=\"mgExp_aqua\" ]081944汉化[/System:Color][/System:Size]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "cap_patch_pre_cofirm": {
+    "source_label": "std_green_mid",
+    "message": "正在连接到\r\n互联网…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "cap_patch_confirm": {
+    "source_label": "std_white_mid",
+    "message": "瞬缘Mii广场",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_patch_confirm_big": {
+    "source_label": "std_green_mid",
+    "message": "要对瞬缘Mii广场\r\n进行更新吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_patch_confirm": {
+    "source_label": "std_green_small",
+    "message": "将进行更新数据的确认和接收",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_patch_confirm_ok": {
+    "source_label": "std_gray_mid",
+    "message": "要！",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_patch_confirm_ng": {
+    "source_label": "std_gray_mid",
+    "message": "不要",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_patch_time": {
+    "source_label": "std_green_mid",
+    "message": "需要一些时间\r\n请耐心等待",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_patch_no_update_pre": {
+    "source_label": "std_green_mid",
+    "message": "对不起！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_patch_no_update": {
+    "source_label": "std_green_mid",
+    "message": "瞬缘Mii广场\r\n已经是最新版本",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_patch_update": {
+    "source_label": "std_green_mid",
+    "message": "更新完成\r\n将重新启动",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_patch_update_fail": {
+    "source_label": "std_green_mid",
+    "message": "很遗憾……\r\n请再试一次",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_patch_game_update": {
+    "source_label": "std_green_mid",
+    "message": "更新完成",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_spotpass_error_01_u": {
+    "source_label": "std_green_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_spotpass_error_01_02_u": {
+    "source_label": "std_green_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_spotpass_error_02_u": {
+    "source_label": "std_green_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_spotpass_error_03_u": {
+    "source_label": "std_green_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_spotpass_error_04_u": {
+    "source_label": "std_green_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_spotpass_error_05_u": {
+    "source_label": "std_green_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_spotpass_error_06_u": {
+    "source_label": "std_green_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_spotpass_error_07_u": {
+    "source_label": "std_green_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_spotpass_error_08_u": {
+    "source_label": "std_green_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_spotpass_error_09_u": {
+    "source_label": "std_green_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_spotpass_error_09_u_00": {
+    "source_label": "std_green_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_spotpass_error_10_u": {
+    "source_label": "std_green_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_spotpass_error_11_u": {
+    "source_label": "std_green_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_spotpass_error_11_02_u": {
+    "source_label": "std_green_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_spotpass_error_12_u": {
+    "source_label": "std_green_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_spotpass_error_13_u": {
+    "source_label": "std_green_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_spotpass_error_13_02_u": {
+    "source_label": "std_green_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_spotpass_error_14_u": {
+    "source_label": "std_green_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_spotpass_error_14_02_u": {
+    "source_label": "std_green_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_spotpass_error_15_u": {
+    "source_label": "std_green_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_spotpass_error_15_02_u": {
+    "source_label": "std_green_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_spotpass_error_16_u": {
+    "source_label": "std_green_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_spotpass_error_17_u": {
+    "source_label": "std_green_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_spotpass_error_18_u": {
+    "source_label": "std_green_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_spotpass_error_19_u": {
+    "source_label": "std_green_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_spotpass_error_20_u": {
+    "source_label": "std_green_mid",
+    "message": "请确认\r\nSD卡的剩余空间\r\n或写保护开关等",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_spotpass_error_21_u": {
+    "source_label": "std_green_mid",
+    "message": "SD卡的剩余空间\r\n在不断减少",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_spotpass_error_22_u": {
+    "source_label": "std_green_mid",
+    "message": "SD卡的空间不足\r\n请整理主机设置里\r\nSD卡的数据",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_spotpass_error_23_u": {
+    "source_label": "std_green_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_spotpass_error_24_u": {
+    "source_label": "std_green_mid",
+    "message": "无法通过上次的\r\n悄然连接访问SD卡",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_spotpass_error_broken_u": {
+    "source_label": "std_green_mid",
+    "message": "由于SD卡中的‘悄然连接’数据损坏\r\n因此已将其删除",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "minigame_title_mgBtl": {
+    "source_label": "std_white",
+    "message": "瞬缘合战",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "minigame_title_mgFlo": {
+    "source_label": "std_white",
+    "message": "瞬缘花园",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "minigame_title_mgPzd": {
+    "source_label": "std_white",
+    "message": "瞬缘迷宫",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "minigame_title_mgSht": {
+    "source_label": "std_white",
+    "message": "瞬缘射击",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "minigame_title_mgFsh": {
+    "source_label": "std_white",
+    "message": "瞬缘钓鱼",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "minigame_title_mgZmb": {
+    "source_label": "std_white",
+    "message": "瞬缘僵尸",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "minigame_title_mgCar": {
+    "source_label": "std_white",
+    "message": "轻松游玩！轨道车",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "minigame_title_mgTrd": {
+    "source_label": "std_white",
+    "message": "轻松游玩！股票交易员",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "minigame_title_mgChf": {
+    "source_label": "std_white",
+    "message": "轻松游玩！勇者食堂",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "minigame_title_mgNja": {
+    "source_label": "std_white",
+    "message": "轻松游玩！大炮忍者",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "minigame_title_mgExp": {
+    "source_label": "std_white",
+    "message": "轻松游玩！探险队",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "saveerr_sysext_save_fail": {
+    "source_label": "std_white",
+    "message": "保存瞬缘Mii广场的\r\n追加数据失败",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "saveerr_sysext_save_fail_nospace": {
+    "source_label": "std_white",
+    "message": "SD卡剩余容量不足\r\n保存瞬缘Mii广场的\r\n追加数据失败",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "saveerr_minigame_no_sdcard": {
+    "source_label": "std_white",
+    "message": "无法访问SD卡",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "saveerr_minigame_save_fail": {
+    "source_label": "std_white",
+    "message": "保存[GAME_TITLE]\r\n的数据失败了",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "saveerr_minigame_save_fail_nospace": {
+    "source_label": "std_white",
+    "message": "SD卡剩余容量不足\r\n保存[GAME_TITLE]\r\n的数据失败了",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "saveerr_minigame_load_fail": {
+    "source_label": "std_white",
+    "message": "[GAME_TITLE]的保存数据\r\n加载失败",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "saveerr_minigame_delete_fail": {
+    "source_label": "std_white",
+    "message": "[GAME_TITLE]的保存数据\r\n初始化失败",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "saveerr_minigame_recreate": {
+    "source_label": "std_white",
+    "message": "由于[GAME_TITLE]保存的数据损坏\r\n已进行初始化",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "saveerr_minigame_cant_write_nospace": {
+    "source_label": "std_white",
+    "message": "SD卡剩余容量不足\r\n[GAME_TITLE]的\r\n保存数据无法写入\r\n将返回广场",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "saveerr_minigame_cant_write": {
+    "source_label": "std_white",
+    "message": "[GAME_TITLE]的\r\n保存数据无法写入\r\n将返回广场",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "saveerr_minigame_create_fail_nospace": {
+    "source_label": "std_white",
+    "message": "SD卡剩余容量不足\r\n[GAME_TITLE]的\r\n保存数据无法创建\r\n将返回广场",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "saveerr_minigame_create_fail": {
+    "source_label": "std_white",
+    "message": "[GAME_TITLE]的\r\n保存数据无法创建\r\n将返回广场",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "saveerr_minigame_cant_access": {
+    "source_label": "std_white",
+    "message": "[GAME_TITLE]的\r\n保存数据读取失败\r\n将返回广场",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "imgdb_err_no_sdcard": {
+    "source_label": "std_white",
+    "message": "SD卡未插入",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "imgdb_err_sdcard_write_protect": {
+    "source_label": "std_white",
+    "message": "SD卡被设置为只读",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "imgdb_err_no_space": {
+    "source_label": "std_white",
+    "message": "SD卡剩余容量不足无法保存",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "imgdb_err_over_image_num": {
+    "source_label": "std_white",
+    "message": "SD卡的照片已满，无法保存",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "imgdb_err_sdcard_not_available": {
+    "source_label": "std_white",
+    "message": "SD卡无法识别",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "imgdb_err_other": {
+    "source_label": "std_white",
+    "message": "SD卡处理失败",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "quebec_age_check_": {
+    "source_label": "nil",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "quebec_age_check_dlg_cap_00": {
+    "source_label": "std_white_mid",
+    "message": "年龄认证",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "quebec_age_check_dlg_notice_00": {
+    "source_label": "std_green_mid",
+    "message": "为了查看接下来的信息\r\n您需要输入您的生日",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "quebec_age_check_dlg_annotation_00": {
+    "source_label": "std_green_small",
+    "message": "生日仅用于年龄确认\r\n不会发送给任天堂",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "quebec_age_check_dlg_report_00": {
+    "source_label": "std_green_mid",
+    "message": "生日仅用于年龄确认\r\n不会发送给任天堂",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "quebec_age_check_low_cap_00": {
+    "source_label": "bg_bottom",
+    "message": "请输入生日",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "quebec_age_check_low_text_year": {
+    "source_label": "bg_home_menu",
+    "message": "年",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "quebec_age_check_low_value_year": {
+    "source_label": "age_date",
+    "message": "[0]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "age_date_edge"
+  },
+  "quebec_age_check_low_text_month": {
+    "source_label": "bg_home_menu",
+    "message": "月",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "quebec_age_check_low_value_month": {
+    "source_label": "age_date",
+    "message": "[0]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "age_date_edge"
+  },
+  "quebec_age_check_low_text_day": {
+    "source_label": "bg_home_menu",
+    "message": "日",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "quebec_age_check_low_value_day": {
+    "source_label": "age_date",
+    "message": "[0]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "age_date_edge"
+  },
+  "quebec_age_check_low_value_slash": {
+    "source_label": "age_date",
+    "message": "/",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "age_date_edge"
+  },
+  "quebec_age_check_low_decide": {
+    "source_label": "std_white_mid",
+    "message": "确定",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "quebec_age_check_low_decide_sdw": {
+    "source_label": "std_black_mid",
+    "message": "确定",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "quebec_age_check_low_cancel": {
+    "source_label": "std_white_mid",
+    "message": "退出",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "quebec_age_check_low_cancel_sdw": {
+    "source_label": "std_black_mid",
+    "message": "退出",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  }
+}

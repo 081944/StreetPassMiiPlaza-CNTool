@@ -1,0 +1,674 @@
+{
+  "month_01": {
+    "source_label": "birthday_small",
+    "message": "1月",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "month_02": {
+    "source_label": "birthday_small",
+    "message": "2月",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "month_03": {
+    "source_label": "birthday_small",
+    "message": "3月",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "month_04": {
+    "source_label": "birthday_small",
+    "message": "4月",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "month_05": {
+    "source_label": "birthday_small",
+    "message": "5月",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "month_06": {
+    "source_label": "birthday_small",
+    "message": "6月",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "month_07": {
+    "source_label": "birthday_small",
+    "message": "7月",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "month_08": {
+    "source_label": "birthday_small",
+    "message": "8月",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "month_09": {
+    "source_label": "birthday_small",
+    "message": "9月",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "month_10": {
+    "source_label": "birthday_small",
+    "message": "10月",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "month_11": {
+    "source_label": "birthday_small",
+    "message": "11月",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "month_12": {
+    "source_label": "birthday_small",
+    "message": "12月",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "gate_month": {
+    "source_label": "birthday_small",
+    "message": "[0]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "month": {
+    "source_label": "std_white",
+    "message": "[0]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "day_num": {
+    "source_label": "map_area_num",
+    "message": "[0]",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "map_num"
+  },
+  "day_num_back": {
+    "source_label": "map_area_num",
+    "message": "[0]",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "map_num_back"
+  },
+  "day_total": {
+    "source_label": "map_area_num",
+    "message": "/ [0]",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "map_num"
+  },
+  "day_total_back": {
+    "source_label": "map_area_num",
+    "message": "/ [0]",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "map_num_back"
+  },
+  "day_cap": {
+    "source_label": "map_area_num",
+    "message": "天数",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "map_num"
+  },
+  "day_cap_back": {
+    "source_label": "map_area_num",
+    "message": "天数",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "map_num_back"
+  },
+  "dlg_bd_op_00_u": {
+    "source_label": "std_green_mid",
+    "message": "感谢您购买\r\n瞬缘Mii广场高级版！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_bd_op_01_u": {
+    "source_label": "std_green_mid",
+    "message": "在瞬缘生日活动中…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_bd_op_02_u": {
+    "source_label": "std_green_mid",
+    "message": "通过瞬缘到来的\r\nMii的生日…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_bd_op_03_u": {
+    "source_label": "std_green_mid",
+    "message": "可以看到日历\r\n逐渐被颜色填满",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_bd_op_04_u": {
+    "source_label": "std_green_mid",
+    "message": "请与更多人瞬缘而遇",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_bd_op_05_u": {
+    "source_label": "std_green_mid",
+    "message": "让日历上的色彩\r\n越来越丰富吧！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "all_num": {
+    "source_label": "map_area_num",
+    "message": "[0]",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "map_num"
+  },
+  "all_num_back": {
+    "source_label": "map_area_num",
+    "message": "[0]",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "map_num_back"
+  },
+  "all_total": {
+    "source_label": "map_area_num",
+    "message": "/ [0]",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "map_num"
+  },
+  "all_total_back": {
+    "source_label": "map_area_num",
+    "message": "/ [0]",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "map_num_back"
+  },
+  "all_cap": {
+    "source_label": "map_area_num",
+    "message": "天数",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "map_num"
+  },
+  "all_cap_back": {
+    "source_label": "map_area_num",
+    "message": "天数",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "map_num_back"
+  },
+  "dlg_bd_clear_00": {
+    "source_label": "std_green_mid",
+    "message": "生日日历完成！\r\n恭喜您！！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_bd_clear_01": {
+    "source_label": "std_green_mid",
+    "message": "其实\r\n这个日历…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_bd_clear_02": {
+    "source_label": "std_green_mid",
+    "message": "可以反复进行填色哦！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_bd_clear_03": {
+    "source_label": "std_green_mid",
+    "message": "在显示日历的画面\r\n按下键…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_bd_clear_04": {
+    "source_label": "std_green_mid",
+    "message": "让我们再完成一轮填色吧！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_bd_repeat_caption_00": {
+    "source_label": "std_white_mid",
+    "message": "再一轮",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_bd_repeat_00": {
+    "source_label": "std_green_mid",
+    "message": "要在完成一轮\r\n瞬缘生日活动吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_bd_repeat_yes_00": {
+    "source_label": "std_gray_mid",
+    "message": "再完成一轮！",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_bd_repeat_no_00": {
+    "source_label": "std_gray_mid",
+    "message": "不想继续",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_bd_repeat_01": {
+    "source_label": "std_green_mid",
+    "message": "需要从头开始\r\n您确定吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_bd_repeat_yes_01": {
+    "source_label": "std_gray_mid",
+    "message": "没问题！",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_bd_repeat_no_01": {
+    "source_label": "std_gray_mid",
+    "message": "暂时不考虑…",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "bd_list_achievement": {
+    "source_label": "celebrate_count_subject",
+    "message": "帽子票获得数量",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "bd_list_show": {
+    "source_label": "gate_skip",
+    "message": "帽子票",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "bd_list_achievement_now": {
+    "source_label": "celebrate_count",
+    "message": "[0]/[1]",
+    "x_scale": 1,
+    "y_scale": 2,
+    "secondary_source_label": "nil"
+  },
+  "dig_bd_list_txt": {
+    "source_label": "celebrate_number",
+    "message": " ",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "celebrate_number_edge"
+  },
+  "dig_bd_list_txt_sdw": {
+    "source_label": "celebrate_number_sdw",
+    "message": " ",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "celebrate_number_sdw_edge"
+  },
+  "dig_bd_list_00": {
+    "source_label": "celebrate_count",
+    "message": "???",
+    "x_scale": 0,
+    "y_scale": 0,
+    "secondary_source_label": "nil"
+  },
+  "dig_bd_list_01": {
+    "source_label": "celebrate_count",
+    "message": "已收集10个生日日期！",
+    "x_scale": 0,
+    "y_scale": 0,
+    "secondary_source_label": "nil"
+  },
+  "dig_bd_list_01_p": {
+    "source_label": "celebrate_count",
+    "message": "已收集10个生日日期！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_bd_list_02": {
+    "source_label": "celebrate_count",
+    "message": "已收集50个生日日期！",
+    "x_scale": 0,
+    "y_scale": 0,
+    "secondary_source_label": "nil"
+  },
+  "dig_bd_list_02_p": {
+    "source_label": "celebrate_count",
+    "message": "已收集50个生日日期！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_bd_list_03": {
+    "source_label": "celebrate_count",
+    "message": "已收集100个生日日期！",
+    "x_scale": 0,
+    "y_scale": 0,
+    "secondary_source_label": "nil"
+  },
+  "dig_bd_list_03_p": {
+    "source_label": "celebrate_count",
+    "message": "已收集100个生日日期！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_bd_list_04": {
+    "source_label": "celebrate_count",
+    "message": "已收集200个生日日期！",
+    "x_scale": 0,
+    "y_scale": 0,
+    "secondary_source_label": "nil"
+  },
+  "dig_bd_list_04_p": {
+    "source_label": "celebrate_count",
+    "message": "已收集200个生日日期！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_bd_list_05": {
+    "source_label": "celebrate_count",
+    "message": "已收集365个生日日期！",
+    "x_scale": 0,
+    "y_scale": 0,
+    "secondary_source_label": "nil"
+  },
+  "dig_bd_list_05_p": {
+    "source_label": "celebrate_count",
+    "message": "已收集365个生日日期！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_bd_list_06": {
+    "source_label": "celebrate_count",
+    "message": "所有的生日都收集齐了，好厉害！",
+    "x_scale": 0,
+    "y_scale": 0,
+    "secondary_source_label": "nil"
+  },
+  "dig_bd_list_06_p": {
+    "source_label": "celebrate_count",
+    "message": "所有的生日都收集齐了，好厉害！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_bd_list_07": {
+    "source_label": "celebrate_count",
+    "message": "收集到了连续3天的生日日期！",
+    "x_scale": 0,
+    "y_scale": 0,
+    "secondary_source_label": "nil"
+  },
+  "dig_bd_list_07_p": {
+    "source_label": "celebrate_count",
+    "message": "收集到了连续3天的生日日期！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_bd_list_08": {
+    "source_label": "celebrate_count",
+    "message": "收集到了连续7天的生日日期！",
+    "x_scale": 0,
+    "y_scale": 0,
+    "secondary_source_label": "nil"
+  },
+  "dig_bd_list_08_p": {
+    "source_label": "celebrate_count",
+    "message": "收集到了连续7天的生日日期！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_bd_list_09": {
+    "source_label": "celebrate_count",
+    "message": "1月份生日日期全部集齐啦！",
+    "x_scale": 0,
+    "y_scale": 0,
+    "secondary_source_label": "nil"
+  },
+  "dig_bd_list_09_p": {
+    "source_label": "celebrate_count",
+    "message": "1月份生日日期全部集齐啦！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_bd_list_10": {
+    "source_label": "celebrate_count",
+    "message": "2月份生日日期全部集齐啦！",
+    "x_scale": 0,
+    "y_scale": 0,
+    "secondary_source_label": "nil"
+  },
+  "dig_bd_list_10_p": {
+    "source_label": "celebrate_count",
+    "message": "2月份生日日期全部集齐啦！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_bd_list_11": {
+    "source_label": "celebrate_count",
+    "message": "3月份生日日期全部集齐啦！",
+    "x_scale": 0,
+    "y_scale": 0,
+    "secondary_source_label": "nil"
+  },
+  "dig_bd_list_11_p": {
+    "source_label": "celebrate_count",
+    "message": "3月份生日日期全部集齐啦！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_bd_list_12": {
+    "source_label": "celebrate_count",
+    "message": "4月份生日日期全部集齐啦！",
+    "x_scale": 0,
+    "y_scale": 0,
+    "secondary_source_label": "nil"
+  },
+  "dig_bd_list_12_p": {
+    "source_label": "celebrate_count",
+    "message": "4月份生日日期全部集齐啦！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_bd_list_13": {
+    "source_label": "celebrate_count",
+    "message": "5月份生日日期全部集齐啦！",
+    "x_scale": 0,
+    "y_scale": 0,
+    "secondary_source_label": "nil"
+  },
+  "dig_bd_list_13_p": {
+    "source_label": "celebrate_count",
+    "message": "5月份生日日期全部集齐啦！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_bd_list_14": {
+    "source_label": "celebrate_count",
+    "message": "6月份生日日期全部集齐啦！",
+    "x_scale": 0,
+    "y_scale": 0,
+    "secondary_source_label": "nil"
+  },
+  "dig_bd_list_14_p": {
+    "source_label": "celebrate_count",
+    "message": "6月份生日日期全部集齐啦！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_bd_list_15": {
+    "source_label": "celebrate_count",
+    "message": "7月份生日日期全部集齐啦！",
+    "x_scale": 0,
+    "y_scale": 0,
+    "secondary_source_label": "nil"
+  },
+  "dig_bd_list_15_p": {
+    "source_label": "celebrate_count",
+    "message": "7月份生日日期全部集齐啦！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_bd_list_16": {
+    "source_label": "celebrate_count",
+    "message": "8月份生日日期全部集齐啦！",
+    "x_scale": 0,
+    "y_scale": 0,
+    "secondary_source_label": "nil"
+  },
+  "dig_bd_list_16_p": {
+    "source_label": "celebrate_count",
+    "message": "8月份生日日期全部集齐啦！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_bd_list_17": {
+    "source_label": "celebrate_count",
+    "message": "9月份生日日期全部集齐啦！",
+    "x_scale": 0,
+    "y_scale": 0,
+    "secondary_source_label": "nil"
+  },
+  "dig_bd_list_17_p": {
+    "source_label": "celebrate_count",
+    "message": "9月份生日日期全部集齐啦！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_bd_list_18": {
+    "source_label": "celebrate_count",
+    "message": "10月份生日日期全部集齐啦！",
+    "x_scale": 0,
+    "y_scale": 0,
+    "secondary_source_label": "nil"
+  },
+  "dig_bd_list_18_p": {
+    "source_label": "celebrate_count",
+    "message": "10月份生日日期全部集齐啦！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_bd_list_19": {
+    "source_label": "celebrate_count",
+    "message": "11月份生日日期全部集齐啦！",
+    "x_scale": 0,
+    "y_scale": 0,
+    "secondary_source_label": "nil"
+  },
+  "dig_bd_list_19_p": {
+    "source_label": "celebrate_count",
+    "message": "11月份生日日期全部集齐啦！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_bd_list_20": {
+    "source_label": "celebrate_count",
+    "message": "12月份生日日期全部集齐啦！",
+    "x_scale": 0,
+    "y_scale": 0,
+    "secondary_source_label": "nil"
+  },
+  "dig_bd_list_20_p": {
+    "source_label": "celebrate_count",
+    "message": "12月份生日日期全部集齐啦！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_bd_list_21": {
+    "source_label": "celebrate_count",
+    "message": "收集到和自己同一天生日的人啦！",
+    "x_scale": 0,
+    "y_scale": 0,
+    "secondary_source_label": "nil"
+  },
+  "dig_bd_list_21_p": {
+    "source_label": "celebrate_count",
+    "message": "收集到和自己同一天生日的人啦！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dig_bd_list_22": {
+    "source_label": "celebrate_count",
+    "message": "已收集到2月29日生日日期！",
+    "x_scale": 0,
+    "y_scale": 0,
+    "secondary_source_label": "nil"
+  },
+  "dig_bd_list_22_p": {
+    "source_label": "celebrate_count",
+    "message": "已收集到2月29日生日日期！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "bd_repeat_time": {
+    "source_label": "map_area_num",
+    "message": "× [0]",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "map_num"
+  },
+  "bd_repeat_time_edge": {
+    "source_label": "map_area_num",
+    "message": "× [0]",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "map_num_back"
+  }
+}

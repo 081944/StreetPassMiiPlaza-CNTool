@@ -1,0 +1,5308 @@
+{
+    "telop_style": {
+        "source_label": "presen_telop",
+        "message": "nil",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "presen_telop_interpolate"
+    },
+    "telop_style_sdw": {
+        "source_label": "presen_telop",
+        "message": "nil",
+        "x_scale": 1,
+        "y_scale": "nil",
+        "secondary_source_label": "presen_telop_sdw_interpolate"
+    },
+    "message_style": {
+        "source_label": "presen_message",
+        "message": "nil",
+        "x_scale": 1,
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "nil": {
+        "source_label": "nil",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_cmn_start_000": {
+        "source_label": "std_black_mid",
+        "message": "欢迎光临～！\r\n[MII_NAME]！",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_cmn_start_first": {
+        "source_label": "std_black_mid",
+        "message": "初次见面！",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_cmn_start_own": {
+        "source_label": "std_black_mid",
+        "message": "一直以来\r\n非常感谢～",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_cmn_start_last1": {
+        "source_label": "std_black_mid",
+        "message": "一直以来真的\r\n非常感谢～",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_cmn_start_010": {
+        "source_label": "std_black_mid",
+        "message": "在这里",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_cmn_start_020": {
+        "source_label": "std_black_mid",
+        "message": "使用任天堂eShop的\r\n余额的话！",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_cmn_start_030": {
+        "source_label": "std_black_mid",
+        "message": "就能买到\r\n[GAME_TITLE]！",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_cmn_start_031_sale": {
+        "source_label": "std_black_mid",
+        "message": "然后…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_cmn_start_032_sale": {
+        "source_label": "std_black_mid",
+        "message": "…是这样的哦",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_cmn_start_033_sale": {
+        "source_label": "std_black_mid",
+        "message": "宣传单在这里",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_cmn_start_034_sale": {
+        "source_label": "std_black_mid",
+        "message": "请一定要看看哦",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_cmn_start_035_sale": {
+        "source_label": "std_black_mid",
+        "message": "关于[GAME_TITLE]\r\n其实是…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_cmn_start_035_saleP": {
+        "source_label": "std_black_mid",
+        "message": "关于[GAME_TITLE]\r\n其实是…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_cmn_start_040": {
+        "source_label": "std_black_mid",
+        "message": "和瞬缘传说之类的一样",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_cmn_start_050": {
+        "source_label": "std_black_mid",
+        "message": "通过瞬缘或游戏币\r\n推进游戏进度的玩法！",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_cmn_Q0": {
+        "source_label": "std_black_mid",
+        "message": "要不要看看\r\n玩法介绍图片？",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_cmn_Q0_see": {
+        "source_label": "std_black_mid",
+        "message": "看看",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_cmn_Q0_buy": {
+        "source_label": "std_black_mid",
+        "message": "不看了直接买",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_cmn_Q0_leave": {
+        "source_label": "std_black_mid",
+        "message": "不看了",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_cmn_see_000": {
+        "source_label": "std_black_mid",
+        "message": "那么\r\n用这台平板…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_cmn_see_010": {
+        "source_label": "std_black_mid",
+        "message": "我来展示自己玩的时候\r\n拍的照片吧",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_cmn_buynow_000": {
+        "source_label": "std_black_mid",
+        "message": "咦…您不看介绍\r\n就直接买吗！？",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_cmn_buynow_010": {
+        "source_label": "std_black_mid",
+        "message": "非常感谢！！\r\n太开心了！！",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_cmn_leave_000": {
+        "source_label": "std_black_mid",
+        "message": "这样啊…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_cmn_leave_010": {
+        "source_label": "std_black_mid",
+        "message": "真遗憾",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_cmn_leave_020": {
+        "source_label": "std_black_mid",
+        "message": "…改变主意的话\r\n请再来哦！",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_cmn_Q1": {
+        "source_label": "std_black_mid",
+        "message": "觉得如何？",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_cmn_Q1_more": {
+        "source_label": "std_black_mid",
+        "message": "再介绍一些",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_cmn_Q1_buy": {
+        "source_label": "std_black_mid",
+        "message": "多少钱？",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_cmn_Q1_leave": {
+        "source_label": "std_black_mid",
+        "message": "不用了",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_cmn_Q_final_pre": {
+        "source_label": "std_black_mid",
+        "message": "然后…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_cmn_Q_final": {
+        "source_label": "std_black_mid",
+        "message": "觉得怎么样？",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_cmn_Q_final_buy": {
+        "source_label": "std_black_mid",
+        "message": "多少钱？",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_cmn_Q_final_leave": {
+        "source_label": "std_black_mid",
+        "message": "不用了",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_cmn_final_buy": {
+        "source_label": "std_black_mid",
+        "message": "好的！\r\n那么…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_sht_000": {
+        "source_label": "std_black_mid",
+        "message": "[GAME_TITLE]是…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_sht_010": {
+        "source_label": "std_black_mid",
+        "message": "成为宇宙警备队\r\nMii Force队长",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_sht_020": {
+        "source_label": "std_black_mid",
+        "message": "为了阻止宇宙盗贼\r\n黄金骷髅的野心",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_sht_030": {
+        "source_label": "std_black_mid",
+        "message": "与擦瞬缘的Mii合体后\r\n疯狂射击射击再射击",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_sht_040": {
+        "source_label": "std_black_mid",
+        "message": "守护瞬缘银河\r\n和平的游戏",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_sht_050": {
+        "source_label": "std_black_mid",
+        "message": "好的！",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_sht_060": {
+        "source_label": "std_black_mid",
+        "message": "说起来\r\n[MII_NAME]…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_sht_Q2": {
+        "source_label": "std_black_mid",
+        "message": "您知道什么是…\r\n射击游戏吗？",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_sht_Q2_yes": {
+        "source_label": "std_black_mid",
+        "message": "知道",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_sht_Q2_no": {
+        "source_label": "std_black_mid",
+        "message": "不太清楚",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_sht_yes2_000": {
+        "source_label": "std_black_mid",
+        "message": "这样啊！\r\n那解释起来方便了！",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_sht_no2_000": {
+        "source_label": "std_black_mid",
+        "message": "…不太清楚吗！",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_sht_no2_010": {
+        "source_label": "std_black_mid",
+        "message": "那么从基础开始说明！",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_sht_no2_020": {
+        "source_label": "std_black_mid",
+        "message": "所谓射击游戏！",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_sht_no2_030": {
+        "source_label": "std_black_mid",
+        "message": "就是不断射击射击再射击！\r\n破坏破坏再破坏！",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_sht_no2_040": {
+        "source_label": "std_black_mid",
+        "message": "…这样简单又爽快的游戏",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_sht_no2_050": {
+        "source_label": "std_black_mid",
+        "message": "然后！",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_sht_070": {
+        "source_label": "std_black_mid",
+        "message": "这个\r\n[GAME_TITLE]…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_sht_080_telop": {
+        "source_label": "presen_telop",
+        "message": "瞬缘次数越多！\r\n\r\n",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "presen_sht_090_telop": {
+        "source_label": "presen_telop",
+        "message": "瞬缘次数越多，就会变得越强",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "presen_sht_080": {
+        "source_label": "std_black_mid",
+        "message": "瞬缘次数越多!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_sht_090": {
+        "source_label": "std_black_mid",
+        "message": "自己变得越强! 是其特点",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_sht_100": {
+        "source_label": "std_black_mid",
+        "message": "只有[MII_NAME]的话是无法战斗的……",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_sht_110": {
+        "source_label": "std_black_mid",
+        "message": "与瞬缘的Mii合体的话!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_sht_120": {
+        "source_label": "std_black_mid",
+        "message": "能让别人帮你射击!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_sht_130": {
+        "source_label": "std_black_mid",
+        "message": "与两人瞬缘即可向两个方向射击",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_sht_140": {
+        "source_label": "std_black_mid",
+        "message": "与十人擦肩而过即可达到最强状态!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_sht_150": {
+        "source_label": "std_black_mid",
+        "message": "另外!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_sht_160": {
+        "source_label": "std_black_mid",
+        "message": "不仅进攻，防御也会变得更强!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_sht_170": {
+        "source_label": "std_black_mid",
+        "message": "一旦受到伤害……",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_sht_180": {
+        "source_label": "std_black_mid",
+        "message": "合体中的Mii会有一人退出战线",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_sht_190": {
+        "source_label": "std_black_mid",
+        "message": "也就是说!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_sht_200": {
+        "source_label": "std_black_mid",
+        "message": "合体得越多，就算受到再多伤害也没关系!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_sht_210": {
+        "source_label": "std_black_mid",
+        "message": "这就是一种玩法",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_sht_Q3": {
+        "source_label": "std_black_mid",
+        "message": "怎么样？",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_sht_Q3_more": {
+        "source_label": "std_black_mid",
+        "message": "再告诉我更多",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_sht_Q3_buy": {
+        "source_label": "std_black_mid",
+        "message": "多少钱？",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_sht_Q3_leave": {
+        "source_label": "std_black_mid",
+        "message": "不需要了",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_sht_220": {
+        "source_label": "std_black_mid",
+        "message": "那么，来介绍一下有哪些内容吧!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_sht_230": {
+        "source_label": "std_black_mid",
+        "message": "根据Mii的颜色不同，有12种武器!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_sht_240": {
+        "source_label": "std_black_mid",
+        "message": "还有这样的武器!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_sht_250": {
+        "source_label": "std_black_mid",
+        "message": "总共有10个以上的各种关卡!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_sht_260": {
+        "source_label": "std_black_mid",
+        "message": "还有这样的关卡!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_sht_270": {
+        "source_label": "std_black_mid",
+        "message": "而且，每个关卡都有BOSS!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_sht_280": {
+        "source_label": "std_black_mid",
+        "message": "BOSS!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_sht_290": {
+        "source_label": "std_black_mid",
+        "message": "还有通关后的模式……",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_sht_300": {
+        "source_label": "std_black_mid",
+        "message": "……就是这种感觉",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_flo_000": {
+        "source_label": "std_black_mid",
+        "message": " [GAME_TITLE]是……",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_flo_010": {
+        "source_label": "std_black_mid",
+        "message": "在花之街花卉镇的 [MII_NAME]的家里",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_flo_020": {
+        "source_label": "std_black_mid",
+        "message": "与花卉中心的孟德尔先生一起",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_flo_030": {
+        "source_label": "std_black_mid",
+        "message": "通过瞬缘而过来培养花朵、进行杂交",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_flo_040": {
+        "source_label": "std_black_mid",
+        "message": "这是一种旨在成为花卉大师并装饰庭院的游戏",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_flo_050": {
+        "source_label": "std_black_mid",
+        "message": "是的!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_flo_060": {
+        "source_label": "std_black_mid",
+        "message": "这个 [GAME_TITLE]是……",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_flo_070_telop": {
+        "source_label": "presen_telop",
+        "message": "瞬缘次数越多",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "presen_flo_080_telop": {
+        "source_label": "presen_telop",
+        "message": "瞬缘次数越多，花就成长越茁壮",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "presen_flo_070": {
+        "source_label": "std_black_mid",
+        "message": "瞬缘次数越多!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_flo_080": {
+        "source_label": "std_black_mid",
+        "message": "以花朵茁壮成长为特点!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_flo_090": {
+        "source_label": "std_black_mid",
+        "message": "也就是说!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_flo_100": {
+        "source_label": "std_black_mid",
+        "message": "从擦瞬缘的Mii那里",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_flo_110": {
+        "source_label": "std_black_mid",
+        "message": "得到的水分越多，长得就越茁壮!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_flo_120": {
+        "source_label": "std_black_mid",
+        "message": "然后……",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_flo_130": {
+        "source_label": "std_black_mid",
+        "message": "长大后会绽放出美丽的花朵!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_flo_Q2": {
+        "source_label": "std_black_mid",
+        "message": "你开始想养花了吗？",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_flo_Q2_yes": {
+        "source_label": "std_black_mid",
+        "message": "开始想养了",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_flo_Q2_no": {
+        "source_label": "std_black_mid",
+        "message": "还没",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_flo_yes2": {
+        "source_label": "std_black_mid",
+        "message": "是吗!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_flo_Q3": {
+        "source_label": "std_black_mid",
+        "message": "那么，购买之类的…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_flo_Q3_buy": {
+        "source_label": "std_black_mid",
+        "message": "多少钱？",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_flo_Q3_more": {
+        "source_label": "std_black_mid",
+        "message": "再告诉我更多",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_flo_no2_000": {
+        "source_label": "std_black_mid",
+        "message": "…对吧!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_flo_140": {
+        "source_label": "std_black_mid",
+        "message": "是的!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_flo_150": {
+        "source_label": "std_black_mid",
+        "message": "花开之后会结出种子，但是…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_flo_160": {
+        "source_label": "std_black_mid",
+        "message": "这个种子是!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_flo_170": {
+        "source_label": "std_black_mid",
+        "message": "[MII_NAME]的花与瞬缘的Mii的花",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_flo_180": {
+        "source_label": "std_black_mid",
+        "message": "交织在一起生成的!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_flo_190": {
+        "source_label": "std_black_mid",
+        "message": "所以…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_flo_200": {
+        "source_label": "std_black_mid",
+        "message": "根据对方的花\r\n会生成不同的种子!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_flo_210": {
+        "source_label": "std_black_mid",
+        "message": "会生成这种花的种子之类的",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_flo_220": {
+        "source_label": "std_black_mid",
+        "message": "这样的花",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_flo_230": {
+        "source_label": "std_black_mid",
+        "message": "可能会生成这种花的种子!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_flo_Q4": {
+        "source_label": "std_black_mid",
+        "message": "差不多开始想养了吗？",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_flo_Q4_yes": {
+        "source_label": "std_black_mid",
+        "message": "开始想养了",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_flo_Q4_no": {
+        "source_label": "std_black_mid",
+        "message": "还没呢",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_flo_yes4": {
+        "source_label": "std_black_mid",
+        "message": "是吗!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_flo_Q5": {
+        "source_label": "std_black_mid",
+        "message": "那么，购买之类的…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_flo_Q5_buy": {
+        "source_label": "std_black_mid",
+        "message": "多少钱？",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_flo_Q5_more": {
+        "source_label": "std_black_mid",
+        "message": "再告诉我更多",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_flo_no4": {
+        "source_label": "std_black_mid",
+        "message": "…吗!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_flo_Q6": {
+        "source_label": "std_black_mid",
+        "message": "不过，除了养花\r\n还有其他玩法哦!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_flo_Q6_more": {
+        "source_label": "std_black_mid",
+        "message": "告诉我",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_flo_Q6_leave": {
+        "source_label": "std_black_mid",
+        "message": "不用了",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_flo_240": {
+        "source_label": "std_black_mid",
+        "message": "那么，简单介绍一下其他内容!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_flo_250": {
+        "source_label": "std_black_mid",
+        "message": "填满花册，成为花卉大师之类的!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_flo_260": {
+        "source_label": "std_black_mid",
+        "message": "和花卉大师完全不一样…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_flo_270": {
+        "source_label": "std_black_mid",
+        "message": "把培养出的花装饰在庭院里之类的!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_flo_280": {
+        "source_label": "std_black_mid",
+        "message": "去花卉中心之类的!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_flo_290": {
+        "source_label": "std_black_mid",
+        "message": "从孟德尔那里接任务之类的!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_flo_300": {
+        "source_label": "std_black_mid",
+        "message": "买装饰品\r\n让庭院变得华丽之类的!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_flo_310": {
+        "source_label": "std_black_mid",
+        "message": "试着买个新庭院之类的!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_flo_320": {
+        "source_label": "std_black_mid",
+        "message": "……还有，除了养花\r\n还有各种玩法",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_pzd_000": {
+        "source_label": "std_black_mid",
+        "message": "[GAME_TITLE]是…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_pzd_010": {
+        "source_label": "std_black_mid",
+        "message": "成为探险鬼屋的名侦探",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_pzd_020": {
+        "source_label": "std_black_mid",
+        "message": "追踪助手希拉·贝尔",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_pzd_030": {
+        "source_label": "std_black_mid",
+        "message": "组合拼图碎片、锻造武器之类的",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_pzd_040": {
+        "source_label": "std_black_mid",
+        "message": "打倒鬼魂\r\n目标是鬼屋的最顶层的游戏",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_pzd_050": {
+        "source_label": "std_black_mid",
+        "message": "是的!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_pzd_060": {
+        "source_label": "std_black_mid",
+        "message": "这个 [GAME_TITLE]是…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_pzd_070_telop": {
+        "source_label": "presen_telop",
+        "message": "收集碎片",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "presen_pzd_080_telop": {
+        "source_label": "presen_telop",
+        "message": "收集碎片\r\n打倒鬼魂",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "presen_pzd_070": {
+        "source_label": "std_black_mid",
+        "message": "收集碎片!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_pzd_080": {
+        "source_label": "std_black_mid",
+        "message": "打倒鬼魂!\r\n是其特点",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_pzd_090": {
+        "source_label": "std_black_mid",
+        "message": "……诶？",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_pzd_Q2": {
+        "source_label": "std_black_mid",
+        "message": "听说过吗？",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_pzd_Q2_yes": {
+        "source_label": "std_black_mid",
+        "message": "可能有",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_pzd_Q2_no": {
+        "source_label": "std_black_mid",
+        "message": "没有",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_pzd_yes2_000": {
+        "source_label": "std_black_mid",
+        "message": "确实!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_pzd_yes2_010": {
+        "source_label": "std_black_mid",
+        "message": "不过\r\n与拼图收集之旅和瞬缘传说相比",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_pzd_yes2_020": {
+        "source_label": "std_black_mid",
+        "message": "玩法其实完全不同哦～",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_pzd_no2_000": {
+        "source_label": "std_black_mid",
+        "message": "是吗!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_pzd_100": {
+        "source_label": "std_black_mid",
+        "message": "从瞬缘的Mii那里得到的碎片…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_pzd_110": {
+        "source_label": "std_black_mid",
+        "message": "放在这座没有任何门的馆中",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_pzd_120": {
+        "source_label": "std_black_mid",
+        "message": "会生成门，变成走廊",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_pzd_130": {
+        "source_label": "std_black_mid",
+        "message": "不断通过瞬缘获得碎片",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_pzd_140": {
+        "source_label": "std_black_mid",
+        "message": "不断生成走廊",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_pzd_150": {
+        "source_label": "std_black_mid",
+        "message": "找到楼梯并登上去\r\n即可通关该楼层!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_pzd_160": {
+        "source_label": "std_black_mid",
+        "message": "另外!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_pzd_170": {
+        "source_label": "std_black_mid",
+        "message": "如果能巧妙地把相同颜色的碎片\r\n凝聚在一起…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_pzd_180": {
+        "source_label": "std_black_mid",
+        "message": "走廊会粘连在一起\r\n变成房间",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_pzd_190": {
+        "source_label": "std_black_mid",
+        "message": "会出现宝箱之类的东西!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_pzd_200": {
+        "source_label": "std_black_mid",
+        "message": "有点像谜题",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_pzd_Q3": {
+        "source_label": "std_black_mid",
+        "message": "你喜欢谜题吗？",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_pzd_Q3_yes": {
+        "source_label": "std_black_mid",
+        "message": "喜欢",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_pzd_yes3": {
+        "source_label": "std_black_mid",
+        "message": "你喜欢吗!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_pzd_Q3_no": {
+        "source_label": "std_black_mid",
+        "message": "不太喜欢",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_pzd_Q4": {
+        "source_label": "std_black_mid",
+        "message": "那么，既然如此\r\n不如考虑购买之类的…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_pzd_Q4_buy": {
+        "source_label": "std_black_mid",
+        "message": "多少钱？",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_pzd_Q4_more": {
+        "source_label": "std_black_mid",
+        "message": "还想听",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_pzd_no3": {
+        "source_label": "std_black_mid",
+        "message": "…也不是吗!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_pzd_Q5": {
+        "source_label": "std_black_mid",
+        "message": "不过\r\n也有不太像谜题的部分哦～",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_pzd_Q5_more": {
+        "source_label": "std_black_mid",
+        "message": "告诉我",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_pzd_Q5_buy": {
+        "source_label": "std_black_mid",
+        "message": "多少钱？",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_pzd_Q5_leave": {
+        "source_label": "std_black_mid",
+        "message": "不用了",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_pzd_210": {
+        "source_label": "std_black_mid",
+        "message": "是的!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_pzd_220": {
+        "source_label": "std_black_mid",
+        "message": "那么，一并介绍一下\r\n不太像谜题的部分!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_pzd_230": {
+        "source_label": "std_black_mid",
+        "message": "与鬼魂的战斗!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_pzd_240": {
+        "source_label": "std_black_mid",
+        "message": "把握好时机射击! \r\n把握好时机防守!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_pzd_250": {
+        "source_label": "std_black_mid",
+        "message": "武器升级!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_pzd_260": {
+        "source_label": "std_black_mid",
+        "message": "合成各种各样的武器!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_pzd_270": {
+        "source_label": "std_black_mid",
+        "message": "与瞬缘的Mii组成搭档!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_pzd_280": {
+        "source_label": "std_black_mid",
+        "message": "这座馆的谜团究竟是什么…？ \r\n最顶层究竟有什么…？",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_pzd_290": {
+        "source_label": "std_black_mid",
+        "message": "就是这种感觉",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_btl_000": {
+        "source_label": "std_black_mid",
+        "message": "[GAME_TITLE]是…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_btl_010": {
+        "source_label": "std_black_mid",
+        "message": "成为边境国家的国王",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_btl_020": {
+        "source_label": "std_black_mid",
+        "message": "与管家的老爷爷一起",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_btl_030": {
+        "source_label": "std_black_mid",
+        "message": "通过瞬缘收集士兵并进行对战",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_btl_040": {
+        "source_label": "std_black_mid",
+        "message": "是一款以统一天下为目标的游戏",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_btl_050": {
+        "source_label": "std_black_mid",
+        "message": "是的!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_btl_060": {
+        "source_label": "std_black_mid",
+        "message": "这个 [GAME_TITLE]是…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_btl_070_telop": {
+        "source_label": "presen_telop",
+        "message": "瞬缘次数越多",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "presen_btl_080_telop": {
+        "source_label": "presen_telop",
+        "message": "瞬缘次数越多，士兵数量越多",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "presen_btl_070": {
+        "source_label": "std_black_mid",
+        "message": "瞬缘次数越多!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_btl_080": {
+        "source_label": "std_black_mid",
+        "message": "士兵数量越多为特点!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_btl_090": {
+        "source_label": "std_black_mid",
+        "message": "啊，难道是…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_btl_Q2": {
+        "source_label": "std_black_mid",
+        "message": "你以为与10人瞬缘就会增加10人吗？",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_btl_Q2_yes": {
+        "source_label": "std_black_mid",
+        "message": "我想到了",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_btl_Q2_no": {
+        "source_label": "std_black_mid",
+        "message": "我没这么想",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_btl_yes2_000": {
+        "source_label": "std_black_mid",
+        "message": "可惜，不是这样的哦～",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_btl_no2_000": {
+        "source_label": "std_black_mid",
+        "message": "[MII_NAME]真是精明呢～",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_btl_100_telop": {
+        "source_label": "presen_telop",
+        "message": "增加的人数是",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "presen_btl_110_telop": {
+        "source_label": "presen_telop",
+        "message": "增加的人数是\r\n对方广场的人数",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "presen_btl_100": {
+        "source_label": "std_black_mid",
+        "message": "增加的人数是…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_btl_110": {
+        "source_label": "std_black_mid",
+        "message": "就是对方广场的人数",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_btl_120": {
+        "source_label": "std_black_mid",
+        "message": "也就是说…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_btl_130": {
+        "source_label": "std_black_mid",
+        "message": "只要与广场上凑满100人的Mii瞬缘",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_btl_140": {
+        "source_label": "std_black_mid",
+        "message": "[MII_NAME]军就会增加100人呢!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_btl_150": {
+        "source_label": "std_black_mid",
+        "message": "如果是凑满1000人的人\r\n就会增加1000人呢!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_btl_160": {
+        "source_label": "std_black_mid",
+        "message": "所以…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_btl_170": {
+        "source_label": "std_black_mid",
+        "message": "和什么样的人瞬缘，这才是关键!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_btl_180": {
+        "source_label": "std_black_mid",
+        "message": "此外!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_btl_190": {
+        "source_label": "std_black_mid",
+        "message": "[GAME_TITLE]与正在游玩的人的Mii\r\n瞬缘的话…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_btl_200": {
+        "source_label": "std_black_mid",
+        "message": "就能展开对战!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_btl_210": {
+        "source_label": "std_black_mid",
+        "message": "获胜时可以获得士兵!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_btl_220": {
+        "source_label": "std_black_mid",
+        "message": "输掉的话\r\n士兵会稍微逃走哦…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_btl_230": {
+        "source_label": "std_black_mid",
+        "message": "和那样增加起来的士兵一起!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_btl_240": {
+        "source_label": "std_black_mid",
+        "message": "进军出发!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_btl_Q3": {
+        "source_label": "std_black_mid",
+        "message": "……怎么样？",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_btl_Q3_more": {
+        "source_label": "std_black_mid",
+        "message": "再告诉我更多",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_btl_Q3_buy": {
+        "source_label": "std_black_mid",
+        "message": "多少钱？",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_btl_Q3_leave": {
+        "source_label": "std_black_mid",
+        "message": "不用了",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_btl_250": {
+        "source_label": "std_black_mid",
+        "message": "那么，把剩下的内容一起介绍一下吧!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_btl_260": {
+        "source_label": "std_black_mid",
+        "message": "观察敌人状况\r\n组建部队!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_btl_270": {
+        "source_label": "std_black_mid",
+        "message": "考虑相性\r\n选择部队!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_btl_280": {
+        "source_label": "std_black_mid",
+        "message": "侦察敌人!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_btl_290": {
+        "source_label": "std_black_mid",
+        "message": "扩建城堡!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_btl_300": {
+        "source_label": "std_black_mid",
+        "message": "与强敌之战!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_btl_310": {
+        "source_label": "std_black_mid",
+        "message": "究竟能统一全20个国家吗？",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_btl_315": {
+        "source_label": "std_black_mid",
+        "message": "而且，士兵最多能增加到几万人呢？",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_btl_320": {
+        "source_label": "std_black_mid",
+        "message": "就是这种感觉",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_fsh_000": {
+        "source_label": "std_black_mid",
+        "message": "[GAME_TITLE]是…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_fsh_010": {
+        "source_label": "std_black_mid",
+        "message": "成为拜访斯雷奇加群岛的钓鱼人",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_fsh_020": {
+        "source_label": "std_black_mid",
+        "message": "在大自然中悠闲地",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_fsh_030": {
+        "source_label": "std_black_mid",
+        "message": "与瞬缘的Mii一起钓\r\n各种各样的鱼之类的",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_fsh_040": {
+        "source_label": "std_black_mid",
+        "message": "是一款挑战从未有人钓过的\r\n幻影鱼的游戏",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_fsh_050": {
+        "source_label": "std_black_mid",
+        "message": "是的!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_fsh_060": {
+        "source_label": "std_black_mid",
+        "message": "话说，[MII_NAME]呢…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_fsh_Q2": {
+        "source_label": "std_black_mid",
+        "message": "钓鱼……\r\n有过这种经历吗？",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_fsh_Q2_yes": {
+        "source_label": "std_black_mid",
+        "message": "有过",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_fsh_Q2_no": {
+        "source_label": "std_black_mid",
+        "message": "没有",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_fsh_070": {
+        "source_label": "std_black_mid",
+        "message": "是吗! 那么，话就快点!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_fsh_080": {
+        "source_label": "std_black_mid",
+        "message": "没有吗!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_fsh_090": {
+        "source_label": "std_black_mid",
+        "message": "那么，从基础开始吧!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_fsh_100": {
+        "source_label": "std_black_mid",
+        "message": "实际的钓鱼和[GAME_TITLE]都…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_fsh_110": {
+        "source_label": "std_black_mid",
+        "message": "用钓竿和饵料捕捉鱼!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_fsh_120": {
+        "source_label": "std_black_mid",
+        "message": "首先，把这个饵料挂在\r\n钓竿尖端的钩子上…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_fsh_130": {
+        "source_label": "std_black_mid",
+        "message": "扔进水面，等待鱼上钩",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_fsh_140": {
+        "source_label": "std_black_mid",
+        "message": "啊，感觉到了!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_fsh_150": {
+        "source_label": "std_black_mid",
+        "message": "钓到了!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_fsh_160": {
+        "source_label": "std_black_mid",
+        "message": "大致就是这种感觉!",
+        "x_scale": "nil",
+        "y_scale": 0,
+        "secondary_source_label": "nil"
+    },
+    "presen_fsh_170": {
+        "source_label": "std_black_mid",
+        "message": "那么!",
+        "x_scale": "nil",
+        "y_scale": 0,
+        "secondary_source_label": "nil"
+    },
+    "presen_fsh_180": {
+        "source_label": "std_black_mid",
+        "message": "这个 [GAME_TITLE]是…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_fsh_190_telop": {
+        "source_label": "presen_telop",
+        "message": "瞬缘次数越多",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "presen_fsh_200_telop": {
+        "source_label": "presen_telop",
+        "message": "瞬缘次数越多，鱼就能钓上来越多",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "presen_fsh_190": {
+        "source_label": "std_black_mid",
+        "message": "瞬缘次数越多!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_fsh_200": {
+        "source_label": "std_black_mid",
+        "message": "能钓到鱼越多! 是其特点",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_fsh_210": {
+        "source_label": "std_black_mid",
+        "message": "其实…",
+        "x_scale": "nil",
+        "y_scale": 0,
+        "secondary_source_label": "nil"
+    },
+    "presen_fsh_220": {
+        "source_label": "std_black_mid",
+        "message": "饵料是从瞬缘的Mii那里获得的",
+        "x_scale": "nil",
+        "y_scale": 0,
+        "secondary_source_label": "nil"
+    },
+    "presen_fsh_230": {
+        "source_label": "std_black_mid",
+        "message": "所以…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_fsh_240": {
+        "source_label": "std_black_mid",
+        "message": "瞬缘次数越多，获得饵料越多…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_fsh_250": {
+        "source_label": "std_black_mid",
+        "message": "多钓鱼吧!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_fsh_260": {
+        "source_label": "std_black_mid",
+        "message": "因为斯雷奇加群岛有很多钓鱼场…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_fsh_270": {
+        "source_label": "std_black_mid",
+        "message": "除了鱼\r\n还能钓到各种各样的东西哦!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_fsh_280": {
+        "source_label": "std_black_mid",
+        "message": "不过，有时也会钓到垃圾哦…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_fsh_290": {
+        "source_label": "std_black_mid",
+        "message": "然后…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_fsh_300": {
+        "source_label": "std_black_mid",
+        "message": "瞬缘次数越多\r\n不仅会获得饵料\r\n还有其他好处!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_fsh_310": {
+        "source_label": "std_black_mid",
+        "message": "凭一个人的力量\r\n很难钓到的大鱼…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_fsh_320": {
+        "source_label": "std_black_mid",
+        "message": "大家齐心协力就能钓上来!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_fsh_330": {
+        "source_label": "std_black_mid",
+        "message": "甚至连被称为\r\n幻影鱼的巨大鱼也…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_fsh_340": {
+        "source_label": "std_black_mid",
+        "message": "只要齐心协力\r\n也许就能钓上来呢",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_fsh_Q3": {
+        "source_label": "std_black_mid",
+        "message": "怎么样？",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_fsh_Q3_more": {
+        "source_label": "std_black_mid",
+        "message": "再告诉我更多",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_fsh_Q3_buy": {
+        "source_label": "std_black_mid",
+        "message": "多少钱？",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_fsh_Q3_leave": {
+        "source_label": "std_black_mid",
+        "message": "不用了",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_fsh_350": {
+        "source_label": "std_black_mid",
+        "message": "那么，也介绍一下\r\n钓鱼方式以外的内容吧!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_fsh_360": {
+        "source_label": "std_black_mid",
+        "message": "把钓到的鱼放进水族箱里…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_fsh_370": {
+        "source_label": "std_black_mid",
+        "message": "像水族馆那样展示给其他Mii看!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_fsh_380": {
+        "source_label": "std_black_mid",
+        "message": "强化钓竿!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_fsh_390": {
+        "source_label": "std_black_mid",
+        "message": "还能钓到宝箱!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_fsh_400": {
+        "source_label": "std_black_mid",
+        "message": "从瞬缘的Mii转移到另一位Mii…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_fsh_410": {
+        "source_label": "std_black_mid",
+        "message": "据说还有奇怪的鱼哦",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_fsh_420": {
+        "source_label": "std_black_mid",
+        "message": "在这样的斯雷奇加群岛钓鱼生活中!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_fsh_430": {
+        "source_label": "std_black_mid",
+        "message": "那被谜团包围的幻影鱼…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_fsh_440": {
+        "source_label": "std_black_mid",
+        "message": "[MII_NAME]会不会钓到呢!?",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_fsh_450": {
+        "source_label": "std_black_mid",
+        "message": "……就是这种感觉",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_zmb_000": {
+        "source_label": "std_black_mid",
+        "message": "[GAME_TITLE]是…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_zmb_010": {
+        "source_label": "std_black_mid",
+        "message": "为了拯救世界免受突然出现的僵尸侵害",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_zmb_020": {
+        "source_label": "std_black_mid",
+        "message": "与斯卡拉博士合作",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_zmb_030": {
+        "source_label": "std_black_mid",
+        "message": "用瞬缘的Mii的兴趣工具",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_zmb_040": {
+        "source_label": "std_black_mid",
+        "message": "是一款砍打僵尸\r\n痛快地击败僵尸的游戏",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_zmb_050": {
+        "source_label": "std_black_mid",
+        "message": "是的!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_zmb_060": {
+        "source_label": "std_black_mid",
+        "message": "话说，[MII_NAME]呢…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_zmb_070": {
+        "source_label": "std_black_mid",
+        "message": "设定了兴趣爱好吗？",
+        "x_scale": "nil",
+        "y_scale": 0,
+        "secondary_source_label": "nil"
+    },
+    "presen_zmb_080": {
+        "source_label": "std_black_mid",
+        "message": "可以在Mii的设置里的个人资料编辑中进行哦!",
+        "x_scale": "nil",
+        "y_scale": 0,
+        "secondary_source_label": "nil"
+    },
+    "presen_zmb_090": {
+        "source_label": "std_black_mid",
+        "message": "那么…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_zmb_100": {
+        "source_label": "std_black_mid",
+        "message": "之所以问那个，是因为!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_zmb_110": {
+        "source_label": "std_black_mid",
+        "message": "[GAME_TITLE]在…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_zmb_120": {
+        "source_label": "std_black_mid",
+        "message": "用瞬缘的Mii的“兴趣”道具！",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_zmb_130": {
+        "source_label": "std_black_mid",
+        "message": "与僵尸战斗！",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_zmb_140": {
+        "source_label": "std_black_mid",
+        "message": "与“料理”为兴趣的Mii瞬缘的话，就是平底锅…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_zmb_150": {
+        "source_label": "std_black_mid",
+        "message": "如果是“y音乐”的话\r\n就是收录机！",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_zmb_160": {
+        "source_label": "std_black_mid",
+        "message": "如果是“相机”的话\r\n就是相机！",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_zmb_161": {
+        "source_label": "std_black_mid",
+        "message": "用各种各样的兴趣道具战斗！",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_zmb_170": {
+        "source_label": "std_black_mid",
+        "message": "而且 [GAME_TITLE]是…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_zmb_180_telop": {
+        "source_label": "presen_telop",
+        "message": "瞬缘次数越多",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "presen_zmb_190_telop": {
+        "source_label": "presen_telop",
+        "message": "瞬缘次数越多\r\n道具就会增加",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "presen_zmb_180": {
+        "source_label": "std_black_mid",
+        "message": "瞬缘次数越多!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_zmb_190": {
+        "source_label": "std_black_mid",
+        "message": "以兴趣道具增加为特点!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_zmb_200": {
+        "source_label": "std_black_mid",
+        "message": "得到很多道具的话\r\n就能根据情况选择!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_zmb_210": {
+        "source_label": "std_black_mid",
+        "message": "另外!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_zmb_220": {
+        "source_label": "std_black_mid",
+        "message": "道具多的话，防御也会更强!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_zmb_230": {
+        "source_label": "std_black_mid",
+        "message": "被僵尸攻击的话，会失去一个道具…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_zmb_240": {
+        "source_label": "std_black_mid",
+        "message": "换句话说!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_zmb_250": {
+        "source_label": "std_black_mid",
+        "message": "道具多的话\r\n稍微受点伤也没关系!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_zmb_260": {
+        "source_label": "std_black_mid",
+        "message": "多次瞬缘就会安心呢!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_zmb_261": {
+        "source_label": "std_black_mid",
+        "message": "还有其他的…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_zmb_Q2": {
+        "source_label": "std_black_mid",
+        "message": "竟然！还有绝招哦!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_zmb_Q2_more": {
+        "source_label": "std_black_mid",
+        "message": "告诉我",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_zmb_Q2_buy": {
+        "source_label": "std_black_mid",
+        "message": "多少钱？",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_zmb_Q2_leave": {
+        "source_label": "std_black_mid",
+        "message": "不用了",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_zmb_270": {
+        "source_label": "std_black_mid",
+        "message": "钓起巨鱼攻击僵尸!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_zmb_280": {
+        "source_label": "std_black_mid",
+        "message": "用召唤巴士进行攻击!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_zmb_290": {
+        "source_label": "std_black_mid",
+        "message": "这是…用舞蹈进行攻击!?",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_zmb_300": {
+        "source_label": "std_black_mid",
+        "message": "什么都行呢!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_zmb_Q3": {
+        "source_label": "std_black_mid",
+        "message": "……怎么样？",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_zmb_Q3_more": {
+        "source_label": "std_black_mid",
+        "message": "再告诉我更多",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_zmb_Q3_buy": {
+        "source_label": "std_black_mid",
+        "message": "多少钱？",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_zmb_Q3_leave": {
+        "source_label": "std_black_mid",
+        "message": "不用了",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_zmb_310": {
+        "source_label": "std_black_mid",
+        "message": "除了痛打僵尸之外\r\n还有其他玩法!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_zmb_320": {
+        "source_label": "std_black_mid",
+        "message": "守护医院之类的!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_zmb_330": {
+        "source_label": "std_black_mid",
+        "message": "担任保镖之类的!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_zmb_340": {
+        "source_label": "std_black_mid",
+        "message": "试着变成僵尸之类的!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_zmb_350": {
+        "source_label": "std_black_mid",
+        "message": "啊，这是指我变成僵尸的时候呢",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_zmb_360": {
+        "source_label": "std_black_mid",
+        "message": "……吓人吗？",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_zmb_370": {
+        "source_label": "std_black_mid",
+        "message": "其实，在其他人的 [GAME_TITLE]中…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_zmb_380": {
+        "source_label": "std_black_mid",
+        "message": "就可以以僵尸的身份这样登场",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_zmb_390": {
+        "source_label": "std_black_mid",
+        "message": "当然，不变成僵尸也是可以的哦!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_zmb_400": {
+        "source_label": "std_black_mid",
+        "message": "除此之外还有…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_zmb_410": {
+        "source_label": "std_black_mid",
+        "message": "从火中逃脱!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_zmb_420": {
+        "source_label": "std_black_mid",
+        "message": "与巨型Boss的对决!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_zmb_430": {
+        "source_label": "std_black_mid",
+        "message": "克服各种困难…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_zmb_440": {
+        "source_label": "std_black_mid",
+        "message": "能从僵尸手中拯救世界吗？",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_zmb_450": {
+        "source_label": "std_black_mid",
+        "message": "……就是这种感觉",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium_010": {
+        "source_label": "std_black_mid",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium_020": {
+        "source_label": "std_black_mid",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium_030": {
+        "source_label": "std_black_mid",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium_040": {
+        "source_label": "std_black_mid",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium_Q0_see": {
+        "source_label": "std_black_mid",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium_Q0_buy": {
+        "source_label": "std_black_mid",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium_Q0_leave": {
+        "source_label": "std_black_mid",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium_buynow_000": {
+        "source_label": "std_black_mid",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium_buynow_010": {
+        "source_label": "std_black_mid",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium_buynow_020": {
+        "source_label": "std_black_mid",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium_050": {
+        "source_label": "std_black_mid",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium_051": {
+        "source_label": "std_black_mid",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium_052": {
+        "source_label": "std_black_mid",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium_053": {
+        "source_label": "std_black_mid",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium_054": {
+        "source_label": "std_black_mid",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium_055": {
+        "source_label": "std_black_mid",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium_060": {
+        "source_label": "std_black_mid",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium_080": {
+        "source_label": "std_black_mid",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium_090": {
+        "source_label": "std_black_mid",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium_100": {
+        "source_label": "std_black_mid",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium_110": {
+        "source_label": "std_black_mid",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium_120": {
+        "source_label": "std_black_mid",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium_125": {
+        "source_label": "std_black_mid",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium_130": {
+        "source_label": "std_black_mid",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium_131": {
+        "source_label": "std_black_mid",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium_132": {
+        "source_label": "std_black_mid",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium_Q1": {
+        "source_label": "std_black_mid",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium_Q1_see": {
+        "source_label": "std_black_mid",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium_Q1_buy": {
+        "source_label": "std_black_mid",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium_Q1_leave": {
+        "source_label": "std_black_mid",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium_135": {
+        "source_label": "std_black_mid",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium_140": {
+        "source_label": "std_black_mid",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium_145": {
+        "source_label": "std_black_mid",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium_150": {
+        "source_label": "std_black_mid",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium_160": {
+        "source_label": "std_black_mid",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium_170": {
+        "source_label": "std_black_mid",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium_180": {
+        "source_label": "std_black_mid",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium_190": {
+        "source_label": "std_black_mid",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium_200": {
+        "source_label": "std_black_mid",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium_201": {
+        "source_label": "std_black_mid",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium_Q2": {
+        "source_label": "std_black_mid",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium_Q2_see": {
+        "source_label": "std_black_mid",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium_Q2_buy": {
+        "source_label": "std_black_mid",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium_Q2_leave": {
+        "source_label": "std_black_mid",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium_210": {
+        "source_label": "std_black_mid",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium_220": {
+        "source_label": "std_black_mid",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium_225": {
+        "source_label": "std_black_mid",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium_230": {
+        "source_label": "std_black_mid",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium_240": {
+        "source_label": "std_black_mid",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium_Q3": {
+        "source_label": "std_black_mid",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium_Q3_see": {
+        "source_label": "std_black_mid",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium_Q3_buy": {
+        "source_label": "std_black_mid",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium_Q3_leave": {
+        "source_label": "std_black_mid",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium_250": {
+        "source_label": "std_black_mid",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium_255": {
+        "source_label": "std_black_mid",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium_260": {
+        "source_label": "std_black_mid",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium_270": {
+        "source_label": "std_black_mid",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium_280": {
+        "source_label": "std_black_mid",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium_Q_final": {
+        "source_label": "std_black_mid",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_010": {
+        "source_label": "std_black_mid",
+        "message": "欢迎光临～! [MII_NAME]先生!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_020": {
+        "source_label": "std_black_mid",
+        "message": "[GAME_TITLE]是…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_030": {
+        "source_label": "std_black_mid",
+        "message": "瞬缘的Mii广场会变得更加有趣!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_Q0": {
+        "source_label": "std_black_mid",
+        "message": "里面包含了各种高级内容!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_Q0_see": {
+        "source_label": "std_black_mid",
+        "message": "里面有什么？",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_Q0_buy": {
+        "source_label": "std_black_mid",
+        "message": "不问直接购买",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_Q0_leave": {
+        "source_label": "std_black_mid",
+        "message": "不买了",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_buynow_000": {
+        "source_label": "std_black_mid",
+        "message": "诶…您竟然不问就购买了吗!?",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_buynow_010": {
+        "source_label": "std_black_mid",
+        "message": "真是吓了一跳",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_buynow_020": {
+        "source_label": "std_black_mid",
+        "message": "非常感谢!! \r\n好高兴!!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_Q1": {
+        "source_label": "std_black_mid",
+        "message": "那么，用这部平板电脑…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_Q1_quick": {
+        "source_label": "std_black_mid",
+        "message": "简洁地说明一下",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_Q1_normal": {
+        "source_label": "std_black_mid",
+        "message": "嗯嗯",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_060": {
+        "source_label": "std_black_mid",
+        "message": "在瞬缘的Mii广场Premium中\r\n包含的各种内容…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_070": {
+        "source_label": "std_black_mid",
+        "message": "给您展示一下",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_110": {
+        "source_label": "std_black_mid",
+        "message": "第一项!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_120": {
+        "source_label": "std_black_mid",
+        "message": "里面有能排起100人的队列!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_130": {
+        "source_label": "std_black_mid",
+        "message": "瞬缘通信只能积攒10人，不过…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_140": {
+        "source_label": "std_black_mid",
+        "message": "带到入口前的队列时",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_150": {
+        "source_label": "std_black_mid",
+        "message": "还能积攒多达100个还未游玩的Mii!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_160": {
+        "source_label": "std_black_mid",
+        "message": "适合主题公园等能大量瞬缘的地方!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_Q2": {
+        "source_label": "std_black_mid",
+        "message": "第二项!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_Q2_see": {
+        "source_label": "std_black_mid",
+        "message": "里面有什么？",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_Q2_buy": {
+        "source_label": "std_black_mid",
+        "message": "不问直接购买",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_Q2_leave": {
+        "source_label": "std_black_mid",
+        "message": "不用了",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_200": {
+        "source_label": "std_black_mid",
+        "message": "瞬缘生日活动也包含在Premium里!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_210": {
+        "source_label": "std_black_mid",
+        "message": "瞬缘生日是…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_220": {
+        "source_label": "std_black_mid",
+        "message": "收集瞬缘的Mii的生日!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_230": {
+        "source_label": "std_black_mid",
+        "message": "可以在入口处一边打招呼一边收集…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_240": {
+        "source_label": "std_black_mid",
+        "message": "可以畅快地游玩!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_250": {
+        "source_label": "std_black_mid",
+        "message": "当生日收集起来之后…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_260": {
+        "source_label": "std_black_mid",
+        "message": "还能获得帽子券!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_270": {
+        "source_label": "std_black_mid",
+        "message": "如果能收集齐366天的话…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_280": {
+        "source_label": "std_black_mid",
+        "message": "可以获得与其他玩法\r\n相同数量的帽子券!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_290": {
+        "source_label": "std_black_mid",
+        "message": "一开始就能迅速收集起来\r\n所以…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_300": {
+        "source_label": "std_black_mid",
+        "message": "非常轻松哦!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_310": {
+        "source_label": "std_black_mid",
+        "message": "这些都是包含在\r\n瞬缘Mii广场Premium中的内容!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_Q3": {
+        "source_label": "std_black_mid",
+        "message": "第三项!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_Q3_see": {
+        "source_label": "std_black_mid",
+        "message": "里面有什么？",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_Q3_buy": {
+        "source_label": "std_black_mid",
+        "message": "不问直接购买",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_Q3_leave": {
+        "source_label": "std_black_mid",
+        "message": "不用了",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_330": {
+        "source_label": "std_black_mid",
+        "message": "VIP房间也包含在Premium中!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_340": {
+        "source_label": "std_black_mid",
+        "message": "把喜爱的Mii设为VIP的话…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_350": {
+        "source_label": "std_black_mid",
+        "message": "就能进入这个VIP房间",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_360": {
+        "source_label": "std_black_mid",
+        "message": "如果设为VIP的话，即使频繁瞬缘也…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_370": {
+        "source_label": "std_black_mid",
+        "message": "会一直留在 [MII_NAME]的广场里!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_380": {
+        "source_label": "std_black_mid",
+        "message": "把特别的Mii设为VIP!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_390": {
+        "source_label": "std_black_mid",
+        "message": "远方朋友的Mii也能设为VIP!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_400": {
+        "source_label": "std_black_mid",
+        "message": "不想让Mii消失的话\r\n设为VIP怎么样？",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_410": {
+        "source_label": "std_black_mid",
+        "message": "另外，历代勇者等也会更容易获得!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_420": {
+        "source_label": "std_black_mid",
+        "message": "因为广场上不会有曾经瞬缘的人",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_430": {
+        "source_label": "std_black_mid",
+        "message": "请试着转移到大家的广场吧!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_440": {
+        "source_label": "std_black_mid",
+        "message": " 另外",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_450": {
+        "source_label": "std_black_mid",
+        "message": "在大家的广场上使用过滤器的话…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_460": {
+        "source_label": "std_black_mid",
+        "message": "可以更容易找到要设为VIP的Mii哦!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_470": {
+        "source_label": "std_black_mid",
+        "message": "这个过滤器也是Premium专用的!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_480": {
+        "source_label": "std_black_mid",
+        "message": "包含的内容…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_Q4": {
+        "source_label": "std_black_mid",
+        "message": "第四项!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_Q4_see": {
+        "source_label": "std_black_mid",
+        "message": "里面有什么？",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_Q4_buy": {
+        "source_label": "std_black_mid",
+        "message": "不问直接买",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_Q4_leave": {
+        "source_label": "std_black_mid",
+        "message": "不用了",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_490": {
+        "source_label": "std_black_mid",
+        "message": "音乐列表的强化也包含在Premium内!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_500": {
+        "source_label": "std_black_mid",
+        "message": "可以把广场的BGM换成你喜欢的版本!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_510": {
+        "source_label": "std_black_mid",
+        "message": "还有…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_520": {
+        "source_label": "std_black_mid",
+        "message": "即使关闭设备\r\n也可以用耳机听音乐!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_530": {
+        "source_label": "std_black_mid",
+        "message": "非常适合喜欢瞬缘Mii广场音乐的人!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_Q5": {
+        "source_label": "std_black_mid",
+        "message": "最后一项!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_Q5_see": {
+        "source_label": "std_black_mid",
+        "message": "里面有什么？",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_Q5_buy": {
+        "source_label": "std_black_mid",
+        "message": "多少钱？",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_Q5_leave": {
+        "source_label": "std_black_mid",
+        "message": "不用了",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_540": {
+        "source_label": "std_black_mid",
+        "message": "问候定制也包含在Premium内!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_550": {
+        "source_label": "std_black_mid",
+        "message": "这个是…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_560": {
+        "source_label": "std_black_mid",
+        "message": "可以详细定制入口处的问候语\r\n甚至可以省略掉!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_570": {
+        "source_label": "std_black_mid",
+        "message": "如果你喜欢大家的广场的话",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_580": {
+        "source_label": "std_black_mid",
+        "message": "非常适合想要迅速\r\n轻松地与他人瞬缘的人!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_590": {
+        "source_label": "std_black_mid",
+        "message": "就是这种感觉，各种各样的内容都包含在里面!!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_600": {
+        "source_label": "std_black_mid",
+        "message": "还附赠Premium徽章",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_Q_final": {
+        "source_label": "std_black_mid",
+        "message": "怎么样？",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_quick_000": {
+        "source_label": "std_black_mid",
+        "message": "是的!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_quick_010": {
+        "source_label": "std_black_mid",
+        "message": "第一项!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_quick_015": {
+        "source_label": "std_black_mid",
+        "message": "包含了能积攒100人的队列!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_quick_020": {
+        "source_label": "std_black_mid",
+        "message": "瞬缘只能积攒10人，不过…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_quick_025": {
+        "source_label": "std_black_mid",
+        "message": "如果带到入口前的队列中",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_quick_030": {
+        "source_label": "std_black_mid",
+        "message": "还能积攒多达100个未游玩的Mii!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_quick_040": {
+        "source_label": "std_black_mid",
+        "message": "第二项!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_quick_050": {
+        "source_label": "std_black_mid",
+        "message": "收集生日…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_quick_060": {
+        "source_label": "std_black_mid",
+        "message": "瞬缘生日也包含在内!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_quick_070": {
+        "source_label": "std_black_mid",
+        "message": "竟然还能获得帽子券!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_quick_080": {
+        "source_label": "std_black_mid",
+        "message": "第三项!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_quick_090": {
+        "source_label": "std_black_mid",
+        "message": "即使频繁瞬缘\r\nMii也不会消失…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_quick_100": {
+        "source_label": "std_black_mid",
+        "message": "包含VIP房间!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_quick_110": {
+        "source_label": "std_black_mid",
+        "message": "还包含能更容易找到Mii的过滤器!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_quick_120": {
+        "source_label": "std_black_mid",
+        "message": "第四项!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_quick_130": {
+        "source_label": "std_black_mid",
+        "message": "包含了音乐列表的强化功能!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_quick_140": {
+        "source_label": "std_black_mid",
+        "message": "可以把广场的BGM换成你喜欢的版本…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_quick_150": {
+        "source_label": "std_black_mid",
+        "message": "即使关闭设备\r\n也可以用耳机听音乐!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_quick_160": {
+        "source_label": "std_black_mid",
+        "message": "最后一项!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_quick_170": {
+        "source_label": "std_black_mid",
+        "message": "包含了问候语定制功能!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_quick_180": {
+        "source_label": "std_black_mid",
+        "message": "这正适合大家的广场哦",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium2_quick_190": {
+        "source_label": "std_black_mid",
+        "message": "还附赠Premium徽章!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium_prep_000": {
+        "source_label": "std_black_mid",
+        "message": "在这里可以购买瞬缘Mii广场Premium版!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium_prep_010": {
+        "source_label": "std_black_mid",
+        "message": "…抱歉，还在准备中",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_premium_prep_020": {
+        "source_label": "std_black_mid",
+        "message": "等能瞬缘的时候\r\n请再来哦!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_3rdcmn_start_000": {
+        "source_label": "std_black_mid",
+        "message": "欢迎光临～! [MII_NAME]先生!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_3rdcmn_start_010": {
+        "source_label": "std_black_mid",
+        "message": "在这里",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_3rdcmn_start_Q0": {
+        "source_label": "std_black_mid",
+        "message": "可以购买[GAME_TITLE]!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_3rdcmn_Q0_see": {
+        "source_label": "std_black_mid",
+        "message": "嗯嗯",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_3rdcmn_Q0_buy": {
+        "source_label": "std_black_mid",
+        "message": "迅速地买!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_3rdcmn_Q0_leave": {
+        "source_label": "std_black_mid",
+        "message": "再见",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_3rdcmn_see_000": {
+        "source_label": "std_black_mid",
+        "message": "在瞬缘的游戏中",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_3rdcmn_see_010": {
+        "source_label": "std_black_mid",
+        "message": "可以用Nintendo eShop余额购买",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_3rdcmn_see_020": {
+        "source_label": "std_black_mid",
+        "message": "也就是和第一弹、第二弹一样，不过…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_3rdcmn_see_030": {
+        "source_label": "std_black_mid",
+        "message": "可以松广场\r\n在短时间内畅快地游玩!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_3rdcmn_buy_000": {
+        "source_label": "std_black_mid",
+        "message": "[MII_NAME]先生，状态真好呢!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_3rdcmn_buy_010": {
+        "source_label": "std_black_mid",
+        "message": "预估不会很快\r\n请稍等一下…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_3rdcmn_Q1": {
+        "source_label": "std_black_mid",
+        "message": "怎么样？",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_3rdsale_000": {
+        "source_label": "std_black_mid",
+        "message": "然后…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_3rdsale_010": {
+        "source_label": "std_black_mid",
+        "message": "……就是这样的",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_3rdsale_020": {
+        "source_label": "std_black_mid",
+        "message": "传单在这里",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_3rdsale_030": {
+        "source_label": "std_black_mid",
+        "message": "请务必看看哦",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_3rdsale_040": {
+        "source_label": "std_black_mid",
+        "message": "顺便提一下，在这里",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_3rdfree_000": {
+        "source_label": "std_black_mid",
+        "message": "[MII_NAME]先生，请听我说!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_3rdfree_010": {
+        "source_label": "std_black_mid",
+        "message": "轻松游玩！轨道车还是\r\n轻松游玩！股票交易员…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_3rdfree_020": {
+        "source_label": "std_black_mid",
+        "message": "任意一款都可以0元购买哦!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_3rdfree_Q0": {
+        "source_label": "std_black_mid",
+        "message": "可以为您说明一下关于[GAME_TITLE]的情况吗？",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_3rdfree_Q0_see": {
+        "source_label": "std_black_mid",
+        "message": "告诉我",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_3rdfree_Q0_get": {
+        "source_label": "std_black_mid",
+        "message": "就选这个了!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_3rdfree_Q0_leave": {
+        "source_label": "std_black_mid",
+        "message": "下次吧",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_3rdfree_see_000": {
+        "source_label": "std_black_mid",
+        "message": "是的!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_3rdfree_get_000": {
+        "source_label": "std_black_mid",
+        "message": "是的!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_3rdfree_get_010": {
+        "source_label": "std_black_mid",
+        "message": "我来办理手续吧!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_3rdfree_leave_000": {
+        "source_label": "std_black_mid",
+        "message": "是吗",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_3rdfree_Q_final_pre": {
+        "source_label": "std_black_mid",
+        "message": "那么…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_3rdfree_Q_final": {
+        "source_label": "std_black_mid",
+        "message": "怎么样？",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_3rdfree_interrupt_000": {
+        "source_label": "std_black_mid",
+        "message": "啊",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_3rdfree_interrupt_010": {
+        "source_label": "std_black_mid",
+        "message": "在预估之前…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_3rdfree_interrupt_020": {
+        "source_label": "std_black_mid",
+        "message": "轻松游玩！轨道车和\r\n轻松游玩！股票交易员…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_3rdfree_interrupt_030": {
+        "source_label": "std_black_mid",
+        "message": "任意一款可以0元购买哦",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_3rdfree_interrupt_Q": {
+        "source_label": "std_black_mid",
+        "message": "你要哪一个0元购买？",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_3rdfree_interrupt_Q_car": {
+        "source_label": "std_black_mid",
+        "message": "滑车",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_3rdfree_interrupt_Q_trd": {
+        "source_label": "std_black_mid",
+        "message": "股票交易员",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_3rdfree_interrupt_Q_leave": {
+        "source_label": "std_black_mid",
+        "message": "让我考虑一下",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_3rdfree_interrupt_car_000": {
+        "source_label": "std_black_mid",
+        "message": "轻松游玩！轨道车",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_3rdfree_interrupt_trd_000": {
+        "source_label": "std_black_mid",
+        "message": "轻松游玩！股票交易员",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_trd_000": {
+        "source_label": "std_black_mid",
+        "message": "[GAME_TITLE]是…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_trd_010": {
+        "source_label": "std_black_mid",
+        "message": "成为买卖股票的交易员",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_trd_020": {
+        "source_label": "std_black_mid",
+        "message": "为了超越那位100亿日元交易员的卡布·名流",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_trd_030": {
+        "source_label": "std_black_mid",
+        "message": "参考瞬缘的Mii的预测之类的",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_trd_040": {
+        "source_label": "std_black_mid",
+        "message": "是一款能迅速赚钱\r\n迅速成为亿万富翁的游戏",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_trd_050": {
+        "source_label": "std_black_mid",
+        "message": "是的!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_trd_060": {
+        "source_label": "std_black_mid",
+        "message": "话说，[MII_NAME]先生…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_trd_Q2": {
+        "source_label": "std_black_mid",
+        "message": "您知道股票吗？",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_trd_Q2_no": {
+        "source_label": "std_black_mid",
+        "message": "不太清楚",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_trd_Q2_yes": {
+        "source_label": "std_black_mid",
+        "message": "知道",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_trd_100": {
+        "source_label": "std_black_mid",
+        "message": "是吗! 那么事情就容易了!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_trd_110": {
+        "source_label": "std_black_mid",
+        "message": "……你不太清楚吗!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_trd_120": {
+        "source_label": "std_black_mid",
+        "message": "那我就简单说明一下!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_trd_130": {
+        "source_label": "std_black_mid",
+        "message": "所谓股票\r\n就是那种每天不断波动价格的纸",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_trd_140": {
+        "source_label": "std_black_mid",
+        "message": "便宜时买进\r\n高价时卖出的话…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_trd_145": {
+        "source_label": "std_black_mid",
+        "message": "竟然!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_trd_150": {
+        "source_label": "std_black_mid",
+        "message": "能赚钱!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_trd_155": {
+        "source_label": "std_black_mid",
+        "message": "如果顺利的话\r\n就能赚大钱!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_trd_160": {
+        "source_label": "std_black_mid",
+        "message": "还有那种奇妙的纸呢…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_trd_165": {
+        "source_label": "std_black_mid",
+        "message": "那么…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_trd_170": {
+        "source_label": "std_black_mid",
+        "message": "这个 [GAME_TITLE] 是…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_trd_180_telop": {
+        "source_label": "presen_telop",
+        "message": "迅速地!",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "presen_trd_190_telop": {
+        "source_label": "presen_telop",
+        "message": "迅速地! 能赚钱!",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "presen_trd_180": {
+        "source_label": "std_black_mid",
+        "message": "迅速地!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_trd_190": {
+        "source_label": "std_black_mid",
+        "message": "以能赚钱为特点",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_trd_220": {
+        "source_label": "std_black_mid",
+        "message": "在实际股票中\r\n大约半天左右…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_trd_230": {
+        "source_label": "std_black_mid",
+        "message": "能迅速地玩转!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_trd_240": {
+        "source_label": "std_black_mid",
+        "message": "复杂的股票价格波动也…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_trd_250": {
+        "source_label": "std_black_mid",
+        "message": "瞬缘的Mii会!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_trd_260": {
+        "source_label": "std_black_mid",
+        "message": "“1秒后急升!”和“坏消息!”",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_trd_270": {
+        "source_label": "std_black_mid",
+        "message": "会告诉你那样的事情",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_trd_280": {
+        "source_label": "std_black_mid",
+        "message": "如果瞬缘很多次\r\n就会告诉你很多!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_trd_290": {
+        "source_label": "std_black_mid",
+        "message": "听取预测，赚大钱吧!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_trd_Q3": {
+        "source_label": "std_black_mid",
+        "message": "你想赚钱吗？",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_trd_Q3_more": {
+        "source_label": "std_black_mid",
+        "message": "再告诉我更多",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_trd_Q3_buy": {
+        "source_label": "std_black_mid",
+        "message": "多少钱？",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_trd_Q3_get": {
+        "source_label": "std_black_mid",
+        "message": "就选这个了!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_trd_Q3_leave": {
+        "source_label": "std_black_mid",
+        "message": "不用了",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_trd_340": {
+        "source_label": "std_black_mid",
+        "message": "赚很多钱，不断增加财富的话…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_trd_350": {
+        "source_label": "std_black_mid",
+        "message": "还能遇到新的股票品种!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_trd_360": {
+        "source_label": "std_black_mid",
+        "message": "还能获得与股票品种相关的周边商品!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_trd_370": {
+        "source_label": "std_black_mid",
+        "message": "赚钱会加速!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_trd_380": {
+        "source_label": "std_black_mid",
+        "message": "可能每秒赚1亿日元？",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_trd_390": {
+        "source_label": "std_black_mid",
+        "message": "就是这种感觉",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_car_000": {
+        "source_label": "std_black_mid",
+        "message": "这个 [GAME_TITLE] 是…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_car_010": {
+        "source_label": "std_black_mid",
+        "message": "操控一种叫做轨道车的玩具车",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_car_020": {
+        "source_label": "std_black_mid",
+        "message": "一边创造出自己喜欢形状的车",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_car_030": {
+        "source_label": "std_black_mid",
+        "message": "一边在与瞬缘的Mii的比赛中获胜",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_car_040": {
+        "source_label": "std_black_mid",
+        "message": "是一款目标成为世界最快冠军的游戏",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_car_050": {
+        "source_label": "std_black_mid",
+        "message": "是的!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_car_060": {
+        "source_label": "std_black_mid",
+        "message": "难道 [MII_NAME]先生是…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_car_Q2": {
+        "source_label": "std_black_mid",
+        "message": "您知道轨道车吗？",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_car_Q2_no": {
+        "source_label": "std_black_mid",
+        "message": "那是什么？",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_car_Q2_yes": {
+        "source_label": "std_black_mid",
+        "message": "其实我知道",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_car_100": {
+        "source_label": "std_black_mid",
+        "message": "竟然!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_car_110": {
+        "source_label": "std_black_mid",
+        "message": "不愧是!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_car_120": {
+        "source_label": "std_black_mid",
+        "message": "顺便提一下，[GAME_TITLE]是…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_car_130": {
+        "source_label": "std_black_mid",
+        "message": "与实际轨道车相匹配",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_car_140": {
+        "source_label": "std_black_mid",
+        "message": "操作简单，仅需A键",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_car_150": {
+        "source_label": "std_black_mid",
+        "message": "适合想用食指操作的人…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_car_160": {
+        "source_label": "std_black_mid",
+        "message": "还有R键切换哦!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_car_165": {
+        "source_label": "std_black_mid",
+        "message": "关于轨道车…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_car_170": {
+        "source_label": "std_black_mid",
+        "message": "是一款手掌大小的玩具车!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_car_180": {
+        "source_label": "std_black_mid",
+        "message": "可以远程操作进行比赛，但",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_car_190": {
+        "source_label": "std_black_mid",
+        "message": "操作竟然只有油门!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_car_200": {
+        "source_label": "std_black_mid",
+        "message": "但没有方向盘操作\r\n因此可以专注于速度…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_car_210": {
+        "source_label": "std_black_mid",
+        "message": "高速战斗非常激烈!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_car_215": {
+        "source_label": "std_black_mid",
+        "message": "这就是游戏",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_car_220": {
+        "source_label": "std_black_mid",
+        "message": "那么!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_car_230": {
+        "source_label": "std_black_mid",
+        "message": "这个 [GAME_TITLE] 是…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_car_240_telop": {
+        "source_label": "presen_telop",
+        "message": "迅速地!",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "presen_car_250_telop": {
+        "source_label": "presen_telop",
+        "message": "迅速地!\r\n 可以享受激烈的比赛!",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "presen_car_240": {
+        "source_label": "std_black_mid",
+        "message": "迅速地!",
+        "x_scale": "nil",
+        "y_scale": 0,
+        "secondary_source_label": "nil"
+    },
+    "presen_car_250": {
+        "source_label": "std_black_mid",
+        "message": "以能享受激烈比赛为特点!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_car_280": {
+        "source_label": "std_black_mid",
+        "message": "瞬缘越多，竞争对手就越多，真激烈!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_car_290": {
+        "source_label": "std_black_mid",
+        "message": "使车速更快的强化配件更强大\r\n真激烈!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_car_300": {
+        "source_label": "std_black_mid",
+        "message": "店长也燃情四射，真激烈!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_car_310": {
+        "source_label": "std_black_mid",
+        "message": "啊…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_car_320": {
+        "source_label": "std_black_mid",
+        "message": "不会觉得闷热\r\n所以没问题哦",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_car_330": {
+        "source_label": "std_black_mid",
+        "message": "那么，这款轨道车呢",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_car_340": {
+        "source_label": "std_black_mid",
+        "message": "可以创造出你喜欢的形状",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_car_350": {
+        "source_label": "std_black_mid",
+        "message": "选择车身类型",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_car_360": {
+        "source_label": "std_black_mid",
+        "message": "选择配件并调整位置",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_car_370": {
+        "source_label": "std_black_mid",
+        "message": "改变颜色、加长等",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_car_371": {
+        "source_label": "std_black_mid",
+        "message": "还能做得跟家里的车一模一样!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_car_375": {
+        "source_label": "std_black_mid",
+        "message": "还有其他的",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_car_380": {
+        "source_label": "std_black_mid",
+        "message": "还有不需要自己制作也能玩的车哦",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_car_390": {
+        "source_label": "std_black_mid",
+        "message": "另外，还有一些另类的种子呢",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_car_Q3": {
+        "source_label": "std_black_mid",
+        "message": "你开始想让车跑起来了吗？",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_car_Q3_more": {
+        "source_label": "std_black_mid",
+        "message": "再告诉我更多",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_car_Q3_buy": {
+        "source_label": "std_black_mid",
+        "message": "多少钱？",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_car_Q3_get": {
+        "source_label": "std_black_mid",
+        "message": "就选这个了!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_car_Q3_leave": {
+        "source_label": "std_black_mid",
+        "message": "不用了",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_car_440": {
+        "source_label": "std_black_mid",
+        "message": "那么，接下来介绍一下赛道…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_car_450": {
+        "source_label": "std_black_mid",
+        "message": "起伏陡峭的山",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_car_460": {
+        "source_label": "std_black_mid",
+        "message": "穿过森林中树木之间",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_car_470": {
+        "source_label": "std_black_mid",
+        "message": "在热蛋糕旁边，进行超级加速!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_car_480": {
+        "source_label": "std_black_mid",
+        "message": "还有环形赛道和大跳跃!!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_car_490": {
+        "source_label": "std_black_mid",
+        "message": "还有很多其他的哦!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_car_500": {
+        "source_label": "std_black_mid",
+        "message": "就是这种感觉",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_chf_000": {
+        "source_label": "std_black_mid",
+        "message": "这个 [GAME_TITLE] 是…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_chf_010": {
+        "source_label": "std_black_mid",
+        "message": "成为瞬缘传说世界中某个食堂的厨师",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_chf_020": {
+        "source_label": "std_black_mid",
+        "message": "用从瞬缘的勇者那里获得的食材",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_chf_030": {
+        "source_label": "std_black_mid",
+        "message": "制作各种勇者想吃的料理",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_chf_040": {
+        "source_label": "std_black_mid",
+        "message": "是一款做出美味料理让人品尝的游戏",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_chf_050": {
+        "source_label": "std_black_mid",
+        "message": "是的!",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_chf_060": {
+        "source_label": "std_black_mid",
+        "message": "这个 [GAME_TITLE] 是…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_chf_070": {
+        "source_label": "std_black_mid",
+        "message": "在瞬缘传说的背后…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_chf_080": {
+        "source_label": "std_black_mid",
+        "message": "讲述了支撑勇者们的某家餐厅的故事",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_chf_090": {
+        "source_label": "std_black_mid",
+        "message": "冒险前的勇者们",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_chf_100": {
+        "source_label": "std_black_mid",
+        "message": "在 [MII_NAME] 的食堂里补充体力",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_chf_110": {
+        "source_label": "std_black_mid",
+        "message": "究竟会出现怎样的料理呢？",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_chf_120": {
+        "source_label": "std_black_mid",
+        "message": "其实，这个 [GAME_TITLE] 是…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_chf_130_telop": {
+        "source_label": "presen_telop",
+        "message": "迅速地！",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "presen_chf_140_telop": {
+        "source_label": "presen_telop",
+        "message": "迅速地！\r\n能做出料理！",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "presen_chf_130": {
+        "source_label": "std_black_mid",
+        "message": "迅速地！",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_chf_140": {
+        "source_label": "std_black_mid",
+        "message": "但是，能做出美味料理！\r\n是其特点",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_chf_170": {
+        "source_label": "std_black_mid",
+        "message": "用从勇者那里得到的鸡肉和洋葱！",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_chf_180": {
+        "source_label": "std_black_mid",
+        "message": "整只鸡烤肉！",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_chf_190": {
+        "source_label": "std_black_mid",
+        "message": "用金枪鱼、三文鱼和米饭做的！",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_chf_200": {
+        "source_label": "std_black_mid",
+        "message": "寿司！！",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_chf_210": {
+        "source_label": "std_black_mid",
+        "message": "只需选择食材\r\n就能迅速做出料理！",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_chf_220": {
+        "source_label": "std_black_mid",
+        "message": "即使从未做过料理\r\n也能凑合着做出来！",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_chf_230": {
+        "source_label": "std_black_mid",
+        "message": "如果能做出美味料理的话",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_chf_240": {
+        "source_label": "std_black_mid",
+        "message": "勇者的干劲也会提升\r\n冒险就会顺利进行！",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_chf_250": {
+        "source_label": "std_black_mid",
+        "message": "不会让瞬缘传说自动推进",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_chf_260": {
+        "source_label": "std_black_mid",
+        "message": "没问题哦",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_chf_270": {
+        "source_label": "std_black_mid",
+        "message": "做出很多美味料理",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_chf_Q2": {
+        "source_label": "std_black_mid",
+        "message": "让我们拯救国王吧！",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_chf_Q2_more": {
+        "source_label": "std_black_mid",
+        "message": "再告诉我更多",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_chf_Q2_buy": {
+        "source_label": "std_black_mid",
+        "message": "多少钱？",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_chf_Q2_leave": {
+        "source_label": "std_black_mid",
+        "message": "不用了",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_chf_320": {
+        "source_label": "std_black_mid",
+        "message": "在冰箱中保存那些难以获得的食材…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_chf_330": {
+        "source_label": "std_black_mid",
+        "message": "用剩下的食材研究新的食谱…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_chf_340": {
+        "source_label": "std_black_mid",
+        "message": "在报纸上阅读勇者们的英勇事迹…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_chf_350": {
+        "source_label": "std_black_mid",
+        "message": "偶尔也会失败…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_chf_360": {
+        "source_label": "std_black_mid",
+        "message": "瞬缘传说那未知的故事\r\n从此开始！",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_chf_370": {
+        "source_label": "std_black_mid",
+        "message": "……就是这种感觉",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_nja_000": {
+        "source_label": "std_black_mid",
+        "message": "[GAME_TITLE] 在…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_nja_010": {
+        "source_label": "std_black_mid",
+        "message": "成为使用人类大炮秘术的忍者",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_nja_020": {
+        "source_label": "std_black_mid",
+        "message": "为了击退妖怪军团\r\n他就靠自己钻进了大炮中",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_nja_030": {
+        "source_label": "std_black_mid",
+        "message": "从瞬缘的忍者那里在空中接住装备",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_nja_040": {
+        "source_label": "std_black_mid",
+        "message": "是一款能迅速变强并击败敌人的游戏",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_nja_050": {
+        "source_label": "std_black_mid",
+        "message": "是的！",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_nja_060": {
+        "source_label": "std_black_mid",
+        "message": "这个 [GAME_TITLE] 是…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_nja_070_telop": {
+        "source_label": "presen_telop",
+        "message": "迅速地！",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "presen_nja_080_telop": {
+        "source_label": "presen_telop",
+        "message": "迅速地！\r\n能变强！",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "presen_nja_070": {
+        "source_label": "std_black_mid",
+        "message": "迅速地！",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_nja_080": {
+        "source_label": "std_black_mid",
+        "message": "以能变强并击败敌人为特点",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_nja_100": {
+        "source_label": "std_black_mid",
+        "message": "敌人的妖怪们非常强大…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_nja_110": {
+        "source_label": "std_black_mid",
+        "message": "只有 [MII_NAME] 的话是打不过的…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_nja_120": {
+        "source_label": "std_black_mid",
+        "message": "从瞬缘的忍者那里接过卷轴吧！",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_nja_140": {
+        "source_label": "std_black_mid",
+        "message": "变身成强大的形态\r\n飞身冲向敌人！",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_nja_150": {
+        "source_label": "std_black_mid",
+        "message": "用大炮！！",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_nja_160": {
+        "source_label": "std_black_mid",
+        "message": "那么\r\n关于如何接住卷轴…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_nja_170": {
+        "source_label": "std_black_mid",
+        "message": "带有卷轴的风筝",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_nja_180": {
+        "source_label": "std_black_mid",
+        "message": "准确地在它飞走时设置好！",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_nja_190": {
+        "source_label": "std_black_mid",
+        "message": "以为这样就全都接住了！ 结果…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_nja_200": {
+        "source_label": "std_black_mid",
+        "message": "发射了！",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_nja_204": {
+        "source_label": "std_black_mid",
+        "message": "##",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_nja_205": {
+        "source_label": "std_black_mid",
+        "message": "咚的一声！",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_nja_210": {
+        "source_label": "std_black_mid",
+        "message": "变身之术！！",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_nja_220": {
+        "source_label": "std_black_mid",
+        "message": "变化！！！",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_nja_230": {
+        "source_label": "std_black_mid",
+        "message": "\r\n[System:Size percent=\"200\" ]HENGEEEEE!!!!![/System:Size]",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_nja_240": {
+        "source_label": "std_black_mid",
+        "message": "……这根本就不是忍者啊",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_nja_250": {
+        "source_label": "std_black_mid",
+        "message": "如果在乎细节就输了",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_nja_260": {
+        "source_label": "std_black_mid",
+        "message": "一击击败敌人的冲劲才是关键！",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_nja_Q2": {
+        "source_label": "std_black_mid",
+        "message": "让我们飞吧！ [MII_NAME]先生！！",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_nja_Q2_buy": {
+        "source_label": "std_black_mid",
+        "message": "多少钱？",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_nja_Q2_leave": {
+        "source_label": "std_black_mid",
+        "message": "不用了",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_exp_000": {
+        "source_label": "std_black_mid",
+        "message": "[GAME_TITLE] 是…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_exp_010": {
+        "source_label": "std_black_mid",
+        "message": "成为追寻世界谜团的考古学家",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_exp_020": {
+        "source_label": "std_black_mid",
+        "message": "利用瞬缘的人实际走过的步数",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_exp_030": {
+        "source_label": "std_black_mid",
+        "message": "探险进入丛林和遗迹的深处",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_exp_040": {
+        "source_label": "std_black_mid",
+        "message": "是一款能揭开未知真相的游戏",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_exp_050": {
+        "source_label": "std_black_mid",
+        "message": "是的！",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_exp_060": {
+        "source_label": "std_black_mid",
+        "message": "这个 [GAME_TITLE] 是…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_exp_070_telop": {
+        "source_label": "presen_telop",
+        "message": "靠步数！",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "presen_exp_080_telop": {
+        "source_label": "presen_telop",
+        "message": "靠步数！\r\n就能探险！",
+        "x_scale": "nil",
+        "y_scale": 1,
+        "secondary_source_label": "nil"
+    },
+    "presen_exp_070": {
+        "source_label": "std_black_mid",
+        "message": "利用步数！",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_exp_080": {
+        "source_label": "std_black_mid",
+        "message": "以能探险秘境为特点！",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_exp_090": {
+        "source_label": "std_black_mid",
+        "message": "在HOME菜单的上方",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_exp_100": {
+        "source_label": "std_black_mid",
+        "message": "写着步数，对吧",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_exp_110": {
+        "source_label": "std_black_mid",
+        "message": "如果与走了500步的人瞬缘",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_exp_120": {
+        "source_label": "std_black_mid",
+        "message": "就能进行500步的探险",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_exp_130": {
+        "source_label": "std_black_mid",
+        "message": "如果与走了1万步的人瞬缘",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_exp_140": {
+        "source_label": "std_black_mid",
+        "message": "就能进行1万步的探险！",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_exp_150": {
+        "source_label": "std_black_mid",
+        "message": "有10人，就能达到10万步！",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_exp_160": {
+        "source_label": "std_black_mid",
+        "message": "真想与走很多步的人瞬缘呢！",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_exp_170": {
+        "source_label": "std_black_mid",
+        "message": "[MII_NAME]队长带领的探险队是…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_exp_180": {
+        "source_label": "std_black_mid",
+        "message": "为了接近这个世界的真相",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_exp_190": {
+        "source_label": "std_black_mid",
+        "message": "到丛林、遗迹、雪山…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_exp_200": {
+        "source_label": "std_black_mid",
+        "message": "手持地图进行探险！",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_exp_210": {
+        "source_label": "std_black_mid",
+        "message": "靠走路！",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_exp_Q2": {
+        "source_label": "std_black_mid",
+        "message": "你开始想探险了吗？",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_exp_Q2_more": {
+        "source_label": "std_black_mid",
+        "message": "再告诉我更多",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_exp_Q2_buy": {
+        "source_label": "std_black_mid",
+        "message": "多少钱？",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_exp_Q2_leave": {
+        "source_label": "std_black_mid",
+        "message": "不用了",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_exp_260": {
+        "source_label": "std_black_mid",
+        "message": "拨开荆棘向前推进…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_exp_270": {
+        "source_label": "std_black_mid",
+        "message": "赶走逼近的猛兽…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_exp_280": {
+        "source_label": "std_black_mid",
+        "message": "被遗迹的诅咒挡住了去路…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_exp_290": {
+        "source_label": "std_black_mid",
+        "message": "在险峻山峰之后…",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_exp_300": {
+        "source_label": "std_black_mid",
+        "message": "[MII_NAME]队长究竟会看到什么？",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    },
+    "presen_exp_310": {
+        "source_label": "std_black_mid",
+        "message": "……就是这种感觉",
+        "x_scale": "nil",
+        "y_scale": "nil",
+        "secondary_source_label": "nil"
+    }
+}

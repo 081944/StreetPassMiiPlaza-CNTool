@@ -1,0 +1,559 @@
+Btl_title_logo_00,すれちがい合戦,瞬缘合战
+Btl_title_logo_00_s,すれちがい合戦,瞬缘合战
+Btl_intro_msg_00,「すれちがい合戦」とは…,“瞬缘合战”是…
+Btl_intro_msg_01,兵士をあつめて、敵と戦いながら 天下統一をめざすゲームでございます,这是一个收集士兵\r\n与敌人战斗\r\n同时以统一天下为目标的游戏
+Btl_intro_confirm,準備はよろしいですかな？,准备好了吗？
+Btl_intro_confirm_yes,はい!,是的！
+Btl_intro_confirm_no,いまはちょっと…,现在有点…
+Btl_intro_result_yes,それでは はじめますぞ!,那么，开始吧！
+Btl_intro_result_no,そうですか… では、またお会いしましょう,是吗…那么\r\n再见
+Btl_title_press,PRESS ,按下
+Btl_title_msg,兵士をたくさんあつめて 天下統一めざして戦おう!,收集大量士兵\r\n为统一天下而战！
+Btl_title_msg_start,なかまの兵士をあつめて 天下統一をめざせ!,召集士兵同伴\r\n以统一天下为目标！
+Btl_title_msg_start_again,なかまの兵士をあつめて [0]度目の天下統一をめざせ!,召集士兵同伴\r\n以第[0]次统一天下为目标！
+Btl_title_msg_employ,ゲームコインで 兵士をやとってみよう!,用游戏币雇佣士兵吧！
+Btl_title_msg_record,あなたの戦いぶりや ランキングを見てみよう!,看看你的战斗表现和排名！
+Btl_title_msg_back,ゲームを終了して広場にもどります,结束游戏并返回广场
+Btl_title_home,を押すとHOMEメニューにもどります,按下返回主菜单
+Btl_title_info_coin,ゲームコイン,游戏币
+Btl_title_info_soldier,わが国の兵士,自己国家的士兵
+Btl_title_info_rank,お城のランク,城堡等级
+Btl_title_info_land,勝ちとった国,占领的国家
+Btl_title_info_coin_num,[0]枚,[0]枚
+Btl_title_00,兵士をやとう,雇佣士兵
+Btl_title_01,天下統一する,统一天下
+Btl_title_03,もどる,返回
+Btl_title_04,記録を見る,查看记录
+Btl_title_attention,今広場にもどると お城にむかえ入れていない ゲームコインでやとった兵士は いなくなってしまいますぞ,如果现在返回广场\r\n未进入城堡的\r\n由游戏币雇佣的士兵将会消失
+Btl_title_confirm,広場にもどりますか？,要返回广场吗？
+Btl_title_yes,もどる,返回
+Btl_title_no,もどらない,不返回
+Btl_common_00,はい,是
+Btl_common_01,いいえ,否
+Btl_common_coin_deficit,ゲームコインが足りませぬ,游戏币不足
+Btl_save,セーブ中です。電源を切らないでください,正在保存。请不要关闭电源
+Btl_load,準備しています。電源を切らないでください,正在准备。请不要关闭电源
+Btl_status_00,[0][System:Size percent="75" ]人[/System:Size],[0][System:Size percent="75" ]人[/System:Size]
+Btl_status_02,[0][System:Size percent="75" ]人[/System:Size],[0][System:Size percent="75" ]人[/System:Size]
+Btl_type_00,騎馬,骑兵
+Btl_type_00_l,騎馬,骑兵
+Btl_type_01,弓,弓箭手
+Btl_type_01_l,弓,弓箭手
+Btl_type_02,槍,枪兵
+Btl_type_02_l,槍,枪兵
+Btl_type_03,忍者,忍者
+Btl_jii_name,じい,老爷爷
+Btl_castle_confirm,あとで建てかえは できませぬぞ! 本当によろしいですな？,以后不能重建！\r\n真的可以吗？
+Btl_castle_name_00,戦国覇者のお城,战国霸者的城堡
+Btl_castle_name_01,中世国王のお城,中世纪国王的城堡
+Btl_castle_name_02,未来君主のお城,未来君主的城堡
+Btl_comment_00,[0]の [System:Color name="mgBtl_dark_green" ][1] [/System:Color]ともうします!,[0]的 [System:Color name="mgBtl_dark_green" ][1] [/System:Color]在此！
+Btl_comment_01,[System:Color name="mgBtl_red" ][0][/System:Color]人で参上いたしました! お役に立ってみせましょう!,[System:Color name="mgBtl_red" ][0][/System:Color]人前来报到！\r\n我们会尽力帮助您！
+Btl_comment_01_sf,[System:Color name="mgBtl_red" ][0][/System:Color]人で参上いたしました! お役に立ってみせましょう!,[System:Color name="mgBtl_red" ][0][/System:Color]人前来报到！\r\n我们会尽力帮助您！
+Btl_comment_11,[0]の [System:Color name="mgBtl_dark_green" ][1] [/System:Color]ともうす!,[0]的 [System:Color name="mgBtl_dark_green" ][1] [/System:Color]在此！
+Btl_comment_14,見事なお城をお見かけしたので 立ち寄らせていただいた!,看到了一座美丽的城堡\r\n所以前来拜访！
+Btl_comment_reply_00,見事な兵士数ですな! 次の機会は、お手合わせいただきたい!,真是出色的士兵数量！\r\n下次希望能与您交手！
+Btl_comment_reply_01,なかなかの兵士数ですな… ごかつやくを期待しておりますぞ!,相当不错的士兵数量…\r\n期待您的活跃表现！
+Btl_comment_reply_02,この出会いを祝して、わが兵士 [System:Color name="mgBtl_red" ][0][/System:Color]人を差し上げましょう!,为庆祝这次相遇\r\n送上我的士兵 [System:Color name="mgBtl_red" ][0][/System:Color]人！
+Btl_comment_reply_02_sf,この出会いを祝して、わが兵士 [System:Color name="mgBtl_red" ][0][/System:Color]人を差し上げましょう!,为庆祝这次相遇\r\n送上我的士兵 [System:Color name="mgBtl_red" ][0][/System:Color]人！
+Btl_comment_challenge_00,よーし! おうけしよう! 勝ったら あなたの兵士をへらさせていただくぞ!,好！接受挑战！\r\n赢了的话，我会夺取你的士兵！
+Btl_comment_challenge_01,その勇気にお応えしよう! 勝ったら あなたの兵士をへらさせていただくぞ!,回应你的勇气！\r\n赢了的话，我会夺取你的士兵！
+Btl_comment_employ_00,やとっていただいた [System:Color name="mgBtl_dark_green" ][0][/System:Color]でございます!,被雇佣的 [System:Color name="mgBtl_dark_green" ][0][/System:Color]在此！
+Btl_comment_result_00,あつまった兵士とともに 国とりに参りましょうぞ!,召集的士兵一起\r\n去夺取国家吧！
+Btl_comment_result_01,いざ、天下統一をめざしましょうぞ 期待しております!,来吧，以统一天下为目标！\r\n期待您的表现！
+Btl_accept_result_title,すれちがいの結果,瞬缘结果
+Btl_accept_result_title_s,すれちがいの結果,瞬缘结果
+Btl_accept_result_00,お城にむかえ入れた隊,进入城堡的队伍
+Btl_accept_result_01,別世界の国王,另一个世界的国王
+Btl_accept_result_num_00, [0] [System:Size percent="75" ]人[/System:Size], [0] [System:Size percent="75" ]人[/System:Size]
+Btl_accept_result_num_01, [0] [System:Size percent="75" ]隊[/System:Size], [0] [System:Size percent="75" ]队[/System:Size]
+Btl_accept_type_03,別世界の国王がきた!,另一个世界的国王来了！
+Btl_war_06,[0]軍,[0]军
+Btl_war_07,[0]軍,[0]军
+Btl_war_06_accept,[0]軍,[0]军
+Btl_war_07_accept,[0]軍,[0]军
+Btl_war_06_employ,[0]軍,[0]军
+Btl_war_07_employ,[0]軍,[0]军
+Btl_war_06_jii,[0]軍,[0]军
+Btl_war_07_jii,[0]軍,[0]军
+Btl_war_damage_00,1/3に された!,士兵减少到1/3！
+Btl_war_damage_02,半分に された!,士兵减少到一半！
+Btl_war_damage_03,半分に した!,士兵减少到一半！
+Btl_war_damage_04,1/5に された!,士兵减少到1/5！
+Btl_war_14,[0][System:Size percent="75" ]人[/System:Size],[0][System:Size percent="75" ]人[/System:Size]
+Btl_war_15,[0]軍,[0]军
+Btl_war_16,[0]軍,[0]军
+Btl_war_17,[System:Color name="white" ][0]軍[/System:Color],[System:Color name="white" ][0]军[/System:Color]
+Btl_war_18,[0]軍,[0]军
+Btl_war_17_jii,[System:Color name="white" ][0]軍[/System:Color],[System:Color name="white" ][0]军[/System:Color]
+Btl_war_18_jii,[0]軍,[0]军
+Btl_key_help_ff,早送り ,快进
+Btl_ready_help,タッチペンで部隊をつくってくだされ!,请用触控笔组建部队！
+Btl_ready_help_s,タッチペンで部隊をつくってくだされ!,请用触控笔组建部队！
+Btl_ready_help_flag,[System:Color name="mgBtl_white" ]シロハタ[/System:Color]をあげた部隊は勝てませんぞ!,[System:Color name="mgBtl_white" ]白旗[/System:Color]的部队无法获胜！
+Btl_ready_help_flag_s,シロハタをあげた部隊は勝てませんぞ!,白旗的部队无法获胜！
+Btl_ready_help_win,[System:Color name="mgBtl_yellow" ]カチボシ[/System:Color]のある部隊はぜったい勝てますぞ!,[System:Color name="mgBtl_yellow" ]胜利之星[/System:Color]的部队一定会获胜！
+Btl_ready_help_win_s,カチボシのある部隊はぜったい勝てますぞ!,胜利之星的部队一定会获胜！
+Btl_ready_help_janken_01,相性で負けると兵が1/2にされますぞ,如果相性不利\r\n士兵数量会减半！
+Btl_ready_help_janken_01_s,相性で負けると兵が1/2にされますぞ,如果相性不利\r\n士兵数量会减半！
+Btl_ready_help_powerful,豪傑に相性で負けると兵が1/5にされますぞ,如果相性不利于豪杰\r\n士兵数量会减少到1/5！
+Btl_ready_help_powerful_s,豪傑に相性で負けると兵が1/5にされますぞ,如果相性不利于豪杰\r\n士兵数量会减少到1/5！
+Btl_ready_help_ninja_01,無敵の忍者部隊は2倍の兵で押し切るのです!,无敌的忍者部队\r\n需要两倍的士兵才能击败！
+Btl_ready_help_ninja_01_s,無敵の忍者部隊は2倍の兵で押し切るのです!,无敌的忍者部队\r\n需要两倍的士兵才能击败！
+Btl_ready_help_cmn_normal,敵はこのように兵士を振り分けて おりますぞ! 参考にいたしましょう!,敌人是这样分配士兵的！\r\n请参考！
+Btl_ready_help_cmn_tough_00,敵の兵士は1.5倍以上もおりますぞ! 采配の腕の見せどころですな!,敌人的士兵数量是我们的1.5倍以上！\r\n是展示你指挥能力的时候了！
+Btl_ready_help_cmn_tough_01,敵の兵士は2倍以上もおりますぞ! これで勝てたらあっぱれです!,敌人的士兵数量是我们的两倍以上！\r\n如果能赢就太棒了！
+Btl_ready_help_cmn_powerful,敵は豪傑! 確実に勝たねば こちらがやられてしまいます!,敌人是豪杰！必须确保胜利\r\n否则我们会惨败！
+Btl_ready_help_cmn_ninja,相手は無敵の忍者… 勝つには 兵士数で上回るしかございませぬ!,对方是无敌的忍者…\r\n要获胜，只能靠士兵数量压倒对方！
+Btl_ready_help_cmn,タッチペンで、なかまの兵士を うまく振り分けてくだされ!,请用触控笔巧妙地分配同伴的士兵！
+Btl_ready_help_cmn_win,今回から、[System:Color name="mgBtl_red" ][System:Color name="mgBtl_red" ]カチボシ[/System:Color]は見えませぬ[/System:Color] じっくり考えて振り分けてくだされ!,从现在开始，[System:Color name="mgBtl_red" ][System:Color name="mgBtl_red" ]胜利星[/System:Color]将不再显示[/System:Color]\r\n请仔细考虑如何分配！
+Btl_ready_help_title,- 合戦指南書 -,- 合战指南书 -
+Btl_ready_help_00,合戦は[System:Color name="mgBtl_red" ]3回戦[/System:Color]で行われ [System:Color name="mgBtl_red" ]2勝[/System:Color]すると勝利でございます,合战是[System:Color name="mgBtl_red" ]3回合[/System:Color]制\r\n获得[System:Color name="mgBtl_red" ]2胜[/System:Color]即可获得胜利
+Btl_ready_help_01,騎馬、弓、槍の3つの部隊が それぞれ[System:Color name="mgBtl_red" ]1度ずつ[/System:Color]出撃するのです,骑兵、弓箭手、枪兵三个部队\r\n各自[System:Color name="mgBtl_red" ]出战一次[/System:Color]
+Btl_ready_help_02,相手の出撃順は 戦うまで分かりませぬぞ!,对方的出战顺序\r\n在战斗前是不知道的！
+Btl_weak_help_title,- 注意! -,- 注意！ -
+Btl_weak_help_00,石ころだらけで、うまく走れませぬ 今回の騎馬は、[System:Color name="mgBtl_red" ]すべてのタイプ[/System:Color]に [System:Color name="mgBtl_red" ]相性で負け[/System:Color]てしまいますぞ…,由于满地石头，骑兵无法顺利奔跑\r\n这次的骑兵对[System:Color name="mgBtl_red" ]所有类型[/System:Color]都\r\n[System:Color name="mgBtl_red" ]相性不利[/System:Color]…
+Btl_weak_help_01,強風で、矢が流されます 今回の弓は、[System:Color name="mgBtl_red" ]すべてのタイプ[/System:Color]に [System:Color name="mgBtl_red" ]相性で負け[/System:Color]てしまいますぞ…,由于强风，箭会被吹偏\r\n这次的弓箭手对[System:Color name="mgBtl_red" ]所有类型[/System:Color]都\r\n[System:Color name="mgBtl_red" ]相性不利[/System:Color]…
+Btl_weak_help_02,ぬかるみで、ふんばりが効きませぬ 今回の槍は、[System:Color name="mgBtl_red" ]すべてのタイプ[/System:Color]に [System:Color name="mgBtl_red" ]相性で負け[/System:Color]てしまいますぞ…,由于泥泞，枪兵无法站稳\r\n这次的枪兵对[System:Color name="mgBtl_red" ]所有类型[/System:Color]都\r\n[System:Color name="mgBtl_red" ]相性不利[/System:Color]…
+Btl_ready_help_bt_00,部隊を編成する,组建部队
+Btl_ready_help_bt_01,合戦指南書を見る,查看合战指南书
+Btl_ready_00,どのタイプを出撃させますかな？,要派出哪种类型的部队？
+Btl_ready_00_s,どのタイプを出撃させますかな？,要派出哪种类型的部队？
+Btl_ready_boss,どのタイプで出撃されますかな？,要用哪种类型的部队出战？
+Btl_ready_boss_s,どのタイプで出撃されますかな？,要用哪种类型的部队出战？
+Btl_ready_entrust,助言を うける,接受建议
+Btl_ready_ok,準備完了!,准备完毕！
+Btl_ready_02,偵察する!,侦察！
+Btl_ready_entrust_confirm,ゲームコイン[System:Color name="mgBtl_red" ]1[/System:Color]枚で じいが代わって編成いたしますぞ,用游戏币[System:Color name="mgBtl_red" ]1[/System:Color]枚\r\n让老爷爷代为组建部队
+Btl_ready_entrust_result,こちらがオススメの 編成でございます 勝利をお待ちしておりますぞ!,这是推荐的组建方式\r\n期待您的胜利！
+Btl_ready_entrust_impossible,申し訳ございませぬ よい編成が思いつきませぬ…,非常抱歉\r\n想不到好的组建方式…
+Btl_ready_entrust_impossible_used,ここは、ご自分で 勝利への道を切り開いてくだされ…,这里需要您自己开辟通往胜利的道路…
+Btl_ready_entrust_reset,オススメの編成に もどしますぞ よろしいですかな？,要恢复到推荐的组建方式吗？
+Btl_ready_03,ゲームコインを[System:Color name="mgBtl_red" ]2[/System:Color]枚使って 敵の手を偵察するのですな？,要用游戏币[System:Color name="mgBtl_red" ]2[/System:Color]枚\r\n侦察敌人的动向吗？
+Btl_ready_use_num,あと [System:Color name="mgBtl_red" ][0][/System:Color]回,还剩 [System:Color name="mgBtl_red" ][0][/System:Color]次
+Btl_ready_04, [0] 枚, [0] 枚
+Btl_ready_06,敵のようす,敌人的情况
+Btl_ready_07,敵のようす,敌人的情况
+Btl_ninja_confirm_used,む! 敵にさとられたようです! 残念ながら、偵察はできませぬ…,啊！似乎被敌人察觉了！\r\n很遗憾，无法侦察…
+Btl_ninja_result,相手は[System:Color name="mgBtl_red" ][0][/System:Color]タイプでくるようだ 忘れないようにおぼえておこう,对方似乎会用[System:Color name="mgBtl_red" ][0][/System:Color]类型出战\r\n记住不要忘记
+Btl_condition_win,まず1勝 この調子で押し切れ!,先赢一局\r\n继续保持这个势头！
+Btl_condition_win_s,まず1勝 この調子で押し切れ!,先赢一局\r\n继续保持这个势头！
+Btl_condition_lose,1敗… あとがないぞ!,输了一局…\r\n没有退路了！
+Btl_condition_lose_s,1敗… あとがないぞ!,输了一局…\r\n没有退路了！
+Btl_condition_last,1勝1敗 最後の勝負だ!,1胜1败\r\n最后的决战！
+Btl_condition_last_s,1勝1敗 最後の勝負だ!,1胜1败\r\n最后的决战！
+Btl_condition_boss,総力戦! 全軍で攻めろ!,全力一战！\r\n全军出击！
+Btl_condition_boss_s,総力戦! 全軍で攻めろ!,全力一战！\r\n全军出击！
+Btl_condition_boss_round_00,まだ敵の方が多いぞ!,敌人数量还占优势！
+Btl_condition_boss_round_00_s,まだ敵の方が多いぞ!,敌人数量还占优势！
+Btl_condition_boss_round_01,ここで勝てば逆転だ!,如果这里赢了就能逆转！
+Btl_condition_boss_round_01_s,ここで勝てば逆転だ!,如果这里赢了就能逆转！
+Btl_condition_boss_round_02,ここで負けると逆転されるぞ!,如果这里输了就会被逆转！
+Btl_condition_boss_round_02_s,ここで負けると逆転されるぞ!,如果这里输了就会被逆转！
+Btl_condition_boss_round_03,このまま勝ち進め!,继续保持胜利！
+Btl_condition_boss_round_03_s,このまま勝ち進め!,继续保持胜利！
+Btl_condition_boss_last,最後の攻撃だ!,最后的攻击！
+Btl_condition_boss_last_s,最後の攻撃だ!,最后的攻击！
+Btl_boss_ready_cmn,決戦は総力戦でございます! [System:Color name="mgBtl_red" ]5回連続攻撃[/System:Color]で撃破するのですぞ!,决战是全力战！\r\n要用[System:Color name="mgBtl_red" ]5次连续攻击[/System:Color]击败敌人！
+Btl_boss_ready_cmn_01,助言はできませぬ! ご自身の采配を信じるのです!,无法提供建议！\r\n请相信自己的指挥！
+Btl_boss_ready_cmn_02,偵察も、助言もできませぬ! 全軍で真っ向勝負いたしましょう!,无法侦察，也无法提供建议！\r\n全军正面决战吧！
+Btl_boss_ready,出撃タイプを決めろ!,决定出战类型！
+Btl_boss_count_go,いくぞ!,出发！
+Btl_boss_attack_help,全軍攻撃 のこり,全军攻击 剩余
+Btl_telop_round1,1回戦!,第一回合！
+Btl_telop_round2,2回戦!,第二回合！
+Btl_telop_round3,3回戦!,第三回合！
+Btl_telop_02,勝ち!,胜利！
+Btl_telop_03,負け…,失败…
+Btl_telop_win_reason_00,兵士数で上回った!,士兵数量占优！
+Btl_telop_lose_reason_00,兵士数でおとった…,士兵数量不足…
+Btl_telop_win_reason_01,相性で逆転した!,相性逆转！
+Btl_telop_lose_reason_01,相性で逆転された…,被相性逆转…
+Btl_telop_win_reason_lucky,気合の一撃を決めた!,凭借气势一击制胜！
+Btl_telop_06,[0]軍の 勝利!,[0]军的胜利！
+Btl_telop_win_kor,[0]軍の 勝利!,[0]军的胜利！
+Btl_telop_win_kor_s,[0]軍の 勝利!,[0]军的胜利！
+Btl_telop_08,[0]軍の 敗北,[0]军的失败
+Btl_telop_lose_kor,[0]軍の 敗北,[0]军的失败
+Btl_telop_lose_kor_s,[0]軍の 敗北,[0]军的失败
+Btl_telop_10,ランクアップ!,等级提升！
+Btl_telop_16,合戦!,合战！
+Btl_telop_17,決戦!!,决战！！
+Btl_telop_18,国とり成功!,成功夺取国家！
+Btl_telop_19,天下統一!,天下统一！
+Btl_telop_20,国とり失敗…,夺取国家失败…
+Btl_telop_21,勝負!,胜负！
+Btl_telop_enemy_00,豪傑登場!,豪杰登场！
+Btl_telop_enemy_01,忍者参上!,忍者参上！
+Btl_telop_enemy_02,帝王降臨!,帝王降临！
+Btl_telop_janken_win,[0]は[1]に強い!,[0]对[1]有优势！
+Btl_telop_janken_lose,[0]は[1]によわい…,[0]对[1]处于劣势…
+Btl_telop_janken_draw,おなじタイプだ!,是相同类型！
+Btl_telop_janken_lucky,気合の一撃!,气势一击！
+Btl_telop_janken_weak_p,[0]タイプは不調だ,[0]类型状态不佳
+Btl_telop_janken_weak_u,相手は不調のようだ,对方似乎状态不佳
+Btl_telop_material_chance,お城の資材獲得チャンス!,获得城堡材料！
+Btl_telop_training,練習戦,练习战
+Btl_result_00,[0][System:Size percent="75" ]人[/System:Size],[0][System:Size percent="75" ]人[/System:Size]
+Btl_result_00_sf,[0][System:Size percent="75" ]人[/System:Size],[0][System:Size percent="75" ]人[/System:Size]
+Btl_result_00_zr,[0][System:Size percent="75" ]人[/System:Size],[0][System:Size percent="75" ]人[/System:Size]
+Btl_result_01,[0][System:Size percent="75" ]人[/System:Size],[0][System:Size percent="75" ]人[/System:Size]
+Btl_result_01_sf,[0][System:Size percent="75" ]人[/System:Size],[0][System:Size percent="75" ]人[/System:Size]
+Btl_result_01_zr,[0][System:Size percent="75" ]人[/System:Size],[0][System:Size percent="75" ]人[/System:Size]
+Btl_result_plus_msg,たおした[System:Color name="mgBtl_dark_green" ][0][/System:Color]軍 [1]人の兵士のうち,击败[System:Color name="mgBtl_dark_green" ][0][/System:Color]军 [1]名士兵
+Btl_result_plus_msg_00,たおした[System:Color name="mgBtl_dark_green" ][0][/System:Color]軍 [1]人の兵士の およそ10％の,击败[System:Color name="mgBtl_dark_green" ][0][/System:Color]军 [1]名士兵，大约10%
+Btl_result_plus,なかまになった!,成为了同伴！
+Btl_result_plus_sf,なかまになった!,成为了同伴！
+Btl_result_minus_msg,なかまの兵士 [0]人の およそ10％,同伴士兵 大约10%的 [0]人
+Btl_result_minus,にげだした…,逃跑了…
+Btl_result_minus_sf,にげだした…,逃跑了…
+Btl_result_04,[0][System:Size percent="75" ]人[/System:Size],[0][System:Size percent="75" ]人[/System:Size]
+Btl_result_telop_up,ふえた!,增加了！
+Btl_result_telop_down,へった…,减少了…
+Btl_result_rank,ランク [0],等级 [0]
+Btl_result_material_get,おお! たおしたこの国で 資材を獲得しました! これでお城が[System:Color name="mgBtl_red" ]増築[/System:Color]できますぞ!,哦！在这个击败的国家中获得了材料！\r\n现在可以[System:Color name="mgBtl_red" ]扩建[/System:Color]城堡了！
+Btl_result_rank_cmn_00,さらに立派なお城に していきましょうぞ!,让我们把城堡建得更宏伟吧！
+Btl_result_rank_cmn_01,おお! かなり立派なお城に なって参りましたな!,哦！城堡变得相当宏伟了！
+Btl_result_rank_cmn_02,雲を見下ろせるほどの 立派なお城になりましたな!,城堡已经宏伟到可以俯瞰云层了！
+Btl_result_rank_cmn_03,すばらしい! 最高のお城になりましたな!,太棒了！城堡已经达到了最高水平！
+Btl_result_round_num_00,祝!,庆祝！
+Btl_result_round_num_01,[0]人達成!,[0]人达成！
+Btl_war_final_result_win_00,なかなかの 名勝負でございました!,真是一场精彩的战斗！
+Btl_war_final_result_win_00a,ほっほっほ! 手に汗にぎる戦いでございましたな!,呵呵呵！\r\n真是一场紧张的战斗！
+Btl_war_final_result_win_00b,あざやかな勝ちっぷり! いやぁ、お見事です!,漂亮的胜利！\r\n真是精彩！
+Btl_war_final_result_win_01,さすがでございます お見事な作戦でしたぞ!,不愧是您！\r\n真是出色的战略！
+Btl_war_final_result_win_02,あの兵士数の差で勝つとは…!! じいは感服いたしました!,在那种士兵数量的差距下获胜…！！\r\n老爷爷佩服不已！
+Btl_war_final_result_lose_00,今回は運が悪うございました 次こそは勝利いたしましょうぞ!,这次运气不好\r\n下次一定要赢！
+Btl_war_final_result_lose_00a,うーん、残念… この負けを次に生かしましょうぞ!,嗯，真遗憾…\r\n让我们从这次失败中吸取教训吧！
+Btl_war_final_result_lose_00b,今回は相手にツキがあっただけ! 次は必ず勝ちましょうぞ!,这次只是对方运气好！\r\n下次一定要赢！
+Btl_war_final_result_boss_win,最後の敵、帝王をたおしましたぞー! と、ということは…! ついに…,最后的敌人，帝王被打败了！\r\n那么，这意味着…终于…
+Btl_war_final_result_boss_lose,なんという強さじゃ! これでも兵士が足りぬのか…,多么强大的力量！\r\n即使这样士兵还是不够…
+Btl_war_final_result_t02,合戦の結果,合战的结果
+Btl_war_final_result_t02_s,合戦の結果,合战的结果
+Btl_main_telop_mm,めざせ天下統一!,目标是天下统一！
+Btl_main_telop_mm_s,めざせ天下統一!,目标是天下统一！
+Btl_clear_condition_00,統一まであと [System:Color name="mgBtl_green" ][System:Size percent="150" ][0][/System:Size][/System:Color] 国,距离统一还剩 [System:Color name="mgBtl_green" ][System:Size percent="150" ][0][/System:Size][/System:Color] 个国家
+Btl_clear_condition_00_sf,統一まであと [System:Color name="mgBtl_green" ][System:Size percent="150" ][0][/System:Size][/System:Color] 国,距离统一还剩 [System:Color name="mgBtl_green" ][System:Size percent="150" ][0][/System:Size][/System:Color] 个国家
+Btl_clear_condition_00_s,統一まであと [System:Size percent="150" ][0][/System:Size] 国,距离统一还剩 [System:Size percent="150" ][0][/System:Size] 个国家
+Btl_clear_condition_00_s_sf,統一まであと [System:Size percent="150" ][0][/System:Size] 国,距离统一还剩 [System:Size percent="150" ][0][/System:Size] 个国家
+Btl_main_info_cmn_first,いよいよです! 天下統一へ向かう 第一歩をふみ出しましょうぞ!,终于到了！\r\n迈出天下统一的第一步吧！
+Btl_tips_00,天下統一をめざし、どんどん 国を勝ちとって参りましょうぞ!,以天下统一为目标\r\n不断夺取国家吧！
+Btl_tips_01,天下統一が見えてきましたな! 気を引きしめて突き進みましょうぞ!,天下统一就在眼前！\r\n让我们绷紧神经，继续前进吧！
+Btl_tips_02,敵の国ものこりわずか! 天下統一は目前でございますぞ!,敌人的国家所剩无几！\r\n天下统一就在眼前！
+Btl_tips_03,ついにここまで参りました! [System:Color name="mgBtl_red" ]あと1国[/System:Color]で、天下統一でございますぞ!,终于到了这一步！\r\n[System:Color name="mgBtl_red" ]再攻下一个国家[/System:Color]\r\n就能实现天下统一了！
+Btl_game_end_win,さすがでございます! お見事な国とりでしたな!,不愧是您！\r\n真是出色的国家夺取！
+Btl_game_end_lose,勝負は時の運でございます あきらめてはなりませぬぞ!,胜负有时靠运气\r\n不要放弃！
+Btl_game_end_cancel,戦えるだけの兵士をあつめましょう 兵士をやとうのもよいですぞ!,让我们召集足够的士兵吧！\r\n雇佣士兵也是个好主意！
+Btl_game_end_default,今は戦う時ではないとの采配… よきご判断でございます!,现在不是战斗的时候…\r\n这是明智的判断！
+Btl_game_end_default2,天下統一への道のりは険しいですが がんばって参りましょうぞ!,通往天下统一的道路虽然艰难\r\n但让我们继续努力吧！
+Btl_game_end_clear,[System:Color name="mgBtl_red" ]天下統一達成[/System:Color]!! あっぱれでございますぞ!,[System:Color name="mgBtl_red" ]天下统一达成[/System:Color]！！\r\n真是了不起！
+Btl_game_end_clear2,またあそんでくだされ! じいは、いつでもお待ちしております,请再来玩！\r\n老爷爷随时欢迎您
+Btl_challenge_confirm,「すれちがい合戦」であそぶ 別世界の国王がおこしですぞ! いかがいたしましょうか？,来自另一个世界的国王来玩“瞬缘合战”了！\r\n您要怎么做？
+Btl_challenge_confirm_tough_00,- じいの進言 -  おこしになった別世界の国王は [System:Color name="mgBtl_red" ]1.5倍以上[/System:Color]の兵士をお持ちですぞ! 勝つのはむずかしそうですな…,- 老爷爷的建议 - \r\n\r\n来自另一个世界的国王\r\n拥有[System:Color name="mgBtl_red" ]1.5倍以上[/System:Color]的士兵！\r\n要获胜似乎很困难…
+Btl_challenge_confirm_tough_01,- じいの進言 -  おこしになった別世界の国王は [System:Color name="mgBtl_red" ]2倍以上[/System:Color]の兵士をお持ちですぞ! とても勝てそうにございませぬ…,- 老爷爷的建议 - \r\n\r\n来自另一个世界的国王\r\n拥有[System:Color name="mgBtl_red" ]2倍以上[/System:Color]的士兵！\r\n似乎很难获胜…
+Btl_challenge_bt_00,勝負する,进行战斗
+Btl_challenge_bt_01,あいさつだけ,只打招呼
+Btl_challenge_win_num,ただいま [System:Color name="mgBtl_red" ][0][/System:Color] 連勝中!,目前[System:Color name="mgBtl_red" ][0][/System:Color]连胜中！
+Btl_mainmode_confirm,天下統一を成しとげるため [0]国を 攻めますかな？,为了完成天下统一\r\n要攻打[0]个国家吗？
+Btl_mainmode_confirm_tough_00,- じいの進言 -  [System:Color name="mgBtl_red" ]1.5倍以上[/System:Color]も兵士のいる強敵です! 勝つのはむずかしそうですぞ! じいはオススメいたしませぬ!,- 老爷爷的建议 - \r\n\r\n敌人拥有[System:Color name="mgBtl_red" ]1.5倍以上[/System:Color]的士兵！\r\n要获胜似乎很困难！老爷爷不建议这样做！
+Btl_mainmode_confirm_tough_01,- じいの進言 -  [System:Color name="mgBtl_red" ]2倍以上[/System:Color]も兵士のいる強敵です! 攻めるのは無謀でございます! じいはオススメいたしませぬぞ!,- 老爷爷的建议 - \r\n\r\n敌人拥有[System:Color name="mgBtl_red" ]2倍以上[/System:Color]的士兵！\r\n进攻是鲁莽的！老爷爷不建议这样做！
+Btl_mainmode_confirm_caution_powerful,- じいの進言 -  豪傑は恐ろしい相手でございます! タイプの相性で負けると兵は[System:Color name="mgBtl_red" ]1/5[/System:Color]に おなじタイプでも[System:Color name="mgBtl_red" ]1/3[/System:Color]にされるのです!,- 老爷爷的建议 - \r\n\r\n豪杰是可怕的对手！\r\n如果相性不利\r\n士兵数量会减少到[System:Color name="mgBtl_red" ]1/5[/System:Color]\r\n即使是相同类型也会减少到[System:Color name="mgBtl_red" ]1/3[/System:Color]！
+Btl_mainmode_confirm_caution_ninja,- じいの進言 -  忍者タイプは無敵! [System:Color name="mgBtl_red" ]相性では勝てぬ[/System:Color]相手でございます! 勝つには兵士数で押し切るしか ございませんぞ!,- 老爷爷的建议 - \r\n\r\n忍者类型是无敌的！\r\n[System:Color name="mgBtl_red" ]无法通过相性获胜[/System:Color]！\r\n要获胜，只能靠士兵数量压倒对方！
+Btl_mainmode_confirm_caution_boss,- じいの進言 -  相手は帝王!  今までの敵とはちがいますぞ! 万全の体勢でいどむのです!,- 老爷爷的建议 - \r\n\r\n对方是帝王！\r\n与之前的敌人不同！\r\n要以万全的姿态挑战！
+Btl_mainmode_00,攻める!,进攻！
+Btl_mainmode_01,攻めない,不进攻
+Btl_mainmode_help_action,作戦をお聞かせくだされ!,请告诉我您的策略！
+Btl_mainmode_help_action_s,作戦をお聞かせくだされ!,请告诉我您的策略！
+Btl_mainmode_bt_00,進軍する,进军
+Btl_mainmode_bt_01,お城を増築する,扩建城堡
+Btl_mainmode_bt_02,なにもしない,什么都不做
+Btl_mainmode_rest_confirm,なにもしないで 終わりますぞ  よろしいですかな？,什么都不做就结束\r\n可以吗？
+Btl_mainmode_build_cmn,資材を1つ使って増築すると 何かよいことがありそうですぞ,使用1个材料进行扩建\r\n似乎会有好事发生
+Btl_mainmode_build_confirm,兵士[System:Color name="mgBtl_red" ][0][/System:Color]人を大工にして お城を増築なさいますかな？,将[System:Color name="mgBtl_red" ][0][/System:Color]名士兵转为工匠\r\n扩建城堡吗？
+Btl_mainmode_build_confirm_sf,兵士[System:Color name="mgBtl_red" ][0][/System:Color]人を大工にして お城を増築なさいますかな？,将[System:Color name="mgBtl_red" ][0][/System:Color]名士兵转为工匠\r\n扩建城堡吗？
+Btl_mainmode_build_yes,増築する,扩建
+Btl_mainmode_build_no,やめておく,不扩建
+Btl_mainmode_build_deficit_01_sf1,- じいの進言 -  今は兵士が少ないので 増築するのは あと[System:Color name="mgBtl_red" ][0][/System:Color]人あつめてからに いたしましょうぞ!,- 老爷爷的建议 - \r\n\r\n现在士兵太少\r\n扩建还是等再召集\r\n[System:Color name="mgBtl_red" ][0][/System:Color]名士兵后再进行吧！
+Btl_mainmode_build_deficit_01,- じいの進言 -  今は兵士が少ないので 増築するのは あと[System:Color name="mgBtl_red" ][0][/System:Color]人あつめてからに いたしましょうぞ!,- 老爷爷的建议 - \r\n\r\n现在士兵太少\r\n扩建还是等再召集\r\n[System:Color name="mgBtl_red" ][0][/System:Color]名士兵后再进行吧！
+Btl_mainmode_reault_title,天下統一への道のり,通往天下统一的道路
+Btl_mainmode_reault_title_s,天下統一への道のり,通往天下统一的道路
+Btl_mainmode_reault_msg00,国を[System:Color name="mgBtl_red" ][0][/System:Color]つ勝ちとった!,夺取了[System:Color name="mgBtl_red" ][0][/System:Color]个国家！
+Btl_mainmode_reault_msg01,国を広げられなかった,未能扩展国家
+Btl_mainmode_reault_msg02,なにもしなかった,什么都没做
+Btl_mainmode_reault_msg03,お城を増築した!,扩建了城堡！
+Btl_mainmode_reault_land,統一まであと,距离统一还有
+Btl_mainmode_reault_land_num,[System:Color name="mgBtl_green" ][0] [/System:Color][System:Size percent="75" ]国[/System:Size],[System:Color name="mgBtl_green" ][0] [/System:Color][System:Size percent="75" ]个国家[/System:Size]
+Btl_result_soldier_plus,ふえた兵士,增加的士兵
+Btl_result_soldier_minus,へった兵士,减少的士兵
+Btl_result_soldier_mm_plus,作戦でふえた兵士,通过策略增加的士兵
+Btl_result_soldier_mm_minus,作戦でへった兵士,通过策略减少的士兵
+Btl_mainmode_ek_name_00,ハジマール,哈吉马尔
+Btl_mainmode_ek_name_01,サワガシー,萨瓦加西
+Btl_mainmode_ek_name_02,マケネーゾ,马凯内佐
+Btl_mainmode_ek_name_03,オコッタ,奥科塔
+Btl_mainmode_ek_name_04,ハリキール,哈里基尔
+Btl_mainmode_ek_name_05,フキゲン,福基根
+Btl_mainmode_ek_name_06,ハゲシーゾ,哈格西佐
+Btl_mainmode_ek_name_07,オカンムリー,奥坎姆利
+Btl_mainmode_ek_name_08,イバール,伊巴尔
+Btl_mainmode_ek_name_09,メイワック,梅瓦克
+Btl_mainmode_ek_name_10,クヤシーゾ,库亚西佐
+Btl_mainmode_ek_name_11,ツライナー,茨莱纳
+Btl_mainmode_ek_name_12,アバレール,阿巴雷尔
+Btl_mainmode_ek_name_13,ワルワル,瓦尔瓦尔
+Btl_mainmode_ek_name_14,ツカレッタ,茨卡雷塔
+Btl_mainmode_ek_name_15,ムカツキー,穆卡茨基
+Btl_mainmode_ek_name_16,ユルサンゾ,尤尔桑佐
+Btl_mainmode_ek_name_17,ヤバイン,亚拜因
+Btl_mainmode_ek_name_18,フカシギー,福卡西基
+Btl_mainmode_ek_name_19,サイゴキング,赛戈金
+Btl_record_title_00,わが国の情報,我国的信息
+Btl_record_title_00_s,わが国の情報,我国的信息
+Btl_record_title_01,合戦の記録,合战记录
+Btl_record_title_01_s,合戦の記録,合战记录
+Btl_record_bt_00,合戦の記録を見る,查看合战记录
+Btl_record_bt_01,ランキングを見る,查看排名
+Btl_record_bt_02,ぼうしチケットを見る,查看帽子票
+Btl_record_castle_00,わが国の兵士,我国的士兵
+Btl_record_castle_02,一番強かった時,最强的时候
+Btl_record_land,勝ちとった国,夺取的国家
+Btl_record_castle_status,あなたのお城,您的城堡
+Btl_record_castle_rank,ランク [0],等级 [0]
+Btl_record_castle_date_00,建てた日 [YYYY]/[MM]/[DD],建造日期 [YYYY]/[MM]/[DD]
+Btl_record_king_00,合戦した数,合战次数
+Btl_record_king_01,勝利した数,胜利次数
+Btl_record_king_02,別世界の国王と勝負した数,与另一个世界的国王战斗的次数
+Btl_record_king_03,別世界の国王に勝った数,战胜另一个世界的国王的次数
+Btl_record_king_04,わが国をおとずれたMii,访问我国的Mii
+Btl_record_unit_00,[0] 胜,[0] 胜
+Btl_record_unit_02,[0] 人,[0] 人
+Btl_record_unit_06,[0] 战,[0] 战
+Btl_ranking_title,国王ランキング,国王排名
+Btl_ranking_title_s,国王ランキング,国王排名
+Btl_ranking_player_help,あなたの順位,您的排名
+Btl_ranking_player,[0] 位 [System:Size percent="75" ]/ [1] 人中[/System:Size],[0] 名 [System:Size percent="75" ]/ [1] 人中[/System:Size]
+Btl_ranking_out,ランク外,排名外
+Btl_ranking_out_list,ランク外,排名外
+Btl_ranking_l_00,伝説の国王,传说中的国王
+Btl_ranking_l_01,伝え聞く中で一番多くの 兵士をなかまにした国王,传说中召集最多士兵的国王
+Btl_ranking_bt_my,ランキング,排名
+Btl_ranking_bt_legend,伝説の国王,传说中的国王
+Btl_ranking_soldier,[0][System:Size percent="75" ]人[/System:Size],[0][System:Size percent="75" ]人[/System:Size]
+Btl_tutorial_mission_03,兵士をあつめよう,召集士兵吧
+Btl_tutorial_mission_03_s,兵士をあつめよう,召集士兵吧
+Btl_tutorial_mission_04,合戦で勝つために,为了在合战中获胜
+Btl_tutorial_mission_04_s,合戦で勝つために,为了在合战中获胜
+Btl_tutorial_title_rule_00,じいの合戦指南,老爷爷的合战指南
+Btl_tutorial_title_rule_01,じいの合戦指南,老爷爷的合战指南
+Btl_tutorial_1vs1_msg_900,わが国の広場から[System:Color name="mgBtl_red" ][0][/System:Color]人 兵士をつれて参りました,从我国的广场带来了[System:Color name="mgBtl_red" ][0][/System:Color]名士兵
+Btl_tutorial_1vs1_msg_901,だれかとすれちがえば、このように 兵士をあつめられるのです,如果与某人瞬缘连接\r\n就可以这样召集士兵
+Btl_tutorial_1vs1_msg_902,すれちがったMiiは 広場のなかまとともに参上いたしますぞ,瞬缘到的Mii\r\n将与广场的同伴一起前来
+Btl_tutorial_1vs1_msg_903,ときには「[System:Color name="mgBtl_red" ]別世界の国王[/System:Color]」があらわれる こともございます,有时会出现瞬缘「[System:Color name="mgBtl_red" ]另一个世界的国王[/System:Color]」
+Btl_tutorial_1vs1_msg_904,天下統一には多くの兵士が必要ですぞ! どんどんすれちがってあつめてくだされ!,天下统一需要大量士兵！瞬缘请不断瞬缘并召集士兵吧！
+Btl_tutorial_1vs1_msg_800,[System:Color name="mgBtl_dark_green" ][0][/System:Color]さまは、まだ 合戦の経験がございませんな,[System:Color name="mgBtl_dark_green" ][0][/System:Color]大人\r\n您还没有合战的经验
+Btl_tutorial_1vs1_msg_000,合戦に勝つために大切なことを お教えいたしましょう!,让我告诉您在合战中获胜的\r\n重要事项！
+Btl_tutorial_1vs1_msg_001,兵士には、[System:Color name="mgBtl_red" ]3つのタイプ[/System:Color]がございます,士兵有[System:Color name="mgBtl_red" ]3种类型[/System:Color]
+Btl_tutorial_1vs1_msg_002,まずは 「[System:Color name="mgBtl_red" ]騎馬[/System:Color]」タイプ!,首先是「[System:Color name="mgBtl_red" ]骑兵[/System:Color]」类型！
+Btl_tutorial_1vs1_msg_003,つぎに 「[System:Color name="mgBtl_red" ]弓[/System:Color]」タイプ!,接下来是「[System:Color name="mgBtl_red" ]弓箭手[/System:Color]」类型！
+Btl_tutorial_1vs1_msg_004,そして 「[System:Color name="mgBtl_red" ]槍[/System:Color]」タイプ!,然后是「[System:Color name="mgBtl_red" ]枪兵[/System:Color]」类型！
+Btl_tutorial_1vs1_msg_005,ジャンケンマークでタイプの[System:Color name="mgBtl_red" ]相性[/System:Color]が 分かるようになっておりますのじゃ,通过猜拳标志可以\r\n了解类型的[System:Color name="mgBtl_red" ]相性[/System:Color]
+Btl_tutorial_1vs1_msg_006,手始めに、じいと一戦交えてくだされ! …準備はよろしいですかな？,首先，与老爷爷一战吧！\r\n…准备好了吗？
+Btl_tutorial_1vs1_msg_101,画面上の兵が じいの軍でございます,画面上的士兵是老爷爷的军队
+Btl_tutorial_1vs1_msg_102,画面下の兵が [System:Color name="mgBtl_dark_green" ][0][/System:Color]さまの軍でございます,画面下的士兵是\r\n[System:Color name="mgBtl_dark_green" ][0][/System:Color]大人的军队
+Btl_tutorial_1vs1_msg_103,ここで、両軍の兵士数とタイプを ごらんいただけますぞ,在这里可以看到\r\n双方的士兵数量和类型
+Btl_tutorial_1vs1_msg_150,練習ですので、じいの兵士を 少し多めにさせていただきました,因为是练习\r\n所以爷爷的士兵稍微多了一些
+Btl_tutorial_1vs1_msg_151,そうそう… 合戦では、戦うまで 相手の出撃順は分かりませぬぞ,对了…在合战中\r\n战斗前无法知道对方的出战顺序
+Btl_tutorial_1vs1_msg_152,今回は、練習なので 特別にお教えいたしますが…,这次因为是练习\r\n所以特别告诉您…
+Btl_tutorial_1vs1_msg_104,じいは「[System:Color name="mgBtl_red" ]槍[/System:Color]」タイプで参ります! どのタイプで戦われますかな？,爷爷将以「[System:Color name="mgBtl_red" ]枪兵[/System:Color]」类型出战！\r\n您要用哪种类型战斗呢？
+Btl_tutorial_1vs1_msg_105,「[System:Color name="mgBtl_red" ][0][/System:Color]」タイプを選ばれたのですな! では… いきますぞ!,您选择了「[System:Color name="mgBtl_red" ][0][/System:Color]」类型！\r\n那么…开始吧！
+Btl_tutorial_1vs1_msg_201,さて… 下画面をごらんくだされ,那么…请看下屏幕
+Btl_tutorial_1vs1_msg_202,[System:Color name="mgBtl_dark_green" ][0][/System:Color]さまの 選ばれたのは「[System:Color name="mgBtl_red" ][1][/System:Color]」タイプ!,[System:Color name="mgBtl_dark_green" ][0][/System:Color]大人选择的是「[System:Color name="mgBtl_red" ][1][/System:Color]」类型！
+Btl_tutorial_1vs1_msg_203,「[System:Color name="mgBtl_red" ]騎馬[/System:Color]」タイプは、じいの「[System:Color name="mgBtl_red" ]槍[/System:Color]」タイプが 苦手でございますぞ…,「[System:Color name="mgBtl_red" ]骑兵[/System:Color]」类型对爷爷的「[System:Color name="mgBtl_red" ]枪兵[/System:Color]」类型\r\n处于劣势…
+Btl_tutorial_1vs1_msg_204,「[System:Color name="mgBtl_red" ]弓[/System:Color]」タイプは、じいの「[System:Color name="mgBtl_red" ]槍[/System:Color]」タイプが 得意でございますぞ!,「[System:Color name="mgBtl_red" ]弓箭手[/System:Color]」类型对爷爷的「[System:Color name="mgBtl_red" ]枪兵[/System:Color]」类型\r\n有优势！
+Btl_tutorial_1vs1_msg_205,「[System:Color name="mgBtl_red" ]槍[/System:Color]」タイプは、じいの「[System:Color name="mgBtl_red" ]槍[/System:Color]」タイプと おなじでございますぞ…,「[System:Color name="mgBtl_red" ]枪兵[/System:Color]」类型与爷爷的「[System:Color name="mgBtl_red" ]枪兵[/System:Color]」类型\r\n相同…
+Btl_tutorial_1vs1_msg_206,[System:Color name="mgBtl_red" ]相性[/System:Color]のよいタイプを選ばれましたな! お見事な勝利でございます!,您选择了[System:Color name="mgBtl_red" ]相性[/System:Color]有利的类型！\r\n真是漂亮的胜利！
+Btl_tutorial_1vs1_msg_207,残念でございます… 本番では [System:Color name="mgBtl_red" ]相性[/System:Color]のよいタイプをお選びくだされ…,真遗憾…正式战斗时\r\n请选择[System:Color name="mgBtl_red" ]相性[/System:Color]有利的类型…
+Btl_tutorial_1vs1_msg_208,「騎馬」「弓」「槍」の関係は ジャンケンのようなものでございます,「骑兵」「弓箭手」「枪兵」的\r\n关系就像猜拳一样
+Btl_tutorial_1vs1_msg_209,お分かりいただけましたかな？ タイプの[System:Color name="mgBtl_red" ]相性[/System:Color]は合戦の基本でございます!,您明白了吗？\r\n类型的[System:Color name="mgBtl_red" ]相性[/System:Color]是合战的基础！
+Btl_tutorial_msg_900,[System:Color name="mgBtl_dark_green" ][0][/System:Color]さま! ここからが本番でございます!,[System:Color name="mgBtl_dark_green" ][0][/System:Color]大人！\r\n从这里开始才是真正的战斗！
+Btl_tutorial_msg_901,たくさんの兵士とともに 天下統一をめざしましょうぞ!,让我们与大量士兵一起\r\n以天下统一为目标！
+Btl_tutorial_title_ranking_00,ランキングを見よう,查看排名
+Btl_tutorial_title_record_00,記録を見よう,查看记录
+Btl_tutorial_title_ticket_00,ぼうしチケットを手に入れよう,获取帽子票
+Btl_tutorial_ranking_00,別世界の国王たちと 兵士の数をくらべます みんなの中で一番兵士の多い国王が [System:Color name="mgBtl_red" ]伝説の国王[/System:Color]になります,与其他世界的国王们比较士兵数量\r\n士兵最多的国王将成为\r\n[System:Color name="mgBtl_red" ]传说中的国王[/System:Color]
+Btl_tutorial_record_00,あなたの戦いぶりや ランキングを見てみましょう  ぼうしチケットも確認できます,查看您的战斗表现和排名\r\n还可以确认帽子票
+Btl_tutorial_ticket_00,手に入れたぼうしチケットを ここで見ることができます  すべてのチケットを手に入れましょう,在这里可以查看获得的帽子票\r\n收集所有票吧
+Btl_continuation_cmn_00,おお! [System:Color name="mgBtl_red" ][0][/System:Color]隊 こちらに向かって参りますぞ!,哦！[System:Color name="mgBtl_red" ][0][/System:Color]军队正向我们走来！
+Btl_continuation_cmn_00_sf,おお! [System:Color name="mgBtl_red" ][0][/System:Color]隊 こちらに向かって参りますぞ!,哦！[System:Color name="mgBtl_red" ][0][/System:Color]军队正向我们走来！
+Btl_continuation_cmn_02,おや？ どなたもおこしになりませんな…,咦？似乎没有人来…
+Btl_continuation_cmn_03,すれちがい通信をして兵士がきたら 天下統一に参りましょう!,通过瞬缘召集士兵后\r\n开始天下统一吧！
+Btl_continuation_cmn_04,作戦を途中でやめられると、兵士が 不安がりますぞ。ご注意くだされ,如果在策略中途停止\r\n士兵会感到不安。请注意
+Btl_continuation_cmn_05,作戦を途中でやめられたため [System:Color name="mgBtl_red" ][0][/System:Color]人兵士が去っていきました…,由于在策略中途停止\r\n[System:Color name="mgBtl_red" ][0][/System:Color]名士兵离开了…
+Btl_continuation_cmn_05_sf,作戦を途中でやめられたため [System:Color name="mgBtl_red" ][0][/System:Color]人兵士が去っていきました…,由于在策略中途停止\r\n[System:Color name="mgBtl_red" ][0][/System:Color]名士兵离开了…
+Btl_continuation_cmn_06,作戦を途中でやめられると 兵士が去りますぞ! 今回はじいが 引き止めましたが、ご注意くだされ!,如果在策略中途停止，士兵会离开！\r\n这次老爷爷阻止了他们，但请注意！
+Btl_condition_cmn_win_00,兵士をむかえる前に じいにお聞かせくだされ,在迎接士兵之前\r\n请告诉老爷爷
+Btl_condition_cmn_win_01,前回、天下統一を成しとげられた [System:Color name="mgBtl_dark_green" ][0][/System:Color]さまは…,上次完成天下统一的\r\n[System:Color name="mgBtl_dark_green" ][0][/System:Color]大人…
+Btl_condition_cmn_win_02,今はどんな国王になりたいと お考えですか？,现在您想成为什么样的国王？
+Btl_condition_cmn_win_03,でしたら、どんな逆境にも負けない 本当に強い国王をめざしましょう!,那么，让我们以在任何逆境中\r\n都不屈服的真正强大的国王为目标吧！
+Btl_condition_cmn_win_04,とつぜんですが、ここからは [System:Color name="mgBtl_red" ]カチボシが見えなくなります[/System:Color]ぞ!,从现在开始\r\n[System:Color name="mgBtl_red" ]胜利星将不再显示[/System:Color]！
+Btl_condition_cmn_win_05,これで勝利できてこそ 真の国王といえるのでございます,只有在这种情况下获胜\r\n才能称得上是真正的国王
+Btl_condition_cmn_win_06,じいは期待しております がんばってくだされ!,老爷爷期待着您的表现\r\n请加油！
+Btl_condition_cmn_win_07,前回よりもっと…,比上次更进一步…
+Btl_condition_cmn_win_08,有名な国王,有名的国王
+Btl_condition_cmn_win_09,最強の国王,最强的国王
+Btl_pause_00,タイトルにもどります よろしいですか？,返回标题画面\r\n可以吗？
+Btl_pause_01,すれちがったMiiはいっしょに あそんだことになります,瞬缘到的Mii将一起游玩
+Btl_unlock_entrust_bt,部隊編成で、[System:Color name="mgBtl_red" ]助言[/System:Color]がうけられる ようになりましたぞ!,在部队组建中\r\n现在可以接受[System:Color name="mgBtl_red" ]建议[/System:Color]了！
+Btl_unlock_entrust_num_00,[System:Color name="mgBtl_red" ]2[/System:Color]回まで、助言をうけられる ようになりましたぞ!,现在可以接受\r\n[System:Color name="mgBtl_red" ]2[/System:Color]次建议了！
+Btl_unlock_entrust_num_01,[System:Color name="mgBtl_red" ]3[/System:Color]回まで、助言をうけられる ようになりましたぞ!,现在可以接受\r\n[System:Color name="mgBtl_red" ]3[/System:Color]次建议了！
+Btl_unlock_entrust_unlimited,何度でも、助言をうけられる ようになりましたぞ!,现在可以无限次接受建议了！
+Btl_unlock_ninja_bt,出撃前に敵の手を [System:Color name="mgBtl_red" ]偵察[/System:Color]できるようになりましたぞ!,现在可以在出战前[System:Color name="mgBtl_red" ]侦察[/System:Color]敌人的动向了！
+Btl_unlock_ninja_num_00,[System:Color name="mgBtl_red" ]2[/System:Color]回まで、偵察ができる ようになりましたぞ!,现在可以侦察[System:Color name="mgBtl_red" ]2[/System:Color]次了！
+Btl_unlock_ninja_num_01,[System:Color name="mgBtl_red" ]3[/System:Color]回まで、偵察ができる ようになりましたぞ!,现在可以侦察[System:Color name="mgBtl_red" ]3[/System:Color]次了！
+Btl_unlock_ninja_num_unlimited,何度でも、偵察ができる ようになりましたぞ!,现在可以无限次侦察了！
+Btl_unlock_employ_bt_00,ゲームコイン[System:Color name="mgBtl_red" ]10[/System:Color]枚で 兵士を[System:Color name="mgBtl_red" ]300[/System:Color]人ほど やとえるようになりましたぞ!,现在可以用游戏币[System:Color name="mgBtl_red" ]10[/System:Color]枚\r\n雇佣大约[System:Color name="mgBtl_red" ]300[/System:Color]名士兵了！
+Btl_unlock_employ_bt_01,ゲームコイン[System:Color name="mgBtl_red" ]15[/System:Color]枚で 兵士を[System:Color name="mgBtl_red" ]750[/System:Color]人ほど やとえるようになりましたぞ!,现在可以用游戏币[System:Color name="mgBtl_red" ]15[/System:Color]枚\r\n雇佣大约[System:Color name="mgBtl_red" ]750[/System:Color]名士兵了！
+Btl_unlock_employ_num,ゲームコインで [System:Color name="mgBtl_red" ]やとえる兵士数[/System:Color]がふえましたぞ!,现在可以用游戏币\r\n雇佣更多的士兵了！
+Btl_unlock_accept_00,別世界の国王から、兵士を もらいうけやすくなりましたぞ!,现在更容易从另一个世界的国王\r\n那获得士兵了！
+Btl_unlock_accept_01,別世界の国王から、兵士をかなり もらいうけやすくなりましたぞ!,现在更容易从另一个世界的国王\r\n那获得大量士兵了！
+Btl_hat_get,「[System:Color name="mgBtl_red" ]サイゴキングのぼうし[/System:Color]」を 手に入れました!,获得了「[System:Color name="mgBtl_red" ]赛戈金国王的帽子[/System:Color]」！
+Btl_hat_cmn,これが、たおした帝王の王冠です! 天下統一の記念におおさめくだされ!,这是击败的帝王的王冠！\r\n作为天下统一的纪念，请收下吧！
+Btl_ticket_title,ぼうしチケットリスト,帽子票列表
+Btl_ticket_title_s,ぼうしチケットリスト,帽子票列表
+Btl_ticket_num_title,ぼうしチケット獲得数,获得的帽子票数量
+Btl_ticket_num_title_s,ぼうしチケット獲得数,获得的帽子票数量
+Btl_ticket_num,[0] / [System:Size percent="75" ][1][/System:Size],[0] / [System:Size percent="75" ][1][/System:Size]
+Btl_ticket_msg,「[System:Color name="mgBtl_red" ][0][/System:Color]」 を、達成!,达成了「[System:Color name="mgBtl_red" ][0][/System:Color]」！
+Btl_ticket_msg_get_single,「[System:Color name="mgBtl_red" ]ぼうしチケット[/System:Color]」を手に入れました 広場で交換しましょう!,获得了「[System:Color name="mgBtl_red" ]帽子票[/System:Color]」\r\n在广场上帽子交换处进行交换吧！
+Btl_ticket_cmn,これは、われらからの賞賛の印! どうぞ、おうけとりくだされ!,这是我们给予的赞赏之证！\r\n请收下吧！
+Btl_ticket_00,自分のお城を建てた,建造了自己的城堡
+Btl_ticket_01,ゲームコインで20回兵士をやとった,用游戏币雇佣了20次士兵
+Btl_ticket_05,はじめて別世界の国王に勝利した,第一次战胜了另一个世界的国王
+Btl_ticket_06,別世界の国王に50勝した,战胜了另一个世界的国王50次
+Btl_ticket_07,別世界の国王と100回勝負した,与另一个世界的国王战斗了100次
+Btl_ticket_08,別世界の国王と300回勝負した,与另一个世界的国王战斗了300次
+Btl_ticket_09,別世界の国王に10連勝した,连续10次战胜了另一个世界的国王
+Btl_ticket_10,兵士数が1.5倍の相手に勝利した,战胜了士兵数量是自己1.5倍的对手
+Btl_ticket_11,兵士数が2倍の相手に勝利した,战胜了士兵数量是自己2倍的对手
+Btl_ticket_12,はじめて兵士が1万人になった,士兵数量首次达到1万人
+Btl_ticket_13,はじめて兵士が10万人になった,士兵数量首次达到10万人
+Btl_ticket_14,はじめて兵士が100万人になった,士兵数量首次达到100万人
+Btl_ticket_15,はじめて国を勝ちとった,第一次夺取了国家
+Btl_ticket_16,勝ちとった国の数が10になった,夺取的国家数量达到10个
+Btl_ticket_17,はじめてお城を増築した,第一次扩建了城堡
+Btl_ticket_18,はじめてお城ランクが10になった,城堡等级首次达到10级
+Btl_ticket_19,はじめてお城ランクが20になった,城堡等级首次达到20级
+Btl_ticket_21,2回目の天下統一をした,第二次完成了天下统一
+Btl_ticket_04,別世界の国王と100回あいさつした,与另一个世界的国王打了100次招呼
+Btl_ticket_02,300隊の兵士をなかまにした,召集了300队士兵
+Btl_ticket_03,兵士数が自分より多い相手に勝利した,战胜了士兵数量比自己多的对手
+Btl_ticket_20,はじめて気合の一撃を決めた,第一次成功发动了气势一击
+Btl_employ_msg_00,ゲームコインが[System:Color name="mgBtl_red" ]5[/System:Color]枚ないと 兵士をやとえませぬ…,如果没有[System:Color name="mgBtl_red" ]5[/System:Color]枚游戏币\r\n无法雇佣士兵…
+Btl_employ_msg_01,「[System:Color name="mgBtl_red" ]天下統一する[/System:Color]」を選んで やってくる兵士を むかえに参りましょう!,选择「[System:Color name="mgBtl_red" ]天下统一[/System:Color]」\r\n迎接即将到来的士兵吧！
+Btl_employ_msg_02,ゲームコインで 兵士をやといますぞ,用游戏币雇佣士兵
+Btl_employ_msg_no,それでは 「[System:Color name="mgBtl_red" ]天下統一する[/System:Color]」を 選んでくだされ,那么请选择「[System:Color name="mgBtl_red" ]天下统一[/System:Color]」
+Btl_employ_help_00,兵士たちを、何人ほど やとわれますかな？,您要雇佣多少士兵呢？
+Btl_employ_help_01,まだ兵士をやとうことができますぞ! いかがいたしましょうか？,还可以继续雇佣士兵！\r\n您要怎么做？
+Btl_employ_bt_00,[0]人くらい やとう,雇佣大约[0]人
+Btl_employ_bt_no,終わる,结束
+Btl_employ_name,さすらいの兵士,流浪的士兵
+Btl_employ_confirm,ゲームコインを[System:Color name="mgBtl_red" ][0][/System:Color]枚使って 兵士を[System:Color name="mgBtl_red" ][1][/System:Color]人ほどやといますぞ よろしいですな？,用游戏币[System:Color name="mgBtl_red" ][0][/System:Color]枚\r\n雇佣大约[System:Color name="mgBtl_red" ][1][/System:Color]名士兵，可以吗？
+Btl_employ_result,兵士を[System:Color name="mgBtl_red" ][0][/System:Color]人ほど やといましたぞ!,雇佣了大约[System:Color name="mgBtl_red" ][0][/System:Color]名士兵！
+Btl_employ_result_hit,おおっ! 今回は当たりですな! たくさんの兵士がやとえましたぞ!,哦！这次运气不错！\r\n雇佣了大量士兵！
+Btl_mm_boss_cmn_front,フン! オレの国をねらうとは… 国とりの恐ろしさを教えてやろう!,哼！敢觊觎我的国家…\r\n让我教教你夺取国家的可怕之处！
+Btl_mm_boss_cmn_000,オラオラ、かかって来いよ! ぶっとばしてやるよ!,来吧来吧，放马过来！\r\n我要把你打飞！
+Btl_mm_boss_cmn_001,ワタシの騎馬部隊なら オマエをけちらすぐらい簡単さ!,如果是我的骑兵部队\r\n轻松就能把你击溃！
+Btl_mm_boss_cmn_002,ははは! じまんの騎馬で はね飛ばしてくれるわ!,哈哈哈！\r\n用我引以为傲的骑兵把你撞飞！
+Btl_mm_boss_cmn_003,フフッ わが騎馬部隊の前に さっさとひれ伏すがよい,呵呵，在我的骑兵部队面前\r\n赶紧跪下吧
+Btl_mm_boss_cmn_004,オマエ、なんかムカつくな… ひねりつぶしてやるよ!,你这家伙，真让人火大…\r\n我要把你捏碎！
+Btl_mm_boss_cmn_005,ワタシの弓部隊で オマエなんかやっつけてやる!,用我的弓箭手部队把你干掉！
+Btl_mm_boss_cmn_006,オレさまの弓でつらぬいてやる! 覚悟しろ! ぐははははは!,我要用我的弓箭射穿你！\r\n做好觉悟吧！哈哈哈！
+Btl_mm_boss_cmn_007,ほう… わが弓部隊が怖くないのか？ その度胸だけは、ほめてあげよう…,哦…你不怕我的弓箭手部队吗？\r\n这份胆量值得表扬…
+Btl_mm_boss_cmn_008,オマエ… ちょっとなまいきだぞ!,你这家伙…\r\n有点嚣张啊！
+Btl_mm_boss_cmn_009,ワタシを怒らせたな… 槍の一撃でぶっとばすぞー!,你惹怒我了…\r\n我要用枪一击把你打飞！
+Btl_mm_boss_cmn_010,がははは! オレさま得意の槍で かるく叩きつぶしてくれるわ!,哈哈哈！\r\n用我擅长的枪轻松把你击溃！
+Btl_mm_boss_cmn_011,わが槍部隊に勝てると思っているのか フフッ 怖いもの知らずめ,你以为能战胜我的枪兵部队吗？\r\n呵呵，真是无知者无畏
+Btl_mm_boss_cmn_012,めんどくせぇな… オイ、さっさと負けてくれよ!,真麻烦啊…\r\n喂，赶紧认输吧！
+Btl_mm_boss_cmn_014,ぐははは! 知らねぇヤツがきたぞ! 一瞬で片付けてくれるわ!,哈哈哈！来了个不认识的家伙！\r\n瞬间解决你！
+Btl_mm_boss_cmn_05,よくぞここまでたどり着いたものだ! [System:Color name="mgBtl_red" ]全軍まとめて[/System:Color]ぶっとばしてやる!,居然能走到这里！\r\n[System:Color name="mgBtl_red" ]全军出击[/System:Color]打飞你！
+Btl_mm_boss_cmn_06,見よ! この最高のパワー! 簡単に打ちくだいてくれるわ!,看吧！这最强的力量！\r\n轻松把你打垮！
+Btl_mm_boss_cmn_07,クックックッ… われら無敵軍団に 敵などおらぬ! 覚悟されよ!,呵呵呵…我们无敌军团没有敌人！\r\n做好觉悟吧！
+Btl_mm_boss_cmn_war_00,グヌゥ、やりおるな… だが、この程度で勝てると思うなよ!,哼，干得不错…\r\n但别以为这样就能赢！
+Btl_mm_boss_cmn_war_01,ハハハッ! その程度で 帝王に歯向かうか… 笑わせてくれる!,哈哈哈！就这点本事也敢挑战帝王…\r\n真是可笑！
+Btl_mm_boss_cmn_war_02,キサマァ! あそびはこれまでだ! オレさまの本気を見せてやる!,你这家伙！游戏到此为止！\r\n让你见识我的真正实力！
+Btl_mm_boss_cmn_war_03,その程度なのか？ もっとオレさまを楽しませてくれ!,就这点本事吗？\r\n再让我多享受一下吧！
+Btl_mm_boss_cmn_war_04,ウグゥオオオ… キサマ… ゆるさん… ゆるさんぞおおおお!!,呜啊啊啊…你这家伙…\r\n不可原谅…绝不原谅！！
+Btl_mm_boss_cmn_war_05,ガッハッハッ! クチほどにもないな!,哈哈哈！\r\n不过如此！
+Btl_mm_boss_cmn_war_06,おのれ、おのれ、おのれぇぇえぇぇ! オレが… オレさまが最強なのだあーっ!!,你这家伙，你这家伙，\r\n你这家伙！！我…我才是最强的！！
+Btl_mm_boss_cmn_war_07,キサマの相手もここまでだ… さあ、ゆっくり決めるがよい!,你的对手也就到此为止了…\r\n来吧，慢慢解决你！
+Btl_mm_boss_cmn_submit_00,あー負けた負けた! この国、オマエにまかせたぜ!,啊—输了输了！\r\n这个国家交给你了！
+Btl_mm_boss_cmn_submit_01,くぅー! このオレさまが負けるなんて! 残念だが、キサマにこの国をたくそう…,可恶！我居然输了！\r\n虽然遗憾，但这个国家交给你了…
+Btl_mm_boss_cmn_submit_02,いててて… まいった! 今からこの国はオマエのものだ!,疼疼疼…我认输！\r\n从现在起这个国家是你的了！
+Btl_mm_boss_cmn_submit_03,ぐぐっ! アンタの実力見せてもらったよ 降参だ… この国、たのんだぜ,唔…见识到你的实力了\r\n我认输…这个国家交给你了
+Btl_mm_boss_cmn_submit_04,ここまで強いとは… オマエなら この国をまかせられそうだ…,没想到你这么强…如果是你的话\r\n这个国家可以托付给你…
+Btl_mm_boss_cmn_submit_05,おぬしになら、わが国をまかせても いいかもしれん… な…,如果是你的话\r\n或许可以把我的国家交给你…
+Btl_mm_boss_cmn_submit_06,なまいきなこと言って、すいません この国、あなたにおゆずりします,之前说了些狂妄的话\r\n抱歉…这个国家让给你了
+Btl_mm_boss_cmn_submit_07,ふぅ… すごいヤツがいるもんだな! よし! この国はオマエにゆずろう…,呼…真是个厉害的家伙！\r\n好吧！这个国家让给你了…
+Btl_mm_boss_cmn_submit_08,オレのパワーが通用しないなんて! むほーっ! なんてスゴイんだー!,我的力量居然不管用！\r\n哇！真是太厉害了！
+Btl_mm_boss_cmn_submit_09,無敵のわが軍をやぶるとは… 真の無敵軍団はオマエたちなのか…,居然打败了我无敌的军队…\r\n真正的无敌军团是你们吗…
+Btl_mm_boss_cmn_submit_10,この帝王に敗北などありえぬ! ぜったいに取り返してやるからな!,我帝王怎么可能败北！\r\n我一定会夺回来的！
+Btl_prologue_telop_00,戦乱の世,战乱之世
+Btl_prologue_telop_01,辺境の国に ひとりの国王が おりました…,在边境之国\r\n有一位国王…
+Btl_prologue_cmn_100,[System:Color name="mgBtl_dark_green" ][0][/System:Color]さまー! [System:Color name="mgBtl_dark_green" ][1][/System:Color]さまー!!,[System:Color name="mgBtl_dark_green" ][0][/System:Color]大人！[System:Color name="mgBtl_dark_green" ][1][/System:Color]大人！！
+Btl_prologue_cmn_101,やはり、こちらでしたな チョット目をはなすと、いつもこちらに…,果然在这里啊\r\n稍微离开一会儿\r\n总是会来这里…
+Btl_prologue_cmn_102,この執事のじい! あなたさまのことは なんでも存じ上げておりますぞ!,我是执事老爷爷！\r\n您的事情我都知道！
+Btl_prologue_cmn_103,さて、[System:Color name="mgBtl_dark_green" ][0][/System:Color]さま じいには、2つの夢がございます…,那么，[System:Color name="mgBtl_dark_green" ][0][/System:Color]大人\r\n老爷爷有两个梦想…
+Btl_prologue_cmn_104,まず、[System:Color name="mgBtl_dark_green" ][0][/System:Color]さまが みなに好かれる国王であられること!,首先，[System:Color name="mgBtl_dark_green" ][0][/System:Color]大人\r\n要成为受大家喜爱的国王！
+Btl_prologue_cmn_105,それから… このような辺境の国王ではなく,然后…\r\n不是像这样的边境国王，
+Btl_prologue_cmn_106,世界を治める、立派な国王に なっていただくことでございます!,而是成为统治世界的伟大国王！
+Btl_prologue_cmn_107,[System:Color name="mgBtl_dark_green" ][0][/System:Color]さまは どんな国王になりたいとお考えですか？,[System:Color name="mgBtl_dark_green" ][0][/System:Color]大人\r\n您想成为什么样的国王呢？
+Btl_prologue_confirm_00,なりたい国王は…,想成为的国王是…
+Btl_prologue_confirm_bt_00,最強の国王,最强的国王
+Btl_prologue_confirm_bt_01,有名な国王,有名的国王
+Btl_prologue_cmn_108,おおっ! でしたらもう [System:Color name="mgBtl_red" ]天下統一[/System:Color]するしかございませぬな!,哦！那么只有[System:Color name="mgBtl_red" ]统一天下[/System:Color]了！
+Btl_prologue_cmn_109,ほっほっほ… 天下統一! なんだか、気持ちが高まりますな!,呵呵呵…统一天下！\r\n真是让人心潮澎湃啊！
+Btl_prologue_cmn_110,では、いっしょに戦う兵士をむかえましょう! それには、この国の拠点が必要ですぞ!,那么，让我们迎接一起战斗的士兵吧！\r\n为此，需要这个国家的据点！
+Btl_prologue_cmn_111,[System:Color name="mgBtl_dark_green" ][0][/System:Color]さま いかがなさいますかな？,[System:Color name="mgBtl_dark_green" ][0][/System:Color]大人\r\n您觉得如何？
+Btl_prologue_confirm_01,よし! 今すぐ…,好！现在马上…
+Btl_prologue_confirm_bt_02,お城を建てる,建造城堡
+Btl_prologue_confirm_bt_03,大工を探す,寻找工匠
+Btl_prologue_cmn_bt_02,おお! この、すばやい決断力! じいも見習いたく思いますぞ!,哦！这快速的决断力！\r\n老爷爷也要学习！
+Btl_prologue_cmn_bt_03,ほっほっほ! そう思いまして、実は 大工をもう手配済みでございます!,呵呵呵！我也是这么想的\r\n其实工匠已经安排好了！
+Btl_prologue_cmn_112,では、どのようなお城を ご希望でございますかな？,那么，您想要什么样的城堡呢？
+Btl_prologue_cmn_003,ひとつしかない自分のお城だ! じっくり考えて決めよう…,这是唯一的城堡！\r\n仔细考虑后决定吧…
+Btl_prologue_cmn_004,よし決めた! こんなお城を建ててくれ!,好，决定了！\r\n建造这样的城堡吧！
+Btl_prologue_cmn_113,やったー! できたできた! 大工たち、ごくろう!,太好了！完成了！\r\n工匠们辛苦了！
+Btl_prologue_cmn_114,あとはこれに着がえれば カンペキです!,接下来只要换上这个就完美了！
+Btl_prologue_cmn_115,よし! お城もできたし これで天下統一の準備はバッチリ!,好！城堡也建好了\r\n天下统一的准备已经万无一失！
+Btl_prologue_cmn_116,…でも、今は二人しかいないよ なかまの兵士だって、だれもいないし…,…但是，现在只有两个人\r\n连同伴的士兵都没有…
+Btl_prologue_cmn_117,ほっほっほ ご心配にはおよびませぬ,呵呵呵，不用担心
+Btl_prologue_cmn_118,なかまの兵士は、[System:Color name="mgBtl_red" ]すれちがい通信[/System:Color]で あつめるのでございます!,同伴的士兵可以通过[System:Color name="mgBtl_red" ]瞬缘[/System:Color]来召集！
+Btl_prologue_cmn_119,今回は、このじいが特別に 兵士をあつめて参ります!,这次，老爷爷特别为您召集士兵！
+Btl_prologue_cmn_120,お! さすがは、じい… よろしくたのむぞ!,哦！不愧是老爷爷…\r\n拜托了！
+Btl_prologue_cmn_121,よーし! たくさん兵士をあつめて…,好！召集大量士兵…
+Btl_prologue_cmn_122,めざすは… [System:Color name="mgBtl_red" ]天下統一[/System:Color]だーっ!,目标是…[System:Color name="mgBtl_red" ]统一天下[/System:Color]！！
+Btl_ending_cmn_000,やったぞー! 天下統一したぞー!,太好了！\r\n统一天下了！
+Btl_ending_cmn_001,とうとう夢の天下統一を 成しとげたぞー!,终于实现了梦想中的天下统一！
+Btl_ending_cmn_002,じい! やったぞ! すごいだろー!,老爷爷！\r\n成功了！厉害吧！
+Btl_ending_cmn_003,じいの夢でもあったからね… がんばったよ!,这也是老爷爷的梦想…\r\n我努力了！
+Btl_ending_cmn_004,おめでとうございます! 必ずや天下統一 されると… じいは信じておりましたぞ!,恭喜！我一直相信您一定能统一天下！
+Btl_ending_cmn_005,はじめは、われわれ二人だけで 天下統一をめざしたのでしたな…,一开始\r\n只有我们两个人以统一天下为目标…
+Btl_ending_cmn_006,あの日から、多くのすれちがいをし たくさん戦って参りました,从那天起\r\n我们进行了多次瞬缘\r\n经历了许多战斗
+Btl_ending_cmn_007,そして… ほら! ごらんくだされ!,然后…\r\n看！请看！
+Btl_ending_cmn_008,今や、この国には こんなにも多くの兵士たちがいるのです!,如今\r\n这个国家有这么多士兵！
+Btl_ending_cmn_009,これも、[System:Color name="mgBtl_dark_green" ][0][/System:Color]さまが みなに好かれる国王である証!,这也是[System:Color name="mgBtl_dark_green" ][0][/System:Color]大人受大家喜爱的证明！
+Btl_ending_cmn_010,じいの、もうひとつの夢も かなったようでございますぞ…,老爷爷的另一个梦想似乎也实现了…
+Btl_ending_cmn_011,ですが、本当に大変なのは これからかもしれませぬ…,但是，真正的挑战可能从现在才开始…
+Btl_ending_cmn_012,これからも、今まで以上に 立派な国王であり続けてくだされ!,请继续成为比现在更伟大的国王！
+Btl_ending_cmn_013,おー! がんばるぞー!,哦！我会加油的！
+Btl_ending_telop_00,[0]人!,[0]人！
+Btl_prologue_telop_10,戦乱の世は つづく…,战乱之世仍在继续…
+Btl_prologue_telop_11,天下の状況は 日々かわりつづけ,天下的局势每天都在变化
+Btl_prologue_telop_12,気がつけば…,不知不觉…
+Btl_prologue_telop_13,[0]国は ふたたび、[System:Color name="mgBtl_orangered" ]1国だけ[/System:Color]に なっていた!,[0]个国家再次变成了\r\n[System:Color name="mgBtl_orangered" ]只有一个国家[/System:Color]！
+Btl_prologue_cmn_200,あー がんばったのに…,啊—明明努力了…
+Btl_prologue_cmn_201,[System:Color name="mgBtl_dark_green" ][0][/System:Color]さま! ここでくじけてはなりませぬ!,[System:Color name="mgBtl_dark_green" ][0][/System:Color]大人！\r\n不能在这里放弃！
+Btl_prologue_cmn_202,この国には たくさんの兵士たちがおりますぞ!,这个国家有很多士兵！
+Btl_prologue_cmn_203,あきらめずに、今一度 [System:Color name="mgBtl_red" ]天下統一[/System:Color]をめざしましょうぞ!,不要放弃\r\n再次以[System:Color name="mgBtl_red" ]统一天下[/System:Color]为目标吧！
+Btl_prologue_cmn_204,そうだな! ここで負けてはいられない!,没错！不能在这里认输！
+Btl_prologue_cmn_205,よし! もう一度! 天下統一をめざすぞー!,好！再来一次！\r\n以统一天下为目标！

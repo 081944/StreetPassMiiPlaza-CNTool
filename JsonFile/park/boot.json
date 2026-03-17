@@ -1,0 +1,359 @@
+{
+  "cap_gate_u": {
+    "source_label": "std_white_mid",
+    "message": "注意!",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_gate00_u": {
+    "source_label": "std_green_mid",
+    "message": "之前来访的Mii\r\n与您仍有未玩过的游戏",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_gate00_u_m": {
+    "source_label": "std_green_mid",
+    "message": "之前来访的Mii\r\n与您仍有未玩过的游戏",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_gate_sub00_u": {
+    "source_label": "std_green_small",
+    "message": "前往入口后将无法与之前来访的Mii继续玩游戏",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_gate_sub00_u_m": {
+    "source_label": "std_green_small",
+    "message": "前往入口后将无法与之前来访的Mii继续玩游戏",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_go_play_u": {
+    "source_label": "std_green_mid",
+    "message": "与之前来访的Mii游玩",
+    "x_scale": 0,
+    "y_scale": 0,
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_go_gate_u": {
+    "source_label": "std_green_mid",
+    "message": "前往入口",
+    "x_scale": 0,
+    "y_scale": 0,
+    "secondary_source_label": "nil"
+  },
+  "dlg_cfl_format_u": {
+    "source_label": "std_green_mid",
+    "message": "检测到Mii工作室存档损坏\r\n已执行初始化",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_no_mii01_u": {
+    "source_label": "std_green_mid",
+    "message": "Mii工作室中\r\n暂无Mii角色",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_no_mii02_u": {
+    "source_label": "std_green_mid",
+    "message": "请在Mii工作室创建Mii角色后返回",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_no_mii03_u": {
+    "source_label": "std_green_mid",
+    "message": "…这是强制要求!",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_no_mii04_u": {
+    "source_label": "std_green_mid",
+    "message": "按键可从HOME菜单\r\n进入Mii工作室",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_meet_format_u": {
+    "source_label": "std_green_mid",
+    "message": "检测到瞬缘Mii广场存档损坏\r\n已执行初始化",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_lost_box_u": {
+    "source_label": "std_green_mid",
+    "message": "本软件未在\r\n本机注册悄然连接功能",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_noce_u": {
+    "source_label": "std_green_mid",
+    "message": "家长控制已限制\r\n与其他用户的“悄然连接”功能",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_change_noce_u": {
+    "source_label": "std_green_mid",
+    "message": "已关闭“悄然连接”功能",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_sdcard_cant_write_u": {
+    "source_label": "std_green_mid",
+    "message": "SD卡处于写保护状态",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_sdcard_cant_write_end_u": {
+    "source_label": "std_green_mid",
+    "message": "请检查SD卡的写保护开关",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_extarc_recreate_u": {
+    "source_label": "std_green_mid",
+    "message": "检测到SD卡附加数据损坏\r\n已执行初始化",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_savedata_ext_recreate_u": {
+    "source_label": "std_green_mid",
+    "message": "检测到瞬缘Mii广场附加数据损坏\r\n已执行初始化",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_savedata_ext_create_fail_u": {
+    "source_label": "std_green_mid",
+    "message": "瞬缘Mii广场附加数据创建失败",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_savedata_ext_cant_write_u": {
+    "source_label": "std_green_mid",
+    "message": "无法写入瞬缘Mii广场附加数据",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_savedata_ext_load_fail_u": {
+    "source_label": "std_green_mid",
+    "message": "瞬缘Mii广场附加数据读取异常",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_save_init_error_u": {
+    "source_label": "std_green_mid",
+    "message": "当前无法使用瞬缘Mii广场功能",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_save_init_error_boss_u": {
+    "source_label": "std_green_mid",
+    "message": "同时无法使用后台通信功能",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_save_init_error_end_u": {
+    "source_label": "std_green_mid",
+    "message": "请按键返回HOME菜单",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_extarc_create_fail_nospace_u": {
+    "source_label": "std_green_mid",
+    "message": "SD卡存储空间不足\r\n导致附加数据创建失败",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_savedata_ext_create_fail_nospace_u": {
+    "source_label": "std_green_mid",
+    "message": "SD卡存储空间不足\r\n导致瞬缘Mii广场\r\n附加数据创建失败",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_savedata_ext_cant_write_nospace_u": {
+    "source_label": "std_green_mid",
+    "message": "SD卡存储空间不足\r\n导致无法写入\r\n瞬缘Mii广场附加数据",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_sdcard_nospace_end_u": {
+    "source_label": "std_green_mid",
+    "message": "请通过系统设置整理SD卡数据",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_update_info_u": {
+    "source_label": "std_green_mid",
+    "message": "[0]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_update_fail_u_00": {
+    "source_label": "std_green_mid",
+    "message": "当设备可访问互联网时…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_update_fail_u_01": {
+    "source_label": "std_green_mid",
+    "message": "请尝试选择此选项",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_update_cancel": {
+    "source_label": "std_green_mid",
+    "message": "已取消操作…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_update_old_00": {
+    "source_label": "std_green_mid",
+    "message": "未在SD卡上找到\r\n瞬缘Mii广场的最新更新数据",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_update_old_01": {
+    "source_label": "std_green_mid",
+    "message": "使用擦身Mii广场\r\n需要最新更新数据",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_update_old_confirm_cap": {
+    "source_label": "std_white_mid",
+    "message": "擦身Mii广场",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_update_old_confirm": {
+    "source_label": "std_green_mid",
+    "message": "是否恢复功能使用?",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_update_old_confirm_00": {
+    "source_label": "std_green_small",
+    "message": "将重新下载最新更新数据",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_update_old_confirm_ok": {
+    "source_label": "std_gray_mid",
+    "message": "确认!",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_update_old_confirm_ng": {
+    "source_label": "std_gray_mid",
+    "message": "取消",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_update_old_success": {
+    "source_label": "std_green_mid",
+    "message": "功能已恢复\r\n欢迎继续使用!",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_update_old_fail": {
+    "source_label": "std_green_mid",
+    "message": "更新失败\r\n请稍后重试",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_patch_from_meet3_00": {
+    "source_label": "std_green_mid",
+    "message": "您购买的内容有可用更新",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_patch_from_meet3_01": {
+    "source_label": "std_green_mid",
+    "message": "即将开始下载更新数据…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_patch_from_meet3_02": {
+    "source_label": "std_green_mid",
+    "message": "请稍候片刻!",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_patch_from_meet3_fail_00": {
+    "source_label": "std_green_mid",
+    "message": "更新失败",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_patch_from_meet3_fail_01": {
+    "source_label": "std_green_mid",
+    "message": "在更新完成前…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_patch_from_meet3_fail_02": {
+    "source_label": "std_green_mid",
+    "message": "已购买内容将暂时无法使用",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_patch_from_meet3_fail_03": {
+    "source_label": "std_green_mid",
+    "message": "请通过此界面重新尝试更新…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_patch_from_meet3_fail_04": {
+    "source_label": "std_green_mid",
+    "message": "或在各内容模块中单独执行更新",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  }
+}

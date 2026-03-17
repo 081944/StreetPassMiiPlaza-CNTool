@@ -1,0 +1,597 @@
+{
+  "card_my_xx_u": {
+    "source_label": "nil",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "card_my_mii_u": {
+    "source_label": "card_white",
+    "message": "我的瞬缘Mii",
+    "x_scale": 1,
+    "y_scale": 2,
+    "secondary_source_label": "nil"
+  },
+  "card_my_value_u": {
+    "source_label": "card_male_game_pale",
+    "message": "大家对我的评价",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "card_my_name_u": {
+    "source_label": "card_miiname",
+    "message": "[0]",
+    "x_scale": 1,
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "card_my_value_on_u": {
+    "source_label": "card_male_game",
+    "message": "获得“非常满意”评价次数：",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "card_my_value_off_u": {
+    "source_label": "card_male_game",
+    "message": "若想接收他人评价\r\n请通过“设置”进行更改",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "card_my_value_zero_u": {
+    "source_label": "card_male_game",
+    "message": "尚无评价记录",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "card_my_value_number_u": {
+    "source_label": "card_value",
+    "message": "[0]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "card_my_value_number_u_edge": {
+    "source_label": "card_value_shadow",
+    "message": "[0]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "card_value_shadow_edge"
+  },
+  "card_xx_u": {
+    "source_label": "nil",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "card_1time_u": {
+    "source_label": "card_male",
+    "message": "1次",
+    "x_scale": 2,
+    "y_scale": 0,
+    "secondary_source_label": "nil"
+  },
+  "card_time_u": {
+    "source_label": "card_male",
+    "message": "[0]次",
+    "x_scale": 2,
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "card_1min_u": {
+    "source_label": "card_male",
+    "message": "1分钟前",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "card_min_u": {
+    "source_label": "card_male",
+    "message": "[0]分钟前",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "card_1hour_u": {
+    "source_label": "card_male",
+    "message": "1小时前",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "card_hour_u": {
+    "source_label": "card_male",
+    "message": "[0]小时前",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "card_1day_u": {
+    "source_label": "card_male",
+    "message": "1天前",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "card_day_u": {
+    "source_label": "card_male",
+    "message": "[0]天前",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "card_1month_u": {
+    "source_label": "card_male",
+    "message": "1个月前",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "card_month_u": {
+    "source_label": "card_male",
+    "message": "[0]个月前",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "card_1year_u": {
+    "source_label": "card_male",
+    "message": "1年前",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "card_year_u": {
+    "source_label": "card_male",
+    "message": "[0]年前",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "card_point_dog_cat_u": {
+    "source_label": "card_choice_now",
+    "message": "犬派还是猫派",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "card_answer_dog_cat_u": {
+    "source_label": "card_male_small",
+    "message": "[0]",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "card_point_hobby_u": {
+    "source_label": "card_choice_now",
+    "message": "兴趣",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "card_answer_hobby_u": {
+    "source_label": "card_male_small",
+    "message": "[0]",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "card_point_dream_u": {
+    "source_label": "card_choice_now",
+    "message": "梦想",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "card_answer_dream_u": {
+    "source_label": "card_male_small",
+    "message": "[0]",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "card_point_birthday_u": {
+    "source_label": "card_choice_now",
+    "message": "Mii的生日",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "card_answer_birthday_u": {
+    "source_label": "card_male_small",
+    "message": "[0]",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "card_point_author_u": {
+    "source_label": "card_choice_now",
+    "message": "制作者",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "card_answer_author_u": {
+    "source_label": "card_male_small",
+    "message": "[0]",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "card_all_ce00_u": {
+    "source_label": "card_male_small",
+    "message": "总瞬缘次数",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "card_all_ce01_u": {
+    "source_label": "card_male_small",
+    "message": "[0]次",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "card_all_square_mii00_u": {
+    "source_label": "card_male_small",
+    "message": "广场的Mii",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "card_all_square_mii01_u": {
+    "source_label": "card_male_small",
+    "message": "[0]人",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "card_all_square_mii01_3000over_u": {
+    "source_label": "card_male_small",
+    "message": "3000人以上",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "card_back_u": {
+    "source_label": "card_male_small",
+    "message": "返回Mii设置",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "card_first_xx_u": {
+    "source_label": "nil",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "card_ce_xx_u": {
+    "source_label": "nil",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "card_ce_name_u": {
+    "source_label": "card_miiname",
+    "message": "[1]",
+    "x_scale": 1,
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "card_ce_u": {
+    "source_label": "card_white",
+    "message": "瞬缘的Mii",
+    "x_scale": 1,
+    "y_scale": 2,
+    "secondary_source_label": "nil"
+  },
+  "card_ce_country_u": {
+    "source_label": "card_male",
+    "message": "nil",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "card_ce_local_u": {
+    "source_label": "card_male",
+    "message": "nil",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "card_ce_last_game_u": {
+    "source_label": "card_male_game_pale",
+    "message": "最后玩的游戏",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "card_ce_last_game_title_u": {
+    "source_label": "card_male_game",
+    "message": "nil",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "card_meet_xx_u": {
+    "source_label": "nil",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "card_meet_1min_u": {
+    "source_label": "card_male",
+    "message": "1分钟前",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "card_meet_min_u": {
+    "source_label": "card_male",
+    "message": "[0]分钟前",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "card_meet_1hour_u": {
+    "source_label": "card_male",
+    "message": "1小时前",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "card_meet_hour_u": {
+    "source_label": "card_male",
+    "message": "[0]小时前",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "card_meet_1day_u": {
+    "source_label": "card_male",
+    "message": "1天前",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "card_meet_day_u": {
+    "source_label": "card_male",
+    "message": "[0]天前",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "card_meet_1month_u": {
+    "source_label": "card_male",
+    "message": "1个月前",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "card_meet_month_u": {
+    "source_label": "card_male",
+    "message": "[0]个月前",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "card_meet_1year_u": {
+    "source_label": "card_male",
+    "message": "1年前",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "card_meet_year_u": {
+    "source_label": "card_male",
+    "message": "[0]年前",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "card_meet_name_u": {
+    "source_label": "card_miiname",
+    "message": "[1]",
+    "x_scale": 1,
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "card_meet_u": {
+    "source_label": "card_male_getin_pale",
+    "message": "遇到的Mii",
+    "x_scale": 1,
+    "y_scale": 2,
+    "secondary_source_label": "nil"
+  },
+  "card_decide_u": {
+    "source_label": "card_male_small",
+    "message": "可以吗",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "result_all_page_u": {
+    "source_label": "card_male_game",
+    "message": "[0]/[1]",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "card_female": {
+    "source_label": "card_female",
+    "message": "nil",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "card_female_big": {
+    "source_label": "card_female_big",
+    "message": "nil",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "card_female_small": {
+    "source_label": "card_female_small",
+    "message": "nil",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "card_female_game": {
+    "source_label": "card_female_game",
+    "message": "nil",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "card_female_game_pale": {
+    "source_label": "card_female_game_pale",
+    "message": "nil",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "card_female_getin_pale": {
+    "source_label": "card_female_getin_pale",
+    "message": "nil",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "colon": {
+    "source_label": "card_male_small",
+    "message": " :",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "card_spmii": {
+    "source_label": "card_spmii",
+    "message": "nil",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "card_spmii_big": {
+    "source_label": "card_spmii_big",
+    "message": "nil",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "card_spmii_small": {
+    "source_label": "card_spmii_small",
+    "message": "nil",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "card_spmii_game": {
+    "source_label": "card_spmii_game",
+    "message": "nil",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "card_spmii_game_pale": {
+    "source_label": "card_spmii_game_pale",
+    "message": "nil",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "card_spmii_getin_pale": {
+    "source_label": "card_spmii_getin_pale",
+    "message": "nil",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "select_text": {
+    "source_label": "select_text",
+    "message": "nil",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "select_text_edge"
+  },
+  "card_premium_not_": {
+    "source_label": "nil",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "card_premium_not_cap": {
+    "source_label": "std_white_mid",
+    "message": "瞬缘Mii广场高级版",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "card_premium_not_00": {
+    "source_label": "std_green_mid",
+    "message": "购买瞬缘Mii广场高级版后…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "card_premium_not_01": {
+    "source_label": "std_green_mid",
+    "message": "对瞬缘Mii广场高级版有兴趣吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "card_premium_not_outline_00": {
+    "source_label": "std_green_mid",
+    "message": "可以将喜欢的Mii设为VIP",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "card_premium_not_outline_01": {
+    "source_label": "std_green_mid",
+    "message": "可以将喜欢的Mii设为VIP",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "card_choice_premium_ask": {
+    "source_label": "std_gray_mid",
+    "message": "有兴趣",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "card_choice_premium_ask_not": {
+    "source_label": "std_gray_mid",
+    "message": "不需要",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "card_premium_cec_off": {
+    "source_label": "std_green_mid",
+    "message": "如果不将悄然链接通信设置为“开启！”\r\n则无法选择",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "card_premium_not_euro": {
+    "source_label": "std_green_mid",
+    "message": "此功能需要瞬缘Mii广场高级版",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  }
+}

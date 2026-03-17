@@ -1,0 +1,2592 @@
+{
+  "select_text": {
+    "source_label": "select_text",
+    "message": "nil",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "select_text_edge"
+  },
+  "choices_legend2_battle_sword_u": {
+    "source_label": "std_gray_mid",
+    "message": "剑",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "choices_legend2_battle_majic_u": {
+    "source_label": "std_gray_mid",
+    "message": "魔法",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "choices_legend2_battle_after_u": {
+    "source_label": "std_gray_mid",
+    "message": "稍后再说",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "choices_legend2_battle_combi_02_u": {
+    "source_label": "std_gray_mid",
+    "message": "组成搭档",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "choices_legend2_battle_combi_03_u": {
+    "source_label": "std_gray_mid",
+    "message": "其他搭档",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "choices_legend2_battle_skill_u": {
+    "source_label": "std_gray_mid",
+    "message": "合体剑",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "choices_legend2_battle_skill_m_u": {
+    "source_label": "std_gray_mid",
+    "message": "合体魔法",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "choices_legend2_battle_delivery_u": {
+    "source_label": "std_gray_mid",
+    "message": "配送",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "choices_legend2_item_barrier_u": {
+    "source_label": "std_gray_mid",
+    "message": "晴空之药",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "choices_legend2_item_seal_u": {
+    "source_label": "std_gray_mid",
+    "message": "封魔之药",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "choices_legend2_item_rescue_u": {
+    "source_label": "std_gray_mid",
+    "message": "伙伴之药",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "choices_legend2_item_powerup_u": {
+    "source_label": "std_gray_mid",
+    "message": "力量之药",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "choices_legend2_item_back_u": {
+    "source_label": "std_gray_mid",
+    "message": "返回",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "choices_legend2_item_order_u": {
+    "source_label": "std_gray_mid",
+    "message": "订购",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "choices_legend2_item_order_back_u": {
+    "source_label": "std_gray_mid",
+    "message": "不要",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_how_u": {
+    "source_label": "meesage_black_075",
+    "message": "[LV]级勇士[MII1]\r\n要怎么做？",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_how_f_u": {
+    "source_label": "meesage_black_075",
+    "message": "[LV]级勇士[MII1]\r\n要怎么做？",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_wander_hero_how_u": {
+    "source_label": "meesage_black_075",
+    "message": "[LV]级流浪勇士\r\n要怎么做？",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_magic_info_red_u": {
+    "source_label": "meesage_black_075",
+    "message": "[红色魔法]\r\n用火焰攻击幽灵",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_magic_info_red02_u": {
+    "source_label": "meesage_black_075",
+    "message": "[红色合体魔法]\r\n用大火焰攻击幽灵",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_magic_info_orange_u": {
+    "source_label": "meesage_black_075",
+    "message": "[橙色魔法]\r\n使勇士们活力充沛",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_magic_info_orange02_u": {
+    "source_label": "meesage_black_075",
+    "message": "[橙色合体魔法]\r\n使勇士们活力十分充沛",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_magic_info_yellow_u": {
+    "source_label": "meesage_black_075",
+    "message": "[黄色魔法]\r\n掀起沙尘",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_magic_info_yellow02_u": {
+    "source_label": "meesage_black_075",
+    "message": "[黄色合体魔法]\r\n掀起极为强烈的沙尘",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_magic_info_yellowgreen_u": {
+    "source_label": "meesage_black_075",
+    "message": "[黄绿色魔法]\r\n使幽灵陷入睡眠",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_magic_info_yellowgreen02_u": {
+    "source_label": "meesage_black_075",
+    "message": "[黄绿色合体魔法]\r\n使幽灵陷入长长的睡眠",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_magic_info_green_u": {
+    "source_label": "meesage_black_075",
+    "message": "[绿色魔法]\r\n使下一位勇士变强",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_magic_info_green02_u": {
+    "source_label": "meesage_black_075",
+    "message": "[绿色合体魔法]\r\n使下一位勇士变得非常强",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_magic_info_blue_u": {
+    "source_label": "meesage_black_075",
+    "message": "[蓝色魔法]\r\n用激烈的水攻击幽灵",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_magic_info_blue02_u": {
+    "source_label": "meesage_black_075",
+    "message": "[蓝色合体魔法]\r\n用激烈的水攻击幽灵",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_magic_info_skyblue_u": {
+    "source_label": "meesage_black_075",
+    "message": "[淡蓝色魔法]\r\n冰冻幽灵",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_magic_info_skyblue02_u": {
+    "source_label": "meesage_black_075",
+    "message": "[淡蓝色合体魔法]\r\n硬邦邦地冰冻住幽灵",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_magic_info_pink_u": {
+    "source_label": "meesage_black_075",
+    "message": "[粉色魔法]\r\n使勇士们兴奋",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_magic_info_pink02_u": {
+    "source_label": "meesage_black_075",
+    "message": "[粉色合体魔法]\r\n使勇士们极度兴奋",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_magic_info_purple_u": {
+    "source_label": "meesage_black_075",
+    "message": "[紫色魔法]\r\n用毒攻击幽灵",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_magic_info_purple02_u": {
+    "source_label": "meesage_black_075",
+    "message": "[紫色合体魔法]\r\n用剧毒攻击幽灵",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_magic_info_brown_u": {
+    "source_label": "meesage_black_075",
+    "message": "[棕色魔法]\r\n呼唤流浪勇士",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_magic_info_brown02_u": {
+    "source_label": "meesage_black_075",
+    "message": "[棕色合体魔法]\r\n呼唤强的流浪勇士",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_magic_info_white_u": {
+    "source_label": "meesage_black_075",
+    "message": "[白色魔法]\r\n亮起光芒",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_magic_info_white02_u": {
+    "source_label": "meesage_black_075",
+    "message": "[白色合体魔法]\r\n用耀眼的光芒照亮",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_magic_info_black_u": {
+    "source_label": "meesage_black_075",
+    "message": "[黑色魔法]\r\n使周围陷入一片漆黑",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_magic_info_black02_u": {
+    "source_label": "meesage_black_075",
+    "message": "[黑色合体魔法]\r\n使周围陷入一片漆黑无比的黑暗",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_after_info_red_u": {
+    "source_label": "meesage_black_075",
+    "message": "[稍后再说]\r\n暂且撤退，到最后战斗",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_skill_info_combi_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "[组成搭档]\r\n呼唤跟在后面可以组成搭档的勇士",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_skill_info_combi_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "[其他搭档]\r\n呼唤跟在后面可以组成搭档的其他勇士",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_skill_info_combi_attack_u": {
+    "source_label": "meesage_black_075",
+    "message": "[LV]级搭档[MII1]&[MII2]\r\n要怎么做",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_skill_info_delivery_u": {
+    "source_label": "meesage_black_075",
+    "message": "[配送]\r\n用游戏币购买并使用药",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_item_info_barrier_u": {
+    "source_label": "meesage_black_075",
+    "message": "[晴空之药][COIN]\r\n驱散幽灵们的云",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_item_info_seal_u": {
+    "source_label": "meesage_black_075",
+    "message": "[封魔之药][COIN]\r\n抵消幽灵们的魔法",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_item_info_rescue_u": {
+    "source_label": "meesage_black_075",
+    "message": "[伙伴之药][COIN]\r\n提升跟在后面的勇士等级",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_item_info_powerup_u": {
+    "source_label": "meesage_black_075",
+    "message": "[力量之药][COIN]\r\n提升跟在后面的勇士等级",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_item_info_back_u": {
+    "source_label": "meesage_black_075",
+    "message": "[返回]\r\n取消配送的订购",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_item_info_order_u": {
+    "source_label": "meesage_black_075",
+    "message": "[订购]\r\n购买并使用选择的药",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_item_info_order_back_u": {
+    "source_label": "meesage_black_075",
+    "message": "[不要]\r\n重新选择药",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_item_short_coin_u": {
+    "source_label": "meesage_black_075",
+    "message": "游戏币不够……",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "RANGE_00": {
+    "source_label": "std_black_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "legend_hero_color_red": {
+    "source_label": "std_black_mid",
+    "message": "红色",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "legend_hero_color_orange": {
+    "source_label": "std_black_mid",
+    "message": "橙色",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "legend_hero_color_yellow": {
+    "source_label": "std_black_mid",
+    "message": "黄色",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "legend_hero_color_yellowgreen": {
+    "source_label": "std_black_mid",
+    "message": "黄绿色",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "legend_hero_color_green": {
+    "source_label": "std_black_mid",
+    "message": "绿色",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "legend_hero_color_blue": {
+    "source_label": "std_black_mid",
+    "message": "蓝色",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "legend_hero_color_skyblue": {
+    "source_label": "std_black_mid",
+    "message": "淡蓝色",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "legend_hero_color_pink": {
+    "source_label": "std_black_mid",
+    "message": "粉色",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "legend_hero_color_purple": {
+    "source_label": "std_black_mid",
+    "message": "紫色",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "legend_hero_color_brown": {
+    "source_label": "std_black_mid",
+    "message": "棕色",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "legend_hero_color_white": {
+    "source_label": "std_black_mid",
+    "message": "白色",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "legend_hero_color_black": {
+    "source_label": "std_black_mid",
+    "message": "黑色",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "legend_item_barrier": {
+    "source_label": "std_black_mid",
+    "message": "晴空之药",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "legend_item_seal": {
+    "source_label": "std_black_mid",
+    "message": "封魔之药",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "legend_item_rescue": {
+    "source_label": "std_black_mid",
+    "message": "伙伴之药",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "legend_item_powerup": {
+    "source_label": "std_black_mid",
+    "message": "力量之药",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "legend_key_bronze": {
+    "source_label": "std_black_mid",
+    "message": "青铜钥匙",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "legend_key_silver": {
+    "source_label": "std_black_mid",
+    "message": "白银钥匙",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "legend_key_gold": {
+    "source_label": "std_black_mid",
+    "message": "黄金钥匙",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "RANGE_02": {
+    "source_label": "std_black_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_info_u": {
+    "source_label": "meesage_black_075",
+    "message": "[AREA]的[LV]级勇士\r\n[MII1]登场！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_info_f_u": {
+    "source_label": "meesage_black_075",
+    "message": "[AREA]的[LV]级勇士\r\n[MII1]登场！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_wander_hero_info_u": {
+    "source_label": "meesage_black_075",
+    "message": "[LV]级流浪勇士\r\n登场！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_info_2_u": {
+    "source_label": "meesage_black_075",
+    "message": "[AREA]的勇士\r\n[MII1]登场！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_info_2_f_u": {
+    "source_label": "meesage_black_075",
+    "message": "[AREA]的勇士\r\n[MII1]登场！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_levelup_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "因为是第[CEC]次瞬缘\r\n等级提升！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_levelup_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "[MII1]已\r\n升为[LV]级！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_lvdown_2_u": {
+    "source_label": "meesage_black_075",
+    "message": "降级之云\r\n使勇士变弱",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_lvdown_3_u": {
+    "source_label": "meesage_black_075",
+    "message": "[MII1]\r\n不能再弱了",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_lvdown_3_f_u": {
+    "source_label": "meesage_black_075",
+    "message": "[MII1]\r\n不能再弱了",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_lvdown_4_u": {
+    "source_label": "meesage_black_075",
+    "message": "流浪勇士\r\n不能再弱了",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_item_powerup_put_ac_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "力量之药\r\n让勇士变强",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_green_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "绿色魔法\r\n使勇士更加强大",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_green_13_u": {
+    "source_label": "meesage_black_075",
+    "message": "绿色魔法\r\n使勇士相当地强大",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_green_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "[MII1]\r\n此刻暂时是[LV]级！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_green_02_f_u": {
+    "source_label": "meesage_black_075",
+    "message": "[MII1]\r\n此刻暂时是[LV]级！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_wander_hero_mgc_green_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "流浪勇士\r\n此刻暂时是[LV]级！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_green_04_u": {
+    "source_label": "meesage_black_075",
+    "message": "[MII1]\r\n已经是最强了！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_green_04_f_u": {
+    "source_label": "meesage_black_075",
+    "message": "[MII1]\r\n已经是最强了！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_wander_hero_mgc_green_04_u": {
+    "source_label": "meesage_black_075",
+    "message": "流浪勇士\r\n已经是最强了！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_which_u": {
+    "source_label": "meesage_black_075",
+    "message": "攻击哪个？",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_atk_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "[MII1]的\r\n攻击！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_atk_01b_u": {
+    "source_label": "meesage_black_075",
+    "message": "流浪勇士的\r\n攻击！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_atk_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "继续攻击！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_atk_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "最后的攻击！！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_orange_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "再给一击",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_ac_05_u": {
+    "source_label": "meesage_black_075",
+    "message": "趁对方疏忽\r\n进行攻击",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_lucky_u": {
+    "source_label": "meesage_black_075",
+    "message": "好幸运！!\r\n3倍伤害！！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_miss_u": {
+    "source_label": "meesage_black_075",
+    "message": "攻击\r\n没有命中……",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_ghost_shield_u": {
+    "source_label": "meesage_black_075",
+    "message": "被盾牌挡了回来！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_ghost_shield_break_u": {
+    "source_label": "meesage_black_075",
+    "message": "已击破盾牌！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_ac_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "[MII1]吟唱\r\n[COLOR1]魔法",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_ac_01_f_u": {
+    "source_label": "meesage_black_075",
+    "message": "[MII1]吟唱\r\n[COLOR1]魔法",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_wander_hero_mgc_ac_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "流浪勇士\r\n吟唱[COLOR1]的魔法",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_red_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "灼热的火焰\r\n袭向[ENEMY]",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_red_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "灼热的火焰\r\n袭向幽灵们",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_red_11_u": {
+    "source_label": "meesage_black_075",
+    "message": "灼热的大火焰\r\n袭向[ENEMY]",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_red_12_u": {
+    "source_label": "meesage_black_075",
+    "message": "灼热的大火焰\r\n袭向幽灵们",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_blue_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "激流\r\n袭向[ENEMY]",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_blue_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "激流\r\n袭向幽灵们",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_blue_11_u": {
+    "source_label": "meesage_black_075",
+    "message": "剧烈的激流\r\n袭向[ENEMY]",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_blue_12_u": {
+    "source_label": "meesage_black_075",
+    "message": "剧烈的激流\r\n袭向幽灵们",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_yellow_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "沙尘\r\n席卷而来",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_yellow_11_u": {
+    "source_label": "meesage_black_075",
+    "message": "激烈的沙尘\r\n席卷而来",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_orange_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "跟在后面的勇士们\r\n士气高涨",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_orange_11_u": {
+    "source_label": "meesage_black_075",
+    "message": "跟在后面的勇士们\r\n士气十分高涨",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_pink_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "跟在后面的勇士们\r\n开始兴奋了",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_pink_11_u": {
+    "source_label": "meesage_black_075",
+    "message": "跟在后面的勇士们\r\n开始极度兴奋起来了",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_black_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "周围\r\n陷入了一片漆黑",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_black_11_u": {
+    "source_label": "meesage_black_075",
+    "message": "周围\r\n陷入了一片漆黑无比的黑暗",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_white_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "黑暗被驱散了！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_white_11_u": {
+    "source_label": "meesage_black_075",
+    "message": "纯白耀眼的光芒\r\n照亮了四周",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_white_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "但是\r\n很快就消失了",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_green_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "将力量交付给\r\n下一位勇士了",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_green_11_u": {
+    "source_label": "meesage_black_075",
+    "message": "将力量充分地交付给\r\n下一位勇士了",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_brown_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "呼唤\r\n流浪勇士",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_ac_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "[MII1]\r\n精疲力尽地回去了",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_ac_02_f_u": {
+    "source_label": "meesage_black_075",
+    "message": "[MII1]\r\n精疲力尽地回去了",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_wander_hero_mgc_ac_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "流浪勇士\r\n精疲力尽地回去了",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_ac_12_u": {
+    "source_label": "meesage_black_075",
+    "message": "[MII1]们\r\n精疲力尽地回去了",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_ac_12_f_u": {
+    "source_label": "meesage_black_075",
+    "message": "[MII1]们\r\n精疲力尽地回去了",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_ac_13_u": {
+    "source_label": "meesage_black_075",
+    "message": "流浪勇士们\r\n精疲力尽地回去了",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_after_ac_u": {
+    "source_label": "meesage_black_075",
+    "message": "[MII1]\r\n正向着勇士们的队伍撤了回去",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_after_ac_f_u": {
+    "source_label": "meesage_black_075",
+    "message": "[MII1]\r\n正向着勇士们的队伍撤了回去",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_wander_hero_after_ac_u": {
+    "source_label": "meesage_black_075",
+    "message": "流浪勇士\r\n正向着勇士们的队伍撤了回去",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_dark_room_4_u": {
+    "source_label": "meesage_black_075",
+    "message": "[MII1]\r\n一事无成地回去了",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_dark_room_4_f_u": {
+    "source_label": "meesage_black_075",
+    "message": "[MII1]\r\n一事无成地回去了",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_dark_room_5_u": {
+    "source_label": "meesage_black_075",
+    "message": "流浪勇士\r\n一事无成地回去了",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_shield_escape_u": {
+    "source_label": "meesage_black_075",
+    "message": "[MII1]\r\n放弃并回去了",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_shield_escape_f_u": {
+    "source_label": "meesage_black_075",
+    "message": "[MII1]\r\n放弃并回去了",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_wander_hero_shield_escape_u": {
+    "source_label": "meesage_black_075",
+    "message": "流浪勇士\r\n放弃并回去了",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_shield_escape01_u": {
+    "source_label": "meesage_black_075",
+    "message": "[MII1]们\r\n放弃并回去了",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_shield_escape01_f_u": {
+    "source_label": "meesage_black_075",
+    "message": "[MII1]们\r\n放弃并回去了",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_wander_hero_shield_escape01_u": {
+    "source_label": "meesage_black_075",
+    "message": "流浪勇士们\r\n放弃并回去了",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_ghost_attack_u": {
+    "source_label": "meesage_black_075",
+    "message": "[MII1]\r\n逃掉了",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_ghost_attack_f_u": {
+    "source_label": "meesage_black_075",
+    "message": "[MII1]\r\n逃掉了",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_ghost_attackb_u": {
+    "source_label": "meesage_black_075",
+    "message": "流浪勇士逃掉了",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_ghost_attack_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "[MII1]们\r\n逃掉了",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_ghost_attack_02_f_u": {
+    "source_label": "meesage_black_075",
+    "message": "[MII1]们\r\n逃掉了",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_ghost_attackb_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "流浪勇士们\r\n逃掉了",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_result_cap_arrival_u": {
+    "source_label": "meesage_black_075",
+    "message": "咦，是宝箱！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_result_hat_get_u": {
+    "source_label": "meesage_black_075",
+    "message": "里面有[CAP]！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_result_cap_usage_1_u": {
+    "source_label": "meesage_black_075",
+    "message": "试着给\r\n自己的瞬缘Mii戴上吧！!",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_result_cap_usage_2_u": {
+    "source_label": "meesage_black_075",
+    "message": "选择广场中自己的瞬缘Mii……",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_result_cap_usage_3_u": {
+    "source_label": "meesage_black_075",
+    "message": "“Mii的设置”！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_result_key_arrival_u": {
+    "source_label": "meesage_black_075",
+    "message": "咦，还有什么\r\n在里面……",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_result_key_get_u": {
+    "source_label": "meesage_black_075",
+    "message": "里面有[KEY]！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_open_door_u": {
+    "source_label": "meesage_black_075",
+    "message": "门开了！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_next_u": {
+    "source_label": "meesage_black_075",
+    "message": "[MII1]\r\n先前进",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_nextb_u": {
+    "source_label": "meesage_black_075",
+    "message": "流浪勇士\r\n先前进",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_next_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "[MII1]们\r\n先前进",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_nextb_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "流浪勇士们\r\n先前进",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_combi_make_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "和[AREA]的[LV]级勇士\r\n[MII2]组成搭档！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_combi_make_01_f_u": {
+    "source_label": "meesage_black_075",
+    "message": "和[AREA]的[LV]级勇士\r\n[MII2]组成搭档！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_combi_make_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "和[LV]级的流浪勇士\r\n组成搭档！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_combi_state_color_u": {
+    "source_label": "meesage_black_075",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_combi_state_color02_u": {
+    "source_label": "meesage_black_075",
+    "message": "颜色相似的搭档！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_combi_state_color03_u": {
+    "source_label": "meesage_black_075",
+    "message": "颜色相同的搭档！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_combi_state_color04_u": {
+    "source_label": "meesage_black_075",
+    "message": "白与黑的搭档！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_combi_state_lv_u": {
+    "source_label": "meesage_black_075",
+    "message": "[MII1]&[MII2]是\r\n[LV]级的搭档！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_atk_11_u": {
+    "source_label": "meesage_black_075",
+    "message": "[MII1]&[MII2]的\r\n合体攻击！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_atk_12_u": {
+    "source_label": "meesage_black_075",
+    "message": "继续合体攻击！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_atk_13_u": {
+    "source_label": "meesage_black_075",
+    "message": "再次合体攻击！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_atk_14_u": {
+    "source_label": "meesage_black_075",
+    "message": "[COOPCOLOR]的搭档\r\n合体攻击！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "legend_combi_samecolor": {
+    "source_label": "std_black_mid",
+    "message": "完全相同的颜色",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "legend_combi_wb": {
+    "source_label": "std_black_mid",
+    "message": "白与黑",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_atk_15_u": {
+    "source_label": "meesage_black_075",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_ac_0_u": {
+    "source_label": "meesage_black_075",
+    "message": "[MII1]&[MII2]\r\n吟唱合体魔法",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "RANGE_03": {
+    "source_label": "std_black_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_enemy_1st_1_u": {
+    "source_label": "meesage_black_075",
+    "message": "[ENEMY]\r\n挡住了去路！!",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_enemy_1st_2_u": {
+    "source_label": "meesage_black_075",
+    "message": "幽灵们\r\n挡住了去路！!",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_ghost_crush_u": {
+    "source_label": "meesage_black_075",
+    "message": "消灭[ENEMY]了！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_yg_05_u": {
+    "source_label": "meesage_black_075",
+    "message": "[ENEMY]\r\n还在睡",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_sb_05_u": {
+    "source_label": "meesage_black_075",
+    "message": "[ENEMY]冻住了\r\n动弹不得",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_yellow_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "[ENEMY]\r\n正在擦眼睛",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_black_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "[ENEMY]\r\n现在看不到勇士了",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_ghost_shield_intro_yellow_u": {
+    "source_label": "meesage_black_075",
+    "message": "[ENEMY]\r\n被黄色盾牌保护着！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_ghost_shield_intro_skyblue_u": {
+    "source_label": "meesage_black_075",
+    "message": "[ENEMY]\r\n被淡蓝色盾牌保护着！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_ghost_shield_intro_wandb_u": {
+    "source_label": "meesage_black_075",
+    "message": "[ENEMY]\r\n被白与黑的盾牌保护着！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_ghost_shield_intro_hat_u": {
+    "source_label": "meesage_black_075",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_yg_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "[ENEMY]\r\n陷入了深度睡眠",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_yg_11_u": {
+    "source_label": "meesage_black_075",
+    "message": "[ENEMY]\r\n陷入了非常深沉的睡眠",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_sb_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "[ENEMY]\r\n被冰封了",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_sb_11_u": {
+    "source_label": "meesage_black_075",
+    "message": "[ENEMY]\r\n被厚厚地冰封了",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_purple_00_n_u": {
+    "source_label": "meesage_black_075",
+    "message": "[ENEMY]\r\n吸入了毒气",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_purple_10_n_u": {
+    "source_label": "meesage_black_075",
+    "message": "[ENEMY]\r\n吸入了剧毒",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_purple_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "中毒使[ENEMY]\r\n感到痛苦",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_purple_13_u": {
+    "source_label": "meesage_black_075",
+    "message": "剧毒使[ENEMY]\r\n感到痛苦",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_ghost_shield_magic_u": {
+    "source_label": "meesage_black_075",
+    "message": "盾牌\r\n使魔法弱化了……",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_magic_1_n_u": {
+    "source_label": "meesage_black_075",
+    "message": "给[ENEMY]\r\n大伤害！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_magic_2_u": {
+    "source_label": "meesage_black_075",
+    "message": "[ENEMY]\r\n没事……",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_yg_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "唤醒[ENEMY]了",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_sb_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "[ENEMY]重新可以动了",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_enemy_1st_3_u": {
+    "source_label": "meesage_black_075",
+    "message": "[ENEMY]\r\n抓住了国王！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "RANGE_04": {
+    "source_label": "std_black_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_enemypop_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "[ENEMY]现出身形了！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_dark_room_3_u": {
+    "source_label": "meesage_black_075",
+    "message": "幽灵们\r\n现出身形了！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_ghost_wall_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "1个人的力量是\r\n不够的……",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_dark_room_2_u": {
+    "source_label": "meesage_black_075",
+    "message": "房间\r\n被黑暗笼罩着",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_dark_room_u": {
+    "source_label": "meesage_black_075",
+    "message": "一片漆黑\r\n伸手不见五指……",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_white_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "耀眼的光芒\r\n照亮了四周",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_bright_room_2_u": {
+    "source_label": "meesage_black_075",
+    "message": "因为刺眼的光\r\n什么都看不见……",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_bright_room_u": {
+    "source_label": "meesage_black_075",
+    "message": "房间里\r\n光芒耀眼",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_bright_room_3_u": {
+    "source_label": "meesage_black_075",
+    "message": "黑影\r\n覆盖刺眼的光",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_fire_room_u": {
+    "source_label": "meesage_black_075",
+    "message": "房间里\r\n火焰蔓延",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_fire_room_6_u": {
+    "source_label": "meesage_black_075",
+    "message": "热得让人\r\n受不了",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_fire_room_5_u": {
+    "source_label": "meesage_black_075",
+    "message": "激流\r\n淹没周围",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_fire_room_2_u": {
+    "source_label": "meesage_black_075",
+    "message": "剧烈的激流\r\n淹没周围",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_fire_room_3_u": {
+    "source_label": "meesage_black_075",
+    "message": "激流将火焰\r\n消除了",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_ice_room_u": {
+    "source_label": "meesage_black_075",
+    "message": "房间里\r\n冰冷蔓延",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_ice_room_5_u": {
+    "source_label": "meesage_black_075",
+    "message": "冷得让人\r\n受不了",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_ice_room_4_u": {
+    "source_label": "meesage_black_075",
+    "message": "灼热的火焰\r\n窜向周围",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_ice_room_2_u": {
+    "source_label": "meesage_black_075",
+    "message": "灼热的大火焰\r\n窜向周围",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_ice_room_3_u": {
+    "source_label": "meesage_black_075",
+    "message": "火焰将冰冷\r\n消除了",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_poison_room_u": {
+    "source_label": "meesage_black_075",
+    "message": "周围\r\n毒气蔓延",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_poison_room_5_u": {
+    "source_label": "meesage_black_075",
+    "message": "毒得让人\r\n受不了",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_poison_room_4_u": {
+    "source_label": "meesage_black_075",
+    "message": "沙尘\r\n覆盖周围",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_poison_room_2_u": {
+    "source_label": "meesage_black_075",
+    "message": "激烈的沙尘\r\n覆盖周围",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_poison_room_3_u": {
+    "source_label": "meesage_black_075",
+    "message": "沙尘将毒气\r\n吹走了",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_black_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "太黑了\r\n看不清楚",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_black_04_u": {
+    "source_label": "meesage_black_075",
+    "message": "周围再次\r\n变得明亮起来",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_yellow_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "沙尘进入眼睛\r\n无法瞄准目标",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_yellow_05_u": {
+    "source_label": "meesage_black_075",
+    "message": "沙尘平息下来了",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_orange_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "[MII1]干劲十足",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_orange_02_f_u": {
+    "source_label": "meesage_black_075",
+    "message": "[MII1]干劲十足",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_wander_hero_mgc_orange_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "流浪勇士\r\n干劲十足",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_orange_12_u": {
+    "source_label": "meesage_black_075",
+    "message": "[MII1]\r\n干劲非常十足",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_orange_12_f_u": {
+    "source_label": "meesage_black_075",
+    "message": "[MII1]\r\n干劲非常十足",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_wander_hero_mgc_orange_12_u": {
+    "source_label": "meesage_black_075",
+    "message": "流浪勇士\r\n干劲非常十足",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_orange_04_u": {
+    "source_label": "meesage_black_075",
+    "message": "勇士们的\r\n干劲平静下来了",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_pink_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "[MII1]\r\n正兴奋中",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_pink_02_f_u": {
+    "source_label": "meesage_black_075",
+    "message": "[MII1]\r\n正兴奋中",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_wander_hero_mgc_pink_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "流浪勇士\r\n正兴奋中",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_pink_12_u": {
+    "source_label": "meesage_black_075",
+    "message": "[MII1]\r\n正极度兴奋中",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_pink_12_f_u": {
+    "source_label": "meesage_black_075",
+    "message": "[MII1]\r\n正极度兴奋中",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_wander_hero_mgc_pink_12_u": {
+    "source_label": "meesage_black_075",
+    "message": "流浪勇士\r\n正极度兴奋中",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_mgc_pink_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "勇士们\r\n冷静下来了",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "RANGE_06": {
+    "source_label": "std_black_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_surprise_u": {
+    "source_label": "meesage_black_075",
+    "message": "[ENEMY]的\r\n偷袭！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_surprise_2_u": {
+    "source_label": "meesage_black_075",
+    "message": "[MII1]\r\n吓得逃回去了",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_surprise_2_f_u": {
+    "source_label": "meesage_black_075",
+    "message": "[MII1]\r\n吓得逃回去了",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_surprise_3_u": {
+    "source_label": "meesage_black_075",
+    "message": "流浪勇士\r\n吓得逃回去了",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_surprise_4_u": {
+    "source_label": "meesage_black_075",
+    "message": "[MII1]\r\n没有被吓到",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_surprise_4_f_u": {
+    "source_label": "meesage_black_075",
+    "message": "[MII1]\r\n没有被吓到",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_surprise_5_u": {
+    "source_label": "meesage_black_075",
+    "message": "流浪勇士\r\n没有被吓到",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_curse_u": {
+    "source_label": "meesage_black_075",
+    "message": "[ENEMY]\r\n使用了诅咒之云！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_curse_2_u": {
+    "source_label": "meesage_black_075",
+    "message": "[MII1]\r\n因为诅咒动弹不得！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_curse_2_f_u": {
+    "source_label": "meesage_black_075",
+    "message": "[MII1]\r\n因为诅咒动弹不得！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_curse_3_u": {
+    "source_label": "meesage_black_075",
+    "message": "流浪勇士\r\n因为诅咒动弹不得！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_curse_4_u": {
+    "source_label": "meesage_black_075",
+    "message": "[MII1]们\r\n因为诅咒动弹不得！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_curse_4_f_u": {
+    "source_label": "meesage_black_075",
+    "message": "[MII1]们\r\n因为诅咒动弹不得！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_curse_5_u": {
+    "source_label": "meesage_black_075",
+    "message": "流浪勇士们\r\n因为诅咒动弹不得！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_recovery_u": {
+    "source_label": "meesage_black_075",
+    "message": "[ENEMY]\r\n使用了恢复魔法！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_recovery_2_u": {
+    "source_label": "meesage_black_075",
+    "message": "[ENEMY]的\r\n体力恢复了！！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_recovery_3_u": {
+    "source_label": "meesage_black_075",
+    "message": "[ENEMY]\r\n要使用恢复魔法但失败了",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_revive_u": {
+    "source_label": "meesage_black_075",
+    "message": "[ENEMY]\r\n使用了复活魔法！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_revive_2_u": {
+    "source_label": "meesage_black_075",
+    "message": "[ENEMY]\r\n复活了！！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_revive_3_u": {
+    "source_label": "meesage_black_075",
+    "message": "[ENEMY]\r\n要使用复活魔法但失败了",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_split_2_u": {
+    "source_label": "meesage_black_075",
+    "message": "[ENEMY]\r\n使用了分身魔法！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_split_u": {
+    "source_label": "meesage_black_075",
+    "message": "攻击的是\r\n[ENEMY]的分身！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_split_3_u": {
+    "source_label": "meesage_black_075",
+    "message": "[ENEMY]要使用分身魔法但失败了",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_giant_u": {
+    "source_label": "meesage_black_075",
+    "message": "[ENEMY]使用了巨大化魔法！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_giant_2_u": {
+    "source_label": "meesage_black_075",
+    "message": "[ENEMY]\r\n变得非常地大！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_giant_3_u": {
+    "source_label": "meesage_black_075",
+    "message": "[ENEMY]因为太大谁都无法靠近！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_giant_4_u": {
+    "source_label": "meesage_black_075",
+    "message": "[ENEMY]回到了原来的大小！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_defense_u": {
+    "source_label": "meesage_black_075",
+    "message": "[ENEMY]使用了坚硬无比的魔法！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_defense_2_u": {
+    "source_label": "meesage_black_075",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_defense_3_u": {
+    "source_label": "meesage_black_075",
+    "message": "[ENEMY]的\r\n坚硬度回到了原来",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_seal_u": {
+    "source_label": "meesage_black_075",
+    "message": "[ENEMY]\r\n使用了封魔之云！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_seal_2_u": {
+    "source_label": "meesage_black_075",
+    "message": "因为封魔\r\n无法使用魔法！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_lvdown_u": {
+    "source_label": "meesage_black_075",
+    "message": "[ENEMY]\r\n使用了降级之云！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_barrier_u": {
+    "source_label": "meesage_black_075",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_cover_u": {
+    "source_label": "meesage_black_075",
+    "message": "[ENEMY]\r\n使用了替身魔法！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_cover_2_u": {
+    "source_label": "meesage_black_075",
+    "message": "[ENEMY]要使用替身魔法但失败了",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_invalid_u": {
+    "source_label": "meesage_black_075",
+    "message": "因为幽灵的力量\r\n勇士们身上的魔法消失了！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_invalid_2_u": {
+    "source_label": "meesage_black_075",
+    "message": "因为幽灵的力量\r\n勇士身上的魔法消失了！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "RANGE_07": {
+    "source_label": "std_black_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "meg_legend2_delivery_u": {
+    "source_label": "meesage_black_075",
+    "message": "让您久等了～！\r\n这是您订购的商品～！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_item_ac_u": {
+    "source_label": "meesage_black_075",
+    "message": "[MII1]使用了[ITEM]！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_hero_item_ac_f_u": {
+    "source_label": "meesage_black_075",
+    "message": "[MII1]使用了[ITEM]！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_wander_hero_item_ac_u": {
+    "source_label": "meesage_black_075",
+    "message": "流浪勇士使用了\r\n[ITEM]！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_item_miss_ac_u": {
+    "source_label": "meesage_black_075",
+    "message": "没有效果……",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_item_barrier_put_ac_03_u": {
+    "source_label": "meesage_black_075",
+    "message": "诅咒之云\r\n被驱散了！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_item_barrier_put_ac_04_u": {
+    "source_label": "meesage_black_075",
+    "message": "封魔之云\r\n被驱散了！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_item_barrier_put_ac_05_u": {
+    "source_label": "meesage_black_075",
+    "message": "降级之云\r\n被驱散了！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_item_seal_put_ac_01_u": {
+    "source_label": "meesage_black_075",
+    "message": "封住了[ENEMY]的魔法！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_item_seal_put_ac_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "封住了\r\n幽灵们的魔法！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_item_rescue_put_ac_u": {
+    "source_label": "meesage_black_075",
+    "message": "从回去的勇士们中\r\n唤回了[RECOVER]人！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_item_powerup_put_ac_u": {
+    "source_label": "meesage_black_075",
+    "message": "跟在后面的勇士等级\r\n提升了！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_item_miss_ac_02_u": {
+    "source_label": "meesage_black_075",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "RANGE_08": {
+    "source_label": "std_black_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_ed01_u": {
+    "source_label": "meesage_black_075",
+    "message": "哇",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_ed02_u": {
+    "source_label": "meesage_black_075",
+    "message": "终于可以出来了～！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_ed03b_u": {
+    "source_label": "meesage_black_075",
+    "message": "你做得很好啊\r\n勇士[MII1]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_ed03b_f_u": {
+    "source_label": "meesage_black_075",
+    "message": "你做得很好啊\r\n勇士[MII1]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_ed03_u": {
+    "source_label": "meesage_black_075",
+    "message": "你做得很好啊\r\n流浪勇士",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "RANGE_09": {
+    "source_label": "std_black_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_ed04_u": {
+    "source_label": "meesage_black_075",
+    "message": "救命——",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_ed05_u": {
+    "source_label": "meesage_black_075",
+    "message": "呜呜……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_ed06_u": {
+    "source_label": "meesage_black_075",
+    "message": "这次是真的，真的……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_ed07_u": {
+    "source_label": "meesage_black_075",
+    "message": "得救了！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_ed08_u": {
+    "source_label": "meesage_black_075",
+    "message": "接下来，勇士[MII1]啊",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_ed08_f_u": {
+    "source_label": "meesage_black_075",
+    "message": "接下来，勇士[MII1]啊",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_ed08b_u": {
+    "source_label": "meesage_black_075",
+    "message": "接下来，流浪勇士啊",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_ed09_u": {
+    "source_label": "meesage_black_075",
+    "message": "还有，所有来救\r\n我的勇士们啊！!",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_ed10_u": {
+    "source_label": "meesage_black_075",
+    "message": "我对你们的努力\r\n表示由衷的感谢",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_ed11_u": {
+    "source_label": "meesage_black_075",
+    "message": "救国王于水火之中的\r\n众多勇士们……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_ed12_u": {
+    "source_label": "meesage_black_075",
+    "message": "你们的勇气，就是吾国之宝！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_ed13_u": {
+    "source_label": "meesage_black_075",
+    "message": "这场战斗的故事将成为传说……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_ed14_u": {
+    "source_label": "meesage_black_075",
+    "message": "永远流传下去吧！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "RANGE_10": {
+    "source_label": "std_black_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_ed21_u": {
+    "source_label": "meesage_black_075",
+    "message": "（国王）\r\n哇！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_ed22_u": {
+    "source_label": "meesage_black_075",
+    "message": "（国王）\r\n救命——",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_ed33_u": {
+    "source_label": "meesage_black_075",
+    "message": "（国王）\r\n太棒了——！这次终于得救了——！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "RANGE_12": {
+    "source_label": "std_black_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_ed48_u": {
+    "source_label": "meesage_black_075",
+    "message": "（国王）\r\n这家伙是……黑暗之王！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_ed52_u": {
+    "source_label": "meesage_black_075",
+    "message": "（国王）\r\n这家伙是……黑暗皇帝！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_ed49_u": {
+    "source_label": "meesage_black_075",
+    "message": "是个吞噬光芒\r\n要让黑暗笼罩世界的……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_ed50_u": {
+    "source_label": "meesage_black_075",
+    "message": "可怕家伙！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_ed51_u": {
+    "source_label": "meesage_black_075",
+    "message": "无论如何都要打倒它\r\n守护王国、守护世界！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_ed61_u": {
+    "source_label": "meesage_black_075",
+    "message": "（国王）\r\n勇士们啊，谢谢你们",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_ed62_u": {
+    "source_label": "meesage_black_075",
+    "message": "（王子）\r\n来救我们的……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_ed63_u": {
+    "source_label": "meesage_black_075",
+    "message": "（公主）\r\n所有的勇士大人！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_ed64_u": {
+    "source_label": "meesage_black_075",
+    "message": "（国王）\r\n对于大家的付出……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_ed65_u": {
+    "source_label": "meesage_black_075",
+    "message": "(王子)\r\n我们由衷地表示感谢",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_ed66_u": {
+    "source_label": "meesage_black_075",
+    "message": "（公主）\r\n不仅是我们王室的人……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_ed67_u": {
+    "source_label": "meesage_black_075",
+    "message": "（国王）\r\n你们还拯救了世界！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_ed68_u": {
+    "source_label": "meesage_black_075",
+    "message": "(王子)\r\n这场宏伟的战斗故事……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_ed69_u": {
+    "source_label": "meesage_black_075",
+    "message": "（公主）\r\n将再次成为传说……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_ed70_u": {
+    "source_label": "meesage_black_075",
+    "message": "（国王）\r\n永远流传下去吧！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "RANGE_11": {
+    "source_label": "std_black_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_rescue01_u": {
+    "source_label": "meesage_black_075",
+    "message": "（公主）\r\n谢谢你们，勇士大人",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_rescue02_u": {
+    "source_label": "meesage_black_075",
+    "message": "你们好强啊",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_rescue05_u": {
+    "source_label": "meesage_black_075",
+    "message": "接下来，能不能……\r\n请你们去救国王呢",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_rescue03_u": {
+    "source_label": "meesage_black_075",
+    "message": "（王子）\r\n得救了……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_rescue04_u": {
+    "source_label": "meesage_black_075",
+    "message": "谢谢\r\n这都是你们的功劳啊！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_rescue06_u": {
+    "source_label": "meesage_black_075",
+    "message": "接下来，希望……\r\n你们能去救公主",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_support_call": {
+    "source_label": "std_gray_mid",
+    "message": "雇佣",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_support_call_cancel": {
+    "source_label": "std_gray_mid",
+    "message": "不了",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_support_info_shield": {
+    "source_label": "meesage_black_075",
+    "message": "使用[SUPPORT_COIN]枚游戏币\r\n雇佣能破坏盾牌的流浪勇士",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_support_info_barrier": {
+    "source_label": "meesage_black_075",
+    "message": "使用[SUPPORT_COIN]枚游戏币\r\n雇佣能解开机关的流浪勇士",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_support_info_surprise": {
+    "source_label": "meesage_black_075",
+    "message": "使用[SUPPORT_COIN]枚游戏币\r\n让流浪勇士进行侦查",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_support_info_cancel": {
+    "source_label": "meesage_black_075",
+    "message": "不依赖兔子\r\n独自战斗",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_support_in": {
+    "source_label": "meesage_black_075",
+    "message": "如果可以的话\r\n我来帮忙吧！",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_support_in_first": {
+    "source_label": "meesage_black_075",
+    "message": "啊！可不是免费的哦\r\n需要支付游戏币！",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_support_in_surprise_00": {
+    "source_label": "meesage_black_075",
+    "message": "总有一种不祥的预感…",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_support_in_surprise_01": {
+    "source_label": "meesage_black_075",
+    "message": "雇佣流浪勇士\r\n拜托他侦查如何？",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_support_out": {
+    "source_label": "meesage_black_075",
+    "message": "流浪勇士先生！\r\n拜托你了！！",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_support_wander_hero_in": {
+    "source_label": "meesage_black_075",
+    "message": "流浪勇士来了！",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_support_wander_hero_out": {
+    "source_label": "meesage_black_075",
+    "message": "流浪勇士完成了任务\r\n离开了",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_support_cancel_out": {
+    "source_label": "meesage_black_075",
+    "message": "当您遇到困难时\r\n我会再来的",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_support_short_coin_00": {
+    "source_label": "meesage_black_075",
+    "message": "我是来帮忙的\r\n但您的游戏币似乎不够",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_support_short_coin_01": {
+    "source_label": "meesage_black_075",
+    "message": "免费帮忙可不行哦\r\n下次有机会再说吧！",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  }
+}

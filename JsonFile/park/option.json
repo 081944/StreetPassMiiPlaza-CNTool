@@ -1,0 +1,1451 @@
+{
+  "select_text": {
+    "source_label": "select_text",
+    "message": "nil",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "select_text_edge"
+  },
+  "pale_text": {
+    "source_label": "std_pale_gray_mid",
+    "message": "nil",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "cap_ce_u": {
+    "source_label": "std_white_mid",
+    "message": "瞬缘连接",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "cap_entry_u": {
+    "source_label": "std_white_mid",
+    "message": "Mii的邀请",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "cap_value_u": {
+    "source_label": "std_white_mid",
+    "message": "大家的评价",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "cap_omit_u": {
+    "source_label": "std_white_mid",
+    "message": "问候的省略",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "cap_del_sepa_greeting_u": {
+    "source_label": "std_white_mid",
+    "message": "删除个别问候",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "cap_unconscious_u": {
+    "source_label": "std_white_mid",
+    "message": "悄然连接",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "cap_play_report_u": {
+    "source_label": "std_white_mid",
+    "message": "发送游玩状态",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "cap_legend_give_up_u": {
+    "source_label": "std_white_mid",
+    "message": "放弃瞬缘传说",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "cap_setup_u": {
+    "source_label": "std_white_mid",
+    "message": "设置",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "cap_etc_u": {
+    "source_label": "std_white_mid",
+    "message": "其他",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "cap_piece_give_up_u": {
+    "source_label": "std_white_mid",
+    "message": "放弃瞬缘拼图",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_mii_public00_u": {
+    "source_label": "std_green_mid",
+    "message": "要进行瞬缘连接吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_mii_public04_u": {
+    "source_label": "std_green_small",
+    "message": "如果选择“不发送”\r\n就停止悄然连接",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_setup_yes_ce_u": {
+    "source_label": "std_green_mid",
+    "message": "已设置成“要！”\r\n瞬缘连接！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_mii_public02_u": {
+    "source_label": "std_green_mid",
+    "message": "这样啊……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_mii_public03_u": {
+    "source_label": "std_green_mid",
+    "message": "如果改变主意\r\n请过后再更改喔",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_mii_public01_u": {
+    "source_label": "std_green_small",
+    "message": "将这个软件的瞬缘连接添加到主机中\r\n共享Mii和所玩的软件的信息",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_setup_no_change_unconscious_u": {
+    "source_label": "std_green_mid",
+    "message": "如果不设置“要！”瞬缘连接\r\n悄然连接则无法设置",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_change_no_unconscious_u": {
+    "source_label": "std_green_mid",
+    "message": "悄然连接也\r\n设置成“不要”！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_mii_unconscious00_u": {
+    "source_label": "std_green_mid",
+    "message": "要进行悄然连接吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_mii_unconscious01_u": {
+    "source_label": "std_green_small",
+    "message": "使用悄然连接，接收来自此软件的\r\n通知或数据（含广告／宣传）",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_setup_yes_unconscious_u": {
+    "source_label": "std_green_mid",
+    "message": "已设置成“要！”省略问候！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_setup_yes_unconscious_02_u": {
+    "source_label": "std_green_mid",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_mii_unconscious02_u": {
+    "source_label": "std_green_small",
+    "message": "如果选择不要的话\r\n就停止悄然连接",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_mii_entry01_u": {
+    "source_label": "std_green_mid",
+    "message": "要将在其他游戏里遇到的Mii\r\n邀请到广场中来吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_mii_entry02_u": {
+    "source_label": "std_green_small",
+    "message": "广场中的Mii还有可能\r\n在其他游戏里登场",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_setup_called_u": {
+    "source_label": "std_green_mid",
+    "message": "已设置成将在其他游戏里玩过的Mii\r\n“要！”邀请到广场！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_setup_called_02_u": {
+    "source_label": "std_green_mid",
+    "message": "好像在不知不觉中\r\n广场里的Mii增多了……？\r\n请确认一下喔",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_setup_not_called_u": {
+    "source_label": "std_green_mid",
+    "message": "已设置成将在其他游戏里玩过的Mii\r\n“要！”邀请到广场！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_value00_u": {
+    "source_label": "std_green_mid",
+    "message": "要从瞬缘到的Mii那里\r\n 接收评价吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_value01_u": {
+    "source_label": "std_green_mid",
+    "message": "已设置成在瞬缘连接中\r\n“接收”评价！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_value02_u": {
+    "source_label": "std_green_mid",
+    "message": "已设置成在瞬缘连接中\r\n“不接收”评价！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_omit00_u": {
+    "source_label": "std_green_mid",
+    "message": "要省略和其他Mii\r\n之间的问候吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_omit01_u": {
+    "source_label": "std_green_mid",
+    "message": "已设置成“要！”省略问候！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_omit02_u": {
+    "source_label": "std_green_mid",
+    "message": "已设置成“不要”省略问候！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_del_sepa_greeting01_u": {
+    "source_label": "std_green_mid",
+    "message": "要删除\r\n个别问候吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_del_sepa_greeting03_u": {
+    "source_label": "std_green_mid",
+    "message": "确定要删除\r\n个别问候吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_del_sepa_greeting02_u": {
+    "source_label": "std_green_mid",
+    "message": "个别问候删除完毕",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_panel_give_up_01_u": {
+    "source_label": "std_green_mid",
+    "message": "要放弃瞬缘拼图\r\n将数据初始化吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_panel_give_up_02_u": {
+    "source_label": "std_green_mid",
+    "message": "拼图将全部消失\r\n确定可以吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_panel_give_up_03_u": {
+    "source_label": "std_green_mid",
+    "message": "已放弃瞬缘拼图\r\n扔掉了全部的拼图",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_panel_no_data_u": {
+    "source_label": "std_green_mid",
+    "message": "没有瞬缘拼图的记录",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend2_give_up_01_u": {
+    "source_label": "std_green_mid",
+    "message": "要放弃瞬缘传说\r\n将数据初始化吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend2_give_up_04_u": {
+    "source_label": "std_green_small",
+    "message": "所拥有的帽子不会消失",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend2_give_up_02_u": {
+    "source_label": "std_green_mid",
+    "message": "确定要重头开始吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend2_give_up_03_u": {
+    "source_label": "std_green_mid",
+    "message": "已放弃瞬缘传说",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend2_no_data_u": {
+    "source_label": "std_green_mid",
+    "message": "没有瞬缘传说的记录",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend2_2nd_give_up_01_u": {
+    "source_label": "std_green_mid",
+    "message": "要放弃瞬缘传说Ⅱ\r\n将数据初始化吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend2_2nd_give_up_03_u": {
+    "source_label": "std_green_mid",
+    "message": "已放弃瞬缘传说Ⅱ",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend2_2nd_no_data_u": {
+    "source_label": "std_green_mid",
+    "message": "没有瞬缘传说Ⅱ的记录",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend2_2nd_select_01_u": {
+    "source_label": "std_green_mid",
+    "message": "要放弃哪个传说？\r\n",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend2_2nd_choice_value_01_u": {
+    "source_label": "std_gray_mid",
+    "message": "瞬缘传说",
+    "x_scale": 0,
+    "y_scale": 0,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend2_2nd_choice_value_02_u": {
+    "source_label": "std_gray_mid",
+    "message": "瞬缘传说Ⅱ",
+    "x_scale": 0,
+    "y_scale": 0,
+    "secondary_source_label": "nil"
+  },
+  "dlg_sdcard_no_access_u": {
+    "source_label": "std_green_mid",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_sdcard_error_00_u": {
+    "source_label": "std_green_mid",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_sdcard_error_01_u": {
+    "source_label": "std_green_mid",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_unconscious_no_access_u": {
+    "source_label": "std_green_mid",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_savedata_no_access_u": {
+    "source_label": "std_green_mid",
+    "message": "无法正确访问\r\nSD卡的追加数据",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_make_savedata_unconscious_u": {
+    "source_label": "std_green_mid",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_make_savedata_unconscious_01_u": {
+    "source_label": "std_green_mid",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_make_savedata_unconscious_02_u": {
+    "source_label": "std_green_mid",
+    "message": "SD卡的追加数据\r\n创建完毕",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_stop_make_savedata_unconscious_u": {
+    "source_label": "std_green_mid",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_flop_make_savedata_unconscious_u": {
+    "source_label": "std_green_mid",
+    "message": "创建SD卡的\r\n追加数据失败",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_reboot_insert_sdcard_u": {
+    "source_label": "std_green_mid",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_noce_u": {
+    "source_label": "std_green_mid",
+    "message": "由于“和其他用户的瞬缘连接”\r\n受到了监护人的限制\r\n因此无法添加瞬缘连接",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_fullbox_u": {
+    "source_label": "std_green_mid",
+    "message": "无法再往主机中\r\n添加更多的\r\n瞬缘连接了",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_fullbox_02_u": {
+    "source_label": "std_green_mid",
+    "message": "请从主机设置里\r\n删除其他软件的\r\n瞬缘连接设置",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_go_set_u": {
+    "source_label": "std_green_mid",
+    "message": "请按\r\n从HOME菜单\r\n确认主机设置",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_play_report_00_u": {
+    "source_label": "std_green_mid",
+    "message": "为了提升游戏质量\r\n是否发送游玩状态？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_play_report_01_u": {
+    "source_label": "std_green_mid",
+    "message": "已将游玩状态发送设置为“发送！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_play_report_02_u": {
+    "source_label": "std_green_mid",
+    "message": "已将游玩状态发送设置为“不发送”！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_do_u": {
+    "source_label": "std_gray_mid",
+    "message": "要！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_do_not_u": {
+    "source_label": "std_gray_mid",
+    "message": "不要",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_get_value_u": {
+    "source_label": "std_gray_mid",
+    "message": "接收",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_not_value_u": {
+    "source_label": "std_gray_mid",
+    "message": "不接收",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_real_delete02_u": {
+    "source_label": "std_gray_mid",
+    "message": "确定删除",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_end_u": {
+    "source_label": "std_gray_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_give_up_u": {
+    "source_label": "std_gray_mid",
+    "message": "放弃",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_really_give_up_u": {
+    "source_label": "std_gray_mid",
+    "message": "确定放弃",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_now_this_u": {
+    "source_label": "card_choice_now",
+    "message": "现在是这个",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_now_do_u": {
+    "source_label": "card_choice_now",
+    "message": "要",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_now_do_not_u": {
+    "source_label": "card_choice_now",
+    "message": "不要",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_now_get_u": {
+    "source_label": "card_choice_now",
+    "message": "接收",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_now_not_get_u": {
+    "source_label": "card_choice_now",
+    "message": "不接收",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_ce_u": {
+    "source_label": "std_gray_mid",
+    "message": "瞬缘连接",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_entry_u": {
+    "source_label": "std_gray_mid",
+    "message": "Mii的邀请",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_value_u": {
+    "source_label": "std_gray_mid",
+    "message": "大家的评价",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_omit_u": {
+    "source_label": "std_gray_mid",
+    "message": "问候的省略",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_etc_u": {
+    "source_label": "std_gray_mid",
+    "message": "其他",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_unconscious_ce_u": {
+    "source_label": "std_gray_mid",
+    "message": "悄然连接",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_del_sepa_greeting_u": {
+    "source_label": "std_gray_mid",
+    "message": "删除个别问候",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_panel_throw_u": {
+    "source_label": "std_gray_mid",
+    "message": "放弃瞬缘拼图",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_legend_give_up_u": {
+    "source_label": "std_gray_mid",
+    "message": "放弃瞬缘传说",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_play_report_u": {
+    "source_label": "std_gray_mid",
+    "message": "发送游玩状态",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_back_u": {
+    "source_label": "std_gray_mid",
+    "message": "返回",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_delete_greeting_u": {
+    "source_label": "std_gray_mid",
+    "message": "删除！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "givemii_caption": {
+    "source_label": "std_white_mid",
+    "message": "发送功能",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "givemii_start": {
+    "source_label": "std_green_mid",
+    "message": "开始发送功能",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "givemii_yes": {
+    "source_label": "std_gray_mid",
+    "message": "是",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "givemii_no": {
+    "source_label": "std_gray_mid",
+    "message": "否",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "givemii_now": {
+    "source_label": "std_green_mid",
+    "message": "发送中……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "givemii_end": {
+    "source_label": "std_green_mid",
+    "message": "结束发送功能",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "givemii_log": {
+    "source_label": "std_green_mid",
+    "message": "已向[0]人发送",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "meet3_top_": {
+    "source_label": "nil",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "meet3_top_cap": {
+    "source_label": "std_white_mid",
+    "message": "设置[0]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "meet3_top_version": {
+    "source_label": "std_white_small",
+    "message": "Ver. [0]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "meet3_top_item_expl_00": {
+    "source_label": "std_gray_mid",
+    "message": "查看瞬缘连接说明",
+    "x_scale": 0,
+    "y_scale": 0,
+    "secondary_source_label": "nil"
+  },
+  "meet3_top_item_expl_01": {
+    "source_label": "std_gray_mid",
+    "message": "查看悄然连接说明",
+    "x_scale": 0,
+    "y_scale": 0,
+    "secondary_source_label": "nil"
+  },
+  "meet3_top_item_expl_02": {
+    "source_label": "std_gray_mid",
+    "message": "查看游戏购买说明",
+    "x_scale": 0,
+    "y_scale": 0,
+    "secondary_source_label": "nil"
+  },
+  "meet3_top_item_mg_give_up": {
+    "source_label": "std_gray_mid",
+    "message": "放弃[MINIGAME_TITLE]",
+    "x_scale": 0,
+    "y_scale": 0,
+    "secondary_source_label": "nil"
+  },
+  "meet3_top_item_mg_delete": {
+    "source_label": "std_gray_mid",
+    "message": "删除[MINIGAME_TITLE]",
+    "x_scale": 0,
+    "y_scale": 0,
+    "secondary_source_label": "nil"
+  },
+  "meet3_mg_give_up_": {
+    "source_label": "nil",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "meet3_mg_give_up_cap": {
+    "source_label": "std_white_mid",
+    "message": "放弃[MINIGAME_TITLE]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "meet3_mg_give_up_notice_00": {
+    "source_label": "std_green_mid",
+    "message": "是否放弃[MINIGAME_TITLE]\r\n并初始化数据？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "meet3_mg_give_up_annotation_00": {
+    "source_label": "std_green_small",
+    "message": "已获得的帽子和帽子票不会消失",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "meet3_mg_give_up_report": {
+    "source_label": "std_green_mid",
+    "message": "已放弃[MINIGAME_TITLE]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "meet3_mg_give_up_report_already": {
+    "source_label": "std_green_mid",
+    "message": "没有[MINIGAME_TITLE]的记录",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "meet3_mg_delete_": {
+    "source_label": "nil",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "meet3_mg_delete_cap": {
+    "source_label": "std_white_mid",
+    "message": "删除[MINIGAME_TITLE]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "meet3_mg_delete_notice_00": {
+    "source_label": "std_green_mid",
+    "message": "是否从SD卡中\r\n删除[MINIGAME_TITLE]？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "meet3_mg_delete_notice_01": {
+    "source_label": "std_green_mid",
+    "message": "将删除[MINIGAME_TITLE]\r\n确定要继续吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "meet3_mg_delete_annotation_00": {
+    "source_label": "std_green_small",
+    "message": "删除后仍可重新接收",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "meet3_mg_delete_report": {
+    "source_label": "std_green_mid",
+    "message": "已从SD卡中删除\r\n[MINIGAME_TITLE]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "mg_title_": {
+    "source_label": "nil",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "mg_title_mgPiece": {
+    "source_label": "std_gray_mid",
+    "message": "瞬缘拼图",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "mg_title_mgLegend": {
+    "source_label": "std_gray_mid",
+    "message": "瞬缘传说",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "meet3_mg_title_": {
+    "source_label": "nil",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "meet3_mg_title_mgBtl": {
+    "source_label": "std_gray_mid",
+    "message": "瞬缘合战",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "meet3_mg_title_mgFlo": {
+    "source_label": "std_gray_mid",
+    "message": "瞬缘花园",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "meet3_mg_title_mgPzd": {
+    "source_label": "std_gray_mid",
+    "message": "瞬缘迷宫",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "meet3_mg_title_mgSht": {
+    "source_label": "std_gray_mid",
+    "message": "瞬缘射击",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "meet4_mg_title_": {
+    "source_label": "nil",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "meet4_mg_title_mgFsh": {
+    "source_label": "std_gray_mid",
+    "message": "瞬缘钓鱼",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "meet4_mg_title_mgZmb": {
+    "source_label": "std_gray_mid",
+    "message": "瞬缘僵尸",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "meet5_mg_title_": {
+    "source_label": "nil",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "meet5_mg_title_mgCar": {
+    "source_label": "std_gray_mid",
+    "message": "轻松游玩！轨道车",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "meet5_mg_title_mgTrd": {
+    "source_label": "std_gray_mid",
+    "message": "轻松游玩！股票交易员",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "meet5_mg_title_mgChf": {
+    "source_label": "std_gray_mid",
+    "message": "轻松游玩！勇者食堂",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "meet5_mg_title_mgNja": {
+    "source_label": "std_gray_mid",
+    "message": "轻松游玩！大炮忍者",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "meet5_mg_title_mgExp": {
+    "source_label": "std_gray_mid",
+    "message": "轻松游玩！探险队",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "etc_title_": {
+    "source_label": "nil",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "etc_title_park": {
+    "source_label": "std_gray_mid",
+    "message": "广场",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "etc_title_gate": {
+    "source_label": "std_gray_mid",
+    "message": "入口",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "etc_title_premium": {
+    "source_label": "std_gray_mid",
+    "message": "瞬缘Mii广场高级版",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "meet4_top_": {
+    "source_label": "nil",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "meet4_top_item_clear_mark": {
+    "source_label": "std_gray_mid",
+    "message": "通关标记",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "meet4_top_item_gate_omit": {
+    "source_label": "std_gray_mid",
+    "message": "省略问候语",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "meet4_top_item_swap": {
+    "source_label": "std_gray_mid",
+    "message": "重新排列游戏",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "meet4_clear_mark_": {
+    "source_label": "nil",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "meet4_clear_mark_cap": {
+    "source_label": "std_white_mid",
+    "message": "通关标记",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "meet4_choice_clear_mark_notice": {
+    "source_label": "std_green_mid",
+    "message": "是否在通关的游戏上添加标记？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "meet4_choice_clear_mark_on": {
+    "source_label": "std_gray_mid",
+    "message": "添加！",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "meet4_choice_clear_mark_off": {
+    "source_label": "std_gray_mid",
+    "message": "不添加",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "meet4_choice_now_clear_mark_on": {
+    "source_label": "card_choice_now",
+    "message": "添加",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "meet4_choice_now_clear_mark_off": {
+    "source_label": "card_choice_now",
+    "message": "不添加",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "meet4_dlg_clear_mark_00": {
+    "source_label": "std_green_mid",
+    "message": "已将通关标记设置为“添加！”",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "meet4_dlg_clear_mark_01": {
+    "source_label": "std_green_mid",
+    "message": "已将通关标记设置为“不添加！”",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "meet4_gate_omit_": {
+    "source_label": "nil",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "meet4_gate_omit_cap_00": {
+    "source_label": "std_white_mid",
+    "message": "省略问候语",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "meet4_gate_omit_cap_01": {
+    "source_label": "std_white_mid",
+    "message": "省略瞬缘次数",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "meet4_gate_omit_cap_02": {
+    "source_label": "std_white_mid",
+    "message": "省略最近游玩的游戏",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "meet4_gate_omit_cap_03": {
+    "source_label": "std_white_mid",
+    "message": "省略游戏介绍",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "meet4_gate_omit_cap_04": {
+    "source_label": "std_white_mid",
+    "message": "省略狗猫派、兴趣、梦想",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "meet4_gate_omit_cap_05": {
+    "source_label": "std_white_mid",
+    "message": "省略生日",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "meet4_choice_gate_omit_00": {
+    "source_label": "std_gray_mid",
+    "message": "省略瞬缘次数",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "meet4_choice_gate_omit_01": {
+    "source_label": "std_gray_mid",
+    "message": "省略最近游玩的游戏",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "meet4_choice_gate_omit_02": {
+    "source_label": "std_gray_mid",
+    "message": "省略游戏介绍",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "meet4_choice_gate_omit_03": {
+    "source_label": "std_gray_mid",
+    "message": "省略狗猫派、兴趣、梦想",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "meet4_choice_gate_omit_04": {
+    "source_label": "std_gray_mid",
+    "message": "省略生日",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "meet4_dlg_gate_omit_notice_00": {
+    "source_label": "std_green_mid",
+    "message": "是否省略擦瞬缘数的对话？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "meet4_dlg_gate_omit_notice_01": {
+    "source_label": "std_green_mid",
+    "message": "是否省略最近游玩游戏的对话？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "meet4_dlg_gate_omit_notice_02": {
+    "source_label": "std_green_mid",
+    "message": "是否省略游戏介绍的对话？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "meet4_dlg_gate_omit_notice_03": {
+    "source_label": "std_green_mid",
+    "message": "是否省略狗猫派、兴趣、梦想的对话？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "meet4_dlg_gate_omit_notice_04": {
+    "source_label": "std_green_mid",
+    "message": "是否省略生日的对话？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "meet4_dlg_gate_omit_00": {
+    "source_label": "std_green_mid",
+    "message": "已将省略瞬缘次数设置为“启用”！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "meet4_dlg_gate_omit_01": {
+    "source_label": "std_green_mid",
+    "message": "已将省略瞬缘次数设置为“禁用”！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "meet4_dlg_gate_omit_02": {
+    "source_label": "std_green_mid",
+    "message": "已将省略最近游玩的游戏设置为“启用”！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "meet4_dlg_gate_omit_03": {
+    "source_label": "std_green_mid",
+    "message": "已将省略最近游玩的游戏设置为“禁用”！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "meet4_dlg_gate_omit_unconscious_00": {
+    "source_label": "std_green_mid",
+    "message": "已将省略游戏介绍设置为“启用”！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "meet4_dlg_gate_omit_unconscious_01": {
+    "source_label": "std_green_mid",
+    "message": "省略游戏介绍功能\r\n需要省略最近游玩的游戏设置为“禁用”时\r\n才能够进行设置",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "meet4_dlg_gate_omit_04": {
+    "source_label": "std_green_mid",
+    "message": "已将省略游戏介绍设置为“启用”！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "meet4_dlg_gate_omit_05": {
+    "source_label": "std_green_mid",
+    "message": "已将省略游戏介绍设置为“禁用”！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "meet4_dlg_gate_omit_06": {
+    "source_label": "std_green_mid",
+    "message": "已将省略狗猫派、兴趣、梦想设置为“启用”！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "meet4_dlg_gate_omit_07": {
+    "source_label": "std_green_mid",
+    "message": "已将省略狗猫派、兴趣、梦想设置为“禁用”！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "meet4_dlg_gate_omit_08": {
+    "source_label": "std_green_mid",
+    "message": "已将省略生日设置为“启用”！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "meet4_dlg_gate_omit_09": {
+    "source_label": "std_green_mid",
+    "message": "已将省略生日设置为“禁用”！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "meet4_swap_": {
+    "source_label": "nil",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "meet4_swap_cap": {
+    "source_label": "std_white_mid",
+    "message": "重新排列游戏",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "meet4_swap_notice_00": {
+    "source_label": "std_green_mid",
+    "message": "要移动哪个？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "meet4_swap_notice_01": {
+    "source_label": "std_green_mid",
+    "message": "要移动到哪？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "meet4_swap_item_title": {
+    "source_label": "std_gray_mid",
+    "message": "[ITEM_TITLE]",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "meet4_swap_item_title_pale": {
+    "source_label": "std_pale_gray_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "meet4_swap_item_title_weak": {
+    "source_label": "std_gray_mid",
+    "message": "（[ITEM_TITLE]）",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "meet4_swap_item_title_weak_pale": {
+    "source_label": "std_pale_gray_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "meet4_swap_item_return": {
+    "source_label": "std_gray_mid",
+    "message": "返回",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "meet4_swap_report": {
+    "source_label": "std_green_mid",
+    "message": "已重新排列！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "meet4_premium_not_": {
+    "source_label": "nil",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "meet4_premium_not_cap": {
+    "source_label": "std_white_mid",
+    "message": "瞬缘Mii广场高级版",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "meet4_premium_not_00": {
+    "source_label": "std_green_mid",
+    "message": "如果您购买了瞬缘Mii广场高级版…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "meet4_premium_not_01": {
+    "source_label": "std_green_mid",
+    "message": "您对瞬缘Mii广场高级版感兴趣吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "meet4_premium_not_outline_00": {
+    "source_label": "std_green_mid",
+    "message": "可以更详细地设置省略问候语",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "meet4_choice_premium_ask": {
+    "source_label": "std_gray_mid",
+    "message": "要",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "meet4_choice_premium_ask_not": {
+    "source_label": "std_gray_mid",
+    "message": "不要",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "meet4_premium_cec_off": {
+    "source_label": "std_green_mid",
+    "message": "如果不将瞬缘连接设置为“启用！”\r\n则无法选择",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "meet4_premium_not_euro": {
+    "source_label": "std_green_mid",
+    "message": "此功能需要瞬缘Mii广场高级版",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  }
+}

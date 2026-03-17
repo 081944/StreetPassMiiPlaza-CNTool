@@ -1,0 +1,1920 @@
+{
+  "select_text": {
+    "source_label": "select_text",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "select_text_edge"
+  },
+  "logoT_00": {
+    "source_label": "legend_title",
+    "message": "瞬缘传说",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "legend_title_edge"
+  },
+  "logo_sdwT_00": {
+    "source_label": "legend_title_shadow",
+    "message": "瞬缘传说",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "legend_title_shadow_edge"
+  },
+  "logoT_01": {
+    "source_label": "legend2_title",
+    "message": "瞬缘传说 ",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "legend2_title_edge"
+  },
+  "logo_sdwT_01": {
+    "source_label": "legend2_title_shadow",
+    "message": "瞬缘传说  ",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "legend2_title_shadow_edge"
+  },
+  "pressT": {
+    "source_label": "legend_press",
+    "message": "按下 ",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "legend_press_edge"
+  },
+  "beltT": {
+    "source_label": "legend_brown_small",
+    "message": "召集勇士和幽灵战斗\r\n收集Mii的帽子吧！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "beltT_01": {
+    "source_label": "legend_brown_small",
+    "message": "重玩传说\r\n去收集还未见过的帽子吧！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "beltT_02": {
+    "source_label": "legend_brown_small",
+    "message": "再次和幽灵战斗\r\n收集瞬缘传说中的所有帽子吧！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "beltT_03": {
+    "source_label": "legend_brown_small",
+    "message": "继续传说\r\n去收集还未见过的帽子吧！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "menu_00_txt": {
+    "source_label": "legend_menu",
+    "message": "去救国王",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "legend_menu_edge"
+  },
+  "menu_00_edge": {
+    "source_label": "legend_menu_shadow",
+    "message": "去救国王",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "legend_menu_shadow_edge"
+  },
+  "menu_01_txt": {
+    "source_label": "legend_menu",
+    "message": "雇佣勇士",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "legend_menu_edge"
+  },
+  "menu_01_edge": {
+    "source_label": "legend_menu_shadow",
+    "message": "雇佣勇士",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "legend_menu_shadow_edge"
+  },
+  "menu_02_txt": {
+    "source_label": "legend_menu",
+    "message": "返回",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "legend_menu_edge"
+  },
+  "menu_02_edge": {
+    "source_label": "legend_menu_shadow",
+    "message": "返回",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "legend_menu_shadow_edge"
+  },
+  "menu_10_txt": {
+    "source_label": "legend_menu",
+    "message": "去救国王们",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "legend_menu_edge"
+  },
+  "menu_10_edge": {
+    "source_label": "legend_menu_shadow",
+    "message": "去救国王们",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "legend_menu_shadow_edge"
+  },
+  "menu_11_txt": {
+    "source_label": "legend_menu",
+    "message": "雇佣历代勇士",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "legend_menu_edge"
+  },
+  "menu_11_edge": {
+    "source_label": "legend_menu_shadow",
+    "message": "雇佣历代勇士",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "legend_menu_shadow_edge"
+  },
+  "menu_12_txt": {
+    "source_label": "legend_menu",
+    "message": "雇佣流浪勇士",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "legend_menu_edge"
+  },
+  "menu_12_edge": {
+    "source_label": "legend_menu_shadow",
+    "message": "雇佣流浪勇士",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "legend_menu_shadow_edge"
+  },
+  "menu_13_txt": {
+    "source_label": "legend_menu",
+    "message": "开始传说",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "legend_menu_edge"
+  },
+  "menu_13_edge": {
+    "source_label": "legend_menu_shadow",
+    "message": "开始传说",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "legend_menu_shadow_edge"
+  },
+  "menu_14_txt": {
+    "source_label": "legend_menu",
+    "message": "开始里传说",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "legend_menu_edge"
+  },
+  "menu_14_edge": {
+    "source_label": "legend_menu_shadow",
+    "message": "开始里传说",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "legend_menu_shadow_edge"
+  },
+  "menu_15_txt": {
+    "source_label": "legend_menu",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "legend_menu_edge"
+  },
+  "menu_15_edge": {
+    "source_label": "legend_menu_shadow",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "legend_menu_shadow_edge"
+  },
+  "dlg_choice_begin_u": {
+    "source_label": "std_gray_mid",
+    "message": "开始",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "dlg_legend2_clear_05_u": {
+    "source_label": "std_green_mid",
+    "message": "拯救王室的勇士们和\r\n幽灵们之间战斗的传说",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend2_clear_06_u": {
+    "source_label": "std_green_mid",
+    "message": "只给创造了传说的人开启的\r\n更困难的里传说",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend2_01_u": {
+    "source_label": "std_green_mid",
+    "message": "“瞬缘传说”是指……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend2_02_u": {
+    "source_label": "std_green_mid",
+    "message": "召集勇士来\r\n战斗的游戏",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend2_03_u": {
+    "source_label": "std_green_mid",
+    "message": "准备好了吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend2_04_u": {
+    "source_label": "std_green_mid",
+    "message": "是吗……\r\n那么，我们下次再见",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend2_05_u": {
+    "source_label": "std_green_mid",
+    "message": "那么\r\n揭开传说之幕吧",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend_op_select_00": {
+    "source_label": "std_green_mid",
+    "message": "要看看传说是如何开始的吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend_op_select_00_Y": {
+    "source_label": "std_gray_mid",
+    "message": "看！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend_op_select_00_N": {
+    "source_label": "std_gray_mid",
+    "message": "没兴趣",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_title": {
+    "source_label": "std_white_mid",
+    "message": "瞬缘传说",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend2_11_u": {
+    "source_label": "std_green_mid",
+    "message": "瞬缘传说Ⅱ是……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend2_12_u": {
+    "source_label": "std_green_mid",
+    "message": "瞬缘传说之后的故事",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend2_13_u": {
+    "source_label": "std_green_mid",
+    "message": "从幽灵那救出的国王",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend2_14_u": {
+    "source_label": "std_green_mid",
+    "message": "这次有更大的灾难\r\n将要降临到这位国王身上了……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend2_15_u": {
+    "source_label": "std_green_mid",
+    "message": "稍微看一下情况吧",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend2_16_u": {
+    "source_label": "std_green_mid",
+    "message": "那么揭开新的\r\n传说之幕吧",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_title_2": {
+    "source_label": "std_white_mid",
+    "message": "瞬缘传说Ⅱ",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "dlg_choice_legend_start_u": {
+    "source_label": "std_gray_mid",
+    "message": "是！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_legend_not_start_u": {
+    "source_label": "std_gray_mid",
+    "message": "现在还不……",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "menu_03_txt": {
+    "source_label": "legend_menu",
+    "message": "观看结局",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "legend_menu_edge"
+  },
+  "menu_03_edge": {
+    "source_label": "legend_menu_shadow",
+    "message": "观看结局",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "legend_menu_shadow_edge"
+  },
+  "menu_04_txt": {
+    "source_label": "legend_menu",
+    "message": "重玩瞬缘传说",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "legend_menu_edge"
+  },
+  "menu_04_edge": {
+    "source_label": "legend_menu_shadow",
+    "message": "重玩瞬缘传说",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "legend_menu_shadow_edge"
+  },
+  "menu_16_txt": {
+    "source_label": "legend_menu",
+    "message": "继续传说",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "legend_menu_edge"
+  },
+  "menu_16_edge": {
+    "source_label": "legend_menu_shadow",
+    "message": "继续传说",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "legend_menu_shadow_edge"
+  },
+  "dlg_legend2_clear_title_00": {
+    "source_label": "std_white_mid",
+    "message": "重玩瞬缘传说",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "dlg_legend2_clear_title_01": {
+    "source_label": "std_white_mid",
+    "message": "继续传说",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "dlg_legend2_clear_01_u": {
+    "source_label": "std_green_mid",
+    "message": "想再次创造传说？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend2_clear_07_u": {
+    "source_label": "std_green_mid",
+    "message": "你是说，想要进一步继续传说？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_legend_restart_u": {
+    "source_label": "std_black_mid",
+    "message": "想！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_legend_restart3_u": {
+    "source_label": "std_black_mid",
+    "message": "想继续！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_legend_not_restart_u": {
+    "source_label": "std_black_mid",
+    "message": "也不怎么想",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend2_clear_04_u": {
+    "source_label": "std_green_mid",
+    "message": "要重新从头开始来……\r\n可以吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_legend_restart2_u": {
+    "source_label": "std_black_mid",
+    "message": "重来！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_legend_not_restart2_u": {
+    "source_label": "std_black_mid",
+    "message": "这有点……",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend2_clear_02_u": {
+    "source_label": "std_green_mid",
+    "message": "好！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend2_clear_03_u": {
+    "source_label": "std_green_mid",
+    "message": "那么\r\n再被劫一次吧……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend2_clear_08_u": {
+    "source_label": "std_green_mid",
+    "message": "那么\r\n大家再被劫一次吧……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "RANGE_00": {
+    "source_label": "std_black_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "legend_enemy_yellow": {
+    "source_label": "legend_brave_result",
+    "message": "幽灵",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "legend_enemy_blue": {
+    "source_label": "legend_brave_result",
+    "message": "蓝色幽灵",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "legend_enemy_blood": {
+    "source_label": "legend_brave_result",
+    "message": "深血幽灵",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "legend_enemy_armor": {
+    "source_label": "legend_brave_result",
+    "message": "铠甲幽灵",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "legend_enemy_demon": {
+    "source_label": "legend_brave_result",
+    "message": "铠甲恶魔",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "legend_enemy_satan": {
+    "source_label": "legend_brave_result",
+    "message": "铠甲魔王",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "legend_enemy_last": {
+    "source_label": "legend_brave_result",
+    "message": "最后的幽灵",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "legend_enemy_slim01": {
+    "source_label": "legend_brave_result",
+    "message": "史莱姆",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "legend_enemy_slim02": {
+    "source_label": "legend_brave_result",
+    "message": "蓝色史莱姆",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "legend_enemy_slim03": {
+    "source_label": "legend_brave_result",
+    "message": "红色史莱姆",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "legend_enemy_slim04": {
+    "source_label": "legend_brave_result",
+    "message": "迷你史莱姆",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "legend_enemy_mummy01": {
+    "source_label": "legend_brave_result",
+    "message": "木乃伊",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "legend_enemy_mummy02": {
+    "source_label": "legend_brave_result",
+    "message": "彷徨的木乃伊",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "legend_enemy_mummy03": {
+    "source_label": "legend_brave_result",
+    "message": "暴戾的木乃伊",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "legend_enemy_mummy04": {
+    "source_label": "legend_brave_result",
+    "message": "巨大的木乃伊",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "legend_enemy_devil": {
+    "source_label": "legend_brave_result",
+    "message": "铠甲大魔王",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "legend_enemy_golem01": {
+    "source_label": "legend_brave_result",
+    "message": "岩石假人",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "legend_enemy_golem02": {
+    "source_label": "legend_brave_result",
+    "message": "钢铁假人",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "legend_enemy_golem03": {
+    "source_label": "legend_brave_result",
+    "message": "黄金假人",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "legend_enemy_golem04": {
+    "source_label": "legend_brave_result",
+    "message": "钻石假人",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "legend_enemy_death01": {
+    "source_label": "legend_brave_result",
+    "message": "死神",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "legend_enemy_death02": {
+    "source_label": "legend_brave_result",
+    "message": "死神队长",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "legend_enemy_death03": {
+    "source_label": "legend_brave_result",
+    "message": "死神大臣",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "legend_enemy_death04": {
+    "source_label": "legend_brave_result",
+    "message": "死神将军",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "legend_enemy_king01": {
+    "source_label": "legend_brave_result",
+    "message": "黑暗之王",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "legend_enemy_king02": {
+    "source_label": "legend_brave_result",
+    "message": "黑暗皇帝",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "legend_barrier_fire": {
+    "source_label": "legend_brave_result",
+    "message": "火焰的房间",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "legend_barrier_ice": {
+    "source_label": "legend_brave_result",
+    "message": "冰冷的房间",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "legend_barrier_poison": {
+    "source_label": "legend_brave_result",
+    "message": "有毒的房间",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "legend_dark_room": {
+    "source_label": "legend_brave_result",
+    "message": "黑暗的房间",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "legend_bright_room": {
+    "source_label": "legend_brave_result",
+    "message": "刺眼的房间",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "RANGE_01": {
+    "source_label": "std_black_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "legend2_map_01": {
+    "source_label": "legend_location",
+    "message": "诱惑的堡垒 入口",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "legend2_map_02": {
+    "source_label": "legend_location",
+    "message": "诱惑的堡垒 地下一层",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "legend2_map_03": {
+    "source_label": "legend_location",
+    "message": "诱惑的堡垒 地下二层",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "legend2_map_04": {
+    "source_label": "legend_location",
+    "message": "忧郁的洞窟 入口",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "legend2_map_05": {
+    "source_label": "legend_location",
+    "message": "忧郁的洞窟 西",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "0"
+  },
+  "legend2_map_06": {
+    "source_label": "legend_location",
+    "message": "忧郁的洞窟 东",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "legend2_map_07": {
+    "source_label": "legend_location",
+    "message": "忧郁的洞窟 出口",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "legend2_map_08": {
+    "source_label": "legend_location",
+    "message": "幻影之塔 入口",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "legend2_map_09": {
+    "source_label": "legend_location",
+    "message": "幻影之塔 一楼",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "legend2_map_10": {
+    "source_label": "legend_location",
+    "message": "幻影之塔 二楼",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "legend2_map_11": {
+    "source_label": "legend_location",
+    "message": "幻影之塔 三楼",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "legend2_map_12": {
+    "source_label": "legend_location",
+    "message": "幻影之塔 四楼",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "legend2_map_13": {
+    "source_label": "legend_location",
+    "message": "幻影之塔 顶楼",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "legend2_map_14": {
+    "source_label": "legend_location",
+    "message": "启程的平原 入口",
+    "x_scale": 1,
+    "y_scale": 2,
+    "secondary_source_label": "nil"
+  },
+  "legend2_map_15": {
+    "source_label": "legend_location",
+    "message": "启程的平原 出口",
+    "x_scale": 1,
+    "y_scale": 2,
+    "secondary_source_label": "nil"
+  },
+  "legend2_map_16": {
+    "source_label": "legend_location",
+    "message": "妖怪之沼 西",
+    "x_scale": 1,
+    "y_scale": 2,
+    "secondary_source_label": "nil"
+  },
+  "legend2_map_17": {
+    "source_label": "legend_location",
+    "message": "妖怪之沼 东",
+    "x_scale": 1,
+    "y_scale": 2,
+    "secondary_source_label": "nil"
+  },
+  "legend2_map_18": {
+    "source_label": "legend_location",
+    "message": "不归山 西",
+    "x_scale": 1,
+    "y_scale": 2,
+    "secondary_source_label": "nil"
+  },
+  "legend2_map_19": {
+    "source_label": "legend_location",
+    "message": "不归山东",
+    "x_scale": 1,
+    "y_scale": 2,
+    "secondary_source_label": "nil"
+  },
+  "legend2_map_20": {
+    "source_label": "legend_location",
+    "message": "恶梦之森 入口",
+    "x_scale": 1,
+    "y_scale": 2,
+    "secondary_source_label": "nil"
+  },
+  "legend2_map_21": {
+    "source_label": "legend_location",
+    "message": "恶梦之森 出口",
+    "x_scale": 1,
+    "y_scale": 2,
+    "secondary_source_label": "nil"
+  },
+  "legend2_map_22": {
+    "source_label": "legend_location",
+    "message": "黑暗的遗迹 西",
+    "x_scale": 1,
+    "y_scale": 2,
+    "secondary_source_label": "nil"
+  },
+  "legend2_map_23": {
+    "source_label": "legend_location",
+    "message": "黑暗的遗迹 东",
+    "x_scale": 1,
+    "y_scale": 2,
+    "secondary_source_label": "nil"
+  },
+  "legend2_map_24": {
+    "source_label": "legend_location",
+    "message": "废墟 西",
+    "x_scale": 1,
+    "y_scale": 2,
+    "secondary_source_label": "nil"
+  },
+  "legend2_map_25": {
+    "source_label": "legend_location",
+    "message": "废墟 东",
+    "x_scale": 1,
+    "y_scale": 2,
+    "secondary_source_label": "nil"
+  },
+  "legend2_map_26": {
+    "source_label": "legend_location",
+    "message": "黑之丘 北",
+    "x_scale": 1,
+    "y_scale": 2,
+    "secondary_source_label": "nil"
+  },
+  "legend2_map_27": {
+    "source_label": "legend_location",
+    "message": "黑之丘 南",
+    "x_scale": 1,
+    "y_scale": 2,
+    "secondary_source_label": "nil"
+  },
+  "legend2_map_28": {
+    "source_label": "legend_location",
+    "message": "深之林 西",
+    "x_scale": 1,
+    "y_scale": 2,
+    "secondary_source_label": "nil"
+  },
+  "legend2_map_29": {
+    "source_label": "legend_location",
+    "message": "深之林 北",
+    "x_scale": 1,
+    "y_scale": 2,
+    "secondary_source_label": "nil"
+  },
+  "legend2_map_30": {
+    "source_label": "legend_location",
+    "message": "深之林 南",
+    "x_scale": 1,
+    "y_scale": 2,
+    "secondary_source_label": "nil"
+  },
+  "legend2_map_31": {
+    "source_label": "legend_location",
+    "message": "深之林 东",
+    "x_scale": 1,
+    "y_scale": 2,
+    "secondary_source_label": "nil"
+  },
+  "legend2_map_32": {
+    "source_label": "legend_location",
+    "message": "活祭之沼",
+    "x_scale": 1,
+    "y_scale": 2,
+    "secondary_source_label": "nil"
+  },
+  "legend2_map_33": {
+    "source_label": "legend_location",
+    "message": "邪神的祭坛 前",
+    "x_scale": 1,
+    "y_scale": 2,
+    "secondary_source_label": "nil"
+  },
+  "legend2_map_34": {
+    "source_label": "legend_location",
+    "message": "邪神的祭坛 西",
+    "x_scale": 1,
+    "y_scale": 2,
+    "secondary_source_label": "nil"
+  },
+  "legend2_map_35": {
+    "source_label": "legend_location",
+    "message": "邪神的祭坛 东",
+    "x_scale": 1,
+    "y_scale": 2,
+    "secondary_source_label": "nil"
+  },
+  "legend2_map_36": {
+    "source_label": "legend_location",
+    "message": "怨恨之山 西",
+    "x_scale": 1,
+    "y_scale": 2,
+    "secondary_source_label": "nil"
+  },
+  "legend2_map_37": {
+    "source_label": "legend_location",
+    "message": "怨恨之山 东",
+    "x_scale": 1,
+    "y_scale": 2,
+    "secondary_source_label": "nil"
+  },
+  "legend2_map_38": {
+    "source_label": "legend_location",
+    "message": "灾难之森 入口",
+    "x_scale": 1,
+    "y_scale": 2,
+    "secondary_source_label": "nil"
+  },
+  "legend2_map_39": {
+    "source_label": "legend_location",
+    "message": "灾难之森 出口",
+    "x_scale": 1,
+    "y_scale": 2,
+    "secondary_source_label": "nil"
+  },
+  "legend2_map_40": {
+    "source_label": "legend_location",
+    "message": "审判之庙",
+    "x_scale": 1,
+    "y_scale": 2,
+    "secondary_source_label": "nil"
+  },
+  "legend2_map_41": {
+    "source_label": "legend_location",
+    "message": "绝望之山 西",
+    "x_scale": 1,
+    "y_scale": 2,
+    "secondary_source_label": "nil"
+  },
+  "legend2_map_42": {
+    "source_label": "legend_location",
+    "message": "绝望之山 东",
+    "x_scale": 1,
+    "y_scale": 2,
+    "secondary_source_label": "nil"
+  },
+  "legend2_map_43": {
+    "source_label": "legend_location",
+    "message": "不祥之庙",
+    "x_scale": 1,
+    "y_scale": 2,
+    "secondary_source_label": "nil"
+  },
+  "legend2_map_44": {
+    "source_label": "legend_location",
+    "message": "封印之间",
+    "x_scale": 1,
+    "y_scale": 2,
+    "secondary_source_label": "nil"
+  },
+  "legend2_map_45": {
+    "source_label": "legend_location",
+    "message": "黑暗之城 入口",
+    "x_scale": 1,
+    "y_scale": 2,
+    "secondary_source_label": "nil"
+  },
+  "legend2_map_46": {
+    "source_label": "legend_location",
+    "message": "黑暗之城 大厅",
+    "x_scale": 1,
+    "y_scale": 2,
+    "secondary_source_label": "nil"
+  },
+  "legend2_map_47": {
+    "source_label": "legend_location",
+    "message": "黑暗之城 正殿",
+    "x_scale": 1,
+    "y_scale": 2,
+    "secondary_source_label": "nil"
+  },
+  "legend2_map_48": {
+    "source_label": "legend_location",
+    "message": "黑暗之城 屋顶",
+    "x_scale": 1,
+    "y_scale": 2,
+    "secondary_source_label": "nil"
+  },
+  "legend2_map_49": {
+    "source_label": "legend_location",
+    "message": "黑暗之城 天空塔",
+    "x_scale": 1,
+    "y_scale": 2,
+    "secondary_source_label": "nil"
+  },
+  "RANGE_02": {
+    "source_label": "std_black_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "result_hero_u": {
+    "source_label": "std_white_mid",
+    "message": "召集到的勇士",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "result_hero_number_u": {
+    "source_label": "piece_white_big",
+    "message": "[0]人",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "piece_white_big_edge"
+  },
+  "msg_legend2_lock01_u": {
+    "source_label": "meesage_black_075",
+    "message": "咦，门上锁了，打不开",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_lock02_u": {
+    "source_label": "meesage_black_075",
+    "message": "试着从其他路走吧",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_lock03_u": {
+    "source_label": "meesage_black_075",
+    "message": "前面是个岔道\r\n选择要前进的路吧",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "RANGE_03": {
+    "source_label": "std_black_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "result_all_u": {
+    "source_label": "std_white_mid",
+    "message": "本次的成果",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "result_all_page_u": {
+    "source_label": "std_green_mid",
+    "message": "[0]/[1]",
+    "x_scale": 2,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "result_enemy_damage_u": {
+    "source_label": "std_green_mid",
+    "message": "总计伤害\r\n[0]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "result_enemy_ko_u": {
+    "source_label": "std_green_mid",
+    "message": "消灭了",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "result_enemy_no_damage_u": {
+    "source_label": "std_green_mid",
+    "message": "毫发无伤",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "result_dark_room_u": {
+    "source_label": "std_green_mid",
+    "message": "已从黑暗的房间里撤出",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "result_dark_room_clear_u": {
+    "source_label": "std_green_mid",
+    "message": "黑暗的房间里亮起了光芒",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "result_bright_room_u": {
+    "source_label": "std_green_mid",
+    "message": "已从刺眼的房间里撤出",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "result_bright_room_clear_u": {
+    "source_label": "std_green_mid",
+    "message": "使刺眼的房间的光芒弱化了",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "result__barrier_fire_u": {
+    "source_label": "std_green_mid",
+    "message": "已从火焰的房间里撤出",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "result_barrier_fire_clear_u": {
+    "source_label": "std_green_mid",
+    "message": "解除了火焰的房间",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "result__barrier_ice_u": {
+    "source_label": "std_green_mid",
+    "message": "已从冰冷的房间里撤出",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "result_barrier_ice_clear_u": {
+    "source_label": "std_green_mid",
+    "message": "解除了冰冷的房间",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "result__barrier_poison_u": {
+    "source_label": "std_green_mid",
+    "message": "已从有毒的房间里撤出",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "result_barrier_poison_clear_u": {
+    "source_label": "std_green_mid",
+    "message": "解除了有毒的房间",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "RANGE_04": {
+    "source_label": "std_black_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "legend_hero_name01_u": {
+    "source_label": "std_white_mid",
+    "message": "勇士[0]",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "legend_hero_name01_f_u": {
+    "source_label": "std_white_mid",
+    "message": "勇士[0]",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "legend_wander_hero_name01_u": {
+    "source_label": "std_white_mid",
+    "message": "流浪勇士",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "legend_hero_roll_u": {
+    "source_label": "std_white",
+    "message": "传说的勇士们",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "legend_total_hero_u": {
+    "source_label": "legend_total",
+    "message": "勇士总计",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "legend_total_hero_01_u": {
+    "source_label": "legend_count",
+    "message": "总计[0]人",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "legend_end_u": {
+    "source_label": "std_white",
+    "message": "THE END",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "legend_hero_result_darkroom_u": {
+    "source_label": "legend_brave_result",
+    "message": "黑暗的房间里\r\n亮起了光芒",
+    "x_scale": 0,
+    "y_scale": 2,
+    "secondary_source_label": "nil"
+  },
+  "legend_hero_result01_n_u": {
+    "source_label": "legend_brave_result",
+    "message": "消灭\r\n[0]了",
+    "x_scale": "nil",
+    "y_scale": 2,
+    "secondary_source_label": "nil"
+  },
+  "legend_hero_result_bright_u": {
+    "source_label": "legend_brave_result",
+    "message": "弱化了刺眼的房间",
+    "x_scale": "nil",
+    "y_scale": 2,
+    "secondary_source_label": "nil"
+  },
+  "legend_hero_result_barrier_fire_u": {
+    "source_label": "legend_brave_result",
+    "message": "解除了火焰的房间",
+    "x_scale": "nil",
+    "y_scale": 2,
+    "secondary_source_label": "nil"
+  },
+  "legend_hero_result_barrier_ice_u": {
+    "source_label": "legend_brave_result",
+    "message": "解除了冰冷的房间",
+    "x_scale": "nil",
+    "y_scale": 2,
+    "secondary_source_label": "nil"
+  },
+  "legend_hero_result_barrier_poison_u": {
+    "source_label": "legend_brave_result",
+    "message": "解除了有毒的房间",
+    "x_scale": "nil",
+    "y_scale": 2,
+    "secondary_source_label": "nil"
+  },
+  "RANGE_05": {
+    "source_label": "std_black_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend2_full01_u": {
+    "source_label": "std_green_mid",
+    "message": "可是\r\n勇士已经召集得够多了",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend2_full02_u": {
+    "source_label": "std_green_mid",
+    "message": "能不能先选择\r\n“去救国王”呢",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend2_full03_u": {
+    "source_label": "std_green_mid",
+    "message": "能不能先选择\r\n“去救国王们”呢",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend2_coin_guide01_u": {
+    "source_label": "std_green_mid",
+    "message": "用2枚游戏币\r\n就能雇佣勇士喔",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend2_coin_guide02_u": {
+    "source_label": "std_green_mid",
+    "message": "使用2枚游戏币\r\n可以吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend2_coin_guide03_u": {
+    "source_label": "std_green_mid",
+    "message": "还能再雇佣1人……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "coin_menu_00_txt": {
+    "source_label": "std_gray_mid",
+    "message": "使用",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_employ_u": {
+    "source_label": "std_gray_mid",
+    "message": "雇佣",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "coin_menu_01_txt": {
+    "source_label": "std_gray_mid",
+    "message": "还是算了吧",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "coin_00_txt": {
+    "source_label": "std_white_mid",
+    "message": "招募勇士",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend2_short_coin_u": {
+    "source_label": "std_green_mid",
+    "message": "真遗憾\r\n看来游戏币\r\n不够啊",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "cap_coin_exp_u": {
+    "source_label": "std_white_mid",
+    "message": "游戏币的说明",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_coin_exp_legend_00_u": {
+    "source_label": "std_green_mid",
+    "message": "你是说想知道\r\n有关游戏币的事吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_exp_coin_u": {
+    "source_label": "std_gray_mid",
+    "message": "想知道！",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_not_exp_coin_u": {
+    "source_label": "std_gray_mid",
+    "message": "也不怎么想",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_coin_exp_legend_01_u": {
+    "source_label": "std_green_mid",
+    "message": "游戏币是指……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_coin_exp_legend_02_u": {
+    "source_label": "std_green_mid",
+    "message": "可以在\r\n各种游戏中使用的\r\n非常给力的硬币",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_coin_exp_03_u": {
+    "source_label": "std_green_mid",
+    "message": "开着电源合上主机\r\n拿着它走路的话……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_coin_exp_legend_04_u": {
+    "source_label": "std_green_mid",
+    "message": "硬币好像增加了\r\n又好像没增加……",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_coin_exp_legend_05_u": {
+    "source_label": "std_green_mid",
+    "message": "总之\r\n一直拿着任天堂3DS\r\n走路就好了",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_use_gamcoin_u": {
+    "source_label": "meesage_black_075",
+    "message": "[0]级流浪勇士\r\n过来了",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend2_coin_guide04_u": {
+    "source_label": "std_green_mid",
+    "message": "那么\r\n能选择“去救国王”吗",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend2_coin_guide05_u": {
+    "source_label": "std_green_mid",
+    "message": "那么\r\n能选择“去救国王们”吗",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "RANGE_06": {
+    "source_label": "std_black_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_use_gamcoin_past_u": {
+    "source_label": "meesage_black_075",
+    "message": "[LV]级\r\n勇士[MII]过来了",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "msg_legend2_use_gamcoin_past_f_u": {
+    "source_label": "meesage_black_075",
+    "message": "[LV]级\r\n勇士[MII]过来了",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend2_coin_past01_u": {
+    "source_label": "std_green_mid",
+    "message": "曾瞬缘过一次的勇士\r\n可以用游戏币最多雇佣3人喔",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend2_coin_past02_u": {
+    "source_label": "std_green_mid",
+    "message": "好像还没有将历代勇士\r\n召集到王宫里\r\n多多地瞬缘来增加吧",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend2_coin_past03_u": {
+    "source_label": "std_green_mid",
+    "message": "##",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend2_coin_past04_u": {
+    "source_label": "std_green_mid",
+    "message": "看来游戏币\r\n不够啊",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend2_coin_past07_u": {
+    "source_label": "std_black_mid",
+    "message": "等级",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend2_coin_past08_u": {
+    "source_label": "std_white_small",
+    "message": "[0]级",
+    "x_scale": 1,
+    "y_scale": 0,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend2_coin_past09_u": {
+    "source_label": "std_black_small",
+    "message": "[0]",
+    "x_scale": 1,
+    "y_scale": 0,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend2_coin_past05_u": {
+    "source_label": "card_choice_now",
+    "message": "还剩[0]人",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend2_full04_u": {
+    "source_label": "std_green_mid",
+    "message": "历代勇士\r\n召集得够多了",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend_full05_u": {
+    "source_label": "std_green_mid",
+    "message": "能选择\r\n“去救国王们”或\r\n“雇佣流浪勇士”吗",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend2_full05_u": {
+    "source_label": "std_green_mid",
+    "message": "能选择\r\n“去救国王们”或\r\n“雇佣流浪勇士”吗",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "RANGE_07": {
+    "source_label": "std_black_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend2_ed1_01_u": {
+    "source_label": "std_green_mid",
+    "message": "感谢你\r\n玩到最后！！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend2_ed1_02_u": {
+    "source_label": "std_green_mid",
+    "message": "这顶“国王的帽子”\r\n是我送你的礼物",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend2_ed1_03_u": {
+    "source_label": "std_green_mid",
+    "message": "在这个世界里\r\n还有很多帽子\r\n被隐藏在各处",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend2_ed1_04_u": {
+    "source_label": "std_green_mid",
+    "message": "再一次\r\n重玩传说尝试冒险\r\n如何？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend2_ed2_01_u": {
+    "source_label": "std_green_mid",
+    "message": "2次都来救我\r\n真是太谢谢你了！！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend2_ed2_02_u": {
+    "source_label": "std_green_mid",
+    "message": "不好意思，是我捡来的\r\n收下“[CAP]”",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend2_ed2_03_u": {
+    "source_label": "std_green_mid",
+    "message": "恭喜恭喜！！\r\n这样一来瞬缘传说的帽子\r\n都收集到了啊！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend2_ed2_04_u": {
+    "source_label": "std_green_mid",
+    "message": "可以玩\r\n瞬缘传说Ⅱ了喔！\r\n返回“玩游戏”画面看看吧！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend2_ed2_05_u": {
+    "source_label": "std_green_mid",
+    "message": "顺便说一下\r\n历代勇士在瞬缘传说中能被雇佣了\r\n",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend2_ed3_01_u": {
+    "source_label": "std_green_mid",
+    "message": "帽子是\r\n我送你的礼物",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend2_ed3_02_u": {
+    "source_label": "std_green_mid",
+    "message": "嗯？好像有一条新路被打开了",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend2_ed3_03_u": {
+    "source_label": "std_green_mid",
+    "message": "这个世界中似乎\r\n还隐藏着很多没去的地方\r\n和帽子",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend2_ed3_04_u": {
+    "source_label": "std_green_mid",
+    "message": "试着再次开始传说\r\n如何啊？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend2_ed3_05_u": {
+    "source_label": "std_green_mid",
+    "message": "世界是为了勇士\r\n随时都打开着喔！",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend2_ed3_06_u": {
+    "source_label": "std_green_mid",
+    "message": "这个世界的帽子\r\n好像都到手了",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend2_ed3_07_u": {
+    "source_label": "std_green_mid",
+    "message": "做得很好！\r\n想玩的时候就再来吧",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend__attention_00": {
+    "source_label": "std_green_mid",
+    "message": "用游戏币雇佣的勇士是会回去的…\r\n这样可以吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend__attention_00_Y": {
+    "source_label": "std_gray_mid",
+    "message": "即便如此，也要返回广场！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_legend__attention_00_N": {
+    "source_label": "std_gray_mid",
+    "message": "这有点……",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "rabbit_": {
+    "source_label": "std_black_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "rabbit_hat_info": {
+    "source_label": "gate_skip",
+    "message": " 帽子",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "rabbit_hat_info_odd": {
+    "source_label": "gate_skip",
+    "message": "剩余 : [0]",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "rabbit_hat_info_comp": {
+    "source_label": "gate_skip",
+    "message": "全部收集了！",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "menu_rabbit_txt": {
+    "source_label": "legend_menu",
+    "message": "兔子助手 [System:Color name=\"white\" ][0][/System:Color]",
+    "x_scale": 0,
+    "y_scale": 0,
+    "secondary_source_label": "legend_title_edge"
+  },
+  "menu_rabbit_edge": {
+    "source_label": "legend_menu_shadow",
+    "message": "兔子支援 [0]",
+    "x_scale": 0,
+    "y_scale": 0,
+    "secondary_source_label": "legend_title_shadow_edge"
+  },
+  "menu_rabbit_on": {
+    "source_label": "std_black_mid",
+    "message": "要",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "menu_rabbit_off": {
+    "source_label": "std_black_mid",
+    "message": "不要",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_rabbit_first_00": {
+    "source_label": "std_green_mid",
+    "message": "兔子支援是…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_rabbit_first_01": {
+    "source_label": "std_green_mid",
+    "message": "要进行兔子支援吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_rabbit_first_02": {
+    "source_label": "std_green_mid",
+    "message": "已将兔子支援设置为\r\n[0]",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_rabbit_first_00": {
+    "source_label": "std_gray_mid",
+    "message": "要",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_rabbit_first_01": {
+    "source_label": "std_gray_mid",
+    "message": "不要",
+    "x_scale": 0,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_belt_rabbit_first_02": {
+    "source_label": "std_white_mid",
+    "message": "兔子支援",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_rabbit_first_00_00": {
+    "source_label": "std_green_mid",
+    "message": "在危机时\r\n兔子会帮助你的功能",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_rabbit_first_00_01": {
+    "source_label": "std_green_mid",
+    "message": "被盾牌保护着的幽灵…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_rabbit_first_00_02": {
+    "source_label": "std_green_mid",
+    "message": "在火焰的房间\r\n木乃伊的突然袭击之类…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_rabbit_first_00_03": {
+    "source_label": "std_green_mid",
+    "message": "在勇者面临危险降临之前\r\n兔子出现了…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_rabbit_first_00_04": {
+    "source_label": "std_green_mid",
+    "message": "会提供支援\r\n帮助雇佣流浪的勇士",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_rabbit_first_00_05": {
+    "source_label": "std_green_mid",
+    "message": "兔子只会出现在已经通关的房间里\r\n但是…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_rabbit_first_00_06": {
+    "source_label": "std_green_mid",
+    "message": "应该能顺利地快速前进",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_rabbit_first_00_07": {
+    "source_label": "std_green_mid",
+    "message": "更进一步…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_rabbit_first_00_08": {
+    "source_label": "std_green_mid",
+    "message": "还没有获得的帽子\r\n在地图上的位置…",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_rabbit_first_00_09": {
+    "source_label": "std_green_mid",
+    "message": "在地图上按下 \r\n就能知道在哪里了",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_rabbit_comment_00": {
+    "source_label": "std_green_mid",
+    "message": "要查看兔子支援的说明吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "multi_wandering": {
+    "source_label": "std_black_mid",
+    "message": "##",
+    "x_scale": "nil",
+    "y_scale": "nil",
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_multi_wandering_00": {
+    "source_label": "std_gray_mid",
+    "message": "雇佣很多",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_coin_guide_multi_wandering_00": {
+    "source_label": "std_green_mid",
+    "message": "要用游戏币[MULTI_COIN]枚\r\n雇佣[MULTI_COUNT]人吗？",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_choice_multi_wandering_01": {
+    "source_label": "std_gray_mid",
+    "message": "雇佣",
+    "x_scale": "nil",
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  },
+  "dlg_multi_wandering_00": {
+    "source_label": "std_green_mid",
+    "message": "[MULTI_COUNT]个流浪的勇士来了",
+    "x_scale": 1,
+    "y_scale": 1,
+    "secondary_source_label": "nil"
+  }
+}

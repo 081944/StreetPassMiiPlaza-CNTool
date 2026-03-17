@@ -1,0 +1,1087 @@
+chf_000,サクッと! 勇者食堂,快捷！勇者食堂,
+chf_000_sdw,サクッと! 勇者食堂,快捷！勇者食堂,
+CHF_SYSTEM_B_000,準備しています。電源を切らないでください,正在准备中。请勿关闭电源,
+CHF_SYSTEM_B_001,セーブしています。電源を切らないでください,正在保存中。请勿关闭电源,
+chf_Title_Copyright,©2016 Nintendo Developed by PROPE,©2016 Nintendo 由PROPE开发,
+chf_Title_Select_00,スタート,开始,
+chf_Title_Select_01,開店準備,开店准备,
+chf_Title_Select_02,呼びこむ,邀请,
+chf_Title_Select_03,レシピ帳,食谱簿,
+chf_Title_Select_04,広場にもどる,返回广场,
+chf_Title_Select_05,ゲームコイン,游戏币,
+chf_Title_Select_06,[0],[0],
+chf_Title_Select_07,勇者新聞,勇者新闻,
+chf_Title_Select_08,料理研究,料理研究,
+chf_Title_Select_09,注文料理 をつくる,制作订单料理,
+chf_Title_Select_10,自由に つくる,自由制作,
+chf_Title_Select_11,目指せ! 絶品料理,目标！绝品料理,
+chf_Title_Select_12,食材を 追加する,追加食材,
+chf_Title_Select_13,冷蔵庫,冰箱,
+chf_Title_Select_14,[0],[0],
+chf_Title_Select_15,[0],[0],
+chf_Title_Select_16,[0]%,[0]%,
+chf_Title_Select_text_00,すれちがった勇者達に おいしい料理をふるまおう!,为擦肩而过的勇者们奉上美味的料理吧！,
+chf_Title_Select_text_02,ゲームコインをつかって 勇者達をお店に呼ぼう,使用游戏币将勇者们邀请到店里,
+chf_Title_Select_text_03,料理のレシピを 確認しよう,确认料理的食谱吧,
+chf_Title_Select_text_04,広場にもどります,返回广场,
+chf_Title_Select_text_07,前回の勇者新聞を 読んでみよう,阅读上次的勇者新闻吧,
+chf_Title_Select_text_08,食材をつかって料理を研究しよう,用食材研究料理吧,
+chf_Title_Select_text_09,勇者が食べたがっていた 料理をつくってみましょう!,试着制作勇者想吃的料理吧！,
+chf_Title_Select_text_10,食材を組み合わせて 新しい料理をつくりましょう!,组合食材制作新料理吧！,
+chf_Title_Select_text_11,レシピ帳の料理をさらに おいしくしちゃいましょう!,让食谱簿中的料理变得更美味吧！,
+chf_Title_Select_text_12,ゲームコインをつかって 食材を買う事ができます!,可以使用游戏币购买食材！,
+chf_Title_Select_text_13,食材を冷蔵庫に入れて保存しよう,将食材存入冰箱保存吧,
+chf_Title_Select_text_14,タイトル画面に もどりますっ,返回标题画面,
+chf_Title_Select_text_15,冷蔵庫に入れて保存する [System:Color name="mgChf_dark_orange" ]食材を5個[/System:Color ]選びましょう!,请选择[System:Color name="mgChf_dark_orange" ]5个食材[/System:Color ]存入冰箱保存！,
+chf_Title_Select_text_16,[System:Color name="mgChf_dark_orange" ]ゲームコイン[/System:Color ][System:Color name="mgChf_dark_orange" ]2枚[/System:Color ]で [System:Color name="mgChf_dark_orange" ]食材を1個[/System:Color ]追加しますっ,用[System:Color name="mgChf_dark_orange" ]2枚游戏币[/System:Color ]追加[System:Color name="mgChf_dark_orange" ]1个食材[/System:Color ]！,
+chf_Title_Select_text_n17,ゲームコインで勇者をお店に呼ぼう,用游戏币邀请勇者到店,
+chf_Title_Select_text_n18,料理のレシピを確認しよう,确认料理的食谱吧,
+chf_Title_Select_text_n19,前回の勇者新聞を読もう,阅读上次的勇者新闻吧,
+chf_Title_Select_text_n20,次回つかいたい食材を 冷蔵庫に保存しましょう!,将下次想用的食材存入冰箱吧！,
+chf_Gamecoin_Top_001,[0],[0],
+chf_Gamecoin_Top_002,開店待ち人数,等待开店的顾客数,
+chf_Gamecoin_Top_003,勇者を呼びこむ,邀请勇者,
+chf_Gamecoin_Top_004,[0]/10人,[0]/10人,
+chf_Gamecoin_Top_008,さすらいの勇者,流浪的勇者,
+chf_Gamecoin_Select_001,ひとり呼びこむ,邀请一人,
+chf_Gamecoin_Select_002,いっぱい呼びこむ,大量邀请,
+chf_Gamecoin_Select_004,ひとつ追加する,追加一个,
+chf_Gamecoin_Select_005,いっぱい追加する,大量追加,
+chf_System_Common_0003,OK,确定,
+chf_System_Common_0005,タイトルへ,返回标题,
+chf_System_Common_0006,つくる,制作,
+chf_System_Common_0007,料理开始,料理开始,
+chf_System_Common_0013,もどる,返回,
+chf_System_Common_0007_sdw,料理开始,料理开始,
+chf_System_Common_0008,料理完成,料理完成,
+chf_System_Common_0008_sdw,料理完成,料理完成,
+chf_System_Common_0015,冷蔵庫の[0],冰箱的[0],
+chf_System_Common_0016,[0]の[1],[0]的[1],
+chf_System_Common_0017,レシピ,食谱,
+chf_Cooking_Result_05,新しい料理をレシピ帳に登録した!,新料理已注册到食谱簿！,
+chf_Cooking_Result_06,[0] [1],[0] [1],
+chf_Cooking_Result_07,レシピをこうしんした!,已更新食谱！,
+chf_Cooking_Result_08,料理のレシピが完成した!,料理食谱已完成！,
+chf_Cooking_Result_Text01,レシピ帳に登録しましたっ,已注册到食谱簿啦！,
+chf_Cooking_Result_Text02,新作料理の完成ですねっ,新料理完成啦！,
+chf_Cooking_Result_Text03,完成ですねっ,完成了呢！,
+chf_Cooking_Result_Text04,おつかれさまでしたっ,辛苦啦！,
+chf_Cooking_Result_Text05,レシピ帳がこうしんされましたっ,食谱簿已更新啦！,
+chf_Cooking_Result_Text06,レシピこうしんおめでとうですっ,恭喜食谱更新！,
+chf_Cooking_Result_Text07,食材が合わなかった みたいです…,食材似乎不搭配…,
+chf_Cooking_Result_Text08,ちょっぴり失敗 しちゃいましたね…,稍微失败了呢…,
+chf_Cooking_Result_Text09,ちょこっと もの足りない かんじがします…,感觉有点不够…,
+chf_Cooking_Result_Text10,もうすこし… 何かあるとよかったかも？,再稍微…加点什么会更好？,
+chf_Cooking_Result_Text11,なかなか おいしそうな 料理ができました!,做出了相当美味的料理！,
+chf_Cooking_Result_Text12,イイ感じにできましたね おいしそうですっ!,做得不错哦！看起来很好吃！,
+chf_Cooking_Result_Text13,とーってもおいしそう! ぜったい満足の絶品料理!,看起来超好吃！绝对满足的绝品料理！,
+chf_Cooking_Result_Text14,グルメな勇者もまっしぐら! 絶品料理だ～!,连美食勇者都会直冲而来！绝品料理啊～！,
+chf_Cooking_Result_Text15,こ…これはっ! 絶品で 大盛りな最強料理だ～!,这…这是！绝品且分量十足的最强料理～！,
+chf_Cooking_Result_Text16,絶品でさらに大盛りなんて ゴウカすぎます～!,绝品还加量！太豪华了～！,
+chf_Cooking_Result_Text17,ゴージャスでっ デリシャスな伝説の料理…! ,华丽又美味的传说级料理…！,
+chf_Cooking_Result_Text18,マボロシの絶品料理っ いますぐ食べちゃいたい～!,梦幻的绝品料理～现在就想吃掉！,
+chf_Cooking_Result_Text19,こ…これはっ! 伝説の 絶品究極大盛り料理だ～!,这…这是！传说中绝品的究极分量料理～！,
+chf_Cooking_Result_Text20,伝説で絶品で大盛りっ ちょ～サイコーですっ!!,传说级绝品大分量～超赞啊！！,
+chf_Cooking_Result_Text21,ありゃ？ 失敗になっちゃいました,哎呀？失败了,
+chf_Cooking_Result_Text22,調子が悪かった みたいですね…,状态似乎不太好呢…,
+chf_Cooking_Result_Text23,食材の数が 足りなかったかも…,可能是食材数量不够…,
+chf_Cooking_Result_Text24,もうすこし食材を いれてもよかったですね,再多放点食材或许会更好,
+chf_Cooking_Result_Text25,絶品まであと もうちょっとですねっ,距离绝品只差一点啦！,
+chf_Cooking_Result_Text26,もうちょっとがんばれば 絶品になりそうです,再努力一下就能成为绝品了,
+chf_Cooking_Result_Text27,この料理のレシピが すべてうまりましたっ,这道料理的食谱已全部完成啦！,
+chf_Cooking_Result_Text28,やりました!この料理の レシピ完成ですっ,做到了！这道料理的食谱完成啦！,
+chf_Cooking_Result_Text29,大盛り写真がレシピ帳に 追加されました!,大分量照片已添加到食谱簿！,
+chf_Cooking_Result_Text30,絶品で大盛り! さらにレシピの完成です!,绝品大分量！食谱也完成了！,
+chf_Cooking_Result_Text31,伝説の料理レシピの 完成ですねっ,传说级料理食谱完成了呢！,
+chf_Cooking_Result_Text32,食材全部つかっちゃう 伝説の料理だ～!,用光所有食材的传说级料理～！,
+chf_Cooking_Result_Text33,伝説で絶品で大盛り…! すごすぎますっ,传说级绝品大分量…！太厉害了！,
+chf_Cooking_Result_Text34,伝説の大盛り料理… レシピ完成です～!,传说级大分量料理…食谱完成啦～！,
+chf_Cooking_Result_new,NEW!,新！,
+chf_FoodName_001,牛肉,牛肉,
+chf_FoodName_002,サーモン,三文鱼,
+chf_FoodName_003,マグロ,金枪鱼,
+chf_FoodName_004,豚肉,猪肉,
+chf_FoodName_005,トマト,番茄,
+chf_FoodName_006,鶏肉,鸡肉,
+chf_FoodName_007,キノコ,蘑菇,
+chf_FoodName_008,小麦,小麦,
+chf_FoodName_009,米,大米,
+chf_FoodName_010,ポテト,土豆,
+chf_FoodName_011,オニオン,洋葱,
+chf_FoodName_012,卵,鸡蛋,
+chf_DishName_001,牛焼き肉,烤牛肉,
+chf_DishName_002,豚焼き肉,烤猪肉,
+chf_DishName_003,焼き鳥,烤鸡肉串,
+chf_DishName_004,マグロソテー,香煎金枪鱼,
+chf_DishName_005,サーモンソテー,香煎三文鱼,
+chf_DishName_006,目玉焼き,煎蛋,
+chf_DishName_007,ライス,白米饭,
+chf_DishName_008,パン,面包,
+chf_DishName_009,まるごとトマト,整颗番茄,
+chf_DishName_010,まるごとオニオン,整颗洋葱,
+chf_DishName_011,まるごとポテト,整颗土豆,
+chf_DishName_012,まるごとキノコ,整颗蘑菇,
+chf_DishName_013,牛&豚ディッシュ,牛肉&猪肉拼盘,
+chf_DishName_014,牛&鶏ディッシュ,牛肉&鸡肉拼盘,
+chf_DishName_015,牛&マグロディッシュ,牛肉&金枪鱼拼盘,
+chf_DishName_016,牛&鮭ディッシュ,牛肉&三文鱼拼盘,
+chf_DishName_017,牛&卵ディッシュ,牛肉&鸡蛋拼盘,
+chf_DishName_018,牛&ライスディッシュ,牛肉&米饭拼盘,
+chf_DishName_019,牛&パンディッシュ,牛肉&面包拼盘,
+chf_DishName_020,牛&トマトディッシュ,牛肉&番茄拼盘,
+chf_DishName_021,牛&オニオンディッシュ,牛肉&洋葱拼盘,
+chf_DishName_022,牛&ポテトディッシュ,牛肉&土豆拼盘,
+chf_DishName_023,牛&キノコディッシュ,牛肉&蘑菇拼盘,
+chf_DishName_024,豚&鶏ディッシュ,猪肉&鸡肉拼盘,
+chf_DishName_025,豚&マグロディッシュ,猪肉&金枪鱼拼盘,
+chf_DishName_026,豚&鮭ディッシュ,猪肉&三文鱼拼盘,
+chf_DishName_027,豚&卵ディッシュ,猪肉&鸡蛋拼盘,
+chf_DishName_028,豚&ライスディッシュ,猪肉&米饭拼盘,
+chf_DishName_029,豚&パンディッシュ,猪肉&面包拼盘,
+chf_DishName_030,豚&トマトディッシュ,猪肉&番茄拼盘,
+chf_DishName_031,豚&オニオンディッシュ,猪肉&洋葱拼盘,
+chf_DishName_032,豚&ポテトディッシュ,猪肉&土豆拼盘,
+chf_DishName_033,豚&キノコディッシュ,猪肉&蘑菇拼盘,
+chf_DishName_034,鶏&マグロディッシュ,鸡肉&金枪鱼拼盘,
+chf_DishName_035,鶏&鮭ディッシュ,鸡肉&三文鱼拼盘,
+chf_DishName_036,鶏&卵ディッシュ,鸡肉&鸡蛋拼盘,
+chf_DishName_037,鶏&ライスディッシュ,鸡肉&米饭拼盘,
+chf_DishName_038,鶏&パンディッシュ,鸡肉&面包拼盘,
+chf_DishName_039,鶏&トマトディッシュ,鸡肉&番茄拼盘,
+chf_DishName_040,鶏&オニオンディッシュ,鸡肉&洋葱拼盘,
+chf_DishName_041,鶏&ポテトディッシュ,鸡肉&土豆拼盘,
+chf_DishName_042,鶏&キノコディッシュ,鸡肉&蘑菇拼盘,
+chf_DishName_043,マグロ&鮭ディッシュ,金枪鱼&三文鱼拼盘,
+chf_DishName_044,マグロ&卵ディッシュ,金枪鱼&鸡蛋拼盘,
+chf_DishName_045,マグロ&ライスディッシュ,金枪鱼&米饭拼盘,
+chf_DishName_046,マグロ&パンディッシュ,金枪鱼&面包拼盘,
+chf_DishName_047,マグロ&トマトディッシュ,金枪鱼&番茄拼盘,
+chf_DishName_048,マグロ&オニオンディッシュ,金枪鱼&洋葱拼盘,
+chf_DishName_049,マグロ&ポテトディッシュ,金枪鱼&土豆拼盘,
+chf_DishName_050,マグロ&キノコディッシュ,金枪鱼&蘑菇拼盘,
+chf_DishName_051,鮭&卵ディッシュ,三文鱼&鸡蛋拼盘,
+chf_DishName_052,鮭&ライスディッシュ,三文鱼&米饭拼盘,
+chf_DishName_053,鮭&パンディッシュ,三文鱼&面包拼盘,
+chf_DishName_054,鮭&トマトディッシュ,三文鱼&番茄拼盘,
+chf_DishName_055,鮭&オニオンディッシュ,三文鱼&洋葱拼盘,
+chf_DishName_056,鮭&ポテトディッシュ,三文鱼&土豆拼盘,
+chf_DishName_057,鮭&キノコディッシュ,三文鱼&蘑菇拼盘,
+chf_DishName_058,卵&ライスディッシュ,鸡蛋&米饭拼盘,
+chf_DishName_059,卵&パンディッシュ,鸡蛋&面包拼盘,
+chf_DishName_060,卵&トマトディッシュ,鸡蛋&番茄拼盘,
+chf_DishName_061,卵&オニオンディッシュ,鸡蛋&洋葱拼盘,
+chf_DishName_062,卵&ポテトディッシュ,鸡蛋&土豆拼盘,
+chf_DishName_063,卵&キノコディッシュ,鸡蛋&蘑菇拼盘,
+chf_DishName_064,ライス&パンディッシュ,米饭&面包拼盘,
+chf_DishName_065,ライス&トマトディッシュ,米饭&番茄拼盘,
+chf_DishName_066,ライス&オニオンディッシュ,米饭&洋葱拼盘,
+chf_DishName_067,ライス&ポテトディッシュ,米饭&土豆拼盘,
+chf_DishName_068,ライス&キノコディッシュ,米饭&蘑菇拼盘,
+chf_DishName_069,パン&トマトディッシュ,面包&番茄拼盘,
+chf_DishName_070,パン&オニオンディッシュ,面包&洋葱拼盘,
+chf_DishName_071,パン&ポテトディッシュ,面包&土豆拼盘,
+chf_DishName_072,パン&キノコディッシュ,面包&蘑菇拼盘,
+chf_DishName_073,トマト&オニオンディッシュ,番茄&洋葱拼盘,
+chf_DishName_074,トマト&ポテトディッシュ,番茄&土豆拼盘,
+chf_DishName_075,トマト&キノコディッシュ,番茄&蘑菇拼盘,
+chf_DishName_076,オニオン&ポテトディッシュ,洋葱&土豆拼盘,
+chf_DishName_077,オニオン&キノコディッシュ,洋葱&蘑菇拼盘,
+chf_DishName_078,ポテト&キノコディッシュ,土豆&蘑菇拼盘,
+chf_DishName_079,ミートボール,肉丸,
+chf_DishName_080,肉と魚のよせ鍋,肉鱼什锦锅,
+chf_DishName_081,ハンバーグ,汉堡肉排,
+chf_DishName_082,ビーフドリア,牛肉烩饭,
+chf_DishName_083,ビーフパイ,牛肉派,
+chf_DishName_084,野菜ハンバーグ,蔬菜汉堡排,
+chf_DishName_085,ミートオムレツ,肉馅欧姆蛋,
+chf_DishName_086,牛肉とサーモンのグリル,牛肉三文鱼双拼烤盘,
+chf_DishName_087,牛肉ツナソース和え,金枪鱼酱拌牛肉,
+chf_DishName_088,豚肉とサーモン炒め,猪肉炒三文鱼,
+chf_DishName_089,ローストポークキノコソース,蘑菇酱烤猪肉,
+chf_DishName_090,鶏肉と鮭のクリーム煮,鸡肉三文鱼奶油炖菜,
+chf_DishName_091,鶏肉の香草パン粉焼,香草面包糠烤鸡肉,
+chf_DishName_092,ハッシュドビーフ,牛肉烩饭,
+chf_DishName_093,ポークカレー,猪肉咖喱,
+chf_DishName_094,ビーフカレー,牛肉咖喱,
+chf_DishName_095,チキンカレー,鸡肉咖喱,
+chf_DishName_096,ボロネーゼパスタ,肉酱意面,
+chf_DishName_097,ビーフシチュー,牛肉炖菜,
+chf_DishName_098,カルボナーラ,卡邦尼意面,
+chf_DishName_099,ミートローフ,肉卷,
+chf_DishName_100,ポテトコロッケ,土豆可乐饼,
+chf_DishName_101,ギョウザ,饺子,
+chf_DishName_102,ミネストローネ,意式蔬菜汤,
+chf_DishName_103,ポトフ,法式炖菜,
+chf_DishName_104,ポークソテー,香煎猪肉,
+chf_DishName_105,チキンオムライス,鸡肉蛋包饭,
+chf_DishName_106,チキンソテー,香煎鸡肉,
+chf_DishName_107,ジャンバラヤ,什锦饭,
+chf_DishName_108,ラザニア,千层面,
+chf_DishName_109,チキンクリームシチュー,鸡肉奶油炖菜,
+chf_DishName_110,チキントマト煮込み,番茄炖鸡肉,
+chf_DishName_111,マグロのテリーヌ,金枪鱼冻,
+chf_DishName_112,豚肉の卵炒め,猪肉炒蛋,
+chf_DishName_113,鮭のブイヤベース仕立て,三文鱼法式鱼汤,
+chf_DishName_114,寿司,寿司,
+chf_DishName_115,ツナサンド,金枪鱼三明治,
+chf_DishName_116,魚介のパエリア,海鲜饭,
+chf_DishName_117,八宝菜,八宝菜,
+chf_DishName_118,ツナサラダ,金枪鱼沙拉,
+chf_DishName_119,マグロのカルパッチョ,金枪鱼薄片,
+chf_DishName_120,サーモンのムニエル,香煎三文鱼,
+chf_DishName_121,サーモンオムレツ,三文鱼欧姆蛋,
+chf_DishName_122,アクアパッツァ,意式海鲜汤,
+chf_DishName_123,サーモンシチュー,三文鱼炖菜,
+chf_DishName_124,サーモンマリネ,腌三文鱼,
+chf_DishName_125,オニオンブレッド,洋葱面包,
+chf_DishName_126,チャーハン,炒饭,
+chf_DishName_127,野菜のキッシュ,蔬菜咸派,
+chf_DishName_128,カスタードプリン,焦糖布丁,
+chf_DishName_129,スパニッシュオムレツ,西班牙蛋饼,
+chf_DishName_130,あんかけチャーハン,浇汁炒饭,
+chf_DishName_131,キノコリゾット,蘑菇烩饭,
+chf_DishName_132,マルゲリータ,玛格丽特披萨,
+chf_DishName_133,ポテトグラタン,土豆焗烤,
+chf_DishName_134,オニオングラタンスープ,洋葱焗汤,
+chf_DishName_135,ポテトサラダ,土豆沙拉,
+chf_DishName_136,ブランボラチカ,意式面包汤,
+chf_DishName_137,冷製ポテトポタージュ,冷土豆浓汤,
+chf_DishName_138,オニオンリング,洋葱圈,
+chf_DishName_139,キノコポットパイ,蘑菇派,
+chf_DishName_140,モロッカンサラダ,摩洛哥沙拉,
+chf_DishName_141,ローストビーフ,烤牛肉,
+chf_DishName_142,鶏の丸焼き,烤全鸡,
+chf_DishName_143,エッグタルト,蛋挞,
+chf_DishName_144,トマトリゾット,番茄烩饭,
+chf_DishName_145,スコッチエッグ,苏格兰蛋,
+chf_DishName_146,フライドチキン,炸鸡,
+chf_DishName_147,牛肉のフォー,牛肉河粉,
+chf_DishName_148,勇者ランチ,勇者午餐,
+chf_DishName_149,伝説の勇者ランチ,传说勇者午餐,
+chf_DishName_150,でたらめ料理,胡乱料理,
+chf_Cooking_Order_Name,[0],[0],
+chf_Cooking_Order_Name_01,[0],[0],
+chf_Cooking_Order_Start,料理开始!,料理开始!,
+chf_Cooking_Order_Change01,オーダーをへんこうする,更改订单,
+chf_Cooking_Order_Change02,閉じる,关闭,
+chf_Cooking_Open_Text01,オーダーはいりましたっ [0]!,收到订单 [0]!,
+chf_Cooking_Open_Text02,オーダーへんこうっ [0]!,订单更改 [0]!,
+chf_Cooking_Study_Title,料理名のボタンから [System:Color name="mgChf_dark_orange" ]レシピの確認[/System:Color ]や 一度だけ[System:Color name="mgChf_dark_orange" ]料理のへんこう[/System:Color ]ができます,从料理名称按钮可以[System:Color name="mgChf_dark_orange" ]确认食谱[/System:Color ]或仅一次[System:Color name="mgChf_dark_orange" ]更改料理[/System:Color ],
+chf_Cooking_Study_Text,料理名のボタンから [System:Color name="mgChf_dark_orange" ]レシピの確認[/System:Color ]ができます,从料理名称按钮可以[System:Color name="mgChf_dark_orange" ]确认食谱[/System:Color ],
+chf_Dish_Name_Rating01,大盛り!!,大份!!,
+chf_Dish_Name_Rating02,絶品!,绝品!,
+chf_Dish_Name_Rating04,はんぱな,半吊子,
+chf_Order_Finish,[0],[0],
+chf_Order_Fixing,[0],[0],
+chf_Meal_b_0002,料理の評価,料理评价,
+chf_Meal_b_0003,食べた勇者,吃过的勇者,
+chf_Meal_b_0004,勇者の合計Lv,勇者总等级,
+chf_Meal_b_0005,[0],[0],
+chf_Meal_b_0006,[0],[0],
+chf_Meal_b_0007,[0],[0],
+chf_Meal_b_0011,[0],[0],
+chf_Cooking_Theme,[0]!,[0]!,
+chf_Cooking_Theme_List02,[0],[0],
+chf_Cooking_Hint_00,[0]種類の食材が必要…かも？,可能需要[0]种食材…？,
+chf_Cooking_Hint_01,[0]種類の食材が必要…かも？,可能需要[0]种食材…？,
+chf_Cooking_Guide_00,[0],[0],
+chf_Cooking_Theme_00,おまかせ料理,随意料理,
+chf_Cooking_Theme_Decision_01,サイコー!,太棒了!,
+chf_Cooking_Theme_Decision_02,やったー!,太好了!,
+chf_Cooking_Theme_Decision_03,ナイス!,不错!,
+chf_Cooking_Theme_Decision_04,あれ？,咦？,
+chf_Cooking_Theme_Decision_05,う～ん？,嗯～？,
+chf_DishName_Order_001,牛焼き肉,烤牛肉,
+chf_DishName_Order_002,豚焼き肉,烤猪肉,
+chf_DishName_Order_003,焼き鳥,烤鸡肉串,
+chf_DishName_Order_004,マグロソテー,香煎金枪鱼,
+chf_DishName_Order_005,サーモンソテー,香煎三文鱼,
+chf_DishName_Order_006,目玉焼き,煎蛋,
+chf_DishName_Order_007,ライス,白米饭,
+chf_DishName_Order_008,パン,面包,
+chf_DishName_Order_009,まるごとトマト,整颗番茄,
+chf_DishName_Order_010,まるごとオニオン,整颗洋葱,
+chf_DishName_Order_011,まるごとポテト,整颗土豆,
+chf_DishName_Order_012,まるごとキノコ,整颗蘑菇,
+chf_DishName_Order_013,牛&豚ディッシュ,牛肉&猪肉拼盘,
+chf_DishName_Order_014,牛&鶏ディッシュ,牛肉&鸡肉拼盘,
+chf_DishName_Order_015,牛&マグロディッシュ,牛肉&金枪鱼拼盘,
+chf_DishName_Order_016,牛&鮭ディッシュ,牛肉&三文鱼拼盘,
+chf_DishName_Order_017,牛&卵ディッシュ,牛肉&鸡蛋拼盘,
+chf_DishName_Order_018,牛&ライスディッシュ,牛肉&米饭拼盘,
+chf_DishName_Order_019,牛&パンディッシュ,牛肉&面包拼盘,
+chf_DishName_Order_020,牛&トマトディッシュ,牛肉&番茄拼盘,
+chf_DishName_Order_021,牛&オニオンディッシュ,牛肉&洋葱拼盘,
+chf_DishName_Order_022,牛&ポテトディッシュ,牛肉&土豆拼盘,
+chf_DishName_Order_023,牛&キノコディッシュ,牛肉&蘑菇拼盘,
+chf_DishName_Order_024,豚&鶏ディッシュ,猪肉&鸡肉拼盘,
+chf_DishName_Order_025,豚&マグロディッシュ,猪肉&金枪鱼拼盘,
+chf_DishName_Order_026,豚&鮭ディッシュ,猪肉&三文鱼拼盘,
+chf_DishName_Order_027,豚&卵ディッシュ,猪肉&鸡蛋拼盘,
+chf_DishName_Order_028,豚&ライスディッシュ,猪肉&米饭拼盘,
+chf_DishName_Order_029,豚&パンディッシュ,猪肉&面包拼盘,
+chf_DishName_Order_030,豚&トマトディッシュ,猪肉&番茄拼盘,
+chf_DishName_Order_031,豚&オニオンディッシュ,猪肉&洋葱拼盘,
+chf_DishName_Order_032,豚&ポテトディッシュ,猪肉&土豆拼盘,
+chf_DishName_Order_033,豚&キノコディッシュ,猪肉&蘑菇拼盘,
+chf_DishName_Order_034,鶏&マグロディッシュ,鸡肉&金枪鱼拼盘,
+chf_DishName_Order_035,鶏&鮭ディッシュ,鸡肉&三文鱼拼盘,
+chf_DishName_Order_036,鶏&卵ディッシュ,鸡肉&鸡蛋拼盘,
+chf_DishName_Order_037,鶏&ライスディッシュ,鸡肉&米饭拼盘,
+chf_DishName_Order_038,鶏&パンディッシュ,鸡肉&面包拼盘,
+chf_DishName_Order_039,鶏&トマトディッシュ,鸡肉&番茄拼盘,
+chf_DishName_Order_040,鶏&オニオンディッシュ,鸡肉&洋葱拼盘,
+chf_DishName_Order_041,鶏&ポテトディッシュ,鸡肉&土豆拼盘,
+chf_DishName_Order_042,鶏&キノコディッシュ,鸡肉&蘑菇拼盘,
+chf_DishName_Order_043,マグロ&鮭ディッシュ,金枪鱼&三文鱼拼盘,
+chf_DishName_Order_044,マグロ&卵ディッシュ,金枪鱼&鸡蛋拼盘,
+chf_DishName_Order_045,マグロ&ライスディッシュ,金枪鱼&米饭拼盘,
+chf_DishName_Order_046,マグロ&パンディッシュ,金枪鱼&面包拼盘,
+chf_DishName_Order_047,マグロ&トマトディッシュ,金枪鱼&番茄拼盘,
+chf_DishName_Order_048,マグロ&オニオンディッシュ,金枪鱼&洋葱拼盘,
+chf_DishName_Order_049,マグロ&ポテトディッシュ,金枪鱼&土豆拼盘,
+chf_DishName_Order_050,マグロ&キノコディッシュ,金枪鱼&蘑菇拼盘,
+chf_DishName_Order_051,鮭&卵ディッシュ,三文鱼&鸡蛋拼盘,
+chf_DishName_Order_052,鮭&ライスディッシュ,三文鱼&米饭拼盘,
+chf_DishName_Order_053,鮭&パンディッシュ,三文鱼&面包拼盘,
+chf_DishName_Order_054,鮭&トマトディッシュ,三文鱼&番茄拼盘,
+chf_DishName_Order_055,鮭&オニオンディッシュ,三文鱼&洋葱拼盘,
+chf_DishName_Order_056,鮭&ポテトディッシュ,三文鱼&土豆拼盘,
+chf_DishName_Order_057,鮭&キノコディッシュ,三文鱼&蘑菇拼盘,
+chf_DishName_Order_058,卵&ライスディッシュ,鸡蛋&米饭拼盘,
+chf_DishName_Order_059,卵&パンディッシュ,鸡蛋&面包拼盘,
+chf_DishName_Order_060,卵&トマトディッシュ,鸡蛋&番茄拼盘,
+chf_DishName_Order_061,卵&オニオンディッシュ,鸡蛋&洋葱拼盘,
+chf_DishName_Order_062,卵&ポテトディッシュ,鸡蛋&土豆拼盘,
+chf_DishName_Order_063,卵&キノコディッシュ,鸡蛋&蘑菇拼盘,
+chf_DishName_Order_064,ライス&パンディッシュ,米饭&面包拼盘,
+chf_DishName_Order_065,ライス&トマトディッシュ,米饭&番茄拼盘,
+chf_DishName_Order_066,ライス&オニオンディッシュ,米饭&洋葱拼盘,
+chf_DishName_Order_067,ライス&ポテトディッシュ,米饭&土豆拼盘,
+chf_DishName_Order_068,ライス&キノコディッシュ,米饭&蘑菇拼盘,
+chf_DishName_Order_069,パン&トマトディッシュ,面包&番茄拼盘,
+chf_DishName_Order_070,パン&オニオンディッシュ,面包&洋葱拼盘,
+chf_DishName_Order_071,パン&ポテトディッシュ,面包&土豆拼盘,
+chf_DishName_Order_072,パン&キノコディッシュ,面包&蘑菇拼盘,
+chf_DishName_Order_073,トマト&オニオンディッシュ,番茄&洋葱拼盘,
+chf_DishName_Order_074,トマト&ポテトディッシュ,番茄&土豆拼盘,
+chf_DishName_Order_075,トマト&キノコディッシュ,番茄&蘑菇拼盘,
+chf_DishName_Order_076,オニオン&ポテトディッシュ,洋葱&土豆拼盘,
+chf_DishName_Order_077,オニオン&キノコディッシュ,洋葱&蘑菇拼盘,
+chf_DishName_Order_078,ポテト&キノコディッシュ,土豆&蘑菇拼盘,
+chf_DishName_Order_079,ミートボール,肉丸,
+chf_DishName_Order_080,肉と魚のよせ鍋,肉鱼什锦锅,
+chf_DishName_Order_081,ハンバーグ,汉堡肉排,
+chf_DishName_Order_082,ビーフドリア,牛肉烩饭,
+chf_DishName_Order_083,ビーフパイ,牛肉派,
+chf_DishName_Order_084,野菜ハンバーグ,蔬菜汉堡排,
+chf_DishName_Order_085,ミートオムレツ,肉馅欧姆蛋,
+chf_DishName_Order_086,牛肉とサーモンのグリル,牛肉三文鱼双拼烤盘,
+chf_DishName_Order_087,牛肉ツナソース和え,金枪鱼酱拌牛肉,
+chf_DishName_Order_088,豚肉とサーモン炒め,猪肉炒三文鱼,
+chf_DishName_Order_089,ローストポークキノコソース,蘑菇酱烤猪肉,
+chf_DishName_Order_090,鶏肉と鮭のクリーム煮,鸡肉三文鱼奶油炖菜,
+chf_DishName_Order_091,鶏肉の香草パン粉焼,香草面包糠烤鸡肉,
+chf_DishName_Order_092,ハッシュドビーフ,牛肉烩饭,
+chf_DishName_Order_093,ポークカレー,猪肉咖喱,
+chf_DishName_Order_094,ビーフカレー,牛肉咖喱,
+chf_DishName_Order_095,チキンカレー,鸡肉咖喱,
+chf_DishName_Order_096,ボロネーゼパスタ,肉酱意面,
+chf_DishName_Order_097,ビーフシチュー,牛肉炖菜,
+chf_DishName_Order_098,カルボナーラ,卡邦尼意面,
+chf_DishName_Order_099,ミートローフ,肉卷,
+chf_DishName_Order_100,ポテトコロッケ,土豆可乐饼,
+chf_DishName_Order_101,ギョウザ,饺子,
+chf_DishName_Order_102,ミネストローネ,意式蔬菜汤,
+chf_DishName_Order_103,ポトフ,法式炖菜,
+chf_DishName_Order_104,ポークソテー,香煎猪肉,
+chf_DishName_Order_105,チキンオムライス,鸡肉蛋包饭,
+chf_DishName_Order_106,チキンソテー,香煎鸡肉,
+chf_DishName_Order_107,ジャンバラヤ,什锦饭,
+chf_DishName_Order_108,ラザニア,千层面,
+chf_DishName_Order_109,チキンクリームシチュー,鸡肉奶油炖菜,
+chf_DishName_Order_110,チキントマト煮込み,番茄炖鸡肉,
+chf_DishName_Order_111,マグロのテリーヌ,金枪鱼冻,
+chf_DishName_Order_112,豚肉の卵炒め,猪肉炒蛋,
+chf_DishName_Order_113,鮭のブイヤベース仕立て,三文鱼法式鱼汤,
+chf_DishName_Order_114,寿司,寿司,
+chf_DishName_Order_115,ツナサンド,金枪鱼三明治,
+chf_DishName_Order_116,魚介のパエリア,海鲜饭,
+chf_DishName_Order_117,八宝菜,八宝菜,
+chf_DishName_Order_118,ツナサラダ,金枪鱼沙拉,
+chf_DishName_Order_119,マグロのカルパッチョ,金枪鱼薄片,
+chf_DishName_Order_120,サーモンのムニエル,香煎三文鱼,
+chf_DishName_Order_121,サーモンオムレツ,三文鱼欧姆蛋,
+chf_DishName_Order_122,アクアパッツァ,意式海鲜汤,
+chf_DishName_Order_123,サーモンシチュー,三文鱼炖菜,
+chf_DishName_Order_124,サーモンマリネ,腌三文鱼,
+chf_DishName_Order_125,オニオンブレッド,洋葱面包,
+chf_DishName_Order_126,チャーハン,炒饭,
+chf_DishName_Order_127,野菜のキッシュ,蔬菜咸派,
+chf_DishName_Order_128,カスタードプリン,焦糖布丁,
+chf_DishName_Order_129,スパニッシュオムレツ,西班牙蛋饼,
+chf_DishName_Order_130,あんかけチャーハン,浇汁炒饭,
+chf_DishName_Order_131,キノコリゾット,蘑菇烩饭,
+chf_DishName_Order_132,マルゲリータ,玛格丽特披萨,
+chf_DishName_Order_133,ポテトグラタン,土豆焗烤,
+chf_DishName_Order_134,オニオングラタンスープ,洋葱焗汤,
+chf_DishName_Order_135,ポテトサラダ,土豆沙拉,
+chf_DishName_Order_136,ブランボラチカ,意式面包汤,
+chf_DishName_Order_137,冷製ポテトポタージュ,冷土豆浓汤,
+chf_DishName_Order_138,オニオンリング,洋葱圈,
+chf_DishName_Order_139,キノコポットパイ,蘑菇派,
+chf_DishName_Order_140,モロッカンサラダ,摩洛哥沙拉,
+chf_DishName_Order_141,ローストビーフ,烤牛肉,
+chf_DishName_Order_142,鶏の丸焼き,烤全鸡,
+chf_DishName_Order_143,エッグタルト,蛋挞,
+chf_DishName_Order_144,トマトリゾット,番茄烩饭,
+chf_DishName_Order_145,スコッチエッグ,苏格兰蛋,
+chf_DishName_Order_146,フライドチキン,炸鸡,
+chf_DishName_Order_147,牛肉のフォー,牛肉河粉,
+chf_DishName_Order_148,勇者ランチ,勇者午餐,
+chf_DishName_Order_149,伝説の勇者ランチ,传说勇者午餐,
+chf_Recipe_DishName_Up,[0],[0],
+chf_Recipe_Rate,[0],[0],
+chf_Recipe_Rate_Ng,[0],[0],
+chf_Recipe_Operation,回転/ 大盛り,旋转/ 大份,
+chf_Recipe_Operation_off,回転,旋转,
+chf_Recipe_DishName_Down,[0],[0],
+chf_Recipe_DishName_00,? ? ?,? ? ?,
+chf_Recipe_DishName_01,?,?,
+chf_Recipe_DishName_02,? ? ?,? ? ?,
+chf_Recipe_DishText_00,? ? ?,? ? ?,
+chf_Recipe_Dish_Filter,[0],[0],
+chf_Recipe_Dish_Filter_00,すべて,全部,
+chf_Recipe_Dish_Filter_02,登録済み,已注册,
+chf_Recipe_Dish_Filter_04,完成レシピ,完成食谱,
+chf_Recipe_Dish_Filter_05,研究中レシピ,研究中食谱,
+chf_Recipe_DishText_000,[0],[0],
+chf_Recipe_DishText_001,牛のお肉をこんがり焼いたもの,将牛肉烤得香脆,
+chf_Recipe_DishText_002,豚のお肉をこんがり焼いたもの,将猪肉烤得香脆,
+chf_Recipe_DishText_003,鶏のお肉をこんがり焼いたもの,将鸡肉烤得香脆,
+chf_Recipe_DishText_004,マグロをこんがり焼いたもの,将金枪鱼烤得香脆,
+chf_Recipe_DishText_005,鮭をこんがり焼いたもの,将三文鱼烤得香脆,
+chf_Recipe_DishText_006,卵をこんがり焼いたもの,将鸡蛋煎得香脆,
+chf_Recipe_DishText_007,お米をふっくら炊いたもの,将米饭煮得松软,
+chf_Recipe_DishText_008,小麦をふっくら焼いたもの,将小麦烤得松软,
+chf_Recipe_DishText_009,トマトをまるごと盛ったもの,整颗番茄盛盘,
+chf_Recipe_DishText_010,オニオンをまるごと盛ったもの,整颗洋葱盛盘,
+chf_Recipe_DishText_011,ポテトをまるごと盛ったもの,整颗土豆盛盘,
+chf_Recipe_DishText_012,キノコをまるごと盛ったもの,整颗蘑菇盛盘,
+chf_Recipe_DishText_013,牛&豚の組み合わせ,牛肉&猪肉组合,
+chf_Recipe_DishText_014,牛&鶏の組み合わせ,牛肉&鸡肉组合,
+chf_Recipe_DishText_015,牛&マグロの組み合わせ,牛肉&金枪鱼组合,
+chf_Recipe_DishText_016,牛&鮭の組み合わせ,牛肉&三文鱼组合,
+chf_Recipe_DishText_017,牛&卵の組み合わせ,牛肉&鸡蛋组合,
+chf_Recipe_DishText_018,牛&米の組み合わせ,牛肉&米饭组合,
+chf_Recipe_DishText_019,牛&パンの組み合わせ,牛肉&面包组合,
+chf_Recipe_DishText_020,牛&トマトの組み合わせ,牛肉&番茄组合,
+chf_Recipe_DishText_021,牛&オニオンの組み合わせ,牛肉&洋葱组合,
+chf_Recipe_DishText_022,牛&ポテトの組み合わせ,牛肉&土豆组合,
+chf_Recipe_DishText_023,牛&キノコの組み合わせ,牛肉&蘑菇组合,
+chf_Recipe_DishText_024,豚&鶏の組み合わせ,猪肉&鸡肉组合,
+chf_Recipe_DishText_025,豚&マグロの組み合わせ,猪肉&金枪鱼组合,
+chf_Recipe_DishText_026,豚&鮭の組み合わせ,猪肉&三文鱼组合,
+chf_Recipe_DishText_027,豚&卵の組み合わせ,猪肉&鸡蛋组合,
+chf_Recipe_DishText_028,豚&ライスの組み合わせ,猪肉&米饭组合,
+chf_Recipe_DishText_029,豚&パンの組み合わせ,猪肉&面包组合,
+chf_Recipe_DishText_030,豚&トマトの組み合わせ,猪肉&番茄组合,
+chf_Recipe_DishText_031,豚&オニオンの組み合わせ,猪肉&洋葱组合,
+chf_Recipe_DishText_032,豚&ポテトの組み合わせ,猪肉&土豆组合,
+chf_Recipe_DishText_033,豚&キノコの組み合わせ,猪肉&蘑菇组合,
+chf_Recipe_DishText_034,鶏&マグロの組み合わせ,鸡肉&金枪鱼组合,
+chf_Recipe_DishText_035,鶏&鮭の組み合わせ,鸡肉&三文鱼组合,
+chf_Recipe_DishText_036,鶏&卵の組み合わせ,鸡肉&鸡蛋组合,
+chf_Recipe_DishText_037,鶏&ライスの組み合わせ,鸡肉&米饭组合,
+chf_Recipe_DishText_038,鶏&パンの組み合わせ,鸡肉&面包组合,
+chf_Recipe_DishText_039,鶏&トマトの組み合わせ,鸡肉&番茄组合,
+chf_Recipe_DishText_040,鶏&オニオンの組み合わせ,鸡肉&洋葱组合,
+chf_Recipe_DishText_041,鶏&ポテトの組み合わせ,鸡肉&土豆组合,
+chf_Recipe_DishText_042,鶏&キノコの組み合わせ,鸡肉&蘑菇组合,
+chf_Recipe_DishText_043,マグロ&鮭の組み合わせ,金枪鱼&三文鱼的组合
+chf_Recipe_DishText_044,マグロ&卵の組み合わせ,金枪鱼&鸡蛋的组合
+chf_Recipe_DishText_045,マグロ&ライスの組み合わせ,金枪鱼&米饭的组合
+chf_Recipe_DishText_046,マグロ&パンの組み合わせ,金枪鱼&面包的组合
+chf_Recipe_DishText_047,マグロ&トマトの組み合わせ,金枪鱼&番茄的组合
+chf_Recipe_DishText_048,マグロ&オニオンの組み合わせ,金枪鱼&洋葱的组合
+chf_Recipe_DishText_049,マグロ&ポテトの組み合わせ,金枪鱼&土豆的组合
+chf_Recipe_DishText_050,マグロ&キノコの組み合わせ,金枪鱼&蘑菇的组合
+chf_Recipe_DishText_051,鮭&卵の組み合わせ,三文鱼&鸡蛋的组合
+chf_Recipe_DishText_052,鮭&ライスの組み合わせ,三文鱼&米饭的组合
+chf_Recipe_DishText_053,鮭&パンの組み合わせ,三文鱼&面包的组合
+chf_Recipe_DishText_054,鮭&トマトの組み合わせ,三文鱼&番茄的组合
+chf_Recipe_DishText_055,鮭&オニオンの組み合わせ,三文鱼&洋葱的组合
+chf_Recipe_DishText_056,鮭&ポテトの組み合わせ,三文鱼&土豆的组合
+chf_Recipe_DishText_057,鮭&キノコの組み合わせ,三文鱼&蘑菇的组合
+chf_Recipe_DishText_058,卵&ライスの組み合わせ,鸡蛋&米饭的组合
+chf_Recipe_DishText_059,卵&パンの組み合わせ,鸡蛋&面包的组合
+chf_Recipe_DishText_060,卵&トマトの組み合わせ,鸡蛋&番茄的组合
+chf_Recipe_DishText_061,卵&オニオンの組み合わせ,鸡蛋&洋葱的组合
+chf_Recipe_DishText_062,卵&ポテトの組み合わせ,鸡蛋&土豆的组合
+chf_Recipe_DishText_063,卵&キノコの組み合わせ,鸡蛋&蘑菇的组合
+chf_Recipe_DishText_064,ライス&パンの組み合わせ,米饭&面包的组合
+chf_Recipe_DishText_065,ライス&トマトの組み合わせ,米饭&番茄的组合
+chf_Recipe_DishText_066,ライス&オニオンの組み合わせ,米饭&洋葱的组合
+chf_Recipe_DishText_067,ライス&ポテトの組み合わせ,米饭&土豆的组合
+chf_Recipe_DishText_068,ライス&キノコの組み合わせ,米饭&蘑菇的组合
+chf_Recipe_DishText_069,パン&トマトの組み合わせ,面包&番茄的组合
+chf_Recipe_DishText_070,パン&オニオンの組み合わせ,面包&洋葱的组合
+chf_Recipe_DishText_071,パン&ポテトの組み合わせ,面包&土豆的组合
+chf_Recipe_DishText_072,パン&キノコの組み合わせ,面包&蘑菇的组合
+chf_Recipe_DishText_073,トマト&オニオンの組み合わせ,番茄&洋葱的组合
+chf_Recipe_DishText_074,トマト&ポテトの組み合わせ,番茄&土豆的组合
+chf_Recipe_DishText_075,トマト&キノコの組み合わせ,番茄&蘑菇的组合
+chf_Recipe_DishText_076,オニオン&ポテトの組み合わせ,洋葱&土豆的组合
+chf_Recipe_DishText_077,オニオン&キノコの組み合わせ,洋葱&蘑菇的组合
+chf_Recipe_DishText_078,ポテト&キノコの組み合わせ,土豆&蘑菇的组合
+chf_Recipe_DishText_079,ぜいたくに3種を 使ったお肉料理,奢侈使用三种食材的肉类料理
+chf_Recipe_DishText_080,肉と魚をめいっぱい つめこんだお鍋料理,满满放入肉和鱼的锅料理
+chf_Recipe_DishText_081,野菜や卵を混ぜて 焼きあげるお肉料理,混合蔬菜和鸡蛋烤制的肉类料理
+chf_Recipe_DishText_082,お米の上に具をのせて こんがり焼きあげた料理,在米饭上放上配料烤至金黄的料理
+chf_Recipe_DishText_083,牛肉をたっぷりつかった サクサクなパイ料理,大量使用牛肉的酥脆派料理
+chf_Recipe_DishText_084,野菜をごうかに使った ヘルシーなお肉料理,豪华使用蔬菜的健康肉类料理
+chf_Recipe_DishText_085,2種類のお肉を 具にいれた卵料理,放入两种肉类的蛋料理
+chf_Recipe_DishText_086,肉と魚 どちらも 選べない欲張り料理！,肉和鱼都想要的贪心料理！
+chf_Recipe_DishText_087,ひんやり冷やして 食べるイタリア料理,冰凉食用的意大利料理
+chf_Recipe_DishText_088,肉と魚がおいしい ごうかな炒め料理,美味肉和鱼的豪华炒菜
+chf_Recipe_DishText_089,キノコたっぷりの 特製ソースが決め手！,大量蘑菇的特制酱料是关键！
+chf_Recipe_DishText_090,じっくりコトコト 煮込み料理,慢慢炖煮的料理
+chf_Recipe_DishText_091,こうばしくパリっと 焼きあげた鶏肉料理,香脆烤制的鸡肉料理
+chf_Recipe_DishText_092,たっぷりのトマトで 煮込むお肉料理,用大量番茄炖煮的肉类料理
+chf_Recipe_DishText_093,豚肉を使った まろやかな日本風カレー,使用猪肉的温和日式咖喱
+chf_Recipe_DishText_094,牛肉を使った ぜいたくな日本風カレー,使用牛肉的奢侈日式咖喱
+chf_Recipe_DishText_095,鶏肉を使った スパイシーな日本風カレー,使用鸡肉的辛辣日式咖喱
+chf_Recipe_DishText_096,牛肉のミートソースを ふんだんに使ったパスタ,大量使用牛肉肉酱的意大利面
+chf_Recipe_DishText_097,牛肉や野菜をじっくり 煮込んだスープ料理,慢慢炖煮牛肉和蔬菜的汤料理
+chf_Recipe_DishText_098,カルボナーラソースを まぜたパスタ料理,混合奶油酱的意大利面料理
+chf_Recipe_DishText_099,長方形に焼きあげる アメリカの肉料理,烤成长方形的美国肉类料理
+chf_Recipe_DishText_100,ポテトをつぶして 丸めた料理,将土豆捣碎后揉成球的料理
+chf_Recipe_DishText_101,小麦粉でつくった皮で 具をつつんだ中華料理,用面粉皮包裹馅料的中式料理
+chf_Recipe_DishText_102,トマトで煮込む イタリアのスープ料理,用番茄炖煮的意大利汤料理
+chf_Recipe_DishText_103,野菜をたっぷり入れて 煮込むフランス料理,放入大量蔬菜炖煮的法式料理
+chf_Recipe_DishText_104,厚めに切って焼き あげる豚肉料理,切厚片烤制的猪肉料理
+chf_Recipe_DishText_105,お米を卵でふんわり 包んだ日本料理,用鸡蛋蓬松包裹米饭的日式料理
+chf_Recipe_DishText_106,じっくり時間をかけて 炒めた鶏肉料理,花时间慢慢炒制的鸡肉料理
+chf_Recipe_DishText_107,鶏肉を入れて 炒めるお米料理,放入鸡肉炒制的米饭料理
+chf_Recipe_DishText_108,ミートソースをかけた 平たいパスタ料理,浇上肉酱的扁平意大利面料理
+chf_Recipe_DishText_109,小麦粉をつかった ホワイトソース料理,使用面粉的白酱料理
+chf_Recipe_DishText_110,トマトでじっくり 煮込んだ鶏肉料理,用番茄慢慢炖煮的鸡肉料理
+chf_Recipe_DishText_111,型に入れてつくる フランス料理,用模具制作的法式料理
+chf_Recipe_DishText_112,卵をからめて 炒めた豚肉料理,裹上鸡蛋炒制的猪肉料理
+chf_Recipe_DishText_113,魚介を煮込んだ フランスのスープ料理,炖煮海鲜的法式汤料理
+chf_Recipe_DishText_114,お米と魚でつくる 日本料理,用米饭和鱼制作的日式料理
+chf_Recipe_DishText_115,マグロフレークをパンに はさんだサンドイッチ,夹入金枪鱼松的面包三明治
+chf_Recipe_DishText_116,魚とお米を炒めた スペイン料理,炒制鱼和米饭的西班牙料理
+chf_Recipe_DishText_117,豚肉とキノコを 使った中華料理,使用猪肉和蘑菇的中式料理
+chf_Recipe_DishText_118,マグロフレークが アクセントのサラダ,以金枪鱼松为点缀的沙拉
+chf_Recipe_DishText_119,新鮮なマグロを 使った前菜料理,使用新鲜金枪鱼的前菜料理
+chf_Recipe_DishText_120,小麦粉をまぶして 焼きあげる魚料理,裹上面粉烤制的鱼料理
+chf_Recipe_DishText_121,鮭を使った やわらか卵料理,使用三文鱼的柔软蛋料理
+chf_Recipe_DishText_122,トマトで魚介を 煮込むイタリア料理,用番茄炖煮海鲜的意大利料理
+chf_Recipe_DishText_123,鮭をじっくり煮込んだ ホワイトシチュー,慢慢炖煮三文鱼的白酱炖菜
+chf_Recipe_DishText_124,新鮮な鮭を 酢につけた料理,用醋腌制新鲜三文鱼的料理
+chf_Recipe_DishText_125,オニオンを生地に ねりこみ焼いたパン,将洋葱揉入面团烤制的面包
+chf_Recipe_DishText_126,お米に卵をからめて 焼き上げる中華料理,将鸡蛋裹在米饭上烤制的中式料理
+chf_Recipe_DishText_127,野菜をたっぷり入れて 焼き上げる卵料理,放入大量蔬菜烤制的蛋料理
+chf_Recipe_DishText_128,卵と小麦粉をいれて つくったあま～いデザート,加入鸡蛋和面粉制作的甜点
+chf_Recipe_DishText_129,具はポテトがメイン! 別名はトルティージャ,以土豆为主要配料！别名为西班牙煎蛋饼
+chf_Recipe_DishText_130,鶏肉を使った あんかけチャーハン,使用鸡肉的浇汁炒饭
+chf_Recipe_DishText_131,キノコたっぷりの お米料理,大量蘑菇的米饭料理
+chf_Recipe_DishText_132,イタリアで有名な シンプルなピザ,意大利有名的简单披萨
+chf_Recipe_DishText_133,ポテトと小麦粉を 使った焼き料理,使用土豆和面粉的烤制料理
+chf_Recipe_DishText_134,オニオンを炒めてつくる スープ料理,炒制洋葱制作的汤料理
+chf_Recipe_DishText_135,ポテトたっぷりの ヘルシーサラダ,大量土豆的健康沙拉
+chf_Recipe_DishText_136,ポテトを使った チェコの伝統スープ,使用土豆的捷克传统汤
+chf_Recipe_DishText_137,ひんやり冷やして いただくポテトスープ,冰凉食用的土豆汤
+chf_Recipe_DishText_138,カリカリの食感が おもしろいオニオン料理,酥脆口感有趣的洋葱料理
+chf_Recipe_DishText_139,パイの中身は キノコのスープ！,派的内馅是蘑菇汤！
+chf_Recipe_DishText_140,トマトたっぷりの モロッコ風サラダ,大量番茄的摩洛哥风味沙拉
+chf_Recipe_DishText_141,牛肉をつかった イギリスの伝統料理,使用牛肉的英国传统料理
+chf_Recipe_DishText_142,鶏をまるまる 焼きあげたごうか料理,整只烤制的豪华鸡肉料理
+chf_Recipe_DishText_143,卵でつくる 甘いお菓子,用鸡蛋制作的甜点
+chf_Recipe_DishText_144,たっぷりのトマトで つくるリゾット,用大量番茄制作的烩饭
+chf_Recipe_DishText_145,卵をまるまる使った イギリス料理,使用整个鸡蛋的英国料理
+chf_Recipe_DishText_146,鶏肉をパリッとあげた アメリカ料理,将鸡肉炸得酥脆的美式料理
+chf_Recipe_DishText_147,お米でつくった めん料理,用米饭制作的面条料理
+chf_Recipe_DishText_148,たっぷり具材を使った スペシャルランチ,使用大量食材的特制午餐
+chf_Recipe_DishText_149,すべてがおいしい! 伝説のランチ!!,一切都美味！传说中的午餐！！
+chf_Recipe_DishText_150,失敗料理… キケンなにおいがする,失败的料理…有危险的气味
+chf_Recipe_Complete,未完成レシピ数:[0],未完成食谱数：[0]
+chf_Recipe_Complete_02,コンプリート!!,完成！！
+chf_News_Monster_01,よろいゴースト,盔甲幽灵
+chf_News_Monster_02,よろいデーモン,盔甲恶魔
+chf_News_Monster_03,よろいまおう,盔甲魔王
+chf_News_Monster_04,よろいだいまおう,盔甲大魔王
+chf_News_Monster_05,ラストゴースト,最后的幽灵
+chf_News_Monster_06,しにがみ,死神
+chf_News_Monster_07,しにがみ隊長,死神队长
+chf_News_Monster_08,しにがみ将軍,死神将军
+chf_News_Monster_09,しにがみ大臣,死神大臣
+chf_News_Monster_10,ゴースト,幽灵
+chf_News_Monster_11,ブルーゴースト,蓝色幽灵
+chf_News_Monster_12,ブラッドゴースト,血幽灵
+chf_News_Monster_13,ゴーレム,石像鬼
+chf_News_Monster_14,アイアンゴーレム,铁石像鬼
+chf_News_Monster_15,ゴールドゴーレム,黄金石像鬼
+chf_News_Monster_16,ダイヤモンドゴーレム,钻石石像鬼
+chf_News_Monster_18,全てのやみの王,所有黑暗之王
+chf_News_Monster_19,ミイラ,木乃伊
+chf_News_Monster_20,さまようミイラ,徘徊的木乃伊
+chf_News_Monster_21,あらくれミイラ,狂暴的木乃伊
+chf_News_Monster_22,ジャイアントミイラ,巨型木乃伊
+chf_News_Monster_23,スライム,史莱姆
+chf_News_Monster_24,ブルースライム,蓝色史莱姆
+chf_News_Monster_25,レッドスライム,红色史莱姆
+chf_News_Monster_26,ミニスライム,迷你史莱姆
+chf_News_Area01_001,いざないの砦近く,诱惑堡垒附近
+chf_News_Area01_002,いざないの砦 入口,诱惑堡垒入口
+chf_News_Area01_003,いざないの砦 地下1階,诱惑堡垒地下1层
+chf_News_Area01_004,いざないの砦 地下1階,诱惑堡垒地下1层
+chf_News_Area01_005,いざないの砦 地下2階,诱惑堡垒地下2层
+chf_News_Area01_006,ゆううつの洞窟近く,忧郁洞穴附近
+chf_News_Area01_007,ゆううつの洞窟 入口,忧郁洞穴入口
+chf_News_Area01_008,ゆううつの洞窟 入口,忧郁洞穴入口
+chf_News_Area01_009,ゆううつの洞窟 西,忧郁洞穴西侧
+chf_News_Area01_010,ゆううつの洞窟 東,忧郁洞穴东侧
+chf_News_Area01_011,ゆううつの洞窟 出口,忧郁洞穴出口
+chf_News_Area01_012,ゆううつの洞窟 出口,忧郁洞穴出口
+chf_News_Area01_013,げんえいの塔近く,幻影之塔附近
+chf_News_Area01_014,げんえいの塔 入口,幻影之塔入口
+chf_News_Area01_015,げんえいの塔 入口,幻影之塔入口
+chf_News_Area01_016,げんえいの塔 1階,幻影之塔1层
+chf_News_Area01_017,げんえいの塔 2階,幻影之塔2层
+chf_News_Area01_018,げんえいの塔 3階,幻影之塔3层
+chf_News_Area01_019,げんえいの塔 3階,幻影之塔3层
+chf_News_Area01_020,げんえいの塔 ろうか,幻影之塔走廊
+chf_News_Area01_021,げんえいの塔 4階,幻影之塔4层
+chf_News_Area01_022,げんえいの塔 4階,幻影之塔4层
+chf_News_Area01_023,げんえいの塔 最上階へ,前往幻影之塔顶层
+chf_News_Area01_024,げんえいの塔 最上階,幻影之塔顶层
+chf_News_Area01_025,げんえいの塔 最上階,幻影之塔顶层
+chf_News_Area02_001,旅立ちの平原近く,启程平原附近
+chf_News_Area02_002,旅立ちの平原 入口,启程平原入口
+chf_News_Area02_003,旅立ちの平原 出口,启程平原出口
+chf_News_Area02_004,あやかしの沼近く,妖异沼泽附近
+chf_News_Area02_005,あやかしの沼 西,妖异沼泽西侧
+chf_News_Area02_006,あやかしの沼 東,妖异沼泽东侧
+chf_News_Area02_007,廃墟 西,废墟西侧
+chf_News_Area02_008,廃墟 東,废墟东侧
+chf_News_Area02_009,さばきのほこら,审判祠堂
+chf_News_Area02_010,かえらずの山近く,不归山附近
+chf_News_Area02_011,かえらずの山 西,不归山西侧
+chf_News_Area02_012,かえらずの山 東,不归山东侧
+chf_News_Area02_013,黒き丘 南,黑丘南侧
+chf_News_Area02_014,黒き丘 北,黑丘北侧
+chf_News_Area02_015,深き森近く,深林附近
+chf_News_Area02_016,深き森 西,深林西侧
+chf_News_Area02_017,深き森 北,深林北侧
+chf_News_Area02_018,深き森 南,深林南侧
+chf_News_Area02_019,深き森 東,深林东侧
+chf_News_Area02_020,あくむの森近く,噩梦森林附近
+chf_News_Area02_021,あくむの森 入口,噩梦森林入口
+chf_News_Area02_022,あくむの森 出口,噩梦森林出口
+chf_News_Area02_023,いけにえの沼,献祭沼泽
+chf_News_Area02_024,邪神の祭壇近く,邪神祭坛附近
+chf_News_Area02_025,邪神の祭壇 前,邪神祭坛前
+chf_News_Area02_026,邪神の祭壇 西,邪神祭坛西侧
+chf_News_Area02_027,邪神の祭壇 東,邪神祭坛东侧
+chf_News_Area02_028,絶望の山近く,绝望山附近
+chf_News_Area02_029,絶望の山 西,绝望山西侧
+chf_News_Area02_030,絶望の山 東,绝望山东侧
+chf_News_Area02_031,やみの遺跡 西,黑暗遗迹西侧
+chf_News_Area02_032,やみの遺跡 西,黑暗遗迹西侧
+chf_News_Area02_033,やみの遺跡 東,黑暗遗迹东侧
+chf_News_Area02_034,うらみの山近く,怨恨山附近
+chf_News_Area02_035,うらみの山 西,怨恨山西侧
+chf_News_Area02_036,うらみの山 東,怨恨山东侧
+chf_News_Area02_037,わざわいの森近く,灾祸森林附近
+chf_News_Area02_038,わざわいの森 入口,灾祸森林入口
+chf_News_Area02_039,わざわいの森 出口,灾祸森林出口
+chf_News_Area02_040,ふきつなほこら,不吉祠堂
+chf_News_Area02_041,封印の間,封印之间
+chf_News_Area02_042,やみの城近く,黑暗之城附近
+chf_News_Area02_043,やみの城 入口,黑暗之城入口
+chf_News_Area02_044,やみの城 大広間,黑暗之城大厅
+chf_News_Area02_045,やみの城 王の間,黑暗之城王之间
+chf_News_Area02_046,やみの城 王の間,黑暗之城王之间
+chf_News_Area02_047,やみの城 屋上1,黑暗之城屋顶1
+chf_News_Area02_048,やみの城 屋上2,黑暗之城屋顶2
+chf_News_Area02_049,天空の間近く,天空之间附近
+chf_News_Area02_050,やみの城 天空の間,黑暗之城天空之间
+chf_News_Area01_001_up,いざないの砦近く,诱惑堡垒附近
+chf_News_Area01_002_up,いざないの砦 入口,诱惑堡垒入口
+chf_News_Area01_003_up,いざないの砦 地下1階,诱惑堡垒地下1层
+chf_News_Area01_004_up,いざないの砦 地下1階,诱惑堡垒地下1层
+chf_News_Area01_005_up,いざないの砦 地下2階,诱惑堡垒地下2层
+chf_News_Area01_006_up,ゆううつの洞窟近く,忧郁洞穴附近
+chf_News_Area01_007_up,ゆううつの洞窟 入口,忧郁洞穴入口
+chf_News_Area01_008_up,ゆううつの洞窟 入口,忧郁洞穴入口
+chf_News_Area01_009_up,ゆううつの洞窟 西,忧郁洞穴西侧
+chf_News_Area01_010_up,ゆううつの洞窟 東,忧郁洞穴东侧
+chf_News_Area01_011_up,ゆううつの洞窟 出口,忧郁洞穴出口
+chf_News_Area01_012_up,ゆううつの洞窟 出口,忧郁洞穴出口
+chf_News_Area01_013_up,げんえいの塔近く,幻影之塔附近
+chf_News_Area01_014_up,げんえいの塔 入口,幻影之塔入口
+chf_News_Area01_015_up,げんえいの塔 入口,幻影之塔入口
+chf_News_Area01_016_up,げんえいの塔 1階,幻影之塔1层
+chf_News_Area01_017_up,げんえいの塔 2階,幻影之塔2层
+chf_News_Area01_018_up,げんえいの塔 3階,幻影之塔3层
+chf_News_Area01_019_up,げんえいの塔 3階,幻影之塔3层
+chf_News_Area01_020_up,げんえいの塔 ろうか,幻影之塔走廊
+chf_News_Area01_021_up,げんえいの塔 4階,幻影之塔4层
+chf_News_Area01_022_up,げんえいの塔 4階,幻影之塔4层
+chf_News_Area01_023_up,げんえいの塔 最上階へ,前往幻影之塔顶层
+chf_News_Area01_024_up,げんえいの塔 最上階,幻影之塔顶层
+chf_News_Area01_025_up,げんえいの塔 最上階,幻影之塔顶层
+chf_News_Area02_001_up,旅立ちの平原近く,启程平原附近
+chf_News_Area02_002_up,旅立ちの平原 入口,启程平原入口
+chf_News_Area02_003_up,旅立ちの平原 出口,启程平原出口
+chf_News_Area02_004_up,あやかしの沼近く,妖异沼泽附近
+chf_News_Area02_005_up,あやかしの沼 西,妖异沼泽西侧
+chf_News_Area02_006_up,あやかしの沼 東,妖异沼泽东侧
+chf_News_Area02_007_up,廃墟 西,废墟西侧
+chf_News_Area02_008_up,廃墟 東,废墟东侧
+chf_News_Area02_009_up,さばきのほこら,审判祠堂
+chf_News_Area02_010_up,かえらずの山近く,不归山附近
+chf_News_Area02_011_up,かえらずの山 西,不归山西侧
+chf_News_Area02_012_up,かえらずの山 東,不归山东侧
+chf_News_Area02_013_up,黒き丘 南,黑丘南侧
+chf_News_Area02_014_up,黒き丘 北,黑丘北侧
+chf_News_Area02_015_up,深き森近く,深林附近
+chf_News_Area02_016_up,深き森 西,深林西侧
+chf_News_Area02_017_up,深き森 北,深林北侧
+chf_News_Area02_018_up,深き森 南,深林南侧
+chf_News_Area02_019_up,深き森 東,深林东侧
+chf_News_Area02_020_up,あくむの森近く,噩梦森林附近
+chf_News_Area02_021_up,あくむの森 入口,噩梦森林入口
+chf_News_Area02_022_up,あくむの森 出口,噩梦森林出口
+chf_News_Area02_023_up,いけにえの沼,献祭沼泽
+chf_News_Area02_024_up,邪神の祭壇近く,邪神祭坛附近
+chf_News_Area02_025_up,邪神の祭壇 前,邪神祭坛前
+chf_News_Area02_026_up,邪神の祭壇 西,邪神祭坛西侧
+chf_News_Area02_027_up,邪神の祭壇 東,邪神祭坛东侧
+chf_News_Area02_028_up,絶望の山近く,绝望山附近
+chf_News_Area02_029_up,絶望の山 西,绝望山西侧
+chf_News_Area02_030_up,絶望の山 東,绝望山东侧
+chf_News_Area02_031_up,やみの遺跡 西,黑暗遗迹西侧
+chf_News_Area02_032_up,やみの遺跡 西,黑暗遗迹西侧
+chf_News_Area02_033_up,やみの遺跡 東,黑暗遗迹东侧
+chf_News_Area02_034_up,うらみの山近く,怨恨山附近
+chf_News_Area02_035_up,うらみの山 西,怨恨山西侧
+chf_News_Area02_036_up,うらみの山 東,怨恨山东侧
+chf_News_Area02_037_up,わざわいの森近く,灾祸森林附近
+chf_News_Area02_038_up,わざわいの森 入口,灾祸森林入口
+chf_News_Area02_039_up,わざわいの森 出口,灾祸森林出口
+chf_News_Area02_040_up,ふきつなほこら,不吉祠堂
+chf_News_Area02_041_up,封印の間,封印之间
+chf_News_Area02_042_up,やみの城近く,黑暗之城附近
+chf_News_Area02_043_up,やみの城 入口,黑暗之城入口
+chf_News_Area02_044_up,やみの城 大広間,黑暗之城大厅
+chf_News_Area02_045_up,やみの城 王の間,黑暗之城王之间
+chf_News_Area02_046_up,やみの城 王の間,黑暗之城王之间
+chf_News_Area02_047_up,やみの城 屋上1,黑暗之城屋顶1
+chf_News_Area02_048_up,やみの城 屋上2,黑暗之城屋顶2
+chf_News_Area02_049_up,天空の間近く,天空之间附近
+chf_News_Area02_050_up,やみの城 天空の間,黑暗之城天空之间
+chf_News_text001,勇者新聞,勇者新闻
+chf_News_text002,[0]年[1]月[2]日,[0]年[1]月[2]日
+chf_News_text004,王様救出まで,距离救出国王
+chf_News_Comment_A_Battle_100_01,ギリギリの勝利!!,惊险胜利!!
+chf_News_Comment_A_Battle_100_02,はらぺこ勇者勝利!,饥饿勇者胜利!
+chf_News_Comment_A_Battle_100_03,勇者からくも勝利…!,勇者艰难胜利…!
+chf_News_Comment_A_Battle_100_04,やったぞ勇者の胜利,勇者胜利了
+chf_News_Comment_A_Battle_100_05,決着!勇者の勝利だ,决出胜负！勇者胜利
+chf_News_Comment_A_Battle_100_06,勇者の完全勝利!!,勇者完全胜利!!
+chf_News_Comment_A_Battle_100_07,おいしく勝利もいただき!,美味胜利也收下了!
+chf_News_Comment_A_Battle_100_08,絶品のいちげき!大勝利!,绝品一击！大胜利!
+chf_News_Comment_A_Battle_100_09,勝利も絶品大盛りだ!,胜利也是绝品大份!
+chf_News_Comment_A_Battle_100_10,大盛りパワーで楽勝!,大份力量轻松取胜!
+chf_News_Comment_A_Battle_100_11,伝説のいちげきで勝利！,传说的一击胜利！
+chf_News_Comment_A_Battle_100_12,伝説級の勝利だ！,传说级的胜利！
+chf_News_Comment_A_Battle_100_13,必殺技で伝説的勝利！,必杀技取得传说般的胜利！
+chf_News_Comment_A_Battle_100_14,伝説パワーで完全勝利！,传说级的力量带来完全胜利！
+chf_News_Comment_A_Battle_99_01,はらぺこ勇者のアタック！,饥饿勇者的攻击！
+chf_News_Comment_A_Battle_99_02,はらぺこで力がでない！？,饥饿导致力量不足！？
+chf_News_Comment_A_Battle_99_03,勇者のこうげき中！,勇者攻击击中！
+chf_News_Comment_A_Battle_99_04,決めろ！勇者のいちげき,决定胜负！勇者的一击
+chf_News_Comment_A_Battle_99_05,おなかいっぱいアタック！,吃饱后的攻击！
+chf_News_Comment_A_Battle_99_06,決まった！勇者のいちげき！,决定了！勇者的一击！
+chf_News_Comment_A_Battle_99_07,まんぷく勇者絶好調！,吃饱的勇者状态绝佳！
+chf_News_Comment_A_Battle_99_08,絶品パワーでアタック！,绝品力量攻击！
+chf_News_Comment_A_Battle_99_09,大盛りで決めろ必殺技,用大份量决定胜负的必杀技
+chf_News_Comment_A_Battle_99_10,見たか絶品大盛りパワー！,看到了吗？绝品的大份力量！
+chf_News_Comment_A_Battle_99_11,伝説料理パワーでアタック！,传说料理力量攻击！
+chf_News_Comment_A_Battle_99_12,決まった！絶品の大ダメージ,决定了！绝品的大伤害
+chf_News_Comment_A_Battle_99_13,伝説の大盛りアタック！,传说的大份量攻击！
+chf_News_Comment_A_Battle_99_14,伝説級ダメージをあたえた！,给予了传说级伤害！
+chf_News_Comment_B_Battle_100_01,[0]ダメージを あたえた！,给予了[0]伤害！
+chf_News_Comment_A_Move_100_01,なんとか出口にとうちゃく！,终于到达出口！
+chf_News_Comment_A_Move_100_02,発見！やっと出口だ,发现了！终于找到了出口
+chf_News_Comment_A_Move_100_03,勇者は出口を発見した！,勇者发现了出口！
+chf_News_Comment_A_Move_100_04,みつけた！ゴールはここだ,找到了！终点在这里
+chf_News_Comment_A_Move_100_05,やった！ついに目的地だ！,太好了！终于到达目的地！
+chf_News_Comment_A_Move_100_06,勇者一行ゴールを発見！,勇者一行人发现了终点！
+chf_News_Comment_A_Move_100_07,絶品パワーで出口発見！,绝品力量发现出口！
+chf_News_Comment_A_Move_100_08,まんぷく勇者次のエリアへ,吃饱的勇者前往下一个区域
+chf_News_Comment_A_Move_100_09,大盛りパワーで出口発見！,大份量力量发现出口！
+chf_News_Comment_A_Move_100_10,おいしくたのしくゴールだ！,美味又愉快地到达终点！
+chf_News_Comment_A_Move_100_11,伝説料理パワーでゴール！,传说料理力量到达终点！
+chf_News_Comment_A_Move_100_12,出口発見！王の元へいそげ,发现出口！快前往国王那里
+chf_News_Comment_A_Move_100_13,伝説の勇者ダッシュでゴール！,传说勇者冲刺到达终点！
+chf_News_Comment_A_Move_100_14,伝説級ダッシュで出口に！,传说级冲刺到达出口！
+chf_News_Comment_A_Move_99_01,はらぺこ勇者さまよい中…,饥饿的勇者正在徘徊…
+chf_News_Comment_A_Move_99_02,さまよう勇者迷子中！？,徘徊的勇者迷路中！？
+chf_News_Comment_A_Move_99_03,次のエリアを目指して！,目标是下一个区域！
+chf_News_Comment_A_Move_99_04,目指せ王の元へ！,目标是国王那里！
+chf_News_Comment_A_Move_99_06,進行中の勇者をスクープ！,正在前进的勇者被捕捉！
+chf_News_Comment_A_Move_99_05,王様救出に急ぐ勇者！,急于救出国王的勇者！
+chf_News_Comment_A_Move_99_07,絶品パワーで勇者ダッシュ！,绝品力量让勇者冲刺！
+chf_News_Comment_A_Move_99_08,まんぷく勇者進行中！,吃饱的勇者正在前进！
+chf_News_Comment_A_Move_99_09,大盛りでいどう力アップ！,大份量提升移动力！
+chf_News_Comment_A_Move_99_10,大盛り食べて勇者ダッシュ！,吃大份量让勇者冲刺！
+chf_News_Comment_A_Move_99_11,見たか！伝説的ダッシュ力！,看到了吗！传说的冲刺力量！
+chf_News_Comment_A_Move_99_12,伝説料理でやる気まんまん！,传说料理让干劲满满！
+chf_News_Comment_A_Move_99_13,伝説的勇者ダッシュを見よ！,看吧！传说的勇者冲刺！
+chf_News_Comment_A_Move_99_14,これが伝説の勇者ダッシュだ,这就是传说的勇者冲刺
+chf_News_Comment_B_Move_100_01,[0]Km 進んだ！,前进了[0]公里！
+chf_News_Comment_C00,勇者[0]のレビュー,勇者[0]的评论
+chf_News_Comment_C04,[0]のレビュー,[0]的评论
+chf_News_Comment_C01,勇者[0]の注文,勇者[0]的订单
+chf_News_Comment_C05,[0]の注文,[0]的订单
+chf_News_Comment_C_00,この料理が食べたかった…,想吃这道料理…
+chf_News_Comment_C_01_01,イマイチだったな…,有点失望…
+chf_News_Comment_C_01_02,がっかりな味だった…,味道让人失望…
+chf_News_Comment_C_02_01,なんだかものたりなかったな…,总觉得不够满足…
+chf_News_Comment_C_02_02,ひとあじ足りないかんじ…,感觉差了一点…
+chf_News_Comment_C_03_01,フツウにおいしかったよ！,普通的好吃！
+chf_News_Comment_C_03_02,なかなかおいしかった！,相当好吃！
+chf_News_Comment_C_04_01,本格料理が味わえて満足！,能品尝到正宗料理很满足！
+chf_News_Comment_C_04_02,注文して正解！ 本物の味だ！,点对了！是真正的味道！
+chf_News_Comment_C_05_01,世界で一番おいしかった！,是世界上最美味的味道！
+chf_News_Comment_C_05_02,最高だしボリューム満点！,最棒而且分量十足！
+chf_News_Comment_C_06_01,伝説料理が食べられてしあわせ,能吃到传说料理很幸福
+chf_News_Comment_C_06_02,こっこれが伝説の料理…！,这就是传说料理…！
+chf_News_Comment_C_07_01,マボロシの大盛り伝説料理だ！,是梦幻的大份量传说料理！
+chf_News_Comment_C_07_02,伝説級のおいしさだった！！,是传说级的美味！！
+chf_Demo_Tips_001,※TIPSウィンドウ用のラベル,※TIPS窗口用的标签
+chf_Demo_Op01_001,[Name]シェフ！ おまちしていましたっ！,[Name]厨师！\r\n我们一直在等您！
+chf_Demo_Op01_002,ボクは シェフ見習いの[System:Color name="mgChf_dark_orange" ]リョウタ[/System:Color ]！ 今日からよろしくおねがいしますっ,我是见习厨师[System:Color name="mgChf_dark_orange"]亮太[/System:Color]！\r\n从今天开始请多关照！
+chf_Demo_Op01_003,この国の王様が[System:Color name="mgChf_dark_orange" ]ゴースト[/System:Color ]に さらわれてから 町からは人が減り…,自从国王被[System:Color name="mgChf_dark_orange"]幽灵[/System:Color]抓走后\r\n镇上的人越来越少…
+chf_Demo_Op01_004,この食堂のシェフもにげてしまい と～っても こまっていたんです…,这家食堂的厨师也逃走了\r\n非常困扰…
+chf_Demo_Op01_005,なのでシェフが来てくれて すごく すごく うれしいです！,所以厨师您能来\r\n我们非常非常高兴！
+chf_Demo_Op01_006,あっ！ もうすぐ勇者達が お客さんとしてやってきますよ！,啊！勇者们马上就要作为客人来了！
+chf_Demo_Op01_007,勇者達は 王様救出に向かう前に この食堂で [System:Color name="mgChf_dark_orange" ]料理[/System:Color ]を食べていくんです,勇者们去救国王之前\r\n会在这家食堂吃[System:Color name="mgChf_dark_orange"]料理[/System:Color]
+chf_Demo_Op01_008,うまく料理をつくると 勇者達もがんばれるようなのでっ,如果能做出美味的料理\r\n勇者们也会更加努力
+chf_Demo_Op01_009,勇者達のチカラになれるよう おいしい[System:Color name="mgChf_dark_orange" ]料理[/System:Color ]をつくってあげてください！,请做出美味的[System:Color name="mgChf_dark_orange"]料理[/System:Color]\r\n成为勇者们的力量吧！
+chf_Demo_Op01_010,ではさっそく！ キッチンにいきましょうっ,那么马上！\r\n去厨房吧！
+chf_Demo_Tutorial01_001,このキッチンで[System:Color name="mgChf_dark_orange" ]食材[/System:Color ]を 組み合わせて料理をつくりますっ,在这个厨房里\r\n通过组合[System:Color name="mgChf_dark_orange"]食材[/System:Color]来制作料理
+chf_Demo_Tutorial01_002,[System:Color name="mgChf_dark_orange" ]食材[/System:Color ]はお肉や野菜など 全部で[System:Color name="mgChf_dark_orange" ]12種類[/System:Color ]あります,[System:Color name="mgChf_dark_orange"]食材[/System:Color]有肉类和蔬菜等\r\n总共有[System:Color name="mgChf_dark_orange"]12种[/System:Color]
+chf_Demo_Tutorial01_003,お店に来る 勇者達が それぞれ [System:Color name="mgChf_dark_orange" ]食材[/System:Color ]を持ってきてくれるんですよ,来店的勇者们\r\n会各自带来[System:Color name="mgChf_dark_orange"]食材[/System:Color]
+chf_Demo_Tutorial01_004,いつもは 勇者達がもってきた [System:Color name="mgChf_dark_orange" ]食材[/System:Color ]をつかいますが…,通常我们会使用\r\n勇者们带来的[System:Color name="mgChf_dark_orange"]食材[/System:Color]…
+chf_Demo_Tutorial01_005,今回はコチラで [System:Color name="mgChf_dark_orange" ]食材[/System:Color ]を用意しました！,这次我们准备了[System:Color name="mgChf_dark_orange"]食材[/System:Color]！
+chf_Demo_Tutorial01_006,この[System:Color name="mgChf_dark_orange" ]食材[/System:Color ]を うまく組み合わせて [System:Color name="mgChf_dark_orange" ]絶品ビーフドリア[/System:Color ]をつくりましょう,用这些[System:Color name="mgChf_dark_orange"]食材[/System:Color]巧妙地组合\r\n制作[System:Color name="mgChf_dark_orange"]绝品牛肉焗饭[/System:Color]吧
+chf_Demo_Tutorial01_007,つくり方は 使いたい[System:Color name="mgChf_dark_orange" ]食材[/System:Color ]を いくつか選んで…,制作方法是选择一些\r\n想用的[System:Color name="mgChf_dark_orange"]食材[/System:Color]…
+chf_Demo_Tutorial01_008,[System:Color name="mgChf_dark_orange" ]つくる [/System:Color ]で 料理しましょう！,按[System:Color name="mgChf_dark_orange"]制作[/System:Color]来烹饪吧！
+chf_Demo_Tutorial01_009,ビーフドリアに [System:Color name="mgChf_dark_orange" ]お魚[/System:Color ]は 合わなかったようです…,牛肉焗饭里放[System:Color name="mgChf_dark_orange"]鱼[/System:Color]\r\n似乎不太合适…
+chf_Demo_Tutorial01_010,料理に合わない [System:Color name="mgChf_dark_orange" ]食材[/System:Color ]をいれると [System:Color name="mgChf_dark_orange" ]でたらめ料理[/System:Color ]になっちゃいます…,如果放入不适合的[System:Color name="mgChf_dark_orange"]食材[/System:Color]\r\n就会变成[System:Color name="mgChf_dark_orange"]乱七八糟的料理[/System:Color]…
+chf_Demo_Tutorial01_011,もういちど うまく組み合わせて [System:Color name="mgChf_dark_orange" ]絶品ビーフドリア[/System:Color ]をつくりましょう,再巧妙地组合一次\r\n制作[System:Color name="mgChf_dark_orange"]绝品牛肉焗饭[/System:Color]吧
+chf_Demo_Tutorial01_012,おしい！ 絶品にはもうすこし [System:Color name="mgChf_dark_orange" ]食材[/System:Color ]が[System:Color name="mgChf_dark_orange" ]足りなかった[/System:Color ]ようですね…,可惜！绝品似乎还差一点[System:Color name="mgChf_dark_orange"]食材[/System:Color]…
+chf_Demo_Tutorial01_013,もういちど うまく組み合わせて [System:Color name="mgChf_dark_orange" ]絶品ビーフドリア[/System:Color ]をつくりましょう,再巧妙地组合一次\r\n制作[System:Color name="mgChf_dark_orange"]绝品牛肉焗饭[/System:Color]吧
+chf_Demo_Tutorial01_014,すごい! [System:Color name="mgChf_dark_orange" ]絶品ビーフドリア[/System:Color ]が できましたね! [System:Color name="mgChf_dark_orange" ]バッチリ[/System:Color ]ですっ, 太棒了！[System:Color name="mgChf_dark_orange"]绝品牛肉焗饭[/System:Color]做好了！\r\n[System:Color name="mgChf_dark_orange"]完美[/System:Color]！
+chf_Demo_Tutorial01_015,はじめてつくった料理は [System:Color name="mgChf_dark_orange" ]レシピ帳[/System:Color ]に登録されます, 第一次做的料理\r\n会被记录在[System:Color name="mgChf_dark_orange"]食谱书[/System:Color]中
+chf_Demo_Tutorial01_016,絶品料理をつくるとレシピは完成! [System:Color name="mgChf_dark_orange" ]食材[/System:Color ]の組み合わせが確認できますっ, 做出绝品料理后\r\n食谱就完成了！\r\n可以确认[System:Color name="mgChf_dark_orange"]食材[/System:Color]的组合
+chf_Demo_Tutorial01_017,うまくつくると [System:Color name="mgChf_dark_orange" ]大盛り化[/System:Color ]する 料理もあるんですよ!, 如果做得好\r\n有些料理会变成[System:Color name="mgChf_dark_orange"]大份[/System:Color]哦！
+chf_Demo_Tutorial01_018,上手に[System:Color name="mgChf_dark_orange" ]レシピ帳[/System:Color ]をつかいながら おいしい料理をつくりましょう!, 熟练使用[System:Color name="mgChf_dark_orange"]食谱书[/System:Color]\r\n做出美味的料理吧！
+chf_Demo_Tutorial01_019,そうそう 余った[System:Color name="mgChf_dark_orange" ]食材[/System:Color ]は[System:Color name="mgChf_dark_orange" ]冷蔵庫[/System:Color ]に 入れておきましたっ, 对了，剩下的[System:Color name="mgChf_dark_orange"]食材[/System:Color]\r\n已经放进[System:Color name="mgChf_dark_orange"]冰箱[/System:Color]了
+chf_Demo_Tutorial01_020,[System:Color name="mgChf_dark_orange" ]冷蔵庫[/System:Color ]に入っている[System:Color name="mgChf_dark_orange" ]食材[/System:Color ]は 次の料理でも使えますよ, 放在[System:Color name="mgChf_dark_orange"]冰箱[/System:Color]里的[System:Color name="mgChf_dark_orange"]食材[/System:Color]\r\n可以在下次料理时使用哦
+chf_Demo_Tutorial01_021,ではではっ さっそくお店をあけましょう～, 那么，我们马上开店吧～
+chf_Demo_Area01_001,[Name]シェフっ! [System:Color name="mgChf_dark_orange" ]勇者新聞[/System:Color ]をよみましたか？, [Name]厨师！\r\n你看了[System:Color name="mgChf_dark_orange"]勇者新闻[/System:Color]吗？
+chf_Demo_Area01_002,ついに勇者達が[System:Color name="mgChf_dark_orange" ]ゴースト[/System:Color ]を すべて たおしましたよ!, 勇者们终于打败了所有的[System:Color name="mgChf_dark_orange"]幽灵[/System:Color]！
+chf_Demo_Area01_003,王様救出も成功したそうで これで平和がおとずれますねっ, 据说国王也成功获救了\r\n和平终于到来了呢
+chf_Demo_Area01_004,あれれ？ [System:Color name="mgChf_dark_orange" ]勇者新聞[/System:Color ]が届きましたよ…？, 咦？[System:Color name="mgChf_dark_orange"]勇者新闻[/System:Color]送到了…
+chf_Demo_Area01_005,えっ…!, 啊…！
+chf_Demo_Area01_006,たいへんですっ またもや [System:Color name="mgChf_dark_orange" ]ゴースト[/System:Color ]たちがせめてきて…, 不好了\r\n[System:Color name="mgChf_dark_orange"]幽灵[/System:Color]们又来了…
+chf_Demo_Area01_007,こんどは[System:Color name="mgChf_dark_orange" ]王様[/System:Color ]と[System:Color name="mgChf_dark_orange" ]王子[/System:Color ]と[System:Color name="mgChf_dark_orange" ]姫[/System:Color ]の [System:Color name="mgChf_dark_orange" ]3人[/System:Color ]がさらわれてしまったようです!, 这次[System:Color name="mgChf_dark_orange"]国王[/System:Color]、[System:Color name="mgChf_dark_orange"]王子[/System:Color]和[System:Color name="mgChf_dark_orange"]公主[/System:Color]\r\n三人似乎被绑架了！
+chf_Demo_Area01_008,またまた この国の[System:Color name="mgChf_dark_orange" ]ピンチ[/System:Color ]です! あっ…でも…, 这个国家又陷入[System:Color name="mgChf_dark_orange"]危机[/System:Color]了！\r\n啊…不过…
+chf_Demo_Area01_009,勇者達も再び[System:Color name="mgChf_dark_orange" ]王様救出[/System:Color ]に 向かうそうです!, 勇者们似乎再次出发去[System:Color name="mgChf_dark_orange"]救国王[/System:Color]了！
+chf_Demo_Area01_010,こんどこそ [System:Color name="mgChf_dark_orange" ]ゴースト[/System:Color ]たちを やっつけられるように…, 这次一定要打败[System:Color name="mgChf_dark_orange"]幽灵[/System:Color]们…
+chf_Demo_Area01_011,さらに おいしい料理で もりもり おうえんしましょう!, 用更美味的料理来大力支持他们吧！
+chf_Demo_Area02_001,シェフ! 再び勇者達が ぼうけんに出るそうです!, 厨师！勇者们再次出发去冒险了！
+chf_Demo_Area02_002,またまた [System:Color name="mgChf_dark_orange" ]王様[/System:Color ]がさらわれたそうです [System:Color name="mgChf_dark_orange" ]王様[/System:Color ]って大変ですね…, 据说[System:Color name="mgChf_dark_orange"]国王[/System:Color]又被绑架了\r\n国王真不容易啊…
+chf_Demo_Area02_003,そんなわけで お店は これからもいそがしくなりますよっ, 因此\r\n店铺接下来也会很忙哦
+chf_Demo_Area02_004,さらにさらに おいしい料理で ガンガン おうえんしましょう!, 用更美味的料理来大力支持他们吧！
+chf_Demo_Area02_020,[Name]シェフっ! [System:Color name="mgChf_dark_orange" ]勇者新聞[/System:Color ]をよみましたか？, [Name]厨师！你看了[System:Color name="mgChf_dark_orange"]勇者新闻[/System:Color]吗？
+chf_Demo_Area02_021,勇者たちのぼうけん 順調にすすんでいますね!, 勇者们的冒险进展顺利呢！
+chf_Demo_Area02_022,今回は 見事に[System:Color name="mgChf_dark_orange" ]ゴースト[/System:Color ]をたおし [System:Color name="mgChf_dark_orange" ]王子[/System:Color ]の救出に成功したそうです!, 这次他们成功打败了[System:Color name="mgChf_dark_orange"]幽灵[/System:Color]\r\n救出了[System:Color name="mgChf_dark_orange"]王子[/System:Color]！
+chf_Demo_Area02_023,[System:Color name="mgChf_dark_orange" ]王子[/System:Color ]が無事で本当に よかったですねっ!, [System:Color name="mgChf_dark_orange"]王子[/System:Color]平安无事真是太好了！
+chf_Demo_Area02_024,これからも おいしい料理で もりもり おうえんしましょう!, 接下来也用美味的料理来大力支持他们吧！
+chf_Demo_Area02_030,[Name]シェフっ! [System:Color name="mgChf_dark_orange" ]勇者新聞[/System:Color ]をよみましたか？, [Name]厨师！你看了[System:Color name="mgChf_dark_orange"]勇者新闻[/System:Color]吗？
+chf_Demo_Area02_031,勇者たちのぼうけん 順調にすすんでいますね!, 勇者们的冒险进展顺利呢！
+chf_Demo_Area02_032,今回は 見事に[System:Color name="mgChf_dark_orange" ]ゴースト[/System:Color ]をたおし [System:Color name="mgChf_dark_orange" ]姫[/System:Color ]の救出に成功したそうです!, 这次他们成功打败了[System:Color name="mgChf_dark_orange"]幽灵[/System:Color]\r\n救出了[System:Color name="mgChf_dark_orange"]公主[/System:Color]！
+chf_Demo_Area02_033,[System:Color name="mgChf_dark_orange" ]姫[/System:Color ]が無事で本当に よかったですねっ!, [System:Color name="mgChf_dark_orange"]公主[/System:Color]平安无事真是太好了！
+chf_Demo_Area02_034,これからも おいしい料理で ばりばり おうえんしましょう!, 接下来也用美味的料理来大力支持他们吧！
+chf_Demo_Recipe01_001,[Name]シェフ! [System:Color name="mgChf_dark_orange" ]レシピ帳[/System:Color ]が すべて うまりましたっ!, [Name]厨师！[System:Color name="mgChf_dark_orange"]食谱书[/System:Color]已经全部填满了！
+chf_Demo_Recipe01_002,わあぁ～ おめでとうございますっ!, 哇～恭喜你！
+chf_Demo_Recipe01_003,本当にすごいです! この[System:Color name="mgChf_dark_orange" ]レシピ帳[/System:Color ]は宝物ですね, 真的很厉害！\r\n这本[System:Color name="mgChf_dark_orange"]食谱书[/System:Color]真是宝物啊
+chf_Demo_Recipe01_004,おかげで食堂のメニューも いっぱい ふえました!, 多亏了它\r\n食堂的菜单也增加了不少！
+chf_Demo_Recipe01_005,これでますます 食堂が わわ～っと もりあがりますねっ, 这样一来\r\n食堂会更加热闹呢！
+chf_Demo_Recipe01_006,あっ…でもまだ [System:Color name="mgChf_dark_orange" ]レシピ帳[/System:Color ]の 完成ではないようです…, 啊…不过[System:Color name="mgChf_dark_orange"]食谱书[/System:Color]\r\n似乎还没有完成…
+chf_Demo_Recipe01_007,[System:Color name="mgChf_dark_orange" ]料理研究[/System:Color ]でさらにメニューを もりもり 研究しましょうっ, 通过[System:Color name="mgChf_dark_orange"]料理研究[/System:Color]\r\n来继续研究更多的菜单吧！
+chf_Demo_Recipe01_008,これからも いっしょに お手伝いさせてください!, 接下来也请让我继续帮忙吧！
+chf_Demo_Recipe02_001,[Name]シェフ!! [System:Color name="mgChf_dark_orange" ]レシピ帳[/System:Color ]の料理…っ , [Name]厨师！！[System:Color name="mgChf_dark_orange"]食谱书[/System:Color]的料理…
+chf_Demo_Recipe02_002,全レシピが…ついに ついに [System:Color name="mgChf_dark_orange" ]完成[/System:Color ]しました～～っ!, 所有的食谱…\r\n终于终于[System:Color name="mgChf_dark_orange"]完成[/System:Color]了～～！
+chf_Demo_Recipe02_003,すごい すごいっ! 伝説級の[System:Color name="mgChf_dark_orange" ]レシピ帳[/System:Color ]ですね!, 太厉害了！\r\n真是传说级的[System:Color name="mgChf_dark_orange"]食谱书[/System:Color]啊！
+chf_Demo_Recipe02_004,これでどんな料理も ばっちりですよっ, 这样一来\r\n什么料理都能完美做出来了！
+chf_Demo_Recipe02_005,シェフといっしょに料理ができて とっても とっても 光栄です…!, 能和厨师一起做料理\r\n我感到非常非常荣幸…！
+chf_Demo_Recipe02_006,これからも ず～っと お手伝いさせてくださいねっ!, 接下来也请让我一直帮忙吧！
+chf_Demo_Tutorial04_001,[System:Color name="mgChf_dark_orange" ]でたらめ料理[/System:Color ]が できちゃいましたね…, 做出了[System:Color name="mgChf_dark_orange"]胡乱料理[/System:Color]呢…
+chf_Demo_Tutorial04_002,料理に[System:Color name="mgChf_dark_orange" ]合わない食材[/System:Color ]をいれると [System:Color name="mgChf_dark_orange" ]でたらめ料理[/System:Color ]になっちゃうんです…, 如果放入[System:Color name="mgChf_dark_orange"]不合适的食材[/System:Color]\r\n就会变成[System:Color name="mgChf_dark_orange"]胡乱料理[/System:Color]…
+chf_Demo_Tutorial04_003,できるだけ [System:Color name="mgChf_dark_orange" ]料理に合った[/System:Color ] [System:Color name="mgChf_dark_orange" ]食材[/System:Color ]を選びましょう, 尽量选择\r\n[System:Color name="mgChf_dark_orange"]适合料理的食材[/System:Color]吧
+chf_Demo_Tutorial04_004,[System:Color name="mgChf_dark_orange" ]レシピ帳[/System:Color ]で研究しながら [System:Color name="mgChf_dark_orange" ]食材[/System:Color ]を選ぶといいですよっ, 一边研究[System:Color name="mgChf_dark_orange"]食谱书[/System:Color]\r\n一边选择食材会更好哦
+chf_Demo_Tutorial05_001,わあぁ! すごいすごい! [System:Color name="mgChf_dark_orange" ]大盛り料理[/System:Color ]ですっ, 哇！太厉害了！\r\n是[System:Color name="mgChf_dark_orange]大份料理[/System:Color]！
+chf_Demo_Tutorial05_002,[System:Color name="mgChf_dark_orange" ]大盛り料理[/System:Color ]は 絶品で さらに大盛りな料理なんです, [System:Color name="mgChf_dark_orange"]大份料理[/System:Color]是绝品\r\n而且份量更大
+chf_Demo_Tutorial05_003,[System:Color name="mgChf_dark_orange" ]レシピ帳[/System:Color ]に大盛り写真を 登録しておきました!, 已经把大份料理的照片\r\n记录在[System:Color name="mgChf_dark_orange"]食谱书[/System:Color]里了！
+chf_Demo_Tutorial05_004,ぜひ 確認してみて くださいね!, 请一定要确认一下哦！
+chf_Demo_Tutorial06_001,わわっ もう[System:Color name="mgChf_dark_orange" ]勇者新聞[/System:Color ]が 届いたんですね!, 哇，[System:Color name="mgChf_dark_orange"]勇者新闻[/System:Color]已经送到了！
+chf_Demo_Tutorial06_002,これは 勇者のぼうけんについて おしえてくれる新聞です～, 这是报道勇者冒险的报纸～
+chf_Demo_Tutorial06_003,あっ! うちの料理の 感想ものっていますよ, 啊！上面还有对我们料理的评价哦
+chf_Demo_Tutorial06_004,[System:Color name="mgChf_dark_orange" ]料理の評価[/System:Color ]によって勇者達の がんばりも変わるようです, 根据[System:Color name="mgChf_dark_orange"]料理的评价[/System:Color]\r\n勇者们的努力也会有所不同
+chf_Demo_Tutorial06_005,おいしい料理をいっぱいつくって サポートしてあげましょう, 多做美味的料理来支持他们吧
+chf_Demo_Tutorial07_001,夜になりました! 食堂は しめちゃいましたけど…, 晚上了！\r\n虽然食堂已经关门了…
+chf_Demo_Tutorial07_002,[System:Color name="mgChf_dark_orange" ]食材[/System:Color ]をつかって [System:Color name="mgChf_dark_orange" ]料理の研究[/System:Color ]をしたり [System:Color name="mgChf_dark_orange" ]冷蔵庫のせいり[/System:Color ]ができますよ, 可以使用[System:Color name="mgChf_dark_orange"]食材[/System:Color]进行[System:Color name="mgChf_dark_orange"]料理研究[/System:Color]\r\n或整理[System:Color name="mgChf_dark_orange"]冰箱[/System:Color]
+chf_Demo_Tutorial07_003,朝になると [System:Color name="mgChf_dark_orange" ]冷蔵庫[/System:Color ]に入っていない [System:Color name="mgChf_dark_orange" ]食材[/System:Color ]は無くなってしまうので…, 到了早上\r\n没有放进[System:Color name="mgChf_dark_orange"]冰箱[/System:Color]的[System:Color name="mgChf_dark_orange"]食材[/System:Color]\r\n会消失…
+chf_Demo_Tutorial07_004,もったいないので [System:Color name="mgChf_dark_orange" ]料理研究[/System:Color ]で つかっちゃうのがオススメですっ, 为了避免浪费\r\n建议在[System:Color name="mgChf_dark_orange"]料理研究[/System:Color]中使用掉它们
+chf_Demo_Tutorial07_005,夜になりました! 食堂は しめちゃいましたけど…, 晚上了！虽然食堂已经关门了…
+chf_Demo_Tutorial07_006,[System:Color name="mgChf_dark_orange" ]食材[/System:Color ]をつかって [System:Color name="mgChf_dark_orange" ]料理の研究[/System:Color ]をしたり [System:Color name="mgChf_dark_orange" ]冷蔵庫のせいり[/System:Color ]ができますよ, 可以使用[System:Color name="mgChf_dark_orange"]食材[/System:Color]进行[System:Color name="mgChf_dark_orange"]料理研究[/System:Color]\r\n或整理[System:Color name="mgChf_dark_orange"]冰箱[/System:Color]
+chf_Demo_Tutorial07_007,あっ [System:Color name="mgChf_dark_orange" ]食材[/System:Color ]がいっぱいありますね!, 啊，有好多[System:Color name="mgChf_dark_orange"]食材[/System:Color]呢！
+chf_Demo_Tutorial07_008,朝になると [System:Color name="mgChf_dark_orange" ]冷蔵庫[/System:Color ]に入っていない [System:Color name="mgChf_dark_orange" ]食材[/System:Color ]は無くなってしまうので…, 到了早上\r\n没有放进[System:Color name="mgChf_dark_orange"]冰箱[/System:Color]的[System:Color name="mgChf_dark_orange"]食材[/System:Color]会消失…
+chf_Demo_Tutorial07_009,もったいないので [System:Color name="mgChf_dark_orange" ]料理研究[/System:Color ]で つかっちゃうのがオススメですっ, 为了避免浪费\r\n建议在[System:Color name="mgChf_dark_orange"]料理研究[/System:Color]中使用掉它们
+chf_Demo_Tutorial09_001,お手伝いしますっ!, 我来帮忙！
+chf_Demo_Tutorial09_002,ここでは 自由に料理を [System:Color name="mgChf_dark_orange" ]1品 [/System:Color ]つくることが できます～, 在这里可以自由制作[System:Color name="mgChf_dark_orange"]1道[/System:Color]料理～
+chf_Demo_Tutorial09_003,ただし…! ここでの調理は ちょーっと むずかしいですよ!, 不过…！\r\n这里的烹饪有点难哦！
+chf_Demo_Tutorial09_004,料理に[System:Color name="mgChf_dark_orange" ]必要な食材[/System:Color ]を[System:Color name="mgChf_dark_orange" ]ぜんぶ[/System:Color ] いれないと 完成しませんっ , 如果不放入[System:Color name="mgChf_dark_orange"]所有需要的食材[/System:Color]\r\n料理就无法完成
+chf_Demo_Tutorial09_005,そのかわり でたらめ料理は できあがらないので…, 不过这样一来\r\n就不会做出[System:Color name="mgChf_dark_orange"]胡乱料理[/System:Color]…
+chf_Demo_Tutorial09_006,余った[System:Color name="mgChf_dark_orange" ]食材[/System:Color ]を いっぱいつかって 研究しちゃいましょうっ…!, 用多余的[System:Color name="mgChf_dark_orange"]食材[/System:Color]\r\n来尽情研究吧…！
+chf_Demo_Tutorial09_007,[System:Color name="mgChf_dark_orange" ]食材[/System:Color ]が すくない時は いったん でもどって…, 当[System:Color name="mgChf_dark_orange"]食材[/System:Color]不足时\r\n可以暂时返回…
+chf_Demo_Tutorial09_008,[System:Color name="mgChf_dark_orange" ]ゲームコイン[/System:Color ]で[System:Color name="mgChf_dark_orange" ]食材[/System:Color ]を 追加してくるといいですよ!, 用[System:Color name="mgChf_dark_orange"]游戏币[/System:Color]来补充[System:Color name="mgChf_dark_orange"]食材[/System:Color]\r\n会更好哦！
+chf_Demo_Tutorial09_009,ではではっ さっそく試してみましょう, 那么，我们马上试试吧
+chf_Demo_Tutorial10_001,お手伝いしますっ!, 我来帮忙！
+chf_Demo_Tutorial10_002,ここでは勇者から注文された 料理を研究することができます, 在这里可以研究勇者点单的料理
+chf_Demo_Tutorial10_003,メニューの中から選んだ料理を 研究してレシピ登録を目指します!, 从菜单中选择料理进行研究\r\n目标是完成食谱登记！
+chf_Demo_Tutorial10_004,料理に[System:Color name="mgChf_dark_orange" ]必要な食材[/System:Color ]を[System:Color name="mgChf_dark_orange" ]1個以上 [/System:Color ]つかえば完成しますっ!, 只要使用[System:Color name="mgChf_dark_orange"]1个以上[/System:Color]的[System:Color name="mgChf_dark_orange"]所需食材[/System:Color]\r\n料理就能完成！
+chf_Demo_Tutorial10_005,おてがるに研究できるので オススメですよ, 可以轻松研究\r\n非常推荐哦
+chf_Demo_Tutorial10_006,ではではっ さっそく試してみましょう, 那么，我们马上试试吧
+chf_Demo_Tutorial11_001,お手伝いしますっ!, 我来帮忙！
+chf_Demo_Tutorial11_002,ここでは [System:Color name="mgChf_dark_orange" ]レシピ帳[/System:Color ]を研究して 絶品料理を目指す事ができます, 在这里可以通过研究\r\n[System:Color name="mgChf_dark_orange"]食谱书[/System:Color]来制作绝品料理
+chf_Demo_Tutorial11_003,[System:Color name="mgChf_dark_orange" ]料理に必要な食材[/System:Color ]を選んで 絶品料理をねらいましょう!, 选择[System:Color name="mgChf_dark_orange"]料理所需的食材[/System:Color]\r\n目标是做出绝品料理！
+chf_Demo_Tutorial11_004,[System:Color name="mgChf_dark_orange" ]レシピ帳[/System:Color ]を見ながら じっくり 研究できますよ, 可以一边看[System:Color name="mgChf_dark_orange"]食谱书[/System:Color]\r\n一边仔细研究
+chf_Demo_Tutorial11_005,ではではっ さっそく試してみましょう, 那么，我们马上试试吧
+chf_Demo_Tutorial12_001,ここでは[System:Color name="mgChf_dark_orange" ]冷蔵庫[/System:Color ]の せいりができますよっ, 在这里可以整理[System:Color name="mgChf_dark_orange"]冰箱[/System:Color]哦
+chf_Demo_Tutorial12_002,残したい[System:Color name="mgChf_dark_orange" ]食材[/System:Color ]を[System:Color name="mgChf_dark_orange" ]5つ[/System:Color ]選んで [System:Color name="mgChf_dark_orange" ]OK[/System:Color ]をせんたくすると…, 选择[System:Color name="mgChf_dark_orange"]5种[/System:Color]想保留的[System:Color name="mgChf_dark_orange"]食材[/System:Color]\r\n然后选择[System:Color name="mgChf_dark_orange"]OK[/System:Color]…
+chf_Demo_Tutorial12_003,えらんだ[System:Color name="mgChf_dark_orange" ]食材[/System:Color ]が順番に [System:Color name="mgChf_dark_orange" ]冷蔵庫[/System:Color ]に入りますっ, 选择的[System:Color name="mgChf_dark_orange"]食材[/System:Color]会依次放入[System:Color name="mgChf_dark_orange"]冰箱[/System:Color]
+chf_Demo_Tutorial12_004,[System:Color name="mgChf_dark_orange" ]冷蔵庫[/System:Color ]に入っていない[System:Color name="mgChf_dark_orange" ]食材[/System:Color ]は 朝になったら消えてしまうので…, 没有放进[System:Color name="mgChf_dark_orange"]冰箱[/System:Color]的[System:Color name="mgChf_dark_orange"]食材[/System:Color]\r\n到了早上会消失…
+chf_Demo_Tutorial12_005,使いたい[System:Color name="mgChf_dark_orange" ]食材[/System:Color ]は ここで選んで [System:Color name="mgChf_dark_orange" ]冷蔵庫[/System:Color ]に入れておきましょう!, 想使用的[System:Color name="mgChf_dark_orange"]食材[/System:Color]\r\n可以在这里选择并放入[System:Color name="mgChf_dark_orange"]冰箱[/System:Color]！
+chf_Demo_Tutorial12_006,次の料理の時にいっぱい[System:Color name="mgChf_dark_orange" ]食材[/System:Color ]が つかえてオトクですよ!, 下次料理时可以使用很多[System:Color name="mgChf_dark_orange"]食材[/System:Color]\r\n非常划算哦！
+chf_Demo_Tutorial13_001,ここでは[System:Color name="mgChf_dark_orange" ]ゲームコイン[/System:Color ][System:Color name="mgChf_dark_orange" ]2枚[/System:Color ]を つかって 勇者を呼びこみますっ, 在这里可以使用[System:Color name="mgChf_dark_orange"]2枚游戏币[/System:Color]\r\n来召唤勇者
+chf_Demo_Tutorial13_002,[System:Color name="mgChf_dark_orange" ]食材[/System:Color ]も持ってきてくれるので すぐにお店をあけられますよ…!, 他们还会带来[System:Color name="mgChf_dark_orange"]食材[/System:Color]\r\n可以马上开店…！
+chf_Demo_Tutorial15_001,ここでは[System:Color name="mgChf_dark_orange" ]ゲームコイン[/System:Color ][System:Color name="mgChf_dark_orange" ]2枚[/System:Color ]をつかって [System:Color name="mgChf_dark_orange" ]食材[/System:Color ]を追加することができます, 在这里可以使用[System:Color name="mgChf_dark_orange"]2枚游戏币[/System:Color]\r\n来补充[System:Color name="mgChf_dark_orange"]食材[/System:Color]
+chf_Demo_Tutorial15_002,[System:Color name="mgChf_dark_orange" ]冷蔵庫外の食材[/System:Color ]は 朝になると 消えちゃうので 気をつけましょう!, [System:Color name="mgChf_dark_orange"]冰箱外的食材[/System:Color]\r\n到了早上会消失，请注意！
+chf_Demo_Tutorial16_001,[System:Color name="mgChf_dark_orange" ]レシピ帳[/System:Color ]です! つくった料理が登録されて…, 这是[System:Color name="mgChf_dark_orange"]食谱书[/System:Color]！\r\n制作的料理会被记录…
+chf_Demo_Tutorial16_002,[System:Color name="mgChf_dark_orange" ]必要な食材[/System:Color ]はピカピカしたり… [System:Color name="mgChf_dark_orange" ]合わない食材[/System:Color ]はバッテンがついたり, [System:Color name="mgChf_dark_orange"]所需食材[/System:Color]会闪闪发光…\r\n[System:Color name="mgChf_dark_orange"]不合适的食材[/System:Color]会打上叉
+chf_Demo_Tutorial16_003,[System:Color name="mgChf_dark_orange" ]食材[/System:Color ]の組み合わせを 確認することができます～, 可以确认[System:Color name="mgChf_dark_orange"]食材[/System:Color]的组合～
+chf_Demo_Tutorial16_004,[System:Color name="mgChf_dark_orange" ]絶品料理[/System:Color ]をつくると レシピは完成っ!, 做出[System:Color name="mgChf_dark_orange"]绝品料理[/System:Color]后\r\n食谱就完成了！
+chf_Demo_Tutorial16_005,いっぱい料理をつくって [System:Color name="mgChf_dark_orange" ]レシピ帳[/System:Color ]をうめていきましょうっ, 多做料理\r\n填满[System:Color name="mgChf_dark_orange"]食谱书[/System:Color]吧！
+chf_Demo_Ed_001,[Name]シェフ! [System:Color name="mgChf_dark_orange" ]勇者新聞[/System:Color ]をみましたか!, [Name]厨师！你看了[System:Color name="mgChf_dark_orange"]勇者新闻[/System:Color]吗！
+chf_Demo_Ed_002,ついにっ ついに勇者達が [System:Color name="mgChf_dark_orange" ]すべてのゴースト[/System:Color ]をたおしました!, 终于\r\n勇者们终于打败了\r\n[System:Color name="mgChf_dark_orange"]所有的幽灵[/System:Color]！
+chf_Demo_Ed_003,無事 [System:Color name="mgChf_dark_orange" ]王様救出[/System:Color ]も [System:Color name="mgChf_dark_orange" ]成功[/System:Color ]したそうです～!, 据说[System:Color name="mgChf_dark_orange"]国王救出[/System:Color]也[System:Color name="mgChf_dark_orange"]成功[/System:Color]了～！
+chf_Demo_Ed_004,おめでとうございます～!, 恭喜你～！
+chf_Demo_Ed_005,シェフも勇者達のサポート 本当におつかれさまでした, 厨师也辛苦了\r\n支持了勇者们
+chf_Demo_Ed_006,シェフのおいしい料理は やっぱり [System:Color name="mgChf_dark_orange" ]スゴイ[/System:Color ]ですね!!, 厨师的美味料理\r\n果然[System:Color name="mgChf_dark_orange"]厉害[/System:Color]啊！！
+chf_Demo_Ed_007,今日は 勇者と いっしょに お祝いしましょうっ, 今天和勇者们一起庆祝吧
+chf_Demo_Ed_008,シェフ! クリアの記念に…, 厨师！作为通关的纪念…
+chf_Demo_Ed_009,[System:Color name="mgChf_dark_orange" ]伝説の勇者ランチのぼうし[/System:Color ]を うけとってください!!, 请收下\r\n[System:Color name="mgChf_dark_orange"]传说中的勇者午餐帽[/System:Color]！！
+chf_Demo_Ed_010,お店のせんでんにもなるので ぜひ つかってくださいね!, 它也可以用来宣传店铺\r\n请一定要使用哦！
+chf_staff_credit004,PRESS , 按下
+chf_Window01_Text001,いいよ, 好的
+chf_Window01_Text002,それはちょっと…, 那个有点…
+chf_Window01_Text003,広場にもどると[System:Color name="mgChf_dark_orange" ]ゲームコイン[/System:Color ]で 呼んだ勇者はいなくなります, 返回广场后\r\n用[System:Color name="mgChf_dark_orange" ]游戏币[/System:Color ]召唤的勇者会消失
+chf_Window02_Text002,サクッと! 勇者食堂とは… すれちがった勇者から食材をもらい, 起送游玩！勇者食堂是\r\n…瞬缘到的勇者那里获得食材
+chf_Window02_Text003,おいしい料理をつくって 勇者をサポートするゲームです!, 制作美味料理来支持勇者的游戏！
+chf_Window02_Text004,準備はいいですか？, 准备好了吗？
+chf_Window02_Text005,いいよ, 好的
+chf_Window02_Text006,まって～, 等一下～
+chf_Window02_Text007,また来てくださいね, 请再来哦
+chf_Window02_Text008,それでは食堂へ むかいましょう…!, 那么\r\n我们去食堂吧…！
+chf_Window03_Text000,PRESS , 按下
+chf_Window05_Text001,[System:Color name="mgChf_dark_orange" ]冷蔵庫[/System:Color ]に入っていない[System:Color name="mgChf_dark_orange" ]食材[/System:Color ]は [System:Color name="mgChf_dark_orange" ]朝[/System:Color ]になると[System:Color name="mgChf_dark_orange" ]消えて[/System:Color ]しまいますよ!, 没有放进[System:Color name="mgChf_dark_orange"]冰箱[/System:Color]的[System:Color name="mgChf_dark_orange"]食材[/System:Color]\r\n到了[System:Color name="mgChf_dark_orange"]早上[/System:Color]会[System:Color name="mgChf_dark_orange"]消失[/System:Color]哦！
+chf_Window05_Text002,いいよ, 好的
+chf_Window05_Text003,それはちょっと…, 那个有点…
+chf_staff_credit005,Nintendo and PROPE are the authors  of this software for the purpose of copyright.  All rights reserved. © 2016 Nintendo.,
+chf_staff_credit_name001,Yuji Naka,
+chf_staff_credit_name002,Yusaku Yamanaka,
+chf_staff_credit_name003,Mio Masuda,
+chf_staff_credit_name004,Tomonori Sakamoto,
+chf_staff_credit_name005,Sakai Tatsuya,
+chf_staff_credit_name006,Hidenori Oda,
+chf_staff_credit_name007,Mizuho Umezu,
+chf_staff_credit_name008,Honoka Suzuki,
+chf_staff_credit_name009,Chika Kawaguchi,
+chf_staff_credit_name010,Keita Sugahara,
+chf_staff_credit_name011,Minori Hisamatsu,
+chf_staff_credit_name012,Ayako Inoue,
+chf_staff_credit_name013,Masataka Miura,
+chf_staff_credit_name014,Nozomi Tsuruoka,
+chf_staff_credit_name015,Ken Miyajima,
+chf_staff_credit_name016,Risako Watanabe,
+chf_staff_credit_name017,Takeshi Ichimura,
+chf_staff_credit_name018,Megumi Shoji,
+chf_staff_credit_name019,Tatsuya Suto,
+chf_staff_credit_name020,Mari Hamada,
+chf_staff_credit_name021,Kyoko Nakamura,
+chf_staff_credit_name022,Nobuo Kiyota,
+chf_staff_credit_name024,Kouichi Kawamoto,
+chf_staff_credit_name025,Toyokazu Nonaka,
+chf_staff_credit_name026,Ryusuke Niitani,
+chf_staff_credit_name027,Yoshiaki Onishi,
+chf_staff_credit_name028,Masahiro Shiotani,
+chf_staff_credit_name029,Kazuyuki Gofuku,
+chf_staff_credit_name030,Kenji Yamamoto,
+chf_staff_credit_name031,Minako Hamano,
+chf_staff_credit_name032,Yuto Sasaki,
+chf_staff_credit_name033,Shingo Okamoto,
+chf_staff_credit_name034,Tomohiro Umeda,
+chf_staff_credit_name035,Takehiro Oyama,
+chf_staff_credit_name036,Manabu Matumoto,
+chf_staff_credit_name037,Kanta Yokota,
+chf_staff_credit_name038,Masaki Mori,
+chf_staff_credit_name039,Mario Club,
+chf_staff_credit_name040,NOA Product Testing,
+chf_staff_credit_name041,NOE Quality Assurance,
+chf_staff_credit_name042,NOE Localisation,
+chf_staff_credit_name043,NOA Localization,
+chf_staff_credit_name044,Shinya Takahashi,
+chf_staff_credit_name045,Tatsumi Kimishima,
+chf_staff_credit_name047,STAFF CREDITS,
+chf_staff_credit_name048,Producer,
+chf_staff_credit_name049,Director,
+chf_staff_credit_name050,Game Design,
+chf_staff_credit_name051,Program Director,
+chf_staff_credit_name052,Programming,
+chf_staff_credit_name053,Art Director,
+chf_staff_credit_name054,Graphic Design,
+chf_staff_credit_name055,Producers,
+chf_staff_credit_name056,Associate Producers,
+chf_staff_credit_name057,Project Management,
+chf_staff_credit_name058,Sound Director,
+chf_staff_credit_name059,Sound Coordination,
+chf_staff_credit_name060,Technical Supports,
+chf_staff_credit_name061,Testing,
+chf_staff_credit_name062,European Localisation,
+chf_staff_credit_name063,North American Localization,
+chf_staff_credit_name064,General Producer,
+chf_staff_credit_name065,Executive Producer,
+chf_staff_credit_name066,Developer PROPE Co.,Ltd.,
+chf_staff_credit_name067,Puresound Inc.,
+chf_staff_credit_name068,Nintendo,
+chf_staff_credit_name069,Music,
+chf_staff_credit_name070,Sound Effects,
